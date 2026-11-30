@@ -1,0 +1,71 @@
+{
+  "updated": "2026-11-30T17:40:00-05:00",
+  "level": "high",
+  "headline": "AI-enabled attacks are disrupting public services",
+  "summary": "Governments in the UK and Switzerland have confirmed successful attacks carried out with AI tools or agents, and the FBI says one open-source framework is speeding intrusions worldwide. We are not at Critical: no confirmed AI-driven attack has caused sustained loss of essential services in several countries at once, and Ghana's AI link is still a preliminary assessment.",
+  "lead": "dwp-ai-enabled-confirmed",
+  "reasons": [
+    {
+      "text": "The UK government says the attack that took DWP benefit services offline was enabled by AI tools.",
+      "label": "Confirmed",
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+      }
+    },
+    {
+      "text": "Switzerland's NCSC confirmed five attacks using AI agents; four succeeded, including against critical-infrastructure operators.",
+      "label": "Confirmed",
+      "source": {
+        "name": "Swiss NCSC",
+        "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+      }
+    },
+    {
+      "text": "The FBI says ARTEX intrusions can reach privileged access in under three hours.",
+      "label": "Confirmed",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
+      }
+    },
+    {
+      "text": "The UK prime minister said more AI-assisted attacks were reported to the NCSC in November than in the previous six months combined.",
+      "label": "Confirmed",
+      "source": {
+        "name": "Computer Weekly",
+        "url": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
+      }
+    },
+    {
+      "text": "Ghana capped bank withdrawals after attacks that authorities believe were run by an \"agent swarm\".",
+      "label": "Unconfirmed",
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+      }
+    }
+  ],
+  "scale": [
+    {
+      "level": "low",
+      "label": "Low",
+      "text": "AI misuse seen mainly in research or isolated cases; no confirmed real-world compromises in the past week."
+    },
+    {
+      "level": "medium",
+      "label": "Medium",
+      "text": "Confirmed AI-assisted intrusions with limited impact on services or data."
+    },
+    {
+      "level": "high",
+      "label": "High",
+      "text": "Confirmed AI-enabled attacks disrupting public services or critical infrastructure in at least one country, or broad tool-driven campaigns."
+    },
+    {
+      "level": "critical",
+      "label": "Critical",
+      "text": "Confirmed AI-driven attacks causing sustained disruption of essential services in several countries at once."
+    }
+  ]
+}

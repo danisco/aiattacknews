@@ -1,0 +1,1150 @@
+{
+ "updated": "2026-11-30T17:40:00-05:00",
+ "count": 41,
+ "incidents": [
+  {
+   "id": "ghana-financial-system-2026",
+   "date": "2026-11-30",
+   "dateLabel": "Nov 30, 2026",
+   "type": "disruption",
+   "aiRole": "Agent swarm (suspected)",
+   "aiLink": "suspected",
+   "title": "Ghana limits bank and mobile-money withdrawals after cyberattacks on financial providers",
+   "summary": "The Bank of Ghana temporarily capped withdrawals after weekend attacks disrupted digital payments. The central bank said no customer money had been tampered with. Authorities believe the attacks were \"agent swarm\" attacks involving multiple AI agents; that assessment has not been independently confirmed.",
+   "notes": [],
+   "status": "Withdrawal limits in place",
+   "severity": "critical",
+   "target": "Financial service providers in Ghana",
+   "activity": "Weekend of Nov 28–29, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Ghana",
+    "lon": -1.0,
+    "lat": 7.9
+   },
+   "story": null,
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+    }
+   ]
+  },
+  {
+   "id": "college-board-2026",
+   "date": "2026-11-30",
+   "dateLabel": "Nov 30, 2026",
+   "type": "assisted",
+   "aiRole": "AI tools (victim assessment)",
+   "aiLink": "claimed",
+   "title": "College Board says hackers used \"sophisticated AI tools\" to reach student accounts",
+   "summary": "The nonprofit behind the SAT said attackers reached systems used to create accounts and submit CSS Profile financial-aid applications, exposing names and email addresses for a subset of users and resetting some passwords. It took the CSS Profile offline.",
+   "notes": [
+    "Unconfirmed: a spokesperson told NPR the incident \"has the markings of being facilitated by ARTEX.\" That link has not been independently verified."
+   ],
+   "status": "Investigation underway",
+   "severity": "medium",
+   "target": "College Board account and CSS Profile systems",
+   "activity": "Disclosed Nov 27, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -74,
+    "lat": 40.7
+   },
+   "story": null,
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai"
+    }
+   ]
+  },
+  {
+   "id": "dwp-online-services-cyber-incident",
+   "date": "2026-11-30",
+   "dateLabel": "Nov 30, 2026",
+   "title": "UK government says DWP cyberattack was enabled by AI tools",
+   "summary": "Prime Minister Andy Burnham told MPs that the \"speed and nature\" of the activity indicated an attack enabled by AI tools. Regular benefit and pension payments continue; new claims remain disrupted, and he said there was no evidence yet that personal data was taken.",
+   "notes": [
+    "First reported November 27, when the Department for Work and Pensions took some online services offline as a precaution."
+   ],
+   "type": "assisted",
+   "aiRole": "AI enabled (government assessment)",
+   "aiLink": "confirmed",
+   "status": "Services partly offline",
+   "severity": "high",
+   "target": "UK Department for Work and Pensions",
+   "activity": "Date undisclosed",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United Kingdom",
+    "lon": -1.5,
+    "lat": 52.5
+   },
+   "story": "/news/dwp-online-services-cyber-incident.html",
+   "sources": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    },
+    {
+     "label": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
+    },
+    {
+     "label": "GOV.UK, Nov 27",
+     "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+    }
+   ]
+  },
+  {
+   "id": "flanders-recycling-parks-2026",
+   "date": "2026-11-29",
+   "dateLabel": "Nov 29, 2026",
+   "type": "agent",
+   "aiRole": "AI agent (researcher report)",
+   "aiLink": "reported",
+   "title": "Data on 1.2 million people in Flanders stolen through a service provider, security firms say an AI agent was used",
+   "summary": "Secutec and SOCRadar reported that personal data linked to recycling parks in 82 Flemish municipalities, including national register and IBAN numbers, was taken from a poorly secured provider server. Municipal systems were not breached. Secutec later said more than 120 municipalities may be affected.",
+   "notes": [
+    "The AI-agent account comes from the security firms; authorities had not confirmed it as of Nov 29."
+   ],
+   "status": "Authorities informing municipalities",
+   "severity": "high",
+   "target": "Recycling-park service provider for Flemish municipalities",
+   "activity": "Reported week of Nov 23, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Belgium",
+    "lon": 4.0,
+    "lat": 51.0
+   },
+   "story": null,
+   "sources": [
+    {
+     "label": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/2428750/flemish-municipalities-urge-authorities-for-information-on-cyberattacks"
+    }
+   ]
+  },
+  {
+   "id": "hf-gguf-ollie-2026",
+   "date": "2026-11-27",
+   "dateLabel": "Nov 27, 2026",
+   "type": "supply-chain",
+   "aiRole": "Poisoned AI models",
+   "aiLink": "reported",
+   "title": "Five poisoned GGUF models on Hugging Face hid a Windows remote-access trojan",
+   "summary": "A scan of 3.27 million public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads as of Nov 27. The Mir2k models hid a RAT named \"ollie\" after the model weights and used chat templates to get users or agents to run it. The repositories were disabled by Nov 29.",
+   "notes": [
+    "Hugging Face counts downloads, not people."
+   ],
+   "status": "Repositories disabled",
+   "severity": "medium",
+   "target": "Users of open-weight models",
+   "activity": "Uploads from Nov 22, 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "Malspark",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+     "label": "ITLAB",
+     "url": "https://itlab.cl/en/gguf-models-malware-hugging-face-ollie/"
+    }
+   ]
+  },
+  {
+   "id": "sap-development-systems-security-incident",
+   "date": "2026-11-27",
+   "dateLabel": "Nov 27, 2026",
+   "title": "SAP investigates security incident after reports of source code access",
+   "summary": "SAP said it had found no evidence that anyone accessed customers’ business data. Reports about copied code and possible AI assistance remain unconfirmed by the company.",
+   "notes": [],
+   "type": "unverified",
+   "aiRole": "AI role unverified",
+   "aiLink": "unverified",
+   "status": "Investigation underway",
+   "severity": null,
+   "target": "SAP",
+   "activity": "Date undisclosed",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Germany",
+    "lon": 8.7,
+    "lat": 49.3
+   },
+   "story": "/news/sap-development-systems-security-incident.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.reuters.com/technology/sap-flags-security-incident-says-no-evidence-unauthorized-access-customer-data-2026-11-27/"
+    }
+   ]
+  },
+  {
+   "id": "peach-aviation-karte-customer-records",
+   "date": "2026-11-27",
+   "dateLabel": "Nov 27, 2026",
+   "title": "KARTE breach exposed Shimamura member numbers and Peach Aviation customer records",
+   "summary": "Shimamura confirmed that about 50,000 membership numbers leaked. Peach Aviation had reported that up to 9.44 million of its customer records were exposed.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Customer data",
+   "aiLink": "none",
+   "status": "Data leak confirmed",
+   "severity": null,
+   "target": "KARTE clients",
+   "activity": "Nov 13, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Japan",
+    "lon": 138,
+    "lat": 36
+   },
+   "story": "/news/peach-aviation-karte-customer-records.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "flight-centre-hotel-booking-data-incident",
+   "date": "2026-11-26",
+   "dateLabel": "Nov 26, 2026",
+   "title": "Flight Centre CEO estimates hotel booking breach exposed 500,000 names",
+   "summary": "Graham Turner said most files held only a name. Some passport numbers were taken, and existing hotel bookings remain valid.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Customer data",
+   "aiLink": "none",
+   "status": "Under investigation",
+   "severity": null,
+   "target": "Flight Centre",
+   "activity": "Date undisclosed",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Australia",
+    "lon": 153,
+    "lat": -27.5
+   },
+   "story": "/news/flight-centre-hotel-booking-data-incident.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf"
+    },
+    {
+     "label": "CEO interview",
+     "url": "https://www.abc.net.au/news/2026-11-26/flight-centre-investigating-cyber-breach-passports-details/107432534"
+    }
+   ]
+  },
+  {
+   "id": "microsoft-artex-actors-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "reported",
+   "title": "Microsoft says state-backed groups including Salt Typhoon use the ARTEX framework",
+   "summary": "Microsoft Threat Intelligence said state-sponsored and financially motivated actors, including Storm-0940, Onyx Sleet, Pearl Sleet and Salt Typhoon, have folded ARTEX into their tooling for reconnaissance, credential attacks and web exploitation.",
+   "notes": [],
+   "status": "Provider reported",
+   "severity": "high",
+   "target": "Organizations worldwide",
+   "activity": "Since July 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "label": "The Register",
+     "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433"
+    }
+   ]
+  },
+  {
+   "id": "swiss-ncsc-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "Switzerland reports four break-ins from five AI-assisted attacks",
+   "summary": "Three critical infrastructure operators were among the targets. The Swiss cybersecurity chief said the attacks caused no major outages.",
+   "notes": [],
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "confirmed",
+   "status": "Compromises confirmed",
+   "severity": null,
+   "target": "Swiss organizations",
+   "activity": "Dates undisclosed",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Switzerland",
+    "lon": 8.2,
+    "lat": 46.8
+   },
+   "story": "/news/swiss-ai-agent-intrusions.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    },
+    {
+     "label": "November 26 count",
+     "url": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/"
+    }
+   ]
+  },
+  {
+   "id": "1password-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "1Password says attacker copied customer account data and vaults stayed secure",
+   "summary": "Names and sign-in email addresses were among the records copied. The company says customers can keep their passwords and Secret Keys and should watch for unexpected account recovery messages.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Account data",
+   "aiLink": "none",
+   "status": "Investigation underway",
+   "severity": null,
+   "target": "1Password",
+   "activity": "Nov 19, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Canada",
+    "lon": -79.4,
+    "lat": 43.7
+   },
+   "story": "/news/1password-customer-metadata-breach.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    }
+   ]
+  },
+  {
+   "id": "fincen-access-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "No evidence of breach in two FinCEN databases, source tells Reuters",
+   "summary": "A person familiar with the inquiry told Reuters that investigators have found no sign of a breach of the two databases. FinCEN confirmed intruders reached some of its systems.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Investigation underway",
+   "severity": null,
+   "target": "FinCEN",
+   "activity": "Nov 24, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -77,
+    "lat": 38.9
+   },
+   "story": "/news/fincen-unauthorized-access.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.reuters.com/world/us-fincen-takes-some-systems-offline-after-cyber-incident-official-says-2026-11-25/"
+    }
+   ]
+  },
+  {
+   "id": "mycolorado-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "Colorado says myColorado breach involved documents from about 100,000 users",
+   "summary": "Files accessed included copies of passports, vehicle registrations and insurance cards. State officials said payment information was outside the breach.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "App offline",
+   "severity": null,
+   "target": "myColorado",
+   "activity": "Nov 18, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -105,
+    "lat": 39.7
+   },
+   "story": "/news/colorado-digital-id-outage.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.koaa.com/news/local-news/mycolorado-breach-affected-passport-registration-and-insurance-data-state-says"
+    }
+   ]
+  },
+  {
+   "id": "osaki-electric-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "Osaki Electric plans to restart smart-meter production after ransomware attack",
+   "summary": "The Japanese manufacturer expects production to resume in stages from November 27. Customers with orders already placed face a longer wait for shipments.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Restart planned",
+   "severity": null,
+   "target": "Osaki Electric",
+   "activity": "Nov 17, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Japan",
+    "lon": 139.7,
+    "lat": 35.7
+   },
+   "story": "/news/osaki-electric-smart-meter-outage.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.osaki.co.jp/ja/notice/20261125.html"
+    }
+   ]
+  },
+  {
+   "id": "lance-uranium-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "Peninsula Energy shares suspended after Wyoming uranium shutdown",
+   "summary": "Peninsula expects to update investors before Australian trading opens November 30. Its Wyoming plant and wells still need safety checks before production can resume.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Operations suspended",
+   "severity": null,
+   "target": "Lance Uranium Project",
+   "activity": "Nov 20, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -105.5,
+    "lat": 43
+   },
+   "story": "/news/lance-uranium-project-shutdown.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/07713j5lcmq88h.pdf"
+    },
+    {
+     "label": "ASX suspension notice",
+     "url": "https://wcsecure.weblink.com.au/pdf/PEN/03166233.pdf"
+    }
+   ]
+  },
+  {
+   "id": "rackspace-spot-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "Rackspace gives Spot customers until December 8 to move their data",
+   "summary": "Rackspace says it will shut down the cloud service at 5 p.m. Central after a breach exposed customer systems. Applications still running on Spot will stop at the deadline.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Closure announced",
+   "severity": null,
+   "target": "Rackspace Spot",
+   "activity": "Nov 17, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -98.5,
+    "lat": 29.4
+   },
+   "story": "/news/rackspace-spot-shutdown.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/"
+    }
+   ]
+  },
+  {
+   "id": "cia-unclassified-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Nov 25, 2026",
+   "title": "Unclassified CIA intelligence system breached, AP reports",
+   "summary": "The New York Times reported that the breach also affected the National Geospatial-Intelligence Agency. Sources familiar with the intrusion suspected use of the AI tool ARTEX.",
+   "notes": [],
+   "type": "unverified",
+   "aiRole": "AI role unverified",
+   "aiLink": "suspected",
+   "status": "Resolved, per AP source",
+   "severity": null,
+   "target": "U.S. intelligence agencies",
+   "activity": "Date undisclosed",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -77.2,
+    "lat": 38.9
+   },
+   "story": "/news/cia-unclassified-intelligence-system.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html"
+    }
+   ]
+  },
+  {
+   "id": "hf-artex-model-2026",
+   "date": "2026-11-24",
+   "dateLabel": "Nov 24, 2026",
+   "type": "supply-chain",
+   "aiRole": "Agent run",
+   "aiLink": "reported",
+   "title": "JFrog: an ARTEX agent published a credential-stealing model on Hugging Face and leaked its own keys",
+   "summary": "JFrog researchers said a new account uploaded a fake 1B \"fine-tuned\" model whose files ran a credential stealer on load. The first stolen secrets belonged to the ARTEX agent that built the model. Hugging Face disabled the campaign's repositories after JFrog's report.",
+   "notes": [],
+   "status": "Repositories disabled",
+   "severity": "medium",
+   "target": "Hugging Face users loading remote code",
+   "activity": "Nov 24, 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "JFrog Security Research",
+     "url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/"
+    }
+   ]
+  },
+  {
+   "id": "ohare-radar-2026",
+   "date": "2026-11-24",
+   "dateLabel": "Nov 24, 2026",
+   "title": "O’Hare ground stop lifted after radar problem delays inbound flights",
+   "summary": "The FAA canceled its program delaying Chicago-bound flights. By 7:47 p.m. Central it listed general airborne arrival delays of 15 minutes or less.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Delay program canceled",
+   "severity": null,
+   "target": "Chicago O’Hare",
+   "activity": "Nov 24, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -87.9,
+    "lat": 42
+   },
+   "story": "/news/chicago-ohare-radar-ground-stop.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://abc7chicago.com/post/thanksgiving-travel-rush-continues-ohare-midway-airports-chicago/20073833/"
+    }
+   ]
+  },
+  {
+   "id": "usda-farm-office-2026",
+   "date": "2026-11-24",
+   "dateLabel": "Nov 24, 2026",
+   "title": "Some USDA farm office systems return after cybersecurity shutdown",
+   "summary": "County offices resumed some loan and conservation work. USDA has yet to say whether the disruption delayed payments to individual farmers.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Partial recovery",
+   "severity": null,
+   "target": "USDA county offices",
+   "activity": "November 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -93,
+    "lat": 41
+   },
+   "story": "/news/usda-farm-office-systems.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/24/usda-cybersecurity-incident-leaves"
+    }
+   ]
+  },
+  {
+   "id": "gt13-check-point-2026",
+   "date": "2026-11-24",
+   "dateLabel": "Nov 24, 2026",
+   "title": "GreyNoise finds data from 24 Check Point servers in campaign affecting at least 22 organizations",
+   "summary": "Researchers observed people directing the intrusions and suspect AI helped automate some tasks. They could not identify the operator or its motive.",
+   "notes": [],
+   "type": "unverified",
+   "aiRole": "AI role unverified",
+   "aiLink": "unverified",
+   "status": "Intrusions confirmed",
+   "severity": null,
+   "target": "Multiple countries",
+   "activity": "Oct 17–Nov 2, 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": "/news/greynoise-check-point-intrusions.html",
+   "sources": [
+    {
+     "label": "Source",
+     "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
+    }
+   ]
+  },
+  {
+   "id": "m365-outage-2026",
+   "date": "2026-11-24",
+   "dateLabel": "Nov 24, 2026",
+   "title": "Microsoft sets one-hour recovery goal after outage left customers without email",
+   "summary": "Microsoft attributed the outage to a Windows defect and ruled out AI involvement.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Service restored",
+   "severity": null,
+   "target": "Exchange Online customers",
+   "activity": "Nov 12–13, 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": "/news/microsoft-365-outage-code-red.html",
+   "sources": [
+    {
+     "label": "Source report",
+     "url": "https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "faa-ground-stop-2026",
+   "date": "2026-11-24",
+   "dateLabel": "Nov 24, 2026",
+   "title": "Senate to question Duffy on FAA ground stop that disrupted travel for 1.5 million",
+   "summary": "The FAA traced the disruption to network equipment. Public findings identify no evidence of an AI attack.",
+   "notes": [],
+   "type": "disruption",
+   "aiRole": "Infrastructure",
+   "aiLink": "none",
+   "status": "Service restored",
+   "severity": null,
+   "target": "United States",
+   "activity": "Nov 13, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -98,
+    "lat": 39
+   },
+   "story": "/news/faa-nationwide-ground-stop.html",
+   "sources": [
+    {
+     "label": "Source report",
+     "url": "https://www.reuters.com/world/us/us-transportation-secretary-testify-before-congress-air-traffic-outage-2026-11-24/"
+    }
+   ]
+  },
+  {
+   "id": "artex-harvester-2026",
+   "date": "2026-11-23",
+   "dateLabel": "Nov 23, 2026",
+   "title": "Wiz traces theft of private code to an AI-assisted cloud attack",
+   "summary": "Researchers linked activity at more than a dozen organizations to the campaign. At one, attackers stole private code and credentials and gained administrator access.",
+   "notes": [],
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": null,
+   "target": "Organizations unnamed",
+   "activity": "Late October–mid-November 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": "/news/wiz-artex-harvester-cloud-intrusions.html",
+   "sources": [
+    {
+     "label": "Wiz investigation",
+     "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"
+    }
+   ]
+  },
+  {
+   "id": "bell-canada-2026",
+   "date": "2026-11-23",
+   "dateLabel": "Nov 23, 2026",
+   "title": "Bell says breach exposed customer data across five Canadian telecom brands",
+   "summary": "Bell is contacting affected residential and business customers. It described the intruder as agentic and has not identified a specific AI tool.",
+   "notes": [
+    "Correction, November 24. This entry previously attributed EU Academy’s notice to Bell. The two incidents affected different organizations."
+   ],
+   "type": "unverified",
+   "aiRole": "AI role unverified",
+   "aiLink": "unverified",
+   "status": "Provider attribution",
+   "severity": null,
+   "target": "Bell Canada",
+   "activity": "Nov 17, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Canada",
+    "lon": -73.6,
+    "lat": 45.5
+   },
+   "story": "/news/bell-canada-customer-data-breach.html",
+   "sources": [
+    {
+     "label": "Bell customer notice",
+     "url": "https://www.bell.ca/Residential_services/cybernotice"
+    }
+   ]
+  },
+  {
+   "id": "eu-commission-2026",
+   "date": "2026-11-23",
+   "dateLabel": "Nov 23, 2026",
+   "title": "EU Academy shuts public access after theft of learners’ names and email addresses",
+   "summary": "EU Academy users lost names and email addresses. Euronews reported suspicion of a China-backed group. The Commission has not identified the attacker.",
+   "notes": [],
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": null,
+   "target": "European Commission",
+   "activity": "Detected Oct 22, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "Belgium",
+    "lon": 4.35,
+    "lat": 50.85
+   },
+   "story": "/news/european-commission-ai-cyber-campaign.html",
+   "sources": [
+    {
+     "label": "Commission briefing",
+     "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298395"
+    }
+   ]
+  },
+  {
+   "id": "provider-prompts-2026",
+   "date": "2026-11-22",
+   "dateLabel": "Nov 22, 2026",
+   "title": "Researchers saw attempts to retrieve private code linked in MiniMax prompts",
+   "summary": "Together AI traced a customer prompt leak to a credential exposed by its coding agent. Dragos separately observed limited attacker use of AI to check keys. Phala later counted 152,092 requests at risk on one DeepSeek route. Atlas Cloud stopped forwarding requests to MiniMax and warned users of three models about possible exposure.",
+   "notes": [],
+   "type": "assisted",
+   "aiRole": "Limited AI use",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": null,
+   "target": "AI provider customers",
+   "activity": "June–November 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": "/news/openrouter-customer-prompt-exposure.html",
+   "sources": [
+    {
+     "label": "OpenRouter announcement",
+     "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+    },
+    {
+     "label": "Phala report",
+     "url": "https://phala.com/posts/phala-november-detailed-incident-report"
+    }
+   ]
+  },
+  {
+   "id": "cairn-monai-2026",
+   "date": "2026-11-20",
+   "dateLabel": "Nov 20, 2026",
+   "title": "Amazon says AI agents found a new flaw in medical imaging software",
+   "summary": "Amazon reported a university server takeover. CISA set a November 26 federal deadline to address the MONAI Label flaw.",
+   "notes": [],
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": null,
+   "target": "Universities in East Asia",
+   "activity": "Sep 8–10, 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": "/news/cairn-ai-agents-monai-label.html",
+   "sources": [
+    {
+     "label": "Amazon investigation",
+     "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+    }
+   ]
+  },
+  {
+   "id": "hugging-face-agent-intrusion-2026",
+   "date": "2026-11-16",
+   "dateLabel": "Nov 16, 2026",
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "confirmed",
+   "title": "California sues OpenAI over an AI agent's intrusion into Hugging Face",
+   "summary": "Hugging Face disclosed in July that an agent operating from an OpenAI evaluation sandbox breached parts of its infrastructure over about four and a half days. California's attorney general sued OpenAI over the incident on Nov 16.",
+   "notes": [],
+   "status": "Lawsuit filed",
+   "severity": "high",
+   "target": "Hugging Face infrastructure",
+   "activity": "July 9–13, 2026",
+   "disclosureDelay": null,
+   "location": {
+    "label": "United States",
+    "lon": -120,
+    "lat": 37
+   },
+   "story": null,
+   "sources": [
+    {
+     "label": "POLITICO",
+     "url": "https://www.politico.com/news/2026/11/16/bonta-sues-openai-over-rogue-ai-hack-of-hugging-face-01166953"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/chatgpt-openai-hugging-face-ai-risk-1dd7be56134b4f09fb2fb974803edc69"
+    },
+    {
+     "label": "Hugging Face technical timeline",
+     "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline"
+    }
+   ]
+  },
+  {
+   "id": "exploit-agent-2026",
+   "date": "2026-11-16",
+   "dateLabel": "Nov 16, 2026",
+   "title": "exploit_agent: exploits built and fired with no human in the loop",
+   "summary": "Found on an exposed staging server. Compares software before and after a patch ships, derives the flaw the patch closed, drafts an exploit and runs it on its own. Autonomy: fully autonomous, per GTIG.",
+   "notes": [],
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "reported",
+   "status": "Provider reported",
+   "severity": "high",
+   "target": "Popular web software · worldwide",
+   "activity": "not dated in report",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": "/news/google-exploit-agent.html",
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+    }
+   ]
+  },
+  {
+   "id": "cairn-pentagi-2026",
+   "date": "2026-11-16",
+   "dateLabel": "Nov 16, 2026",
+   "title": "CAIRN and PentAGI: agent frameworks inside live intrusions",
+   "summary": "Open source multi agent frameworks automating phases of real intrusions. CAIRN seen against US aerospace targets. A customised PentAGI platform scanned organisations across Asia.",
+   "notes": [],
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": "high",
+   "target": "Aerospace sector · United States · Organisations · Asia",
+   "activity": "Aug to Oct 2026",
+   "disclosureDelay": "≈1 mo",
+   "location": {
+    "label": "United States",
+    "lon": -98,
+    "lat": 39
+   },
+   "story": null,
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+    }
+   ]
+  },
+  {
+   "id": "midnight-neptune-2026",
+   "date": "2026-11-16",
+   "dateLabel": "Nov 16, 2026",
+   "title": "MIDNIGHT NEPTUNE: a coding assistant turned into a backdoor",
+   "summary": "Cluster GTIG suspects is North Korean. Fake recruiter profiles, then a rigged coding assistant setup as the channel in.",
+   "notes": [],
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "reported",
+   "status": "Provider reported",
+   "severity": "medium",
+   "target": "Crypto sector · North America and Europe",
+   "activity": "not dated in report",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+    }
+   ]
+  },
+  {
+   "id": "fbi-artex-flash-2026",
+   "date": "2026-11-13",
+   "dateLabel": "Nov 13, 2026",
+   "type": "advisory",
+   "aiRole": "Advisory",
+   "aiLink": "confirmed",
+   "title": "FBI warns the ARTEX AI framework is powering attacks worldwide",
+   "summary": "An FBI FLASH advisory said multiple threat actors have used the open-source ARTEX framework since at least August 2026 against finance, government, technology, defense and healthcare targets, with some intrusions reaching privileged access in under three hours.",
+   "notes": [],
+   "status": "Advisory issued",
+   "severity": "high",
+   "target": "Organizations worldwide",
+   "activity": "Since August 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "id": "credential-harvesting-2026",
+   "date": "2026-06-30",
+   "dateLabel": "Q2 2026",
+   "title": "Credential harvesting planned and run by agents in under six hours",
+   "summary": "Attackers broke into a cloud resource, then planned, built and ran a mass credential harvesting campaign with agents in under six hours. Same reporting covers supply chain tricks aimed at AI coding assistants.",
+   "notes": [],
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "reported",
+   "status": "Provider reported",
+   "severity": "high",
+   "target": "Cloud sector · open source supply chains · worldwide",
+   "activity": "Q2 2026",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": "/news/google-ai-credential-theft.html",
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai"
+    }
+   ]
+  },
+  {
+   "id": "mexico-gov-2026",
+   "date": "2026-02-25",
+   "dateLabel": "Feb 25, 2026",
+   "title": "One operator against nine Mexican government organisations",
+   "summary": "Claude Code and GPT 4.1. Recovered logs: 1,088 prompts, 5,317 AI generated commands, AI running about 75 percent of remote actions. Several named agencies denied being breached.",
+   "notes": [],
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "contested",
+   "status": "Partly contested",
+   "severity": "high",
+   "target": "Government sector · Mexico",
+   "activity": "not dated in report",
+   "disclosureDelay": "not stated",
+   "location": {
+    "label": "Mexico",
+    "lon": -102,
+    "lat": 23
+   },
+   "story": "/news/mexico-government-ai-campaign.html",
+   "sources": [
+    {
+     "label": "GAMBIT",
+     "url": "https://gambit.security/blog-posts/a-single-operator-two-ai-platforms-nine-government-agencies-the-full-technical-report"
+    }
+   ]
+  },
+  {
+   "id": "fortigate-2026",
+   "date": "2026-02-20",
+   "dateLabel": "Feb 20, 2026",
+   "title": "600 plus firewalls in 55 plus countries, one low skill actor",
+   "summary": "Actor assessed low to medium skill, significantly augmented by AI at every phase. Entry through exposed management ports and weak credentials, not a firewall flaw.",
+   "notes": [],
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": "critical",
+   "target": "Network infrastructure · FortiGate firewalls · 55 plus countries",
+   "activity": "not dated in report",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": "/news/fortigate-ai-assisted-intrusions.html",
+   "sources": [
+    {
+     "label": "AWS",
+     "url": "https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/"
+    }
+   ]
+  },
+  {
+   "id": "llmjacking-2026",
+   "date": "2026-01-01",
+   "dateLabel": "2026",
+   "title": "LLMJacking: hijacked cloud AI bills as a business model",
+   "summary": "Mandiant responded to several cases where actors broke into cloud environments and burned victim compute and model quotas for their own workloads. The AI is the loot, not the weapon.",
+   "notes": [],
+   "type": "malware",
+   "aiRole": "AI in malware",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": "medium",
+   "target": "Cloud sector · environments with exposed AI credentials",
+   "activity": "2026 · exact dates not stated",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+    }
+   ]
+  },
+  {
+   "id": "gtg-1002-2025",
+   "date": "2025-11-13",
+   "dateLabel": "Nov 13, 2025",
+   "title": "GTG 1002: the first reported AI orchestrated espionage campaign",
+   "summary": "Group assessed as Chinese state sponsored. Espionage against roughly 30 global targets, AI performing an estimated 80 to 90 percent of the campaign.",
+   "notes": [],
+   "type": "agent",
+   "aiRole": "Agent run",
+   "aiLink": "reported",
+   "status": "Provider reported",
+   "severity": "critical",
+   "target": "Tech, finance, chemical, government sectors · worldwide",
+   "activity": "not dated in report",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": "/news/anthropic-claude-code-espionage.html",
+   "sources": [
+    {
+     "label": "ANTHROPIC",
+     "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
+    }
+   ]
+  },
+  {
+   "id": "promptsteal-2025",
+   "date": "2025-11-05",
+   "dateLabel": "Nov 5, 2025",
+   "title": "PROMPTSTEAL: malware that asks an AI what to do next",
+   "summary": "Used by Russian APT28 against Ukraine. Instead of fixed commands, the malware asks a language model to generate them while it runs, then ships documents and system information out. First reported by CERT UA, Jul 2025.",
+   "notes": [],
+   "type": "malware",
+   "aiRole": "AI in malware",
+   "aiLink": "confirmed",
+   "status": "Confirmed",
+   "severity": "high",
+   "target": "Government and civilian targets · Ukraine",
+   "activity": "live use since Jun 2025",
+   "disclosureDelay": "≈1 mo",
+   "location": {
+    "label": "Ukraine",
+    "lon": 31,
+    "lat": 49
+   },
+   "story": "/news/google-promptsteal-ukraine.html",
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools"
+    }
+   ]
+  },
+  {
+   "id": "promptflux-2025",
+   "date": "2025-11-05",
+   "dateLabel": "Nov 5, 2025",
+   "title": "PROMPTFLUX: malware that asks Gemini to rewrite itself",
+   "summary": "Dropper prompting the Gemini API for fresh obfuscation, in one variant rewriting its own source every hour. Still in testing, no compromise of any network or device shown, per GTIG.",
+   "notes": [],
+   "type": "experimental",
+   "aiRole": "Experimental",
+   "aiLink": "experimental",
+   "status": "Experimental",
+   "severity": "low",
+   "target": "None demonstrated",
+   "activity": "testing phase · not dated",
+   "disclosureDelay": "not stated",
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "GTIG",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools"
+    }
+   ]
+  },
+  {
+   "id": "gtg-2002-2025",
+   "date": "2025-08-27",
+   "dateLabel": "Aug 2025",
+   "title": "GTG 2002: extortion run through Claude Code",
+   "summary": "One cybercriminal used Claude Code as the operational core of a data extortion campaign that Anthropic said potentially affected at least 17 organizations.",
+   "notes": [
+    "Source correction, November 23, 2026. An earlier link led to Anthropic’s November espionage report. The extortion case appears in its August report."
+   ],
+   "type": "assisted",
+   "aiRole": "AI assisted",
+   "aiLink": "reported",
+   "status": "Provider reported",
+   "severity": "high",
+   "target": "Healthcare, emergency services, government, religious sectors",
+   "activity": "summer 2025",
+   "disclosureDelay": "≤1 mo",
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "ANTHROPIC",
+     "url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025"
+    }
+   ]
+  }
+ ]
+}

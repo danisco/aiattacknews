@@ -1,0 +1,130 @@
+// Build: validates data/*.json and regenerates index.html, feed.xml and sitemap.xml.
+// Usage: node scripts/build.mjs   (no dependencies; Node 18+)
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { createHash } from "node:crypto";
+import * as R from "../assets/render.js";
+
+const SITE = "https://aiattacknews.com";
+const root = new URL("..", import.meta.url).pathname;
+const read = (p) => readFileSync(root + p, "utf8");
+const json = (p) => JSON.parse(read(p));
+
+const threat = json("data/threat.json");
+const news = json("data/news.json");
+const inc = json("data/incidents.json");
+
+// ---------- validation ----------
+const errors = [];
+const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+const isUrl = (u) => /^https:\/\/[^\s]+$/.test(u || "") || /^\/news\/[a-z0-9-]+\.html$/.test(u || "");
+if (!R.LEVELS.includes(threat.level)) errors.push("threat.level invalid");
+if (isNaN(new Date(threat.updated))) errors.push("threat.updated invalid");
+for (const r of threat.reasons || []) if (!isUrl(r.source?.url)) errors.push("threat reason without source: " + r.text);
+const ids = new Set();
+for (const i of inc.incidents) {
+  const w = (m) => errors.push("incident " + i.id + ": " + m);
+  if (ids.has(i.id)) w("duplicate id"); ids.add(i.id);
+  if (!isDate(i.date)) w("bad date");
+  if (!i.title || !i.summary) w("missing title/summary");
+  if (!R.TYPES[i.type]) w("unknown type " + i.type);
+  if (!R.AILINK[i.aiLink]) w("unknown aiLink " + i.aiLink);
+  if (i.severity && !R.SEVERITY[i.severity]) w("bad severity");
+  if (!i.sources?.length) w("no sources");
+  for (const s of i.sources || []) if (!isUrl(s.url)) w("bad source url " + s.url);
+  if (i.story && !existsSync(root + i.story.slice(1))) w("story page missing " + i.story);
+  if (i.location && (typeof i.location.lon !== "number" || typeof i.location.lat !== "number")) w("bad location");
+}
+const nids = new Set();
+for (const n of news.items) {
+  const w = (m) => errors.push("news " + n.id + ": " + m);
+  if (nids.has(n.id)) w("duplicate id"); nids.add(n.id);
+  if (!isDate(n.date)) w("bad date");
+  if (!isUrl(n.url)) w("bad url");
+  if (n.internal && !existsSync(root + n.url.slice(1))) w("page missing");
+  if (!n.sources?.length) w("no sources");
+  for (const s of n.sources || []) if (!/^https:\/\//.test(s.url)) w("bad source url " + s.url);
+  if (n.aiLink && !R.AILINK[n.aiLink]) w("unknown aiLink");
+  if (n.incident && !ids.has(n.incident)) w("unknown incident " + n.incident);
+}
+if (!news.items.some((n) => n.id === threat.lead)) errors.push("threat.lead not in news");
+if (errors.length) { console.error("Data errors:\n- " + errors.join("\n- ")); process.exit(1); }
+
+// ---------- homepage ----------
+const updated = [threat.updated, news.updated, inc.updated].sort((a, b) => new Date(b) - new Date(a))[0];
+const levelLabel = threat.level[0].toUpperCase() + threat.level.slice(1);
+const lead = news.items.find((n) => n.id === threat.lead);
+const s = R.stats(inc.incidents, inc.updated);
+const typeCounts = {}, aiCounts = {};
+inc.incidents.forEach((i) => { typeCounts[i.type] = (typeCounts[i.type] || 0) + 1; aiCounts[i.aiLink] = (aiCounts[i.aiLink] || 0) + 1; });
+const opt = (v, l, n) => '<option value="' + v + '">' + R.esc(l) + " (" + n + ")</option>";
+const typeOptions = Object.keys(R.TYPES).filter((k) => typeCounts[k]).map((k) => opt(k, R.TYPES[k], typeCounts[k])).join("");
+const aiOptions = Object.keys(R.AILINK).filter((k) => aiCounts[k]).map((k) => opt(k, R.AILINK[k].label, aiCounts[k])).join("");
+const absUrl = (u) => (u.startsWith("/") ? SITE + u : u);
+const jsonld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": SITE + "/#site", name: "AI Attack News", url: SITE + "/", inLanguage: "en" },
+    { "@type": "NewsMediaOrganization", "@id": SITE + "/#org", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com", logo: SITE + "/icons/icon-512.png" },
+    { "@type": "ItemList", name: "Latest AI attack reports", itemListElement: news.items.slice(0, 10).map((n, k) => ({ "@type": "ListItem", position: k + 1, url: absUrl(n.url), name: n.title })) },
+    { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: updated, creator: { "@id": SITE + "/#org" } }
+  ]
+};
+const ogDesc = threat.headline + ". " + s.week + " AI-linked incidents in the last 7 days. Every item sourced.";
+const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js")).digest("hex").slice(0, 8);
+const ogVersion = createHash("sha1").update(threat.level + threat.headline + threat.updated).digest("hex").slice(0, 8);
+const scale = R.renderScale(threat);
+const vals = {
+  levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
+  jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
+  updatedIso: updated, updatedShort: R.fmtShort(updated),
+  lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
+  feed: R.renderFeed(news.items, "all", 12), map: R.renderMap(inc.incidents),
+  count: R.countLabel(inc.incidents.length, inc.incidents.length), typeOptions, aiOptions,
+  db: R.renderDb(inc.incidents.slice().sort((a, b) => b.date.localeCompare(a.date))), scale
+};
+let html = read("src/index.html").replace(/<!--@(\w+)-->/g, (m, k) => {
+  if (!(k in vals)) throw new Error("No value for " + k);
+  return vals[k];
+});
+// The "Show more" button starts hidden when everything already fits.
+if (news.items.length <= 12) html = html.replace('id="feedMore"', 'id="feedMore" hidden');
+writeFileSync(root + "index.html", html);
+
+// ---------- RSS ----------
+const rfc822 = (iso) => new Date(iso + "T12:00:00Z").toUTCString();
+const x = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const items = news.items.slice(0, 40).map((n) => {
+  const label = R.AILINK[n.aiLink || "none"].label;
+  const srcs = n.sources.map((s) => s.name).join(", ");
+  return `  <item>
+    <title>${x(n.title)}</title>
+    <link>${x(absUrl(n.url))}</link>
+    <guid isPermaLink="false">aiattacknews:${x(n.id)}:${x(n.updated || n.date)}</guid>
+    <pubDate>${rfc822(n.date)}</pubDate>
+    <category>${x(n.section || "")}</category>
+    <description>${x(n.summary + " [" + label + "] Sources: " + srcs + ".")}</description>
+  </item>`;
+}).join("\n");
+writeFileSync(root + "feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI Attack News</title>
+  <link>${SITE}/</link>
+  <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
+  <language>en</language>
+  <lastBuildDate>${new Date(updated).toUTCString()}</lastBuildDate>
+${items}
+</channel>
+</rss>
+`);
+
+// ---------- sitemap ----------
+const pages = news.items.filter((n) => n.internal).map((n) => [SITE + n.url, n.updated || n.date]);
+const sm = [[SITE + "/", updated], ...pages].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
+writeFileSync(root + "sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sm}
+</urlset>
+`);
+console.log(`Built: ${inc.incidents.length} incidents, ${news.items.length} news items, level ${levelLabel}, updated ${R.fmtStamp(updated)}`);

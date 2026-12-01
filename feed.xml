@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 22:40:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 17:20:00 GMT</lastBuildDate>
   <item>
     <title>Ghana limits bank and mobile-money withdrawals after cyberattacks on financial providers</title>
     <link>https://www.bbc.com/news/articles/ckj05e7gzq6go</link>
@@ -21,7 +21,7 @@
     <guid isPermaLink="false">aiattacknews:college-board-2026:2026-11-30</guid>
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
-    <description>The nonprofit behind the SAT said attackers reached systems used to create accounts and submit CSS Profile financial-aid applications, exposing names and email addresses for a subset of users and resetting some passwords. It took the CSS Profile offline. [Victim says AI was used] Sources: AP, NPR, Axios.</description>
+    <description>The nonprofit behind the SAT said its initial assessment is that "sophisticated AI tools" were used to reach systems for creating accounts and submitting CSS Profile financial-aid applications. Names and email addresses for a subset of users were exposed and some passwords were reset. The CSS Profile was taken offline. [Victim says AI was used] Sources: AP, NPR, Axios.</description>
   </item>
   <item>
     <title>UK government says DWP cyberattack was enabled by AI tools</title>
@@ -297,11 +297,11 @@
   </item>
   <item>
     <title>FBI warns the ARTEX AI framework is powering attacks worldwide</title>
-    <link>https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</link>
+    <link>https://www.ic3.gov/CSA/2026/261113.pdf</link>
     <guid isPermaLink="false">aiattacknews:fbi-artex-flash-2026:2026-11-13</guid>
     <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
     <category>Advisories</category>
-    <description>An FBI FLASH advisory said multiple threat actors have used the open-source ARTEX framework since at least August 2026 against finance, government, technology, defense and healthcare targets, with some intrusions reaching privileged access in under three hours. [AI role confirmed] Sources: BleepingComputer.</description>
+    <description>FBI FLASH-20261113-001 says multiple threat actors have used the open-source ARTEX framework since at least August 2026 against sectors including financial services, government, technology, defense, energy and healthcare, with some intrusions reaching privileged access in under three hours. [AI role confirmed] Sources: FBI FLASH-20261113-001 (IC3), BleepingComputer.</description>
   </item>
 </channel>
 </rss>

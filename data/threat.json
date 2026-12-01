@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:40:00-05:00",
+  "updated": "2026-12-01T12:20:00-05:00",
   "level": "high",
   "headline": "AI-enabled attacks are disrupting public services",
   "summary": "Governments in the UK and Switzerland have confirmed successful attacks carried out with AI tools or agents, and the FBI says one open-source framework is speeding intrusions worldwide. We are not at Critical: no confirmed AI-driven attack has caused sustained loss of essential services in several countries at once, and Ghana's AI link is still a preliminary assessment.",
@@ -14,11 +14,11 @@
       }
     },
     {
-      "text": "Switzerland's NCSC confirmed five attacks using AI agents; four succeeded, including against critical-infrastructure operators.",
+      "text": "Switzerland confirmed five attacks using AI agents, including on critical-infrastructure operators; attackers got into systems in four.",
       "label": "Confirmed",
       "source": {
-        "name": "Swiss NCSC",
-        "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:40:00-05:00",
+ "updated": "2026-12-01T12:20:00-05:00",
  "count": 41,
  "incidents": [
   {
@@ -38,7 +38,7 @@
    "aiRole": "AI tools (victim assessment)",
    "aiLink": "claimed",
    "title": "College Board says hackers used \"sophisticated AI tools\" to reach student accounts",
-   "summary": "The nonprofit behind the SAT said attackers reached systems used to create accounts and submit CSS Profile financial-aid applications, exposing names and email addresses for a subset of users and resetting some passwords. It took the CSS Profile offline.",
+   "summary": "The nonprofit behind the SAT said its initial assessment is that \"sophisticated AI tools\" were used to reach systems for creating accounts and submitting CSS Profile financial-aid applications. Names and email addresses for a subset of users were exposed and some passwords were reset. The CSS Profile was taken offline.",
    "notes": [
     "Unconfirmed: a spokesperson told NPR the incident \"has the markings of being facilitated by ARTEX.\" That link has not been independently verified."
    ],
@@ -75,7 +75,7 @@
    "title": "UK government says DWP cyberattack was enabled by AI tools",
    "summary": "Prime Minister Andy Burnham told MPs that the \"speed and nature\" of the activity indicated an attack enabled by AI tools. Regular benefit and pension payments continue; new claims remain disrupted, and he said there was no evidence yet that personal data was taken.",
    "notes": [
-    "First reported November 27, when the Department for Work and Pensions took some online services offline as a precaution."
+    "GOV.UK published its notice on Nov 27; Computer Weekly reports the department took services offline on Thursday, Nov 26."
    ],
    "type": "assisted",
    "aiRole": "AI enabled (government assessment)",
@@ -223,6 +223,10 @@
     {
      "label": "Source",
      "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf"
+    },
+    {
+     "label": "Peach Aviation notice, Nov 26",
+     "url": "https://www.flypeach.com/application/files/6117/9567/2812/20261126_INFO_EN.pdf"
     }
    ]
   },
@@ -513,6 +517,10 @@
    "story": "/news/cia-unclassified-intelligence-system.html",
    "sources": [
     {
+     "label": "AP",
+     "url": "https://apnews.com/article/cia-cyberattack-unclassified-system-bfa6d3b02e3b0e2779dfb613c900bd77"
+    },
+    {
      "label": "Source",
      "url": "https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html"
     }
@@ -547,8 +555,10 @@
    "date": "2026-11-24",
    "dateLabel": "Nov 24, 2026",
    "title": "O’Hare ground stop lifted after radar problem delays inbound flights",
-   "summary": "The FAA canceled its program delaying Chicago-bound flights. By 7:47 p.m. Central it listed general airborne arrival delays of 15 minutes or less.",
-   "notes": [],
+   "summary": "The FAA lifted the ground stop after an equipment problem with one of O’Hare’s ground radars. ABC7 Chicago reported that delays were minimal by about 6 p.m.",
+   "notes": [
+    "Correction, Dec 1: an earlier version cited FAA live status figures that can no longer be checked; this summary now follows ABC7 Chicago."
+   ],
    "type": "disruption",
    "aiRole": "Infrastructure",
    "aiLink": "none",
@@ -651,7 +661,7 @@
    "date": "2026-11-24",
    "dateLabel": "Nov 24, 2026",
    "title": "Senate to question Duffy on FAA ground stop that disrupted travel for 1.5 million",
-   "summary": "The FAA traced the disruption to network equipment. Public findings identify no evidence of an AI attack.",
+   "summary": "Reuters reported the Nov 13 nationwide ground stop led to more than 18,000 canceled flights. Officials traced it to telecommunications network equipment, and public findings show no evidence of an AI attack.",
    "notes": [],
    "type": "disruption",
    "aiRole": "Infrastructure",
@@ -671,6 +681,10 @@
     {
      "label": "Source report",
      "url": "https://www.reuters.com/world/us/us-transportation-secretary-testify-before-congress-air-traffic-outage-2026-11-24/"
+    },
+    {
+     "label": "Senate Commerce Committee",
+     "url": "https://www.commerce.senate.gov/press/rep/release/preventing-the-next-ground-stop-modernizing-americas-air-traffic-control-system/"
     }
    ]
   },
@@ -928,7 +942,7 @@
    "aiRole": "Advisory",
    "aiLink": "confirmed",
    "title": "FBI warns the ARTEX AI framework is powering attacks worldwide",
-   "summary": "An FBI FLASH advisory said multiple threat actors have used the open-source ARTEX framework since at least August 2026 against finance, government, technology, defense and healthcare targets, with some intrusions reaching privileged access in under three hours.",
+   "summary": "FBI FLASH-20261113-001 says multiple threat actors have used the open-source ARTEX framework since at least August 2026 against sectors including financial services, government, technology, defense, energy and healthcare, with some intrusions reaching privileged access in under three hours.",
    "notes": [],
    "status": "Advisory issued",
    "severity": "high",
@@ -938,6 +952,10 @@
    "location": null,
    "story": null,
    "sources": [
+    {
+     "label": "FBI FLASH-20261113-001 (IC3)",
+     "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
     {
      "label": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"

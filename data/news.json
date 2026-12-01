@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:40:00-05:00",
+ "updated": "2026-12-01T12:20:00-05:00",
  "items": [
   {
    "id": "ghana-financial-system-2026",
@@ -24,7 +24,7 @@
    "date": "2026-11-30",
    "updated": "2026-11-30",
    "title": "College Board says hackers used \"sophisticated AI tools\" to reach student accounts",
-   "summary": "The nonprofit behind the SAT said attackers reached systems used to create accounts and submit CSS Profile financial-aid applications, exposing names and email addresses for a subset of users and resetting some passwords. It took the CSS Profile offline.",
+   "summary": "The nonprofit behind the SAT said its initial assessment is that \"sophisticated AI tools\" were used to reach systems for creating accounts and submitting CSS Profile financial-aid applications. Names and email addresses for a subset of users were exposed and some passwords were reset. The CSS Profile was taken offline.",
    "section": "AI-assisted attacks",
    "url": "https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3",
    "internal": false,
@@ -842,13 +842,17 @@
    "date": "2026-11-13",
    "updated": "2026-11-13",
    "title": "FBI warns the ARTEX AI framework is powering attacks worldwide",
-   "summary": "An FBI FLASH advisory said multiple threat actors have used the open-source ARTEX framework since at least August 2026 against finance, government, technology, defense and healthcare targets, with some intrusions reaching privileged access in under three hours.",
+   "summary": "FBI FLASH-20261113-001 says multiple threat actors have used the open-source ARTEX framework since at least August 2026 against sectors including financial services, government, technology, defense, energy and healthcare, with some intrusions reaching privileged access in under three hours.",
    "section": "Advisories",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+   "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
    "internal": false,
    "aiLink": "confirmed",
    "incident": "fbi-artex-flash-2026",
    "sources": [
+    {
+     "name": "FBI FLASH-20261113-001 (IC3)",
+     "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"

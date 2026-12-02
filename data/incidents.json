@@ -1,7 +1,37 @@
 {
  "updated": "2026-12-02T08:00:00-05:00",
- "count": 43,
+ "count": 44,
  "incidents": [
+  {
+   "id": "ms-cyberstrikeai-isp-2026",
+   "date": "2026-12-01",
+   "dateLabel": "Dec 1, 2026",
+   "type": "assisted",
+   "aiRole": "AI-assisted (vendor assessment)",
+   "aiLink": "reported",
+   "title": "Microsoft ties an AI-assisted break-in at an internet provider to a CyberStrikeAI console",
+   "summary": "Microsoft says an intrusion at an unnamed ISP moved from first command to subscriber-record queries in about seven minutes and to web shells on three peer servers in 13 minutes. It assesses AI assisted parts of the operation but says the evidence does not show full autonomy. It also describes seven similar intrusions it could not link to the same actor.",
+   "notes": [
+    "Microsoft says the console link does not show how work was divided between the operator and AI. The provider is unnamed and the number of records read is not stated."
+   ],
+   "status": "Contained, per Microsoft",
+   "severity": "medium",
+   "target": "Unnamed internet service provider",
+   "activity": "Dates not stated",
+   "disclosureDelay": null,
+   "location": null,
+   "story": "/news/microsoft-cyberstrikeai-isp-intrusion.html",
+   "sources": [
+    {
+     "label": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems/"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    }
+   ]
+  },
   {
    "id": "cisa-aof-alert-2026",
    "date": "2026-11-30",

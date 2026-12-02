@@ -8,6 +8,14 @@
   <language>en</language>
   <lastBuildDate>Wed, 02 Dec 2026 13:00:00 GMT</lastBuildDate>
   <item>
+    <title>Microsoft ties an AI-assisted break-in at an internet provider to a CyberStrikeAI console</title>
+    <link>https://aiattacknews.com/news/microsoft-cyberstrikeai-isp-intrusion.html</link>
+    <guid isPermaLink="false">aiattacknews:microsoft-cyberstrikeai-isp-intrusion:2026-12-02</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>Subscriber records were queried about seven minutes after the first recovered command, and web shells reached three peer servers within 13 minutes. Microsoft says the evidence does not show the attack was fully autonomous. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
+  </item>
+  <item>
     <title>CISA says attackers are using AI frameworks to hit more US targets, faster</title>
     <link>https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</link>
     <guid isPermaLink="false">aiattacknews:cisa-aof-alert-2026:2026-11-30</guid>

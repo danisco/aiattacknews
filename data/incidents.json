@@ -1,7 +1,47 @@
 {
  "updated": "2026-12-02T08:00:00-05:00",
- "count": 42,
+ "count": 43,
  "incidents": [
+  {
+   "id": "cisa-aof-alert-2026",
+   "date": "2026-11-30",
+   "dateLabel": "Nov 30, 2026",
+   "type": "advisory",
+   "aiRole": "Advisory",
+   "aiLink": "confirmed",
+   "title": "CISA says attackers are using AI frameworks to hit more US targets, faster",
+   "summary": "CISA says it has responded to numerous incidents involving agentic offensive frameworks such as ARTEX and Cyber Strike AI at federal agencies, state and local governments and critical infrastructure. The alert says the techniques are unchanged; the speed and scale are not. The FBI opened a 90-day defense campaign, Countershift, the same day.",
+   "notes": [],
+   "status": "Advisory issued",
+   "severity": "high",
+   "target": "US federal civilian agencies, state, local, tribal and territorial governments, critical infrastructure",
+   "activity": "Observed as of November 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "CISA alert",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    },
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+     "label": "SecurityWeek",
+     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+    },
+    {
+     "label": "CyberScoop on Countershift",
+     "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai"
+    },
+    {
+     "label": "Axios on Countershift",
+     "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+    }
+   ]
+  },
   {
    "id": "canada-nexcol-2026",
    "date": "2026-11-30",

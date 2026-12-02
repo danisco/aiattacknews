@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "5020615d5dc6",
+   "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing",
+   "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T21:31:19.000Z",
+   "firstSeen": "2026-12-02T22:16:32.308Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "anthropic",
+    "artificial intelligence",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "aggressive dems foreshadow house regulation tone"
+  },
+  {
    "id": "da9ad9354ccd",
    "url": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
@@ -2129,6 +2152,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 108,
- "updated": "2026-12-02T21:18:53.021Z"
+ "count": 109,
+ "updated": "2026-12-02T22:16:32.308Z"
 }

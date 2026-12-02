@@ -56,6 +56,22 @@ export function fmtStamp(iso) {
   return s + " ET";
 }
 
+// Relative time for "fresh" labels. Returns "" when the time is unknown or in the future.
+export function ago(iso, now) {
+  const m = Math.round(((now == null ? Date.now() : now) - new Date(iso).getTime()) / 60000);
+  if (!isFinite(m) || m < 0) return "";
+  if (m < 1) return "just now";
+  if (m < 60) return m + " min ago";
+  const h = Math.round(m / 60);
+  if (h < 48) return h + " h ago";
+  return Math.round(h / 24) + " days ago";
+}
+
+// A <time> that the page upgrades to "12 min ago" and keeps ticking. The text it ships with is the absolute time.
+export function relTime(iso, text) {
+  return '<time data-rel datetime="' + esc(iso) + '" title="' + esc(fmtStamp(iso)) + '">' + (text || fmtShort(iso)) + "</time>";
+}
+
 function host(url) {
   try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
 }
@@ -84,6 +100,7 @@ export function renderThreat(t) {
   h += '<p class="threat-scale" aria-hidden="true"><span>Low</span><span>Medium</span><span>High</span><span>Critical</span></p>';
   h += '<p class="threat-head">' + esc(t.headline) + "</p>";
   h += '<p class="threat-sum">' + esc(t.summary) + "</p>";
+  if (t.updated) h += '<p class="threat-stamp">Assessment reviewed ' + relTime(t.updated) + "</p>";
   h += '<ol class="reasons">';
   for (const r of t.reasons || []) {
     h += '<li><span class="tag' + (r.label === "Confirmed" ? "" : " tag-open") + '">' + esc(r.label) + "</span> " + esc(r.text) + " " + ext(r.source.url, r.source.name + " ↗", "src") + "</li>";
@@ -140,11 +157,34 @@ export function renderLead(n) {
 export function feedItem(n) {
   const a = AILINK[n.aiLink] || AILINK.none;
   return '<li class="story" data-ai="' + esc(n.aiLink || "none") + '">' +
-    '<div class="story-meta"><time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time><span>" + esc(n.section) + "</span></div>" +
+    '<div class="story-meta">' + (n.publishedAt ? relTime(n.publishedAt) : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>") + "<span>" + esc(n.section) + "</span></div>" +
     '<h3 class="story-title">' + storyLink(n) + "</h3>" +
     '<p class="story-sum">' + esc(n.summary) + "</p>" +
     '<div class="meta-row">' + badge(n.aiLink) + sourceChips(n.sources, 3) +
     (n.internal ? '<a class="chip chip-int" href="' + esc(n.url) + '">Our report</a>' : "") + "</div></li>";
+}
+
+// The "Latest" strip under the header: the newest reports, one at a time.
+export function tickerItems(items, n) {
+  return items.filter((x) => x.publishedAt || x.date).slice(0, n || 5);
+}
+
+export function tickerLine(n) {
+  const when = n.publishedAt ? relTime(n.publishedAt) : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
+  return when + " " + storyLink(n) + " " + badge(n.aiLink);
+}
+
+export function countRecent(items, hours, now) {
+  const t = (now == null ? Date.now() : now) - hours * 3600000;
+  return items.filter((x) => x.publishedAt && new Date(x.publishedAt).getTime() >= t).length;
+}
+
+export function renderTicker(items) {
+  const list = tickerItems(items, 5);
+  if (!list.length) return "";
+  return '<span class="tick-label"><span class="live-dot" aria-hidden="true"></span>Latest</span>' +
+    '<p class="tick-line" id="tickLine">' + tickerLine(list[0]) + "</p>" +
+    '<span class="tick-count" id="tickCount"></span>';
 }
 
 export function filterFeed(items, f) {

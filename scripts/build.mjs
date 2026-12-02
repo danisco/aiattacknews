@@ -95,7 +95,7 @@ const vals = {
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
   updatedIso: updated, updatedShort: R.fmtShort(updated),
-  lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
+  ticker: R.renderTicker(news.items), lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
   feed: R.renderFeed(news.items, "all", 12), map: R.renderMap(inc.incidents),
   count: R.countLabel(inc.incidents.length, inc.incidents.length), typeOptions, aiOptions,
   db: R.renderDb(inc.incidents.slice().sort((a, b) => b.date.localeCompare(a.date))), scale

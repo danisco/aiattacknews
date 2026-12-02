@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:30:00-05:00",
+ "updated": "2026-12-02T18:04:28-05:00",
  "cases": [
   {
    "id": "ms-isp-cyberstrikeai-2026",
@@ -99,15 +99,15 @@
    "dateLabel": "Discovered Nov 25, 2026",
    "dateKind": "activity",
    "confirmedOn": "2026-12-01",
-   "title": "Canada says AI-enabled tools appear to be behind a breach of its export permit system",
+   "title": "Canada reports apparent AI-enabled activity on federal networks",
    "attacker": "Unattributed.",
-   "victim": "Global Affairs Canada's export controls system (NEXCOL). The defence department and a military recruitment website were also hit.",
+   "victim": "Government of Canada networks. Investigators also uncovered the NEXCOL export permit breach.",
    "aiKind": "assisted",
-   "aiUse": "Government officials describe the activity as the apparent work of malicious actors using AI-assisted or AI-enabled tools.",
+   "aiUse": "Officials suspect AI-enabled tools in the wider network activity.",
    "basis": "government",
    "basisText": "Statements by the foreign affairs minister, reported by the Canadian Press and Global News. The prime minister and defence minister also spoke of AI-driven attacks.",
    "summary": "The foreign affairs minister said about 4,600 people and organizations and roughly 125,000 documents were affected. The system went offline temporarily and was restored within days.",
-   "caveat": "Officials use hedged wording (\"appears\", \"believed\") and have not named the tools. The defence minister could not say whether personal information was affected.",
+   "caveat": "Canada has not identified a tool or established what role AI played in the permit breach.",
    "incident": "canada-nexcol-2026",
    "story": "/news/canada-nexcol-ai-enabled-breach.html",
    "sources": [

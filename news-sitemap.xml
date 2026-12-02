@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Ghana directs taxpayers to 23 banks as digital payments remain disrupted</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://aiattacknews.com/news/japan-medical-note-hospital-booking-breach.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Japanese hospitals suspend online bookings after Medical Note breach</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
@@ -53,7 +69,7 @@
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Canada says AI-enabled tools were used to breach its export permit system</news:title>
+      <news:title>Canada says export permit breach affected about 125,000 documents</news:title>
     </news:news>
   </url>
 </urlset>

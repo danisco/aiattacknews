@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 14:23:59 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 15:14:57 GMT</lastBuildDate>
+  <item>
+    <title>Researchers turn the ARTEX AI attack agent against the machine it runs on</title>
+    <link>https://aiattacknews.com/news/artex-agent-hacked-by-its-targets.html</link>
+    <guid isPermaLink="false">aiattacknews:artex-agent-hacked-by-its-targets:2026-12-01</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>Two security teams say they tricked ARTEX, an AI hacking tool used in criminal attacks this year, into running their code inside its own container during lab tests. The findings show the agent's setup is a weak point, but no break-out to the operator's host was shown. [Experimental, no victim shown] Sources: The Register, The Hacker News.</description>
+  </item>
   <item>
     <title>UK institute says two OpenAI models solved its hardest simulated network attack</title>
     <link>https://aiattacknews.com/news/aisi-zero-energy-astra-cyber-range.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Google says attackers used AI agents after gaining access to a cloud resource in the second quarter of 2026. [Researcher reported] Sources: Google Threat Intelligence.</description>
-  </item>
-  <item>
-    <title>Google finds an AI agent that builds and runs exploits on its own</title>
-    <link>https://aiattacknews.com/news/google-exploit-agent.html</link>
-    <guid isPermaLink="false">aiattacknews:google-exploit-agent:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>Google researchers discovered exploit_agent on an exposed staging server. Separate investigations put other AI agents inside active intrusions. [Researcher reported] Sources: Google Threat Intelligence.</description>
   </item>
 </channel>
 </rss>

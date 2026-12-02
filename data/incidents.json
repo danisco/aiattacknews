@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-02T09:23:59-05:00",
- "count": 48,
+ "updated": "2026-12-02T10:14:57-05:00",
+ "count": 49,
  "incidents": [
+  {
+   "id": "artex-agent-hacked-by-its-targets-2026",
+   "date": "2026-12-01",
+   "type": "experimental",
+   "aiRole": "Lab tests against an AI attack agent (no victim)",
+   "aiLink": "experimental",
+   "title": "Researchers turn the ARTEX AI attack agent against the machine it runs on",
+   "summary": "Two security teams say they tricked ARTEX, an AI hacking tool used in criminal attacks this year, into running their code inside its own container during lab tests. The findings show the agent's setup is a weak point, but no break-out to the operator's host was shown.",
+   "notes": [
+    "These were controlled tests by researchers. NebuSec's separate report of live captures from a public honeypot has not been independently confirmed."
+   ],
+   "status": "Research published; no fix announced",
+   "severity": "medium",
+   "target": "ARTEX agentic attack framework (lab copies)",
+   "location": null,
+   "sources": [
+    {
+     "label": "The Register",
+     "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    }
+   ],
+   "dateLabel": "Dec 1, 2026",
+   "story": "/news/artex-agent-hacked-by-its-targets.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "aisi-zero-energy-2026",
    "date": "2026-12-01",

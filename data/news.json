@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T09:23:59-05:00",
+ "updated": "2026-12-02T10:14:57-05:00",
  "items": [
+  {
+   "id": "artex-agent-hacked-by-its-targets",
+   "date": "2026-12-01",
+   "title": "Researchers turn the ARTEX AI attack agent against the machine it runs on",
+   "summary": "Two security teams say they tricked ARTEX, an AI hacking tool used in criminal attacks this year, into running their code inside its own container during lab tests. The findings show the agent's setup is a weak point, but no break-out to the operator's host was shown.",
+   "section": "Threat intelligence",
+   "aiLink": "experimental",
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    }
+   ],
+   "updated": "2026-12-01",
+   "internal": true,
+   "url": "/news/artex-agent-hacked-by-its-targets.html",
+   "incident": "artex-agent-hacked-by-its-targets-2026",
+   "auto": true,
+   "publishedAt": "2026-12-02T10:14:57-05:00"
+  },
   {
    "id": "aisi-zero-energy-astra-cyber-range",
    "date": "2026-12-01",

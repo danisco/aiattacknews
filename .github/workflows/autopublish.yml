@@ -1,0 +1,64 @@
+name: Auto-publish
+# The editor run (a scheduled AI assistant) pushes ONE data file, proposals/<slug>.json, to a branch named
+# auto/<slug>. This workflow checks it against the hard rules in scripts/autopublish.mjs. If it passes it
+# builds the page and images, commits to main (Vercel then deploys) and deletes the branch.
+# If it fails nothing is published; the reasons are in this run's log and the branch is kept for 7 days.
+# Kill switch: set repo variable AUTOPUBLISH_PAUSED=true, or "autoPublish": {"enabled": false} in data/site.json.
+on:
+  push:
+    branches: ["auto/**"]
+concurrency:
+  group: autopublish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AUTOPUBLISH_PAUSED: ${{ vars.AUTOPUBLISH_PAUSED }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Only proposal files may change
+        run: |
+          git fetch -q origin "$BRANCH"
+          base=$(git merge-base origin/main "origin/$BRANCH")
+          changed=$(git diff --name-status "$base" "origin/$BRANCH")
+          echo "$changed"
+          if echo "$changed" | grep -qvE '^A\s+proposals/[a-z0-9-]+\.json$'; then
+            echo "::error::Branch changes files other than new proposals/*.json. Refusing."; exit 1
+          fi
+          test -n "$changed" || { echo "::error::Empty branch"; exit 1; }
+          git checkout "origin/$BRANCH" -- proposals/
+      - name: Check proposals against the rules
+        id: check
+        run: |
+          node --test scripts/autopublish.test.mjs
+          node scripts/autopublish.mjs check proposals/*.json | tee check.log
+      - name: Install image dependencies
+        run: python3 -m pip install --quiet pillow
+      - name: Publish
+        run: |
+          node scripts/autopublish.mjs apply proposals/*.json | tee apply.log
+          if grep -q '^PAUSED' apply.log; then echo "Paused by kill switch; nothing published."; exit 0; fi
+          rm -rf proposals apply.log check.log
+          python3 scripts/og.py stories
+          node scripts/build.mjs
+          git config user.name "aiattacknews-editor"
+          git config user.email "contact@aiattacknews.com"
+          git add -A
+          git commit -qm "Publish (auto): $BRANCH"
+          for i in 1 2 3; do
+            git push origin HEAD:main && break
+            git pull -q --rebase origin main
+            node scripts/build.mjs && git add -A && git commit -qm "Rebuild after rebase" || true
+          done
+          git push origin --delete "$BRANCH" || true

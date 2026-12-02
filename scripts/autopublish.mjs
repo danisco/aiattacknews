@@ -1,0 +1,216 @@
+// Auto-publish gate and publisher.
+//   node scripts/autopublish.mjs check [--offline] proposals/a.json ...
+//   node scripts/autopublish.mjs apply proposals/a.json ...
+// A proposal is data only (JSON). It is checked against hard rules; if it passes, `apply`
+// adds it to data/*.json, renders the article page from a fixed template, and the build
+// regenerates the site. Nothing here can edit an existing story or the threat level.
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..") + "/";
+const SITE = "https://aiattacknews.com";
+const J = (p) => JSON.parse(readFileSync(root + p, "utf8"));
+const SAVE = (p, d) => writeFileSync(root + p, JSON.stringify(d, null, 1) + "\n");
+
+export const AILINK = ["confirmed", "claimed", "reported", "suspected", "unverified", "contested", "experimental", "none"];
+const RUMOR = ["suspected", "unverified", "contested"];
+const TYPES = ["assisted", "agent", "malware", "supply-chain", "advisory", "experimental", "unverified", "disruption"];
+const SECTIONS = ["AI-assisted attacks", "Agent-run attacks", "AI supply chain", "Advisories", "Threat intelligence", "Malware report", "Infrastructure watch", "Public services", "Financial systems", "Cloud security", "AI provider security", "Incident report", "AI role unverified", "AI involvement suspected", "AI role under investigation", "AI use confirmed"];
+const GOV = /(^|\.)(gov|mil|gov\.uk|gc\.ca|canada\.ca|europa\.eu|admin\.ch|gov\.au|go\.jp|gouv\.fr|bund\.de|gov\.sg|govt\.nz)$/;
+const trusted = new Set(J("scripts/autopublish/trusted.json").domains);
+const SECOND_LEVEL = new Set(["co.uk", "com.au", "co.jp", "co.nz", "gov.uk", "org.uk", "ac.uk", "com.br", "gc.ca"]);
+
+export function regDomain(url) {
+  const h = new URL(url).hostname.replace(/^www\./, "").toLowerCase();
+  const p = h.split(".");
+  const last2 = p.slice(-2).join(".");
+  return SECOND_LEVEL.has(last2) && p.length >= 3 ? p.slice(-3).join(".") : last2;
+}
+export const isTrusted = (url) => { const d = regDomain(url); return trusted.has(d) || GOV.test(d) || GOV.test(new URL(url).hostname.replace(/^www\./, "")); };
+
+const words = (s) => String(s).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").split(/\s+/).filter(Boolean);
+const stripQuotes = (s) => String(s).replace(/“[^”]*”/g, " ").replace(/"[^"]*"/g, " ");
+const tokens = (s) => new Set(words(s).filter((w) => w.length > 3));
+const jaccard = (a, b) => { const A = tokens(a), B = tokens(b); let n = 0; for (const x of A) if (B.has(x)) n++; return n / (A.size + B.size - n || 1); };
+const canon = (u) => { try { const x = new URL(u); return (x.hostname.replace(/^www\./, "") + x.pathname.replace(/\/$/, "")).toLowerCase(); } catch { return u; } };
+
+export function etDate(d = new Date()) { return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(d); }
+export function etIso(d = new Date()) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", timeZoneName: "longOffset" }).formatToParts(d).map((x) => [x.type, x.value]));
+  const off = (p.timeZoneName.replace("GMT", "") || "+00:00");
+  return `${p.year}-${p.month}-${p.day}T${p.hour === "24" ? "00" : p.hour}:${p.minute}:${p.second}${off}`;
+}
+
+export function proposalText(p) {
+  const out = [p.news?.title, p.news?.summary, p.incident?.title, p.incident?.summary, ...(p.incident?.notes || [])];
+  for (const s of p.page?.sections || []) out.push(s.h2, ...(s.paragraphs || []), ...(s.bullets || []));
+  return out.filter(Boolean);
+}
+
+async function fetchText(url, ms = 12000) {
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms);
+  try {
+    const r = await fetch(url, { signal: ctl.signal, redirect: "follow", headers: { "user-agent": "AIAttackNewsBot/1.0 (+https://aiattacknews.com/methodology.html; contact@aiattacknews.com)", accept: "text/html,*/*" } });
+    const body = r.ok ? (await r.text()).slice(0, 2_000_000) : "";
+    const text = body.replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ");
+    return { status: r.status, text };
+  } catch (e) { return { status: 0, text: "", error: String(e.name || e) }; } finally { clearTimeout(t); }
+}
+
+// Returns { ok, hold, reasons[], checks[] }. `hold` = needs a human (never auto-published).
+export async function checkProposal(p, { offline = false, now = new Date(), cfg } = {}) {
+  const reasons = [], checks = [];
+  const bad = (m) => reasons.push(m);
+  const site = existsSync(root + "data/site.json") ? J("data/site.json") : {};
+  const ap = { enabled: true, maxPerRun: 3, maxPerDay: 24, ...(site.autoPublish || {}), ...(cfg || {}) };
+  if (ap.enabled === false || process.env.AUTOPUBLISH_PAUSED === "true") return { ok: false, paused: true, reasons: ["paused by kill switch"], checks };
+
+  const n = p.news, i = p.incident, slug = p.slug;
+  if (!n || !i || !slug) return { ok: false, reasons: ["proposal needs slug, news and incident"], checks };
+  if (!/^[a-z0-9]+(-[a-z0-9]+){1,9}$/.test(slug) || slug.length > 80) bad("slug must be lowercase words joined by hyphens");
+  const news = J("data/news.json"), inc = J("data/incidents.json");
+
+  // shape
+  if (!SECTIONS.includes(n.section)) bad("unknown section " + n.section);
+  if (!AILINK.includes(n.aiLink) || n.aiLink !== i.aiLink) bad("aiLink missing, unknown, or different between news and incident");
+  if (!TYPES.includes(i.type)) bad("unknown incident type " + i.type);
+  if (!n.title || n.title.length < 20 || n.title.length > 120) bad("title must be 20-120 characters");
+  if (!n.summary || n.summary.length < 80 || n.summary.length > 420) bad("summary must be 80-420 characters");
+  if (!i.aiRole || !i.status || !i.target) bad("incident needs aiRole, status and target");
+  if (i.severity === "critical") return { ok: false, hold: true, reasons: ["severity critical needs a human editor"], checks };
+  if (i.severity && !["low", "medium", "high"].includes(i.severity)) bad("bad severity");
+  if (i.location && (typeof i.location.lon !== "number" || typeof i.location.lat !== "number" || !i.location.label)) bad("bad location");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(n.date || "")) bad("bad date");
+  else {
+    const today = etDate(now), age = (Date.parse(today) - Date.parse(n.date)) / 864e5;
+    if (age < 0) bad("date is in the future");
+    if (age > 3) bad("date is older than 3 days; auto-publish is for fresh news only");
+  }
+  if (n.id !== slug) bad("news id must equal slug");
+  if (news.items.some((x) => x.id === n.id) || inc.incidents.some((x) => x.id === i.id)) bad("id already exists (auto-publish cannot edit existing stories)");
+
+  // text hygiene
+  const texts = proposalText(p);
+  const all = texts.join("\n") + JSON.stringify([n.sources, i.sources, i.notes]);
+  if (/[<>]/.test(texts.join(""))) bad("HTML characters are not allowed in text");
+  const emails = all.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) || [];
+  if (emails.some((x) => x.toLowerCase() !== "contact@aiattacknews.com")) bad("email address found; only contact@aiattacknews.com may appear");
+  if (/davicarleial|carleial|\bdavi\b/i.test(all)) bad("owner's personal name or address must never appear");
+
+  // attribution and labels
+  if (RUMOR.includes(n.aiLink) && !(i.notes || []).some((x) => /^(Unconfirmed|Rumor|Alleged):/.test(x))) bad(`aiLink ${n.aiLink} needs a note starting "Unconfirmed:", "Alleged:" or "Rumor:"`);
+  if (n.aiLink === "claimed" && !/\b(say|says|said|claim|claims|claimed|alleg\w*|according to|assess\w*)\b/i.test(n.summary)) bad("claimed items must attribute the claim in the summary");
+  if (n.aiLink === "confirmed" && !(i.sources || []).some((s) => isTrusted(s.url) && /(gov|ncsc|cisa|fbi|ic3|microsoft|google|mandiant|crowdstrike|paloalto|cisco|wiz|jfrog|kaspersky|cloudsek|threatbook|anthropic|openai|amazon|checkpoint|sophos|eset|trendmicro|fortinet|sentinelone|proofpoint|rapid7|greynoise|zimperium|cleafy)/.test(regDomain(s.url)))) bad("confirmed needs a primary source (government, affected company or the researching vendor)");
+
+  // sources
+  for (const [label, list] of [["news", n.sources], ["incident", i.sources]]) {
+    if (!Array.isArray(list) || list.length < 2) { bad(`${label}: at least 2 sources required`); continue; }
+    const urls = list.map((s) => s.url);
+    if (urls.some((u) => !/^https:\/\/[^\s]+$/.test(u || ""))) { bad(`${label}: every source must be an https URL`); continue; }
+    const doms = new Set(urls.filter(isTrusted).map(regDomain));
+    if (doms.size < 2) bad(`${label}: need 2 independent reputable domains (found ${doms.size}: ${[...doms].join(", ") || "none"})`);
+  }
+  const srcUrls = [...new Set([...(n.sources || []), ...(i.sources || [])].map((s) => s.url).filter(Boolean))];
+  const isSocial = (u) => /(^|\.)(x\.com|twitter\.com|facebook\.com|reddit\.com|t\.me|youtube\.com|linkedin\.com|medium\.com|substack\.com)$/.test(new URL(u).hostname);
+  if (srcUrls.some((u) => /^https:/.test(u) && isSocial(u))) bad("social media posts and blogs-for-hire cannot be sources");
+
+  // duplicates
+  const existing = [...news.items, ...inc.incidents];
+  const seenUrl = new Map(); for (const e of existing) for (const s of e.sources || []) seenUrl.set(canon(s.url), e.id);
+  for (const u of srcUrls) if (seenUrl.has(canon(u))) bad(`source already used by existing story ${seenUrl.get(canon(u))}: ${u}`);
+  for (const e of existing) if (jaccard(n.title + " " + n.summary, e.title + " " + e.summary) >= 0.5) bad(`too similar to existing story ${e.id}`);
+
+  // page
+  if (p.page) {
+    const secs = p.page.sections || [];
+    const wc = words(secs.map((s) => [s.h2, ...(s.paragraphs || []), ...(s.bullets || [])].join(" ")).join(" ")).length;
+    if (secs.length < 3 || secs.length > 8) bad("page needs 3-8 sections");
+    if (wc < 180 || wc > 900) bad(`page length ${wc} words; need 180-900`);
+    if (!secs.some((s) => /not (yet )?known|unknown|unconfirmed|we (do not|don.t) know|limits|what is (still )?unclear/i.test(s.h2))) bad('page needs a section like "What is not known"');
+    if (secs.some((s) => !s.h2 || (!(s.paragraphs || []).length && !(s.bullets || []).length))) bad("every section needs a heading and text");
+    for (const r of p.page.related || []) if (!/^\/news\/[a-z0-9-]+\.html$/.test(r.url) || !existsSync(root + r.url.slice(1))) bad("related link must point to an existing /news/ page: " + r.url);
+  } else if (i.story) bad("incident.story must be empty when there is no page");
+
+  // rate limits
+  const today = etDate(now);
+  const todayAuto = news.items.filter((x) => x.auto && (x.publishedAt || "").startsWith(today)).length;
+  if (todayAuto >= ap.maxPerDay) bad(`daily limit reached (${ap.maxPerDay})`);
+
+  // live source check and copy check
+  if (!offline && !reasons.length) {
+    const grams = new Set(); const mine = stripQuotes(texts.join(" ")); const w = words(mine);
+    for (let k = 0; k + 10 <= w.length; k++) grams.add(w.slice(k, k + 10).join(" "));
+    let okSources = 0;
+    for (const u of srcUrls) {
+      const r = await fetchText(u); const trustedHost = isTrusted(u);
+      const reachable = (r.status >= 200 && r.status < 400) || ([401, 403, 429].includes(r.status) && trustedHost);
+      checks.push({ url: u, status: r.status });
+      if (!reachable) { bad(`source not reachable (${r.status || r.error}): ${u}`); continue; }
+      okSources++;
+      if (r.text) { const sw = words(r.text); for (let k = 0; k + 10 <= sw.length; k++) if (grams.has(sw.slice(k, k + 10).join(" "))) { bad(`10+ words copied from ${u}: "${sw.slice(k, k + 10).join(" ")}"; rewrite in our own words or put the passage in quotation marks`); break; } }
+    }
+    if (okSources < 2) bad("fewer than 2 reachable sources");
+  }
+  return { ok: reasons.length === 0, reasons, checks };
+}
+
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const longDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }); };
+
+export function renderPage(p) {
+  const n = p.news, url = `${SITE}/news/${p.slug}.html`;
+  const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, description: n.summary, url, mainEntityOfPage: url, datePublished: n.date, dateModified: n.updated || n.date, author: { "@type": "Organization", name: "AI Attack News", url: SITE + "/" }, citation: n.sources.map((s) => s.url), articleSection: n.section };
+  const body = p.page.sections.map((s) => `<h2>${esc(s.h2)}</h2>` + (s.paragraphs || []).map((t) => `<p>${esc(t)}</p>`).join("") + ((s.bullets || []).length ? "<ul>" + s.bullets.map((t) => `<li>${esc(t)}</li>`).join("") + "</ul>" : "")).join("\n");
+  const aside = n.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(" · ");
+  const rel = (p.page.related || []).length ? `<h2>Related coverage</h2><ul>${p.page.related.map((r) => `<li><a href="${r.url}">${esc(r.label)}</a></li>`).join("")}</ul>` : "";
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(n.title)} | AI Attack News</title><meta name="description" content="${esc(n.summary)}"><link rel="canonical" href="${url}">
+<meta property="og:type" content="article"><meta property="og:title" content="${esc(n.title)}"><meta property="og:description" content="${esc(n.summary)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(n.title)}"><meta name="twitter:description" content="${esc(n.summary)}"><link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body><header><a href="/"><strong>AI Attack News</strong></a><nav aria-label="Sections"><a href="/">News</a><a href="/#tracker">Tracker</a><a href="/#ai-attack-map">Map</a></nav></header><main><article><div class="topic">${esc(n.section)}</div><h1>${esc(n.title)}</h1><p class="deck">${esc(n.summary)}</p><p class="meta">AI Attack News · Published <time datetime="${n.date}">${longDate(n.date)}</time> · Updated <time datetime="${n.updated || n.date}">${longDate(n.updated || n.date)}</time></p>
+${body}
+<p class="meta">Prepared by our AI editorial assistant and published after automated checks for sources, duplicates and wording. The AI-involvement label above is our assessment of what the sources establish. <a href="/methodology.html">How we work</a> · <a href="/corrections.html">Corrections</a></p>
+<aside>Sources · ${aside}</aside></article>${rel}</main></body></html>
+`;
+}
+
+export function applyProposal(p, now = new Date()) {
+  const news = J("data/news.json"), inc = J("data/incidents.json");
+  const stamp = etIso(now), n = { ...p.news }, i = { ...p.incident };
+  n.updated = n.updated || n.date;
+  n.internal = !!p.page; n.url = p.page ? `/news/${p.slug}.html` : n.sources[0].url;
+  n.incident = i.id; n.auto = true; n.publishedAt = stamp;
+  i.dateLabel = i.dateLabel || longDate(i.date).replace(/^(\w{3})\w*/, "$1");
+  i.notes = i.notes || []; i.story = p.page ? n.url : null; i.disclosureDelay = i.disclosureDelay ?? null; i.location = i.location ?? null;
+  i.severity = i.severity ?? null; i.activity = i.activity || "Dates not stated";
+  news.items.unshift(n); news.items.sort((a, b) => b.date.localeCompare(a.date)); news.updated = stamp;
+  inc.incidents.unshift(i); inc.incidents.sort((a, b) => b.date.localeCompare(a.date)); inc.count = inc.incidents.length; inc.updated = stamp;
+  SAVE("data/news.json", news); SAVE("data/incidents.json", inc);
+  if (p.page) writeFileSync(root + `news/${p.slug}.html`, renderPage({ ...p, news: n }));
+  const logPath = "data/autopublish-log.json"; const log = existsSync(root + logPath) ? J(logPath) : { entries: [] };
+  log.entries.unshift({ id: n.id, at: stamp, aiLink: n.aiLink, sources: n.sources.map((s) => s.url) }); log.entries = log.entries.slice(0, 300); SAVE(logPath, log);
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const [cmd, ...rest] = process.argv.slice(2); const offline = rest.includes("--offline");
+  const files = rest.filter((x) => !x.startsWith("--"));
+  const run = async () => {
+    let published = 0, failed = 0, held = 0; const site = existsSync(root + "data/site.json") ? J("data/site.json") : {};
+    const max = (site.autoPublish && site.autoPublish.maxPerRun) || 3;
+    for (const f of files) {
+      let p; try { p = JSON.parse(readFileSync(f, "utf8")); } catch (e) { console.log(`REJECT ${f}: not valid JSON`); failed++; continue; }
+      const r = await checkProposal(p, { offline });
+      if (r.paused) { console.log("PAUSED: kill switch is on; nothing published"); process.exit(0); }
+      if (r.hold) { console.log(`HOLD ${f}: ${r.reasons.join("; ")}`); held++; continue; }
+      if (!r.ok) { console.log(`REJECT ${f}:\n  - ${r.reasons.join("\n  - ")}`); failed++; continue; }
+      if (cmd === "check") { console.log(`PASS ${f}`); continue; }
+      if (published >= max) { console.log(`SKIP ${f}: per-run limit ${max}`); continue; }
+      applyProposal(p); published++; console.log(`APPLIED ${f}`);
+    }
+    console.log(`summary: published=${published} rejected=${failed} held=${held}`);
+    process.exit(failed || held ? 1 : 0);
+  };
+  run();
+}

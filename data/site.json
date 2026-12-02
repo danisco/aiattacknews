@@ -1,3 +1,8 @@
 {
-  "googleSiteVerification": ""
+  "googleSiteVerification": "",
+  "autoPublish": {
+    "enabled": true,
+    "maxPerRun": 3,
+    "maxPerDay": 24
+  }
 }

@@ -1,0 +1,8 @@
+{
+  "note": "Domains whose reporting or primary statements count toward the two-source rule. Government and standards bodies are matched by suffix patterns in autopublish.mjs. Add a domain here by pull request only.",
+  "domains": [
+    "reuters.com","apnews.com","bbc.com","bbc.co.uk","theguardian.com","nytimes.com","wsj.com","washingtonpost.com","ft.com","bloomberg.com","cnbc.com","axios.com","npr.org","politico.com","cbc.ca","theglobeandmail.com","globalnews.ca","aljazeera.com","euronews.com","abc.net.au","spiegel.de","srf.ch","nzz.ch","heise.de",
+    "techcrunch.com","wired.com","arstechnica.com","theverge.com","bleepingcomputer.com","thehackernews.com","securityweek.com","darkreading.com","therecord.media","cyberscoop.com","cybersecuritydive.com","computerweekly.com","infosecurity-magazine.com","theregister.com","helpnetsecurity.com","thenextweb.com","nextgov.com","csoonline.com","itnews.com.au","scworld.com","siliconangle.com",
+    "microsoft.com","google.com","mandiant.com","crowdstrike.com","paloaltonetworks.com","cisco.com","wiz.io","jfrog.com","kaspersky.com","securelist.com","cloudsek.com","checkpoint.com","sophos.com","eset.com","welivesecurity.com","trendmicro.com","fortinet.com","sentinelone.com","proofpoint.com","rapid7.com","zimperium.com","cleafy.com","greynoise.io","recordedfuture.com","cloudflare.com","okta.com","amazon.com","github.blog","openai.com","anthropic.com","huggingface.co","threatbook.io","shadowserver.org","unit42.paloaltonetworks.com","infoblox.com","malwarebytes.com","bitdefender.com","gendigital.com","akamai.com","imperva.com","zscaler.com","volexity.com","citizenlab.ca","gambit.security"
+  ]
+}

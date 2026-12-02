@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 21:24:09 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 22:19:01 GMT</lastBuildDate>
   <item>
     <title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</title>
     <link>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</link>
@@ -94,6 +94,14 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>Public services</category>
     <description>Prime Minister Andy Burnham told MPs that the "speed and nature" of the activity indicated an attack enabled by AI tools. Regular benefit and pension payments continue; new claims remain disrupted, and he said there was no evidence yet that personal data was taken. [AI role confirmed] Sources: The Guardian, TechCrunch, Computer Weekly, GOV.UK, Nov 27.</description>
+  </item>
+  <item>
+    <title>Exposed server shows a Rhysida ransomware affiliate working with an AI coding agent</title>
+    <link>https://aiattacknews.com/news/rhysida-affiliate-opencode-ai-agent.html</link>
+    <guid isPermaLink="false">aiattacknews:rhysida-affiliate-opencode-ai-agent:2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>CloudSEK researchers say an open directory belonging to a Rhysida ransomware affiliate showed the operator using the open-source OpenCode agent for reconnaissance, tooling and handovers between sessions, while a human chose targets. Victims were in the US, Europe, India, Brazil and Indonesia. [Researcher reported] Sources: CloudSEK, Infosecurity Magazine.</description>
   </item>
   <item>
     <title>Data on 1.2 million people in Flanders stolen through a service provider, security firms say an AI agent was used</title>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI role under investigation</category>
     <description>Bell is contacting residential and business customers. Account and payment details may have been exposed, though Bell says credit card and bank account numbers were unaffected. [AI role unverified] Sources: Bell, vancouver.citynews.ca.</description>
-  </item>
-  <item>
-    <title>EU Academy shuts public access after theft of learners’ names and email addresses</title>
-    <link>https://aiattacknews.com/news/european-commission-ai-cyber-campaign.html</link>
-    <guid isPermaLink="false">aiattacknews:european-commission-ai-cyber-campaign:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI use confirmed</category>
-    <description>The European Commission linked the leak to its earlier cyber campaign. It posted a notice for learners and is still investigating how many people were affected. [AI role confirmed] Sources: European Commission, European Commission, Euronews.</description>
   </item>
 </channel>
 </rss>

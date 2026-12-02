@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:24:09-05:00",
+ "updated": "2026-12-02T17:19:01-05:00",
  "items": [
   {
    "id": "perplexity-autonomous-ai-attacker-bedrock",
@@ -280,6 +280,30 @@
      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
     }
    ]
+  },
+  {
+   "id": "rhysida-affiliate-opencode-ai-agent",
+   "date": "2026-11-29",
+   "title": "Exposed server shows a Rhysida ransomware affiliate working with an AI coding agent",
+   "summary": "CloudSEK researchers say an open directory belonging to a Rhysida ransomware affiliate showed the operator using the open-source OpenCode agent for reconnaissance, tooling and handovers between sessions, while a human chose targets. Victims were in the US, Europe, India, Brazil and Indonesia.",
+   "section": "AI-assisted attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "CloudSEK",
+     "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/"
+    }
+   ],
+   "updated": "2026-11-29",
+   "internal": true,
+   "url": "/news/rhysida-affiliate-opencode-ai-agent.html",
+   "incident": "rhysida-affiliate-opencode-ai-agent-2026",
+   "auto": true,
+   "publishedAt": "2026-12-02T17:19:01-05:00"
   },
   {
    "id": "flanders-recycling-parks-2026",

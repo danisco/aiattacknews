@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T16:24:09-05:00",
- "count": 51,
+ "updated": "2026-12-02T17:19:01-05:00",
+ "count": 52,
  "incidents": [
   {
    "id": "perplexity-autonomous-ai-attacker-bedrock-2026",
@@ -379,6 +379,36 @@
      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
     }
    ]
+  },
+  {
+   "id": "rhysida-affiliate-opencode-ai-agent-2026",
+   "date": "2026-11-29",
+   "type": "assisted",
+   "aiRole": "OpenCode AI coding agent used for reconnaissance, tooling and keeping context across sessions, per CloudSEK",
+   "aiLink": "reported",
+   "title": "Exposed server shows a Rhysida ransomware affiliate working with an AI coding agent",
+   "summary": "CloudSEK researchers say an open directory belonging to a Rhysida ransomware affiliate showed the operator using the open-source OpenCode agent for reconnaissance, tooling and handovers between sessions, while a human chose targets. Victims were in the US, Europe, India, Brazil and Indonesia.",
+   "notes": [
+    "The AI link rests on files CloudSEK found on the attacker's exposed server. The researchers say a human operator kept control of targets and sensitive steps, and that each confirmed break-in relied on leaked or default passwords or one unpatched application."
+   ],
+   "status": "Disclosed Nov 29, 2026; CloudSEK says it notified national CERTs and/or victims before publishing",
+   "severity": "high",
+   "target": "Organizations in education, healthcare and other sectors in the US, Europe, India, Brazil and Indonesia",
+   "location": null,
+   "sources": [
+    {
+     "label": "CloudSEK",
+     "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+    },
+    {
+     "label": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/"
+    }
+   ],
+   "dateLabel": "Nov 29, 2026",
+   "story": "/news/rhysida-affiliate-opencode-ai-agent.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
   },
   {
    "id": "flanders-recycling-parks-2026",

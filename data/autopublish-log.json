@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "rhysida-affiliate-opencode-ai-agent",
+   "at": "2026-12-02T17:19:01-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+    "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/"
+   ]
+  },
+  {
    "id": "perplexity-autonomous-ai-attacker-bedrock",
    "at": "2026-12-02T16:24:09-05:00",
    "aiLink": "claimed",

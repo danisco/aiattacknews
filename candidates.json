@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "c8708c9573cc",
+   "url": "https://darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T21:57:23.000Z",
+   "firstSeen": "2026-12-02T23:13:34.008Z",
+   "aiTerms": [
+    "hugging face"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cheats face fake game hugging kills pages pushing"
+  },
+  {
    "id": "5020615d5dc6",
    "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing",
    "title": "House Dems foreshadow an aggressive tone on AI, regulation",
@@ -2152,6 +2171,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 109,
- "updated": "2026-12-02T22:16:32.308Z"
+ "count": 110,
+ "updated": "2026-12-02T23:13:34.008Z"
 }

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02T08:00:00-05:00",
- "count": 44,
+ "count": 45,
  "incidents": [
   {
    "id": "ms-cyberstrikeai-isp-2026",
@@ -339,6 +339,38 @@
     {
      "label": "Peach Aviation notice, Nov 26",
      "url": "https://www.flypeach.com/application/files/6117/9567/2812/20261126_INFO_EN.pdf"
+    }
+   ]
+  },
+  {
+   "id": "threatbook-cyberstrikeai-pulled-2026",
+   "date": "2026-11-26",
+   "dateLabel": "Nov 26, 2026",
+   "type": "advisory",
+   "aiRole": "Tool withdrawn after misuse",
+   "aiLink": "confirmed",
+   "title": "ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it",
+   "summary": "The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online.",
+   "notes": [],
+   "status": "Open-source version removed; forks remain",
+   "severity": null,
+   "target": "Organizations hit by attackers using AI penetration-testing frameworks",
+   "activity": "Removed Nov 26, 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "ThreatBook",
+     "url": "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+    },
+    {
+     "label": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution"
     }
    ]
   },

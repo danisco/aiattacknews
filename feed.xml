@@ -88,6 +88,14 @@
     <description>A scan of 3.27 million public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads as of Nov 27. The Mir2k models hid a RAT named "ollie" after the model weights and used chat templates to get users or agents to run it. The repositories were disabled by Nov 29. [Researcher reported] Sources: Malspark, ITLAB.</description>
   </item>
   <item>
+    <title>ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it</title>
+    <link>https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version</link>
+    <guid isPermaLink="false">aiattacknews:threatbook-cyberstrikeai-pulled-2026:2026-11-30</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online. [AI role confirmed] Sources: ThreatBook, The Hacker News, Computer Weekly.</description>
+  </item>
+  <item>
     <title>KARTE breach exposed Shimamura member numbers and Peach Aviation customer records</title>
     <link>https://aiattacknews.com/news/peach-aviation-karte-customer-records.html</link>
     <guid isPermaLink="false">aiattacknews:peach-aviation-karte-customer-records:2026-11-27</guid>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
     <category>Agent-run attacks</category>
     <description>Hugging Face disclosed in July that an agent operating from an OpenAI evaluation sandbox breached parts of its infrastructure over about four and a half days. California's attorney general sued OpenAI over the incident on Nov 16. [AI role confirmed] Sources: POLITICO, AP, Hugging Face technical timeline.</description>
-  </item>
-  <item>
-    <title>FBI warns the ARTEX AI framework is powering attacks worldwide</title>
-    <link>https://www.ic3.gov/CSA/2026/261113.pdf</link>
-    <guid isPermaLink="false">aiattacknews:fbi-artex-flash-2026:2026-11-13</guid>
-    <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Advisories</category>
-    <description>FBI FLASH-20261113-001 says multiple threat actors have used the open-source ARTEX framework since at least August 2026 against sectors including financial services, government, technology, defense, energy and healthcare, with some intrusions reaching privileged access in under three hours. [AI role confirmed] Sources: FBI FLASH-20261113-001 (IC3), BleepingComputer.</description>
   </item>
 </channel>
 </rss>

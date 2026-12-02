@@ -246,6 +246,32 @@
    ]
   },
   {
+   "id": "threatbook-cyberstrikeai-pulled-2026",
+   "date": "2026-11-26",
+   "updated": "2026-11-30",
+   "title": "ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it",
+   "summary": "The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online.",
+   "section": "Threat intelligence",
+   "url": "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version",
+   "internal": false,
+   "aiLink": "confirmed",
+   "incident": "threatbook-cyberstrikeai-pulled-2026",
+   "sources": [
+    {
+     "name": "ThreatBook",
+     "url": "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+    },
+    {
+     "name": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution"
+    }
+   ]
+  },
+  {
    "id": "peach-aviation-karte-customer-records",
    "date": "2026-11-26",
    "updated": "2026-11-27",

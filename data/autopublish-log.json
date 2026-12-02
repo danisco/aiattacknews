@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "react2keys-ai-credential-theft-campaign",
+   "at": "2026-12-02T09:23:59-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+    "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+   ]
+  },
+  {
    "id": "aisi-zero-energy-astra-cyber-range",
    "at": "2026-12-02T09:09:23-05:00",
    "aiLink": "experimental",

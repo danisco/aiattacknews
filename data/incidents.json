@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T09:09:23-05:00",
- "count": 47,
+ "updated": "2026-12-02T09:23:59-05:00",
+ "count": 48,
  "incidents": [
   {
    "id": "aisi-zero-energy-2026",
@@ -69,6 +69,36 @@
      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
     }
    ]
+  },
+  {
+   "id": "react2keys-ai-credential-theft-campaign-2026",
+   "date": "2026-11-30",
+   "type": "assisted",
+   "aiRole": "AI-assisted automation and abuse of stolen AI keys, per CloudSEK",
+   "aiLink": "reported",
+   "title": "CloudSEK says an AI-assisted crew stole 50,000+ keys from unpatched Next.js servers",
+   "summary": "CloudSEK says one attacker used the React2Shell flaw to pull secrets from more than 19,000 Next.js hosts tied to 400+ organizations, then tested stolen AI keys and ran a victim's Claude Code login on the victim's bill. The firm says the operation was automated with help from AI.",
+   "notes": [
+    "The AI link comes from CloudSEK's analysis of the attacker's own files. No victim organization has publicly confirmed it."
+   ],
+   "status": "Research published; CVE-2025-55182 patches available",
+   "severity": "high",
+   "target": "Exposed Next.js servers at 400+ organizations in dozens of countries",
+   "location": null,
+   "sources": [
+    {
+     "label": "CloudSEK",
+     "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+    },
+    {
+     "label": "Dark Reading",
+     "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+    }
+   ],
+   "dateLabel": "Nov 30, 2026",
+   "story": "/news/react2keys-ai-credential-theft-campaign.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
   },
   {
    "id": "cisa-aof-alert-2026",

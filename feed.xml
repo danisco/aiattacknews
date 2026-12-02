@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 14:09:23 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 14:23:59 GMT</lastBuildDate>
   <item>
     <title>UK institute says two OpenAI models solved its hardest simulated network attack</title>
     <link>https://aiattacknews.com/news/aisi-zero-energy-astra-cyber-range.html</link>
@@ -22,6 +22,14 @@
     <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Subscriber records were queried about seven minutes after the first recovered command, and web shells reached three peer servers within 13 minutes. Microsoft says the evidence does not show the attack was fully autonomous. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
+  </item>
+  <item>
+    <title>CloudSEK says an AI-assisted crew stole 50,000+ keys from unpatched Next.js servers</title>
+    <link>https://aiattacknews.com/news/react2keys-ai-credential-theft-campaign.html</link>
+    <guid isPermaLink="false">aiattacknews:react2keys-ai-credential-theft-campaign:2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>CloudSEK says one attacker used the React2Shell flaw to pull secrets from more than 19,000 Next.js hosts tied to 400+ organizations, then tested stolen AI keys and ran a victim's Claude Code login on the victim's bill. The firm says the operation was automated with help from AI. [Researcher reported] Sources: CloudSEK, Dark Reading.</description>
   </item>
   <item>
     <title>CISA says attackers are using AI frameworks to hit more US targets, faster</title>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Google researchers discovered exploit_agent on an exposed staging server. Separate investigations put other AI agents inside active intrusions. [Researcher reported] Sources: Google Threat Intelligence.</description>
-  </item>
-  <item>
-    <title>Google documents AI-assisted malware in attacks on Ukraine</title>
-    <link>https://aiattacknews.com/news/google-promptsteal-ukraine.html</link>
-    <guid isPermaLink="false">aiattacknews:google-promptsteal-ukraine:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Malware report</category>
-    <description>Google linked PROMPTSTEAL to Russian group APT28. A second malware family described in the same report was still experimental. [AI role confirmed] Sources: Google Threat Intelligence.</description>
   </item>
 </channel>
 </rss>

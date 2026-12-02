@@ -32,6 +32,24 @@ Auto-publish workflow         .github/workflows/autopublish.yml  -> rules check 
 
 `page` may be `null` for a short feed item that links to the primary source.
 
+### Optional: add the story to the confirmed-cases list (`/cases.html`, `data/cases.json`)
+
+Add a top-level `"case"` to the proposal. It is checked with every rule above plus the case rules below, then appended to `data/cases.json`
+(the page is rebuilt from that file). Leave it out unless the story clearly meets the inclusion standard on the cases page.
+
+```json
+"case": { "id": "<slug>", "date": "YYYY-MM-DD or YYYY-MM", "dateLabel": "Dec 2, 2026", "dateKind": "activity|disclosed", "confirmedOn": "YYYY-MM-DD",
+          "title": "...", "attacker": "name, or Unattributed.", "victim": "...", "aiKind": "agent|assisted|malware|impersonation", "aiUse": "what the AI did for the attacker",
+          "basis": "government|victim|vendor", "basisText": "who said it, and where", "summary": "...", "caveat": "what is NOT established",
+          "incident": "<incident id>", "story": null,
+          "sources": [ { "label": "...", "url": "https://..." }, { "label": "...", "url": "https://..." } ] }
+```
+
+Case rules (enforced in `scripts/autopublish.mjs`, schema in `scripts/cases.mjs`): AI link must be `confirmed` or `reported` (never claimed, suspected, unverified, contested, experimental or none);
+incident type `assisted`, `agent`, `malware` or `advisory`; `id` equals the slug and is new; `incident` equals the incident id; `confirmedOn` within 3 days; case sources are a subset of the story and incident sources
+(so every source also passes the live reachability and copy checks), come from 2 different reputable domains, and include a primary source; `basis: government` needs a government source;
+every text field is plain text, written in our own words, with no email other than contact@aiattacknews.com and no owner name. Existing cases can never be edited this way.
+
 ## Hard rules (enforced in `scripts/autopublish.mjs`, tested in `scripts/autopublish.test.mjs`)
 
 1. At least 2 sources from 2 different reputable domains (`scripts/autopublish/trusted.json`, plus government domains). No social posts.

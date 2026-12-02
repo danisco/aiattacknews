@@ -40,3 +40,27 @@ test("page needs a what-is-not-known section", async () => {
   const html = renderPage({ ...p, news: { ...p.news, updated: p.news.date } }); assert.match(html, /Prepared by our AI editorial assistant/); assert.ok(!html.includes("<script>alert"));
 });
 test("domain helpers", () => { assert.equal(regDomain("https://www.bbc.co.uk/news/x"), "bbc.co.uk"); assert.ok(isTrusted("https://www.ncsc.gov.uk/x")); assert.ok(isTrusted("https://www.canada.ca/x")); assert.ok(!isTrusted("https://evil.example/x")); });
+
+// ---- confirmed-cases list (optional `case` in a proposal) ----
+const goodCase = () => {
+  const p = good();
+  p.news.aiLink = p.incident.aiLink = "confirmed"; p.incident.notes = [];
+  p.news.summary = "The agency said on Wednesday that an automated AI agent probed its public portal and reached a test database. It says no citizen records were taken, and that the AI role is confirmed by its own logs.";
+  p.case = {
+    id: p.slug, date: "2026-12-02", dateLabel: "Dec 2, 2026", dateKind: "activity", confirmedOn: "2026-12-02",
+    title: "Example agency says an AI agent probed its public portal", attacker: "Unattributed.", victim: "The example agency's public portal.",
+    aiKind: "agent", aiUse: "An automated AI agent probed the portal and reached a test database.", basis: "government",
+    basisText: "Statement by the agency, Dec 2, 2026.", summary: "The agency says no citizen records were taken.", caveat: "The agency has not named the tool or the attacker.",
+    incident: p.incident.id, story: null, sources: [{ label: "Example Agency", url: "https://www.example-agency.gov/statement-1" }, { label: "Reuters", url: "https://www.reuters.com/world/example-1" }]
+  };
+  return p;
+};
+test("a confirmed case with two reputable sources passes", async () => { const r = await run(goodCase()); assert.deepEqual(r.reasons, []); assert.ok(r.ok); });
+test("a case is refused for rumor labels", async () => { const p = goodCase(); p.news.aiLink = p.incident.aiLink = "suspected"; p.incident.notes = ["Unconfirmed: guess."]; const r = await run(p); assert.ok(has(r, /case needs AI link/)); });
+test("a case is refused for lab-test incidents", async () => { const p = goodCase(); p.incident.type = "experimental"; const r = await run(p); assert.ok(has(r, /incident type/)); });
+test("case sources must be on the story", async () => { const p = goodCase(); p.case.sources[1] = { label: "Other", url: "https://www.bbc.com/news/other" }; const r = await run(p); assert.ok(has(r, /already listed/)); });
+test("a case needs two different domains", async () => { const p = goodCase(); p.case.sources.pop(); const r = await run(p); assert.ok(has(r, /at least 2 sources|2 sources from different/)); });
+test("a case with basis government needs a government source", async () => { const p = goodCase(); p.case.basis = "government"; p.news.sources = [{ name: "Reuters", url: "https://www.reuters.com/world/example-1" }, { name: "Microsoft", url: "https://www.microsoft.com/en-us/security/blog/example-1" }]; p.incident.sources = [{ label: "Reuters", url: "https://www.reuters.com/world/example-1" }, { label: "Microsoft", url: "https://www.microsoft.com/en-us/security/blog/example-1" }]; p.case.sources = p.incident.sources; const r = await run(p); assert.ok(has(r, /government source/)); });
+test("case text cannot hold an owner name or html", async () => { const p = goodCase(); p.case.summary += " <b>x</b> Davi"; const r = await run(p); assert.ok(has(r, /HTML|personal name/)); });
+test("an existing case id is refused", async () => { const p = goodCase(); p.slug = p.news.id = p.case.id = "fbi-artex-flash-2026"; const r = await run(p); assert.ok(has(r, /case id already exists/)); });
+test("confirmedOn cannot be stale", async () => { const p = goodCase(); p.case.confirmedOn = "2026-11-20"; const r = await run(p); assert.ok(has(r, /confirmedOn/)); });

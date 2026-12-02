@@ -1,6 +1,7 @@
 // Trust pages, article head/footer upkeep and the news sitemap.
 // Called from scripts/build.mjs; no dependencies.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
+import { BASIS, AIKIND } from "./cases.mjs";
 
 export const TRUST = [
   { slug: "about", title: "About AI Attack News", nav: "About", description: "Who publishes AI Attack News, what we cover and how to reach us." },
@@ -9,11 +10,12 @@ export const TRUST = [
   { slug: "privacy", title: "Privacy", nav: "Privacy", description: "What data AI Attack News collects when you visit or contact us, and what it does not." }
 ];
 const SIZES = { "16x9": [1200, 675], "4x3": [1200, 900], "1x1": [1200, 1200] };
+export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#ai-attack-map">Map</a></nav>';
 const ROBOTS = '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">';
 
 export const footerHtml = () =>
   '<!--foot--><footer class="site-foot"><nav aria-label="About AI Attack News">' +
-  TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join("") +
+  '<a href="/cases.html">Confirmed cases</a>' + TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join("") +
   '<a href="mailto:contact@aiattacknews.com">Contact</a><a href="/feed.xml">RSS</a></nav>' +
   "<p>AI Attack News · Independent reporting on AI-enabled cyberattacks. Every item links to its original source.</p></footer><!--/foot-->";
 
@@ -112,7 +114,7 @@ export function buildTrustPages({ root, SITE, R, threat, news, inc, updated }) {
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og/home.png">
 <link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body><header><a href="/"><strong>AI Attack News</strong></a><nav aria-label="Sections"><a href="/">News</a><a href="/#tracker">Tracker</a><a href="/#ai-attack-map">Map</a></nav></header><main><article class="page">${body}</article></main>${footerHtml()}</body></html>
+<body><header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main><article class="page">${body}</article></main>${footerHtml()}</body></html>
 `;
     writeFileSync(root + p.slug + ".html", html);
     urls.push([url, p.slug === "corrections" ? updated : lastmod]);
@@ -155,4 +157,76 @@ ${body}
 </urlset>
 `);
   return recent.length;
+}
+
+// ---------- /cases.html: confirmed AI-assisted cyberattacks, rendered from data/cases.json ----------
+const CASES_CSS = `main.cases{max-width:960px}.cases .stats{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;color:#495d67;margin:6px 0 18px}.cases .stats strong{color:#172636}
+.std{background:#fff;border:1px solid #cbd4da;border-radius:10px;padding:4px 18px 8px;margin:18px 0}.std h2{margin-top:14px}.std ul{padding-left:20px;margin:6px 0 10px}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 10px;flex-wrap:wrap}.tools h2{margin:0}.tools button{font:inherit;font-size:.87rem;border:1px solid #9fb0b8;background:#fff;color:#172636;border-radius:999px;padding:6px 14px;cursor:pointer}.tools button:hover{border-color:#136451}
+#caseList{display:flex;flex-direction:column;gap:14px}#caseList.rev{flex-direction:column-reverse}
+.case{background:#fff;border:1px solid #cbd4da;border-radius:10px;padding:14px 18px 12px;scroll-margin-top:16px}.case:target{border-color:#136451;box-shadow:0 0 0 2px #cfe6df}
+.case-top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:.8rem}.case-top time{font-weight:650;color:#172636;margin-right:4px}
+.tag{border-radius:999px;padding:2px 10px;background:#e8eef1;color:#2b4150;white-space:nowrap}.tag.b{background:#dcefe9;color:#0e4a3c}
+.case h3{font-size:1.14rem;line-height:1.3;margin:8px 0 6px}.case h3 a{color:#172636;text-decoration:none}.case h3 a:hover{text-decoration:underline}.case p{margin:6px 0 10px}
+.case dl{margin:8px 0;display:grid;grid-template-columns:1fr;gap:0}.case dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:#495d67;margin-top:8px}.case dd{margin:1px 0 0;font-size:.95rem}
+.case .src{font-size:.88rem;margin:10px 0 2px;color:#495d67}.case .src a{margin-right:2px}
+@media(min-width:720px){.case dl{grid-template-columns:150px 1fr;column-gap:16px}.case dt{margin-top:6px;padding-top:2px}.case dd{margin-top:5px}}`;
+
+export function buildCasesPage({ root, SITE, cases, updated }) {
+  const list = cases.slice().sort((a, b) => b.date.localeCompare(a.date) || b.confirmedOn.localeCompare(a.confirmedOn));
+  const url = `${SITE}/cases.html`;
+  const title = "Confirmed AI-assisted cyberattacks";
+  const description = `${list.length} real cyberattacks where a government, the victim or a vendor with first-hand evidence says AI was used. Dated, sourced and updated as new cases are confirmed.`;
+  const timeOf = (c) => { const iso = c.date; return `<time datetime="${esc(iso)}">${esc(c.dateLabel)}</time>`; };
+  const card = (c) => {
+    const srcs = c.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.label)}</a>`).join(" · ");
+    const rep = c.story ? ` · <a href="${esc(c.story)}">Our report</a>` : "";
+    return `<article class="case" id="${esc(c.id)}">
+<div class="case-top">${timeOf(c)}<span class="tag">${esc(AIKIND[c.aiKind])}</span><span class="tag b">${esc(BASIS[c.basis])}</span></div>
+<h3><a href="#${esc(c.id)}">${esc(c.title)}</a></h3>
+<p>${esc(c.summary)}</p>
+<dl><dt>Attacker</dt><dd>${esc(c.attacker)}</dd><dt>Target</dt><dd>${esc(c.victim)}</dd><dt>How AI was used</dt><dd>${esc(c.aiUse)}</dd><dt>Confirmed by</dt><dd>${esc(c.basisText)} <span class="meta">(${esc(fmtLong(c.confirmedOn))})</span></dd><dt>Not established</dt><dd>${esc(c.caveat)}</dd></dl>
+<p class="src">Sources: ${srcs}${rep}</p>
+</article>`;
+  };
+  const counts = Object.keys(BASIS).map((k) => [k, list.filter((c) => c.basis === k).length]).filter(([, n]) => n);
+  const ld = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: title, url, description, dateModified: updated.slice(0, 10), isPartOf: { "@type": "WebSite", name: "AI Attack News", url: SITE + "/" }, publisher: { "@type": "NewsMediaOrganization", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com" } },
+      { "@type": "ItemList", name: title, numberOfItems: list.length, itemListElement: list.map((c, k) => ({ "@type": "ListItem", position: k + 1, url: `${url}#${c.id}`, name: c.title })) },
+      { "@type": "Dataset", name: "Confirmed AI-assisted cyberattacks", description, url, license: "https://creativecommons.org/licenses/by/4.0/", creator: { "@type": "Organization", name: "AI Attack News", url: SITE + "/" }, distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/cases.json" } }
+    ]
+  };
+  const html = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}: case database | AI Attack News</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">${ROBOTS}
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og/home.png">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><style>${CASES_CSS}</style><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body><header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main class="cases"><article class="page">
+<div class="topic">Case database</div>
+<h1>${esc(title)}</h1>
+<p class="deck">Every real attack on this list has been stated, on the record, to involve AI. Rumors, lab tests and guesses are left out. The list grows as new cases are confirmed.</p>
+<p class="stats"><span><strong>${list.length}</strong> cases</span>${counts.map(([k, n]) => `<span><strong>${n}</strong> ${esc(BASIS[k].toLowerCase())}${n > 1 ? "s" : ""}`.replace(/ vendor first-hand evidences?/, " from vendors with first-hand evidence").replace(/ government statements?/, " confirmed by governments").replace(/ victim statements?/, " confirmed by victims") + "</span>").join("")}<span>Updated ${esc(fmtLong(updated.slice(0, 10)))}</span></p>
+<section class="std" aria-labelledby="stdH"><h2 id="stdH">What counts as confirmed</h2>
+<p>A case is listed only when all of these hold:</p>
+<ul>
+<li>It is a real attack or fraud with a real target, not a lab test, demo or proof of concept.</li>
+<li>A government body, the victim, or the AI company or security vendor that saw it first-hand has said AI was used. An expert's guess does not count.</li>
+<li>At least two reliable sources from different outlets report it, and we link to the original statement.</li>
+<li>AI is the tool of the attack: it did work for the attacker, as an agent, a helper, part of the malware, or a fake voice or video. An AI service that was only the place malware was hosted does not qualify.</li>
+</ul>
+<p>Each entry also says what is <em>not</em> established, so you can see how firm it is. Hedged official wording stays hedged here. Leads that do not meet the bar remain in the <a href="/#tracker">main tracker</a> with their own labels. See <a href="/methodology.html">how we work</a>. Spotted a mistake? Write to <a href="mailto:contact@aiattacknews.com">contact@aiattacknews.com</a>.</p></section>
+<div class="tools"><h2>Cases, <span id="orderLabel">newest first</span></h2><button type="button" id="flip" aria-controls="caseList">Show oldest first</button></div>
+<div id="caseList">
+${list.map(card).join("\n")}
+</div>
+<p class="meta">Data: <a href="/data/cases.json">cases.json</a> (free to reuse with credit). Dates show when the activity happened where known, otherwise when it was first reported. Last updated ${esc(fmtLong(updated.slice(0, 10)))}.</p>
+</article></main>${footerHtml()}
+<script>(function(){var b=document.getElementById("flip"),l=document.getElementById("caseList"),t=document.getElementById("orderLabel");if(!b)return;b.addEventListener("click",function(){var r=l.classList.toggle("rev");t.textContent=r?"oldest first":"newest first";b.textContent=r?"Show newest first":"Show oldest first"})})();</script>
+</body></html>
+`;
+  writeFileSync(root + "cases.html", html);
+  return { url, lastmod: updated.slice(0, 10), count: list.length };
 }

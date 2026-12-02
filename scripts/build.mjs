@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import * as R from "../assets/render.js";
 import * as P from "./pages.mjs";
+import { validateCases } from "./cases.mjs";
 
 const SITE = "https://aiattacknews.com";
 const root = new URL("..", import.meta.url).pathname;
@@ -13,6 +14,7 @@ const json = (p) => JSON.parse(read(p));
 const threat = json("data/threat.json");
 const news = json("data/news.json");
 const inc = json("data/incidents.json");
+const casesData = json("data/cases.json");
 
 // ---------- validation ----------
 const errors = [];
@@ -47,6 +49,7 @@ for (const n of news.items) {
   if (n.aiLink && !R.AILINK[n.aiLink]) w("unknown aiLink");
   if (n.incident && !ids.has(n.incident)) w("unknown incident " + n.incident);
 }
+for (const m of validateCases(casesData.cases, { incidentIds: ids, exists: (p) => existsSync(root + p) })) errors.push(m);
 if (!news.items.some((n) => n.id === threat.lead)) errors.push("threat.lead not in news");
 if (errors.length) { console.error("Data errors:\n- " + errors.join("\n- ")); process.exit(1); }
 
@@ -58,6 +61,7 @@ const pageErrors = [];
 const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors });
 if (pageErrors.length) { console.error("Page errors:\n- " + pageErrors.join("\n- ")); process.exit(1); }
 const trust = P.buildTrustPages({ root, SITE, R, threat, news, inc, updated });
+const casesPage = P.buildCasesPage({ root, SITE, cases: casesData.cases, updated: casesData.updated });
 const newsCount = P.newsSitemap({ root, SITE, news });
 
 const levelLabel = threat.level[0].toUpperCase() + threat.level.slice(1);
@@ -135,7 +139,7 @@ ${items}
 
 // ---------- sitemap ----------
 const pages = news.items.filter((n) => n.internal).map((n) => [SITE + n.url, n.updated || n.date]);
-const sm = [[SITE + "/", updated], ...pages, ...trust.urls].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
+const sm = [[SITE + "/", updated], [casesPage.url, casesPage.lastmod], ...pages, ...trust.urls].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
 writeFileSync(root + "sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sm}
@@ -149,5 +153,5 @@ Disallow: /scripts/
 Sitemap: ${SITE}/sitemap.xml
 Sitemap: ${SITE}/news-sitemap.xml
 `);
-console.log(`Pages: ${touched} articles updated, ${P.TRUST.length} trust pages, ${trust.corrections} corrections logged, ${newsCount} in news sitemap`);
+console.log(`Pages: ${touched} articles updated, ${P.TRUST.length} trust pages, ${trust.corrections} corrections logged, ${casesPage.count} confirmed cases, ${newsCount} in news sitemap`);
 console.log(`Built: ${inc.incidents.length} incidents, ${news.items.length} news items, level ${levelLabel}, updated ${R.fmtStamp(updated)}`);

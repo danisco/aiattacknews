@@ -1,0 +1,75 @@
+{
+ "feeds": {
+  "cisa-advisories": {
+   "lastStatus": 200
+  },
+  "cisa-news": {
+   "lastStatus": 200
+  },
+  "cisa-kev": {
+   "lastStatus": 200,
+   "etag": "\"1d1c39-66183a3f000a8\"",
+   "lastModified": "Mon, 30 Nov 2026 19:44:39 GMT"
+  },
+  "ncsc-uk": {
+   "lastStatus": 200,
+   "etag": "W/\"1796214026\"",
+   "lastModified": "Wed, 02 Dec 2026 12:20:26 GMT"
+  },
+  "fbi-ic3": {
+   "lastStatus": 200
+  },
+  "bleepingcomputer": {
+   "lastStatus": 200,
+   "etag": "c57abdf9d0dfa3c8a6ab0a1c2e749c1a",
+   "lastModified": "Wed, 02 Dec 2026 12:41:04 GMT"
+  },
+  "thehackernews": {
+   "lastStatus": 200,
+   "lastModified": "Wed, 2 Dec 2026 11:31:51 GMT"
+  },
+  "therecord": {
+   "lastStatus": 200
+  },
+  "securityweek": {
+   "lastStatus": 200,
+   "etag": "\"95ea51d8d1eebaef5fda4648a95eb5a4\"",
+   "lastModified": "Wed, 02 Dec 2026 11:51:06 GMT"
+  },
+  "krebs": {
+   "lastStatus": 200,
+   "lastModified": "Sat, 21 Nov 2026 00:36:39 GMT"
+  },
+  "cyberscoop": {
+   "lastStatus": 200,
+   "etag": "W/\"25390d90127ef798b6515003eb8421fc\"",
+   "lastModified": "Tue, 01 Dec 2026 21:20:07 GMT"
+  },
+  "darkreading": {
+   "lastStatus": 200,
+   "lastModified": "Wed, 02 Dec 2026 12:42:15 GMT"
+  },
+  "techcrunch-security": {
+   "lastStatus": 200,
+   "etag": "W/\"dca7d36a4ce55803e839c01156d183d8\"",
+   "lastModified": "Wed, 02 Dec 2026 07:00:20 GMT"
+  },
+  "microsoft-security": {
+   "lastStatus": 200,
+   "etag": "\"61cccf5b5fbf5882608b60e4d2cab6dd-gzip\"",
+   "lastModified": "Tue, 01 Dec 2026 22:35:01 GMT"
+  },
+  "unit42": {
+   "lastStatus": 200,
+   "etag": "\"9d2584b7ad151e6473aee070ba074415-gzip\"",
+   "lastModified": "Tue, 01 Dec 2026 23:00:43 GMT"
+  },
+  "talos": {
+   "lastStatus": 200,
+   "etag": "W/\"cf84b-9EDZYfyzxTFd+jc1ohAbWU5BUaE\""
+  },
+  "eset": {
+   "lastStatus": 200
+  }
+ }
+}

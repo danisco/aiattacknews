@@ -1,0 +1,1167 @@
+{
+ "items": [
+  {
+   "id": "256ae86ef369",
+   "url": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T11:33:56.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "canada carney confirms cyberattack data government stolen threat warns"
+  },
+  {
+   "id": "de19ea4ac826",
+   "url": "https://securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance",
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T10:55:11.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agencies assisted attacks cisa federal guidance release targeted"
+  },
+  {
+   "id": "b909667ce35f",
+   "url": "https://securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round",
+   "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T10:47:13.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "gpt-6",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "doesn first hacking hardest round survive test"
+  },
+  {
+   "id": "3a51881186ac",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T06:22:12.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attack compromised details microsoft minutes peer servers that three"
+  },
+  {
+   "id": "0058c345cca8",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-01T22:34:57.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actors assisted framework linux systems target threat"
+  },
+  {
+   "id": "004ef28bb125",
+   "url": "https://bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T21:59:05.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "could docker keys leak malicious sandboxes updates"
+  },
+  {
+   "id": "7f05ae17f80e",
+   "url": "https://unit42.paloaltonetworks.com/black-october",
+   "title": "Black October and This Moment in Cybersecurity",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-01T21:45:59.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "black cybersecurity moment october this"
+  },
+  {
+   "id": "ee4a8dc06953",
+   "url": "https://darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "title": "Canada Spots AI Threats to Government Networks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T21:33:10.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "canada government networks spots threats"
+  },
+  {
+   "id": "c9f200b418c4",
+   "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks",
+   "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T21:13:17.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence",
+    "deepseek"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "corner cyberattacks every frameworks hacking speeding world"
+  },
+  {
+   "id": "909046698fe0",
+   "url": "https://bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department",
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T19:59:41.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyberattack department pensions powered probes suspected"
+  },
+  {
+   "id": "8f2ed04c5a8e",
+   "url": "https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T18:07:57.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack breached canada driven export permit says system"
+  },
+  {
+   "id": "c91957f1152d",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T16:31:45.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "anthropic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic boot bypass flaw found google secure that uefi year"
+  },
+  {
+   "id": "7533c27b713d",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T15:40:23.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent developers docker flaw keys lets malicious sandboxes steal updates"
+  },
+  {
+   "id": "7fc027ef5c97",
+   "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments",
+   "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T15:18:24.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "canada departments following government hacks offline powered public services some take"
+  },
+  {
+   "id": "9a5a432d33b3",
+   "url": "https://bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification",
+   "title": "Why the Service Desk Must Rethink Identity Verification",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T15:01:11.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "voice cloning",
+    "deepfakes"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "desk identity must rethink service verification"
+  },
+  {
+   "id": "dbf39e632c05",
+   "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai",
+   "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T14:53:36.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attackers campaign countershift cyber focuses thwarting tools"
+  },
+  {
+   "id": "a1b3a7f8f134",
+   "url": "https://securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc",
+   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T13:17:08.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "amid anthropic attack encryption found reveals rumors"
+  },
+  {
+   "id": "31d74a7dcc44",
+   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T12:36:27.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "hugging face",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cheat face fake flood game github hackers hugging lures malware with"
+  },
+  {
+   "id": "0a11decbf449",
+   "url": "https://ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "title": "A major step change in AI's offensive cyber capability demands a response",
+   "source": "NCSC (UK)",
+   "sourceId": "ncsc-uk",
+   "official": true,
+   "vendor": false,
+   "published": "2026-12-01T12:00:00.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "high",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "capability change cyber demands major offensive response step"
+  },
+  {
+   "id": "fcfba0928b66",
+   "url": "https://securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline",
+   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T11:11:46.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted canadian cyberattack detects government offline services some suspected warns"
+  },
+  {
+   "id": "b98e63f56d00",
+   "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era",
+   "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "source": "Cisco Talos",
+   "sourceId": "talos",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-01T11:00:00.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic changing evolving look party testing they third times"
+  },
+  {
+   "id": "9048977becbc",
+   "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies",
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T10:47:28.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agencies cisa federal hackers target tools using warns"
+  },
+  {
+   "id": "2f2c25cf8928",
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T10:23:27.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "artex cybercriminals hacked hacking targets tool used"
+  },
+  {
+   "id": "2319b562f8e8",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T06:26:48.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attack breach canada export hackers military permit suspected system"
+  },
+  {
+   "id": "2f015bd83c61",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T02:29:47.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "claude",
+    "ai",
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack claude finds from math practical quantum"
+  },
+  {
+   "id": "35abf9b34382",
+   "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research",
+   "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T01:29:32.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic attention quantum reason reason research worry"
+  },
+  {
+   "id": "5577e697232e",
+   "url": "https://darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T22:09:52.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "android banks crosshairs fraud puts toolkit"
+  },
+  {
+   "id": "0c4a256f0494",
+   "url": "https://darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T19:36:32.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "campaign credentials plunders react2keys react2shell"
+  },
+  {
+   "id": "eb36326457bf",
+   "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards",
+   "title": "Anthropic announces six-week delay for latest frontier model to address security",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T18:35:27.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "artificial intelligence",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "address announces anthropic delay frontier latest model security week"
+  },
+  {
+   "id": "b4b4304da442",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T17:53:41.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "activate attack backdoors hardware hides specific that weight2shell"
+  },
+  {
+   "id": "edfdaf589c34",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+   "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T17:28:24.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": true,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyberattack department enabled pensions says"
+  },
+  {
+   "id": "c7d76b70b65a",
+   "url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T15:48:50.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "across coding galloping malware repos sends targets tools trojanpony"
+  },
+  {
+   "id": "6209bcbe780c",
+   "url": "https://cyberscoop.com/college-board-data-breach-ai-tool-artex",
+   "title": "College Board limits services as it investigates security incident",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T15:30:08.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "board college incident investigates limits security services"
+  },
+  {
+   "id": "f4a18e057393",
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T12:04:14.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after attacks automate cyberstrikeai hackers kills open source threatbook version"
+  },
+  {
+   "id": "ef8daa93848c",
+   "url": "https://cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "source": "CISA advisories",
+   "sourceId": "cisa-advisories",
+   "official": true,
+   "vendor": false,
+   "published": "2026-11-30T12:00:00.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "agentic",
+    "ai",
+    "large language model",
+    "llm"
+   ],
+   "priority": "high",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against agentic defending frameworks malicious offensive"
+  },
+  {
+   "id": "53c93a9854fb",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T08:51:11.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "android banks find malware money most targets uses victims with"
+  },
+  {
+   "id": "10b8490d824c",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
+   "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-29T18:49:02.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cryptographers discoveries encryption form group midst over review rumors"
+  },
+  {
+   "id": "523c9f6067cd",
+   "url": "https://microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception",
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-29T18:15:41.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against artex defending microsoft perception with"
+  },
+  {
+   "id": "d7cb2acbaa0f",
+   "url": "https://darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-27T15:27:20.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cybersecurity data fight india lands largest matters risks round series"
+  },
+  {
+   "id": "415efee3262b",
+   "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-27T10:32:18.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attackers current keep move picture security speed when your"
+  },
+  {
+   "id": "bdba96d745bb",
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-27T06:04:20.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted breached confirms critical cyberattacks infrastructure operators switzerland"
+  },
+  {
+   "id": "2cde4a64c5de",
+   "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-26T19:39:57.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "extensions hijacking malicious more nginx risk server services stories threatsday"
+  },
+  {
+   "id": "ef26ebb6c833",
+   "url": "https://microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-25T18:09:06.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": true,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "about abuse actors agentic artex defenders framework know need threat what"
+  },
+  {
+   "id": "15259d9b42f5",
+   "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon",
+   "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-25T15:00:09.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "baselines best defense edge horizon speed threat"
+  },
+  {
+   "id": "1c171c13acc9",
+   "url": "https://darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T15:00:00.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyber defense divide have haves insurers nots"
+  },
+  {
+   "id": "09e84b5e0d59",
+   "url": "https://darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T14:06:06.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "exposing lived problems security with years"
+  },
+  {
+   "id": "a78c2fd43786",
+   "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm",
+   "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+   "source": "Cisco Talos",
+   "sourceId": "talos",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-25T11:00:00.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "agentic",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic escape from great insights swarm tradecraft"
+  },
+  {
+   "id": "be8229fa8688",
+   "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T06:50:19.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack campaign check compromise driven hackers management point servers suspected"
+  },
+  {
+   "id": "7f042e268903",
+   "url": "https://darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-24T23:30:19.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "chasing grail hacking holy like what"
+  },
+  {
+   "id": "ef2ea07a8f96",
+   "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
+   "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-24T18:02:59.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyberattacks driven exposing security warns weak years"
+  },
+  {
+   "id": "9908d788a6e0",
+   "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns",
+   "title": "Recent Trends and Tactics of Agentic AI Attacks",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-24T15:00:19.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic attacks recent tactics trends"
+  },
+  {
+   "id": "89af620cce7c",
+   "url": "https://ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+   "source": "NCSC (UK)",
+   "sourceId": "ncsc-uk",
+   "official": true,
+   "vendor": false,
+   "published": "2026-11-24T12:00:00.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "agentic"
+   ],
+   "priority": "high",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against agentic attacks cyber defending exploited familiar faster weaknesses"
+  },
+  {
+   "id": "36a85a135dc5",
+   "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion",
+   "title": "CrowdStrike to acquire Zscaler for $44 billion",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-23T16:20:11.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "acquire billion crowdstrike zscaler"
+  },
+  {
+   "id": "41a56e5d4842",
+   "url": "https://darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-23T16:17:21.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "access agents discovery flaw from minutes root"
+  },
+  {
+   "id": "ee805bbdebf9",
+   "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now",
+   "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-20T20:58:29.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "everyone experts honey nearly right scheme susceptible trap warn"
+  },
+  {
+   "id": "976a01d36c82",
+   "url": "https://darkreading.com/cybersecurity-operations/security-words-matter",
+   "title": "In Security, Words Matter as Much as Tools — Maybe More",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-20T18:35:40.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "matter maybe more much security tools words"
+  },
+  {
+   "id": "813ae3d9f9ad",
+   "url": "https://darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
+   "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-20T17:04:04.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "industry missed nvidia rocks scandal what"
+  },
+  {
+   "id": "3c22a4a362d1",
+   "url": "https://darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
+   "title": "Navigating Vulnerability Hysteria in the AI Era",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-19T19:46:44.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "hysteria navigating vulnerability"
+  },
+  {
+   "id": "22a698fab6df",
+   "url": "https://darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
+   "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-18T16:54:52.000Z",
+   "firstSeen": "2026-12-02T12:42:13.784Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "application ecosystem enterprises flaw global java java4shell threatens"
+  }
+ ],
+ "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
+ "count": 59,
+ "updated": "2026-12-02T12:42:13.784Z"
+}

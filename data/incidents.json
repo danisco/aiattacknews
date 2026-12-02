@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02T08:00:00-05:00",
- "count": 45,
+ "count": 46,
  "incidents": [
   {
    "id": "ms-cyberstrikeai-isp-2026",
@@ -339,6 +339,40 @@
     {
      "label": "Peach Aviation notice, Nov 26",
      "url": "https://www.flypeach.com/application/files/6117/9567/2812/20261126_INFO_EN.pdf"
+    }
+   ]
+  },
+  {
+   "id": "godfather-tech-android-2026",
+   "date": "2026-11-26",
+   "dateLabel": "Nov 26, 2026",
+   "type": "malware",
+   "aiRole": "AI in malware",
+   "aiLink": "reported",
+   "title": "Android fraud toolkit sends victims’ texts to an AI model to find the richest targets",
+   "summary": "CloudSEK found a malware seller’s exposed files for a toolkit that imitates 182 banks and 38 crypto and payment apps. One feature sends a victim’s SMS messages to a language model to estimate their wealth, so a human operator can rob the richest phones first. The sources reviewed give no victim count.",
+   "notes": [
+    "CloudSEK worked from an exposed folder of development files. Neither it nor the coverage we reviewed gives a victim count or loss figure."
+   ],
+   "status": "Toolkit analysed",
+   "severity": "medium",
+   "target": "Customers of 182 banks and 38 crypto and payment apps",
+   "activity": "Seller active on Telegram since at least September 2026",
+   "disclosureDelay": null,
+   "location": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "CloudSEK",
+     "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    },
+    {
+     "label": "Dark Reading",
+     "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
     }
    ]
   },

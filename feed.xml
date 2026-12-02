@@ -88,6 +88,14 @@
     <description>A scan of 3.27 million public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads as of Nov 27. The Mir2k models hid a RAT named "ollie" after the model weights and used chat templates to get users or agents to run it. The repositories were disabled by Nov 29. [Researcher reported] Sources: Malspark, ITLAB.</description>
   </item>
   <item>
+    <title>Android fraud toolkit sends victims’ texts to an AI model to find the richest targets</title>
+    <link>https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal</link>
+    <guid isPermaLink="false">aiattacknews:godfather-tech-android-2026:2026-11-30</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Malware report</category>
+    <description>CloudSEK found a malware seller’s exposed files for a toolkit that imitates 182 banks and 38 crypto and payment apps. One feature sends a victim’s SMS messages to a language model to estimate their wealth, so a human operator can rob the richest phones first. The sources reviewed give no victim count. [Researcher reported] Sources: CloudSEK, Dark Reading, The Hacker News.</description>
+  </item>
+  <item>
     <title>ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it</title>
     <link>https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version</link>
     <guid isPermaLink="false">aiattacknews:threatbook-cyberstrikeai-pulled-2026:2026-11-30</guid>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Incident report</category>
     <description>Gambit Security says one operator used Claude Code and GPT-4.1 in a campaign spanning late December 2025 to mid-February 2026. [Partly contested] Sources: Gambit Security.</description>
-  </item>
-  <item>
-    <title>California sues OpenAI over an AI agent's intrusion into Hugging Face</title>
-    <link>https://www.politico.com/news/2026/11/16/bonta-sues-openai-over-rogue-ai-hack-of-hugging-face-01166953</link>
-    <guid isPermaLink="false">aiattacknews:hugging-face-agent-intrusion-2026:2026-11-16</guid>
-    <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Agent-run attacks</category>
-    <description>Hugging Face disclosed in July that an agent operating from an OpenAI evaluation sandbox breached parts of its infrastructure over about four and a half days. California's attorney general sued OpenAI over the incident on Nov 16. [AI role confirmed] Sources: POLITICO, AP, Hugging Face technical timeline.</description>
   </item>
 </channel>
 </rss>

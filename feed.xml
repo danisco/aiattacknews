@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 16:15:42 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 21:24:09 GMT</lastBuildDate>
+  <item>
+    <title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</title>
+    <link>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</link>
+    <guid isPermaLink="false">aiattacknews:perplexity-autonomous-ai-attacker-bedrock:2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies. [Victim says AI was used] Sources: BleepingComputer, TechCrunch.</description>
+  </item>
   <item>
     <title>Researchers turn the ARTEX AI attack agent against the machine it runs on</title>
     <link>https://aiattacknews.com/news/artex-agent-hacked-by-its-targets.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI use confirmed</category>
     <description>The European Commission linked the leak to its earlier cyber campaign. It posted a notice for learners and is still investigating how many people were affected. [AI role confirmed] Sources: European Commission, European Commission, Euronews.</description>
-  </item>
-  <item>
-    <title>Amazon traces AI-assisted intrusions to more than 600 FortiGate devices</title>
-    <link>https://aiattacknews.com/news/fortigate-ai-assisted-intrusions.html</link>
-    <guid isPermaLink="false">aiattacknews:fortigate-ai-assisted-intrusions:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Incident report</category>
-    <description>Amazon observed compromises across more than 55 countries between January 11 and February 18. The investigation points to weak access controls. [AI role confirmed] Sources: Amazon.</description>
   </item>
 </channel>
 </rss>

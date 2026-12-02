@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T11:15:42-05:00",
+ "updated": "2026-12-02T16:24:09-05:00",
  "items": [
+  {
+   "id": "perplexity-autonomous-ai-attacker-bedrock",
+   "date": "2026-12-02",
+   "title": "Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys",
+   "summary": "Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies.",
+   "section": "AI-assisted attacks",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    }
+   ],
+   "updated": "2026-12-02",
+   "internal": true,
+   "url": "/news/perplexity-autonomous-ai-attacker-bedrock.html",
+   "incident": "perplexity-autonomous-ai-attacker-bedrock-2026",
+   "auto": true,
+   "publishedAt": "2026-12-02T16:24:09-05:00"
+  },
   {
    "id": "artex-agent-hacked-by-its-targets",
    "date": "2026-12-01",

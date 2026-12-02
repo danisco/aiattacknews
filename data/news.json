@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-02T08:00:00-05:00",
+ "updated": "2026-12-02T09:09:23-05:00",
  "items": [
+  {
+   "id": "aisi-zero-energy-astra-cyber-range",
+   "date": "2026-12-01",
+   "updated": "2026-12-02",
+   "title": "UK institute says two OpenAI models solved its hardest simulated network attack",
+   "summary": "The UK AI Security Institute says two OpenAI models broke into a hardened test network with no planted route, in every completed run, with safety limits switched off. The NCSC calls it a major step up but says it does not prove AI can beat real, monitored networks.",
+   "section": "Threat intelligence",
+   "aiLink": "experimental",
+   "sources": [
+    {
+     "name": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "name": "UK NCSC",
+     "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+    }
+   ],
+   "internal": true,
+   "url": "/news/aisi-zero-energy-astra-cyber-range.html",
+   "incident": "aisi-zero-energy-2026",
+   "auto": true,
+   "publishedAt": "2026-12-02T09:09:23-05:00"
+  },
   {
    "id": "microsoft-cyberstrikeai-isp-intrusion",
    "date": "2026-12-01",

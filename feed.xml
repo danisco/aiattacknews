@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 13:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 14:09:23 GMT</lastBuildDate>
+  <item>
+    <title>UK institute says two OpenAI models solved its hardest simulated network attack</title>
+    <link>https://aiattacknews.com/news/aisi-zero-energy-astra-cyber-range.html</link>
+    <guid isPermaLink="false">aiattacknews:aisi-zero-energy-astra-cyber-range:2026-12-02</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>The UK AI Security Institute says two OpenAI models broke into a hardened test network with no planted route, in every completed run, with safety limits switched off. The NCSC calls it a major step up but says it does not prove AI can beat real, monitored networks. [Experimental, no victim shown] Sources: UK AI Security Institute, UK NCSC, SecurityWeek.</description>
+  </item>
   <item>
     <title>Microsoft ties an AI-assisted break-in at an internet provider to a CyberStrikeAI console</title>
     <link>https://aiattacknews.com/news/microsoft-cyberstrikeai-isp-intrusion.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Malware report</category>
     <description>Google linked PROMPTSTEAL to Russian group APT28. A second malware family described in the same report was still experimental. [AI role confirmed] Sources: Google Threat Intelligence.</description>
-  </item>
-  <item>
-    <title>Gambit links two AI platforms to a campaign targeting Mexican agencies</title>
-    <link>https://aiattacknews.com/news/mexico-government-ai-campaign.html</link>
-    <guid isPermaLink="false">aiattacknews:mexico-government-ai-campaign:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Incident report</category>
-    <description>Gambit Security says one operator used Claude Code and GPT-4.1 in a campaign spanning late December 2025 to mid-February 2026. [Partly contested] Sources: Gambit Security.</description>
   </item>
 </channel>
 </rss>

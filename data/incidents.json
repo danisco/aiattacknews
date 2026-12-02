@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-02T08:00:00-05:00",
- "count": 46,
+ "updated": "2026-12-02T09:09:23-05:00",
+ "count": 47,
  "incidents": [
+  {
+   "id": "aisi-zero-energy-2026",
+   "date": "2026-12-01",
+   "type": "experimental",
+   "aiRole": "Lab test (no victim)",
+   "aiLink": "experimental",
+   "title": "UK institute says two OpenAI models solved its hardest simulated network attack",
+   "summary": "The UK AI Security Institute says two OpenAI models broke into a hardened test network with no planted route, in every completed run, with safety limits switched off. The NCSC calls it a major step up but says it does not prove AI can beat real, monitored networks.",
+   "notes": [
+    "This was a controlled test in a simulated network with cyber safeguards disabled. It is not an attack on a real organization."
+   ],
+   "status": "Results published",
+   "severity": "medium",
+   "target": "Simulated company network (AISI test range)",
+   "activity": "Results published Dec 1, 2026",
+   "location": {
+    "label": "United Kingdom",
+    "lon": -1.5,
+    "lat": 52.5
+   },
+   "sources": [
+    {
+     "label": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "label": "UK NCSC",
+     "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+    },
+    {
+     "label": "SecurityWeek",
+     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+    }
+   ],
+   "dateLabel": "Dec 1, 2026",
+   "story": "/news/aisi-zero-energy-astra-cyber-range.html",
+   "disclosureDelay": null
+  },
   {
    "id": "ms-cyberstrikeai-isp-2026",
    "date": "2026-12-01",
@@ -131,7 +169,7 @@
    "disclosureDelay": null,
    "location": {
     "label": "Ghana",
-    "lon": -1.0,
+    "lon": -1,
     "lat": 7.9
    },
    "story": null,
@@ -241,8 +279,8 @@
    "disclosureDelay": null,
    "location": {
     "label": "Belgium",
-    "lon": 4.0,
-    "lat": 51.0
+    "lon": 4,
+    "lat": 51
    },
    "story": null,
    "sources": [

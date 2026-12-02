@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { checkProposal, renderPage, regDomain, isTrusted } from "./autopublish.mjs";
 
+delete process.env.AUTOPUBLISH_PAUSED;
 const now = new Date("2026-12-02T15:00:00Z");
 const good = () => ({
   slug: "example-agency-ai-intrusion",

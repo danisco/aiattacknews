@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-02T18:04:28-05:00",
- "count": 53,
+ "updated": "2026-12-02T18:15:25-05:00",
+ "count": 54,
  "incidents": [
+  {
+   "id": "perplexity-autonomous-ai-attacker-bedrock-2026",
+   "date": "2026-12-02",
+   "type": "agent",
+   "aiRole": "Perplexity says an LLM-driven agent built on the Cairn harness ran the probing and planned its own follow-up tasks",
+   "aiLink": "claimed",
+   "title": "Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys",
+   "summary": "Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies.",
+   "notes": [
+    "The AI-agent finding comes from Perplexity's own report on an attack against it. Its account of the two other companies is based on the attacker's agent logs, which Perplexity says may overstate what happened."
+   ],
+   "status": "Blocked at Perplexity; probing stopped around November 6-8, per Perplexity",
+   "severity": "medium",
+   "target": "Perplexity and two unnamed companies; goal was Amazon Bedrock access to frontier AI models",
+   "location": null,
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    }
+   ],
+   "dateLabel": "Dec 2, 2026",
+   "story": "/news/perplexity-autonomous-ai-attacker-bedrock.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "hugging-face-spaces-fake-game-cheats-2026",
+   "date": "2026-12-01",
+   "type": "supply-chain",
+   "aiRole": "AI model-hosting platform abused to host lure pages; no AI used in the attack itself, per JFrog",
+   "aiLink": "none",
+   "title": "Hugging Face pulls 3,500 Spaces that pushed fake game cheats laced with an infostealer",
+   "summary": "JFrog researchers found 3,501 Hugging Face Spaces and about 1,559 GitHub repositories advertising game cheats that led to a Windows password and token stealer. Hugging Face disabled the Spaces. The AI platform was used only as a hosting and lure surface; no AI use by the attackers is reported.",
+   "notes": [
+    "The AI link is the platform only: Hugging Face Spaces hosted the lures. Neither source says the attackers used AI to build or run the campaign."
+   ],
+   "status": "Spaces disabled by Hugging Face; reported to GitHub, per JFrog",
+   "severity": "medium",
+   "target": "Gamers searching for cheats and automation tools (Roblox, Steam accounts)",
+   "location": null,
+   "sources": [
+    {
+     "label": "JFrog Security Research",
+     "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/"
+    },
+    {
+     "label": "Dark Reading",
+     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+    }
+   ],
+   "dateLabel": "Dec 1, 2026",
+   "story": null,
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "japan-medical-note-hospital-booking-breach",
    "date": "2026-12-01",
@@ -43,36 +103,6 @@
      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/"
     }
    ]
-  },
-  {
-   "id": "perplexity-autonomous-ai-attacker-bedrock-2026",
-   "date": "2026-12-02",
-   "type": "agent",
-   "aiRole": "Perplexity says an LLM-driven agent built on the Cairn harness ran the probing and planned its own follow-up tasks",
-   "aiLink": "claimed",
-   "title": "Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys",
-   "summary": "Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies.",
-   "notes": [
-    "The AI-agent finding comes from Perplexity's own report on an attack against it. Its account of the two other companies is based on the attacker's agent logs, which Perplexity says may overstate what happened."
-   ],
-   "status": "Blocked at Perplexity; probing stopped around November 6-8, per Perplexity",
-   "severity": "medium",
-   "target": "Perplexity and two unnamed companies; goal was Amazon Bedrock access to frontier AI models",
-   "location": null,
-   "sources": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-    },
-    {
-     "label": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-    }
-   ],
-   "dateLabel": "Dec 2, 2026",
-   "story": "/news/perplexity-autonomous-ai-attacker-bedrock.html",
-   "disclosureDelay": null,
-   "activity": "Dates not stated"
   },
   {
    "id": "artex-agent-hacked-by-its-targets-2026",

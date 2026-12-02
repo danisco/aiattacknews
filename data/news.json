@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:04:28-05:00",
+ "updated": "2026-12-02T18:15:25-05:00",
  "items": [
   {
    "id": "ghana-financial-system-2026",
@@ -89,6 +89,30 @@
    "incident": "perplexity-autonomous-ai-attacker-bedrock-2026",
    "auto": true,
    "publishedAt": "2026-12-02T16:24:09-05:00"
+  },
+  {
+   "id": "hugging-face-spaces-fake-game-cheats",
+   "date": "2026-12-01",
+   "title": "Hugging Face pulls 3,500 Spaces that pushed fake game cheats laced with an infostealer",
+   "summary": "JFrog researchers found 3,501 Hugging Face Spaces and about 1,559 GitHub repositories advertising game cheats that led to a Windows password and token stealer. Hugging Face disabled the Spaces. The AI platform was used only as a hosting and lure surface; no AI use by the attackers is reported.",
+   "section": "AI supply chain",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "JFrog Security Research",
+     "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+    }
+   ],
+   "updated": "2026-12-01",
+   "internal": false,
+   "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/",
+   "incident": "hugging-face-spaces-fake-game-cheats-2026",
+   "auto": true,
+   "publishedAt": "2026-12-02T18:15:25-05:00"
   },
   {
    "id": "artex-agent-hacked-by-its-targets",

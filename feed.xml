@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 23:04:28 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 23:15:25 GMT</lastBuildDate>
   <item>
     <title>Ghana directs taxpayers to 23 banks as digital payments remain disrupted</title>
     <link>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</link>
@@ -30,6 +30,14 @@
     <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies. [Victim says AI was used] Sources: BleepingComputer, TechCrunch.</description>
+  </item>
+  <item>
+    <title>Hugging Face pulls 3,500 Spaces that pushed fake game cheats laced with an infostealer</title>
+    <link>https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/</link>
+    <guid isPermaLink="false">aiattacknews:hugging-face-spaces-fake-game-cheats:2026-12-01</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI supply chain</category>
+    <description>JFrog researchers found 3,501 Hugging Face Spaces and about 1,559 GitHub repositories advertising game cheats that led to a Windows password and token stealer. Hugging Face disabled the Spaces. The AI platform was used only as a hosting and lure surface; no AI use by the attackers is reported. [No AI link established] Sources: JFrog Security Research, Dark Reading.</description>
   </item>
   <item>
     <title>Researchers turn the ARTEX AI attack agent against the machine it runs on</title>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI provider security</category>
     <description>A private test link appeared in a chat weeks after researchers sent it to MiniMax. Atlas Cloud advised users of three models to revoke credentials they had submitted. [AI role confirmed] Sources: atlascloud.ai, Reuters, OpenRouter, together.ai.</description>
-  </item>
-  <item>
-    <title>Anthropic reports AI-assisted espionage attempts against roughly 30 targets</title>
-    <link>https://aiattacknews.com/news/anthropic-claude-code-espionage.html</link>
-    <guid isPermaLink="false">aiattacknews:anthropic-claude-code-espionage:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Incident report</category>
-    <description>Anthropic says attackers used Claude Code against technology companies, financial institutions, manufacturers and government agencies. A small number of attempts succeeded. [Researcher reported] Sources: Anthropic.</description>
   </item>
 </channel>
 </rss>

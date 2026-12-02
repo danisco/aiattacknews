@@ -1,0 +1,21 @@
+<!-- Newsletter signup box. NOT DEPLOYED: it needs a Kit account and form. Replace FORM_ID, then paste below the "Latest" section and before the contact section.
+     Privacy: add one paragraph to privacy.html first (the address goes to Kit, which sends the newsletter; double opt-in; unsubscribe any time). -->
+<section class="wrap signup" id="newsletter" aria-labelledby="newsletterH">
+  <h2 id="newsletterH">The AI Attack Brief</h2>
+  <p>One email a week: the main confirmed AI-assisted attacks, the news behind them and three ways to protect yourself. Free. Unsubscribe any time.</p>
+  <form class="signup-form" method="post" action="https://app.kit.com/forms/FORM_ID/subscriptions">
+    <label class="sr" for="nlEmail">Email address</label>
+    <input id="nlEmail" name="email_address" type="email" autocomplete="email" required placeholder="you@example.com">
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <button type="submit">Subscribe</button>
+    <p class="fine">We send one email a week and confirm your address first. Written with AI assistance. Questions: contact@aiattacknews.com</p>
+  </form>
+</section>
+<style>
+.signup{padding-top:40px;padding-bottom:40px;border-top:1px solid var(--line)}
+.signup p{max-width:60ch;color:var(--tx2);margin:10px 0 18px}
+.signup-form{display:flex;flex-wrap:wrap;gap:10px;max-width:560px}
+.signup-form input[type=email]{flex:1 1 240px;min-width:0;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--tx);font:inherit}
+.signup-form button{padding:12px 20px;border-radius:10px;border:0;background:var(--acc);color:#000;font:600 15px var(--sans);cursor:pointer}
+.signup-form .fine{flex-basis:100%;margin:4px 0 0}
+</style>

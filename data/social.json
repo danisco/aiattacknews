@@ -1,0 +1,19 @@
+{
+  "_note": "Config for scripts/xpost.mjs. Posting stays OFF until the repo variable X_POSTING_MODE is set to dry or live. See scripts/social/README.md.",
+  "x": {
+    "postableAiLinks": [
+      "confirmed",
+      "reported",
+      "experimental"
+    ],
+    "maxRegularPerDay": 5,
+    "maxBreakingPerDay": 3,
+    "maxTotalPerDay": 8,
+    "minGapMinutes": 45,
+    "maxAgeHours": 6,
+    "breakingWindowMinutes": 120,
+    "hashtag": "#AIsecurity",
+    "quietHoursET": null,
+    "siteUrl": "https://aiattacknews.com"
+  }
+}

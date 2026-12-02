@@ -1,0 +1,60 @@
+{
+  "_note": "Quality X accounts to read for leads. Handles verified against X on 2026-12-02. Follow is manual and slow (X automation rules forbid automated or bulk following); reading for leads does not need a follow. 'seen' = date of the latest post found in a sample search on 2026-12-02; 'exists' = account verified but no post found in the sample window.",
+  "news": [
+    { "handle": "briankrebs", "name": "Brian Krebs", "seen": "exists" },
+    { "handle": "lorenzofb", "name": "Lorenzo Franceschi-Bicchierai (TechCrunch)", "seen": "2026-12-01" },
+    { "handle": "zackwhittaker", "name": "Zack Whittaker (TechCrunch)", "seen": "exists" },
+    { "handle": "josephfcox", "name": "Joseph Cox (404 Media)", "seen": "2026-12-02" },
+    { "handle": "KimZetter", "name": "Kim Zetter", "seen": "2026-12-02" },
+    { "handle": "TheRecord_Media", "name": "The Record (Recorded Future News)", "seen": "2026-11-30" },
+    { "handle": "BleepinComputer", "name": "BleepingComputer", "seen": "2026-12-02" },
+    { "handle": "TheHackersNews", "name": "The Hacker News", "seen": "2026-12-02" },
+    { "handle": "SecurityWeek", "name": "SecurityWeek", "seen": "2026-12-02" },
+    { "handle": "DarkReading", "name": "Dark Reading", "seen": "2026-12-01" },
+    { "handle": "TheRegister", "name": "The Register", "seen": "2026-12-02" },
+    { "handle": "CyberScoopNews", "name": "CyberScoop", "seen": "2026-12-02" }
+  ],
+  "researchers": [
+    { "handle": "wunderwuzzi23", "name": "Johann Rehberger (AI agent and prompt-injection research)", "seen": "2026-12-02" },
+    { "handle": "rez0__", "name": "Joseph Thacker (AI security)", "seen": "2026-12-02" },
+    { "handle": "simonw", "name": "Simon Willison (prompt injection, agents)", "seen": "2026-12-02" },
+    { "handle": "maddiestone", "name": "Maddie Stone (security researcher at OpenAI)", "seen": "2026-11-30" },
+    { "handle": "hasherezade", "name": "hasherezade (malware analyst)", "seen": "2026-11-30" },
+    { "handle": "mikko", "name": "Mikko Hypponen", "seen": "2026-12-02" },
+    { "handle": "juanandres_gs", "name": "J. A. Guerrero-Saade (SentinelOne)", "seen": "2026-12-01" },
+    { "handle": "jsrailton", "name": "John Scott-Railton (Citizen Lab)", "seen": "2026-12-01" },
+    { "handle": "troyhunt", "name": "Troy Hunt (Have I Been Pwned)", "seen": "2026-12-02" },
+    { "handle": "uuallan", "name": "Allan Liska (ransomware intel)", "seen": "exists" },
+    { "handle": "cyb3rops", "name": "Florian Roth (detection engineering)", "seen": "2026-12-01" },
+    { "handle": "alexstamos", "name": "Alex Stamos", "seen": "2026-12-02" }
+  ],
+  "vendorResearch": [
+    { "handle": "MsftSecIntel", "name": "Microsoft Threat Intelligence", "seen": "2026-12-01" },
+    { "handle": "Unit42_Intel", "name": "Unit 42 (Palo Alto Networks)", "seen": "exists" },
+    { "handle": "TalosSecurity", "name": "Cisco Talos", "seen": "2026-12-02" },
+    { "handle": "ESETresearch", "name": "ESET Research", "seen": "2026-12-01" },
+    { "handle": "CrowdStrike", "name": "CrowdStrike", "seen": "2026-12-02" },
+    { "handle": "SophosXOps", "name": "Sophos X-Ops", "seen": "2026-12-01" },
+    { "handle": "Mandiant", "name": "Mandiant (Google Cloud)", "seen": "exists" },
+    { "handle": "AnthropicAI", "name": "Anthropic (threat reports on misuse of its models)", "seen": "exists" },
+    { "handle": "Volexity", "name": "Volexity", "seen": "exists" },
+    { "handle": "TheDFIRReport", "name": "The DFIR Report", "seen": "2026-12-01" }
+  ],
+  "governmentAndCoordination": [
+    { "handle": "CISACyber", "name": "CISA Cyber", "seen": "2026-12-02" },
+    { "handle": "NCSC", "name": "UK National Cyber Security Centre", "seen": "2026-12-02" },
+    { "handle": "sans_isc", "name": "SANS Internet Storm Center", "seen": "2026-12-02" },
+    { "handle": "Shadowserver", "name": "The Shadowserver Foundation", "seen": "exists" }
+  ],
+  "leadsOnly": [
+    { "handle": "vxunderground", "name": "vx-underground", "why": "fast on malware, often unverified" },
+    { "handle": "malwrhunterteam", "name": "MalwareHunterTeam", "why": "fast on malware, needs a second source" },
+    { "handle": "DarkWebInformer", "name": "Dark Web Informer", "why": "relays underground claims; treat every item as a rumor until confirmed" }
+  ],
+  "rejected": [
+    { "handle": "SentinelLabs", "why": "that handle belongs to an unrelated glove supplier, not SentinelOne's research team" },
+    { "handle": "GossiTheDog", "why": "account is near-empty, owner posts elsewhere" },
+    { "handle": "dangoodin001", "why": "owner asks followers to use another network" },
+    { "handle": "campuscodi", "why": "owner says he is mostly on Bluesky and Mastodon" }
+  ]
+}

@@ -1,7 +1,11 @@
 import { renderThreat, renderStats, stats, renderLead, renderFeed, filterFeed, renderDb, renderMap, renderScale, renderBriefs, countLabel, fmtStamp, fmtShort, SEVERITY, ago } from "/assets/render.js";
 
 const $ = (s) => document.querySelector(s);
-const state = { feed: "all", limit: 12, news: null, inc: null, threat: null, updated: $("#updatedAt")?.getAttribute("datetime") };
+const state = { feed: "all", limit: 12, news: null, inc: null, threat: null, updated: $("#updatedAt")?.getAttribute("datetime"), checked: $("#updatedAt")?.getAttribute("datetime"), liveReviewed: null };
+// The collector writes status.json (last successful check, last threat review) to the inbox branch every ~15 minutes
+// without redeploying the site. GitHub's CDN caches it for up to 5 minutes. The copy baked into the page is the fallback.
+const LIVE_STATUS = "https://raw.githubusercontent.com/danisco/aiattacknews/inbox/status.json";
+const okTime = (v) => { const t = Date.parse(v); return isFinite(t) && t <= Date.now() + 10 * 60000 ? t : 0; };
 
 async function getJSON(path) {
   const r = await fetch(path, { cache: "no-store" });
@@ -9,21 +13,41 @@ async function getJSON(path) {
   return r.json();
 }
 
+// Header pill: when the site was last checked. Story times stay on the stories ("Published ...").
 function paintUpdated() {
   const t = $("#updatedAt");
-  if (!t || !state.updated) return;
-  t.setAttribute("datetime", state.updated);
-  const rel = ago(state.updated);
-  t.textContent = rel || fmtShort(state.updated);
-  t.title = fmtStamp(state.updated);
+  if (t && (state.checked || state.updated)) {
+    const iso = state.checked || state.updated;
+    t.setAttribute("datetime", iso);
+    const rel = ago(iso);
+    t.textContent = rel || fmtShort(iso);
+    t.title = "Last checked " + fmtStamp(iso) + (state.updated ? ". Newest report: " + fmtStamp(state.updated) + "." : "");
+  }
+  const r = $(".threat-stamp time");
+  if (r && state.liveReviewed && okTime(state.liveReviewed) > Date.parse(r.getAttribute("datetime"))) {
+    r.setAttribute("datetime", state.liveReviewed);
+    r.title = fmtStamp(state.liveReviewed);
+  }
   paintTimes();
+}
+
+async function loadStatus() {
+  const pick = async (url) => { try { const r = await fetch(url, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
+  const [live, baked] = await Promise.all([pick(LIVE_STATUS), pick("/data/status.json")]);
+  for (const s of [baked, live]) {
+    if (!s) continue;
+    if (okTime(s.checkedAt) > okTime(state.checked)) state.checked = s.checkedAt;
+    // A review only counts when it agrees with the level on the page (a level change ships with a deploy).
+    if (okTime(s.reviewedAt) > okTime(state.liveReviewed) && (!s.level || !state.threat || s.level === state.threat.level)) state.liveReviewed = s.reviewedAt;
+  }
+  paintUpdated();
 }
 
 // Every <time data-rel> reads "12 min ago" and keeps ticking; older than two days it keeps its absolute time.
 function paintTimes() {
   document.querySelectorAll("time[data-rel]").forEach((t) => {
     const iso = t.getAttribute("datetime");
-    if (Date.now() - new Date(iso).getTime() < 48 * 3600000) { const r = ago(iso); if (r) t.textContent = r; }
+    if (Date.now() - new Date(iso).getTime() < 48 * 3600000) { const r = ago(iso); if (r) t.textContent = (t.dataset.pre || "") + r; }
   });
 }
 
@@ -103,7 +127,7 @@ function openHash() {
 }
 window.addEventListener("hashchange", openHash);
 
-load(true).then(openHash);
+load(true).then(() => { openHash(); loadStatus(); });
 paintUpdated();
 setInterval(paintUpdated, 60000);
-setInterval(() => { if (document.visibilityState === "visible") load(false); }, 300000);
+setInterval(() => { if (document.visibilityState === "visible") { load(false); loadStatus(); } }, 300000);

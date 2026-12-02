@@ -13,6 +13,7 @@ const json = (p) => JSON.parse(read(p));
 
 const threat = json("data/threat.json");
 const news = json("data/news.json");
+const status = existsSync(root + "data/status.json") ? json("data/status.json") : {};
 const inc = json("data/incidents.json");
 const casesData = json("data/cases.json");
 
@@ -22,6 +23,8 @@ const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
 const isUrl = (u) => /^https:\/\/[^\s]+$/.test(u || "") || /^\/news\/[a-z0-9-]+\.html$/.test(u || "");
 if (!R.LEVELS.includes(threat.level)) errors.push("threat.level invalid");
 if (isNaN(new Date(threat.updated))) errors.push("threat.updated invalid");
+if (threat.reviewedAt && isNaN(new Date(threat.reviewedAt))) errors.push("threat.reviewedAt invalid");
+for (const k of ["checkedAt", "reviewedAt"]) if (status[k] && isNaN(new Date(status[k]))) errors.push("status." + k + " invalid");
 for (const r of threat.reasons || []) if (!isUrl(r.source?.url)) errors.push("threat reason without source: " + r.text);
 const ids = new Set();
 for (const i of inc.incidents) {
@@ -55,6 +58,8 @@ if (errors.length) { console.error("Data errors:\n- " + errors.join("\n- ")); pr
 
 // ---------- homepage ----------
 const updated = [threat.updated, news.updated, inc.updated].sort((a, b) => new Date(b) - new Date(a))[0];
+// Header pill: the last check (collector or publish run), never earlier than the newest story.
+const checked = [status.checkedAt, updated].filter(Boolean).sort((a, b) => new Date(b) - new Date(a))[0];
 const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js") + read("assets/ticker.css") + read("assets/ticker.js")).digest("hex").slice(0, 8);
 const tickerHtml = R.renderTicker(news.items);
 // ---------- articles, trust pages, news sitemap ----------
@@ -95,7 +100,7 @@ const vals = {
   trustLinks: P.TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join(""),
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
-  updatedIso: updated, updatedShort: R.fmtShort(updated),
+  checkedIso: checked, checkedShort: R.fmtShort(checked), checkedTitle: R.esc("Last checked " + R.fmtStamp(checked) + ". Newest report: " + R.fmtStamp(updated) + "."),
   ticker: tickerHtml, lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
   feed: R.renderFeed(news.items, "all", 12), map: R.renderMap(inc.incidents),
   count: R.countLabel(inc.incidents.length, inc.incidents.length), typeOptions, aiOptions,

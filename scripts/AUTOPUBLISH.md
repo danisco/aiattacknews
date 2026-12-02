@@ -60,7 +60,7 @@ every text field is plain text, written in our own words, with no email other th
 6. No passage of 10+ words copied from a source unless it is in quotation marks.
 7. Pages need 3-8 sections, 180-900 words, and a section such as "What is not known". Pages are rendered from a fixed template (text only, no HTML).
 8. Only contact@aiattacknews.com may appear as an email. The owner's name or personal address is rejected.
-9. Severity `critical` is held for a human. Threat level, existing stories and corrections can never change through this path.
+9. Severity `critical` is held for a human. Existing stories and corrections can never change through this path, and a proposal cannot touch the threat level. The level is reviewed separately by the fixed rule in `scripts/REVIEW.md` (the publish workflow runs it after each publish).
 10. Limits: `maxPerRun` and `maxPerDay` in `data/site.json`.
 
 ## Kill switch

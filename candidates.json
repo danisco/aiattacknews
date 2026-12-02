@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "id": "da9ad9354ccd",
+   "url": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T21:06:22.000Z",
+   "firstSeen": "2026-12-02T21:18:53.021Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack autonomous cloud credentials perplexity steal targeted"
+  },
+  {
+   "id": "f92b8efbf947",
+   "url": "https://darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T20:53:15.000Z",
+   "firstSeen": "2026-12-02T21:18:53.021Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attack cyberstrikeai fast hits noisy"
+  },
+  {
    "id": "e0ae9742be56",
    "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory",
    "title": "NSA urges faster move to quantum-resistant encryption",
@@ -2090,6 +2129,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 106,
- "updated": "2026-12-02T20:41:30.111Z"
+ "count": 108,
+ "updated": "2026-12-02T21:18:53.021Z"
 }

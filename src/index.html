@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AI Attack News | Live tracker of AI-enabled cyberattacks</title>
-<meta name="description" content="Live, sourced coverage of cyberattacks that use AI agents and AI tools: a threat level, the latest reports, a searchable incident database and a map. Every item links to its original source.">
+<meta name="description" content="Live, sourced coverage of cyberattacks that use AI agents and AI tools: a threat level, the latest reports and a searchable incident database. Every item links to its original source.">
 <link rel="canonical" href="https://aiattacknews.com/">
 <!--@robots--><!--@verification-->
 <meta name="theme-color" content="#000000">
@@ -46,7 +46,7 @@
       <span>AI Attack News</span>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#latest">Latest</a><a href="#threat">Threat</a><a href="#tracker">Database</a><a href="/cases.html">Cases</a><a href="#ai-attack-map">Map</a><a href="#contact">Contact</a>
+      <a href="#latest">Latest</a><a href="#threat">Threat</a><a href="#tracker">Database</a><a href="/cases.html">Cases</a><a href="#contact">Contact</a>
     </nav>
     <p class="live" aria-live="polite"><span class="live-dot" aria-hidden="true"></span><span id="liveText"><span class="live-word">Checked </span><time id="updatedAt" datetime="<!--@checkedIso-->" title="<!--@checkedTitle-->"><!--@checkedShort--></time></span></p>
   </div>
@@ -55,10 +55,8 @@
 
 <main id="main">
   <section class="hero wrap" aria-label="Today">
-    <article class="lead" id="lead"><!--@lead--></article>
     <section class="threat" id="threat" aria-labelledby="threatH"><h2 class="sr" id="threatH">AI threat level</h2><div id="threatBody"><!--@threat--></div></section>
-    <section class="briefs" id="briefs" aria-label="Also developing"><!--@briefs--></section>
-    <section class="stats" id="stats" aria-label="Key figures"><!--@stats--></section>
+    <article class="lead" id="lead"><!--@lead--></article>
   </section>
 
   <div class="wrap cols">
@@ -67,8 +65,8 @@
         <h2 id="latestH">Latest</h2>
         <div class="seg" role="group" aria-label="Filter the feed">
           <button type="button" data-feed="all" aria-pressed="true">All</button>
-          <button type="button" data-feed="confirmed" aria-pressed="false">AI confirmed</button>
-          <button type="button" data-feed="unconfirmed" aria-pressed="false">Reported or unconfirmed</button>
+          <button type="button" data-feed="confirmed" aria-pressed="false" aria-label="AI confirmed">Confirmed</button>
+          <button type="button" data-feed="unconfirmed" aria-pressed="false" aria-label="Reported or unconfirmed">Reported</button>
           <button type="button" data-feed="context" aria-pressed="false">Context</button>
         </div>
       </div>
@@ -77,10 +75,7 @@
     </section>
 
     <aside class="side">
-      <section id="ai-attack-map" aria-labelledby="mapH">
-        <div class="sec-head"><h2 id="mapH">Map</h2><p class="sec-note">Records with an established location. Orange marks places with at least one AI-linked incident.</p></div>
-        <div class="map-box" id="mapBody"><!--@map--></div>
-      </section>
+      <section id="previous" aria-labelledby="prevH"><!--@previous--></section>
       <section class="labels-card" id="labels" aria-labelledby="labelsH">
         <h2 id="labelsH">How we label</h2>
         <ul class="legend">
@@ -93,6 +88,8 @@
       </section>
     </aside>
   </div>
+
+  <section class="wrap stats-row" id="stats" aria-label="Key figures"><!--@stats--></section>
 
   <section class="wrap db" id="tracker" aria-labelledby="dbH">
     <div class="sec-head">

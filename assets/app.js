@@ -1,7 +1,7 @@
-import { renderThreat, renderStats, stats, renderLead, renderFeed, filterFeed, renderDb, renderMap, renderScale, renderBriefs, countLabel, fmtStamp, fmtShort, SEVERITY, ago } from "/assets/render.js";
+import { renderThreat, renderStats, stats, renderLead, renderFeed, filterFeed, renderDb, renderScale, renderPrevious, selectLead, withIncidentFacts, countLabel, fmtStamp, fmtShort, SEVERITY, ago } from "/assets/render.js";
 
 const $ = (s) => document.querySelector(s);
-const state = { feed: "all", limit: 12, news: null, inc: null, threat: null, updated: $("#updatedAt")?.getAttribute("datetime"), checked: $("#updatedAt")?.getAttribute("datetime"), liveReviewed: null };
+const state = { feed: "all", limit: 12, news: null, inc: null, threat: null, leadId: null, updated: $("#updatedAt")?.getAttribute("datetime"), checked: $("#updatedAt")?.getAttribute("datetime"), liveReviewed: null };
 // The collector writes status.json (last successful check, last threat review) to the inbox branch every ~15 minutes
 // without redeploying the site. GitHub's CDN caches it for up to 5 minutes. The copy baked into the page is the fallback.
 const LIVE_STATUS = "https://raw.githubusercontent.com/danisco/aiattacknews/inbox/status.json";
@@ -51,11 +51,17 @@ function paintTimes() {
   });
 }
 
+function newsView() {
+  return state.news ? withIncidentFacts(state.news.items, state.inc && state.inc.incidents) : [];
+}
+
 function paintFeed() {
   if (!state.news) return;
-  const items = state.news.items;
-  $("#feed").innerHTML = renderFeed(items, state.feed, state.limit);
-  $("#feedMore").hidden = filterFeed(items, state.feed).length <= state.limit;
+  const items = newsView();
+  const shown = filterFeed(items, state.feed).filter((n) => n.id !== state.leadId);
+  $("#feed").innerHTML = renderFeed(items, state.feed, state.limit, state.leadId);
+  const more = $("#feedMore");
+  if (more) more.hidden = shown.length <= state.limit;
 }
 
 function paintDb() {
@@ -81,17 +87,19 @@ function paintDb() {
 
 function paintAll() {
   if (state.threat) {
-    $("#threatBody").innerHTML = renderThreat(state.threat);
-    $("#scale").innerHTML = renderScale(state.threat);
+    const body = $("#threatBody");
+    if (body) body.innerHTML = renderThreat(state.threat);
+    const scale = $("#scale");
+    if (scale) scale.innerHTML = renderScale(state.threat);
   }
-  if (state.news && state.threat) {
-    const lead = state.news.items.find((n) => n.id === state.threat.lead) || state.news.items[0];
-    $("#lead").innerHTML = renderLead(lead);
-    $("#briefs").innerHTML = renderBriefs(state.news.items, lead.id, 4);
-  }
-  if (state.inc) {
+  const items = state.news ? newsView() : [];
+  const lead = items.length ? (selectLead(items) || items[0]) : null;
+  state.leadId = lead ? lead.id : null;
+  if (lead && $("#lead")) $("#lead").innerHTML = renderLead(lead);
+  const prev = $("#previous");
+  if (prev) prev.innerHTML = items.length ? renderPrevious(items, state.leadId) : "";
+  if (state.inc && $("#stats")) {
     $("#stats").innerHTML = renderStats(stats(state.inc.incidents, state.inc.updated));
-    $("#mapBody").innerHTML = renderMap(state.inc.incidents);
   }
   paintFeed();
   paintDb();

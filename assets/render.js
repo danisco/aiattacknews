@@ -77,6 +77,112 @@ function host(url) {
   try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
 }
 
+
+export const LEAD_WINDOW_HOURS = 24;
+export const LEAD_QUALITY = { confirmed: true, claimed: true };
+
+// Milliseconds for a story's "when it landed" time. publishedAt is preferred; date-only is treated as noon UTC.
+export function storyTime(n) {
+  if (n && n.publishedAt) {
+    const t = Date.parse(n.publishedAt);
+    if (isFinite(t)) return t;
+  }
+  if (n && n.date) {
+    const raw = n.date;
+    const t = Date.parse(/T/.test(raw) ? raw : raw + "T12:00:00Z");
+    if (isFinite(t)) return t;
+  }
+  return 0;
+}
+
+export function sortNews(items) {
+  return (items || []).slice().sort((a, b) => storyTime(b) - storyTime(a) || String(b.date || "").localeCompare(String(a.date || "")));
+}
+
+export function isHighImportance(n) {
+  if (n && LEAD_QUALITY[n.aiLink]) return true;
+  return (SEVERITY[n && n.severity] || 0) >= 3;
+}
+
+// Newest high-importance story in the last 24 hours (confirmed/claimed or high/critical severity).
+// If none qualify, the newest story in the window; if the window is empty, the newest story overall.
+export function selectLead(items, now, opts) {
+  const windowMs = ((opts && opts.windowHours) || LEAD_WINDOW_HOURS) * 3600000;
+  const t = now == null ? Date.now() : (typeof now === "number" ? now : new Date(now).getTime());
+  const list = (items || []).filter((x) => storyTime(x));
+  if (!list.length) return null;
+  const inWindow = list.filter((x) => {
+    const age = t - storyTime(x);
+    return age >= 0 && age <= windowMs;
+  });
+  const important = inWindow.filter(isHighImportance);
+  const pool = important.length ? important : (inWindow.length ? inWindow : list);
+  return pool.slice().sort((a, b) => {
+    const dt = storyTime(b) - storyTime(a);
+    if (dt) return dt;
+    const rank = (x) => (x.aiLink === "confirmed" ? 2 : x.aiLink === "claimed" ? 1 : 0);
+    if (rank(b) !== rank(a)) return rank(b) - rank(a);
+    return (SEVERITY[b.severity] || 0) - (SEVERITY[a.severity] || 0);
+  })[0] || null;
+}
+
+export function formerLeads(items, leadId, limit) {
+  // Previous highlights: confirmed or claimed only. High severity alone does not qualify a rumor.
+  return sortNews(items).filter((x) => x.id !== leadId && LEAD_QUALITY[x.aiLink]).slice(0, limit || 5);
+}
+
+// Copy target and severity from a linked incident when the story itself does not have them. Never invents values.
+export function withIncidentFacts(items, incidents) {
+  const byId = Object.create(null);
+  for (const i of incidents || []) if (i && i.id) byId[i.id] = i;
+  return (items || []).map((n) => {
+    const inc = n.incident && byId[n.incident];
+    if (!inc) return n;
+    const extra = {};
+    if (!n.target && inc.target) extra.target = inc.target;
+    if (!n.severity && inc.severity && SEVERITY[inc.severity]) extra.severity = inc.severity;
+    return Object.keys(extra).length ? Object.assign({}, n, extra) : n;
+  });
+}
+
+// Truncate an existing summary or label to one scannable line. Does not rewrite the wording.
+export function oneLine(text, max) {
+  const s = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+  const cap = max || 148;
+  if (!s) return "";
+  if (s.length <= cap) return s;
+  const cut = s.slice(0, cap);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > cap * 0.6 ? cut.slice(0, sp) : cut).replace(/[,;:\s]+$/, "") + "\u2026";
+}
+
+function sevPill(level) {
+  if (!level || !SEVERITY[level]) return "";
+  const label = level.charAt(0).toUpperCase() + level.slice(1);
+  return '<span class="sev-pill">' + meter(level) + esc(label) + "</span>";
+}
+
+// Prefer the clause before a semicolon or colon so "who was hit" stays scannable. Wording is unchanged.
+export function shortTarget(text, max) {
+  const s = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+  if (!s) return "";
+  const cap = max || 48;
+  const clause = s.split(/[;:(]/)[0].trim();
+  if (clause.length >= 8 && clause.length <= cap) return clause;
+  return oneLine(s, cap);
+}
+
+function whoHit(n) {
+  if (!n || !n.target) return "";
+  return '<span class="who" title="' + esc(n.target) + '">' + esc(shortTarget(n.target, 48)) + "</span>";
+}
+
+function storyWhen(n) {
+  return n.publishedAt
+    ? relTime(n.publishedAt, "", "Published ")
+    : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
+}
+
 export function badge(link) {
   const a = AILINK[link] || AILINK.none;
   return '<span class="badge b-' + a.tone + '" title="' + esc(a.label) + '"><i aria-hidden="true"></i>' + esc(a.short) + "</span>";
@@ -96,18 +202,21 @@ export function meter(level, big) {
 export function renderThreat(t) {
   const lvl = LEVELS.includes(t.level) ? t.level : "medium";
   const label = lvl.charAt(0).toUpperCase() + lvl.slice(1);
-  let h = '<p class="eyebrow">AI threat level</p>';
-  h += '<div class="threat-row"><h2 class="threat-word l-' + lvl + '" aria-label="Threat level: ' + label + '">' + label + "</h2>" + meter(lvl, true) + "</div>";
-  h += '<p class="threat-scale" aria-hidden="true"><span>Low</span><span>Medium</span><span>High</span><span>Critical</span></p>';
-  h += '<p class="threat-head">' + esc(t.headline) + "</p>";
-  h += '<p class="threat-sum">' + esc(t.summary) + "</p>";
   const reviewed = t.reviewedAt || t.updated;
+  let h = '<div class="threat-strip"><div class="threat-line">';
+  h += '<p class="eyebrow">AI threat level</p>';
+  h += '<strong class="threat-word l-' + lvl + '" aria-label="Threat level: ' + label + '">' + label + "</strong>";
+  h += meter(lvl, false);
   if (reviewed) h += '<p class="threat-stamp">Assessment reviewed ' + relTime(reviewed) + "</p>";
+  h += "</div>";
+  h += '<details class="threat-why"><summary>Why?</summary>';
+  if (t.headline) h += '<p class="threat-head">' + esc(t.headline) + "</p>";
+  if (t.summary) h += '<p class="threat-sum">' + esc(t.summary) + "</p>";
   h += '<ol class="reasons">';
   for (const r of t.reasons || []) {
     h += '<li><span class="tag' + (r.label === "Confirmed" ? "" : " tag-open") + '">' + esc(r.label) + "</span> " + esc(r.text) + " " + ext(r.source.url, r.source.name + " ↗", "src") + "</li>";
   }
-  h += "</ol>";
+  h += '</ol><p class="fine"><a href="/methodology.html">How we set the level</a></p></details></div>';
   return h;
 }
 
@@ -149,21 +258,20 @@ function sourceChips(list, max) {
 
 export function renderLead(n) {
   if (!n) return "";
-  const a = AILINK[n.aiLink] || AILINK.none;
-  return '<p class="eyebrow">Lead story · ' + fmtDate(n.date) + "</p>" +
+  const dek = oneLine(n.summary);
+  return '<p class="lead-kicker"><span class="eyebrow">Lead story</span>' + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) + storyWhen(n) + "</p>" +
     '<h1 class="lead-title">' + storyLink(n) + "</h1>" +
-    '<p class="lead-sum">' + esc(n.summary) + "</p>" +
-    '<div class="meta-row">' + badge(n.aiLink) + sourceChips(n.sources, 4) + "</div>";
+    (dek ? '<p class="lead-dek">' + esc(dek) + "</p>" : "");
 }
 
 export function feedItem(n) {
-  const a = AILINK[n.aiLink] || AILINK.none;
+  const dek = oneLine(n.summary);
   return '<li class="story" data-ai="' + esc(n.aiLink || "none") + '">' +
-    '<div class="story-meta">' + (n.publishedAt ? relTime(n.publishedAt, "", "Published ") : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>") + "<span>" + esc(n.section) + "</span></div>" +
+    '<div class="story-meta">' + storyWhen(n) + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) +
+    (n.section ? '<span class="story-sec">' + esc(n.section) + "</span>" : "") + "</div>" +
     '<h3 class="story-title">' + storyLink(n) + "</h3>" +
-    '<p class="story-sum">' + esc(n.summary) + "</p>" +
-    '<div class="meta-row">' + badge(n.aiLink) + sourceChips(n.sources, 3) +
-    (n.internal ? '<a class="chip chip-int" href="' + esc(n.url) + '">Our report</a>' : "") + "</div></li>";
+    (dek ? '<p class="story-sum">' + esc(dek) + "</p>" : "") +
+    "</li>";
 }
 
 // Broadcast ticker: newest headlines in a scrolling bar, used on every page.
@@ -239,9 +347,20 @@ export function filterFeed(items, f) {
   return items;
 }
 
-export function renderFeed(items, f, limit) {
-  const list = filterFeed(items, f).slice(0, limit || 12);
-  return list.map(feedItem).join("");
+export function renderFeed(items, f, limit, excludeId) {
+  const list = sortNews(filterFeed(items, f)).filter((n) => !excludeId || n.id !== excludeId);
+  return list.slice(0, limit || 12).map(feedItem).join("");
+}
+
+export function renderPrevious(items, leadId) {
+  const list = formerLeads(items, leadId, 5);
+  if (!list.length) return "";
+  return '<div class="sec-head"><h2 id="prevH">Previous top stories</h2></div><ol class="prev-list">' +
+    list.map((n) =>
+      '<li class="prev-item">' + badge(n.aiLink) + '<div><h3 class="prev-title">' + storyLink(n) + "</h3>" +
+      '<p class="prev-meta">' + (n.publishedAt ? relTime(n.publishedAt) : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>") +
+      (n.target ? '<span class="who" title="' + esc(n.target) + '">' + esc(shortTarget(n.target, 48)) + "</span>" : "") + "</p></div></li>"
+    ).join("") + "</ol>";
 }
 
 export function dbRow(i) {

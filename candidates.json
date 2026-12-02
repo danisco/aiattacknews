@@ -1,6 +1,124 @@
 {
  "items": [
   {
+   "id": "2551ca6d0cd6",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T17:55:00.000Z",
+   "firstSeen": "2026-12-02T18:14:56.985Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cryptography disclosed discoveries feds firms quantum quicker recent resistance switch wants"
+  },
+  {
+   "id": "94ff71af64ed",
+   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat",
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-02T15:00:42.000Z",
+   "firstSeen": "2026-12-02T18:14:56.985Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks evolution neural override plan python scada systems target that uses"
+  },
+  {
+   "id": "d9a88c646450",
+   "url": "https://darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T14:46:10.000Z",
+   "firstSeen": "2026-12-02T18:14:56.985Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "artex attacker commands flaw into platforms turns websites"
+  },
+  {
+   "id": "71e62c236557",
+   "url": "https://securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model",
+   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T14:40:38.000Z",
+   "firstSeen": "2026-12-02T18:14:56.985Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "launches million model pricing results rival security with"
+  },
+  {
+   "id": "38ff887a4931",
+   "url": "https://securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding",
+   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T14:24:38.000Z",
+   "firstSeen": "2026-12-02T18:14:56.985Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "emerges from funding million mint security stealth with"
+  },
+  {
+   "id": "afe5aa87064c",
+   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+   "title": "AI cyberattacks are getting more capable, warns UK security institute",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T14:02:00.000Z",
+   "firstSeen": "2026-12-02T18:14:56.985Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "gpt-6"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "capable cyberattacks getting institute more security warns"
+  },
+  {
    "id": "256ae86ef369",
    "url": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
@@ -1140,28 +1258,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "hysteria navigating vulnerability"
-  },
-  {
-   "id": "22a698fab6df",
-   "url": "https://darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
-   "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-18T16:54:52.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "application ecosystem enterprises flaw global java java4shell threatens"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 59,
- "updated": "2026-12-02T12:42:13.784Z"
+ "count": 64,
+ "updated": "2026-12-02T18:14:56.985Z"
 }

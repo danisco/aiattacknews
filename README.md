@@ -4,7 +4,8 @@ Static site for [aiattacknews.com](https://aiattacknews.com): a sourced, live-up
 
 ## How it works
 
-- `data/threat.json`: current threat level (low, medium, high, critical), headline, rationale with sources, and the scale definitions.
+- `data/threat.json`: current threat level (low, medium, high, critical), headline, rationale with sources, and the scale definitions. `reviewedAt` is bumped by the automatic review (`scripts/review.mjs`, rule in `scripts/REVIEW.md`); `updated` is when the level or text last changed.
+- `data/status.json`: last check and last review stamp baked into the page. The live copy is `status.json` on the `inbox` branch, written every collector run and read by the page without a redeploy.
 - `data/news.json`: the feed. Each item links to its original source; `internal: true` items also have a page under `/news/`.
 - `data/incidents.json`: the incident database. Every record needs at least one source URL and an `aiLink` label:
   `confirmed`, `claimed`, `reported`, `suspected`, `unverified`, `contested`, `experimental` or `none` (context only).
@@ -18,7 +19,7 @@ Static site for [aiattacknews.com](https://aiattacknews.com): a sourced, live-up
 2. Run `node scripts/build.mjs`. It validates the data and regenerates `index.html`, `feed.xml` and `sitemap.xml`.
 3. If the threat level or headline changed, run `python3 scripts/og.py` (Pillow) to redraw `og/home.png` and the icons.
 4. For a new report page, run `python3 scripts/og.py stories` to draw its share images (`og/news/<slug>-16x9|4x3|1x1.jpg`). The build fails if they are missing.
-5. Commit and push to `main`. New reports normally go through the automatic path (see `scripts/AUTOPUBLISH.md`); threat-level changes and corrections are made by hand.
+5. Commit and push to `main`. New reports normally go through the automatic path (see `scripts/AUTOPUBLISH.md`). The threat level follows the automatic rule (`scripts/REVIEW.md`); Critical and corrections are made by hand.
 
 The build also keeps every report page in shape (robots meta, per-story `og:image`, `image` in the NewsArticle JSON-LD, story image, shared footer), regenerates the trust pages from `src/pages/` (About, How we work, Corrections with an automatic log, Privacy), writes `news-sitemap.xml` (reports from the last two days) and `robots.txt`.
 

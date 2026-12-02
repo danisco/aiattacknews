@@ -50,6 +50,10 @@ jobs:
           node scripts/autopublish.mjs apply proposals/*.json | tee apply.log
           if grep -q '^PAUSED' apply.log; then echo "Paused by kill switch; nothing published."; exit 0; fi
           rm -rf proposals apply.log check.log
+          # Re-review the threat level with the new story in the data (rule: scripts/REVIEW.md). Level changes only under the rule.
+          node scripts/review.mjs --write | tee review.log
+          if grep -q '"changed":true' review.log; then python3 scripts/og.py; fi
+          rm -f review.log
           python3 scripts/og.py stories
           node scripts/build.mjs
           git config user.name "aiattacknews-editor"

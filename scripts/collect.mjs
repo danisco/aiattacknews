@@ -137,5 +137,12 @@ inbox.count = inbox.items.length;
 if (JSON.stringify(inbox.items) !== beforeItems || !inbox.updated) inbox.updated = now;
 writeFileSync(out + "/candidates.json", JSON.stringify(inbox, null, 1) + "\n");
 writeFileSync(out + "/state.json", JSON.stringify(state, null, 1) + "\n");
+// Heartbeat for the site header ("Checked 12 min ago"): written on every run that reached at least one feed.
+// The workflow adds the last threat review to it. Nothing here is an article time.
+if (failed < cfg.sources.length) {
+  const prev = load(out + "/status.json", {});
+  const status = { ...prev, checkedAt: now, sources: { ok: cfg.sources.length - failed, total: cfg.sources.length }, newLeads: added };
+  writeFileSync(out + "/status.json", JSON.stringify(status, null, 1) + "\n");
+}
 console.log(`collector: ${added} new, ${inbox.items.length} in inbox, ${failed}/${cfg.sources.length} sources failed`);
 if (failed === cfg.sources.length) process.exit(1);

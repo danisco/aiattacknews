@@ -68,8 +68,9 @@ export function ago(iso, now) {
 }
 
 // A <time> that the page upgrades to "12 min ago" and keeps ticking. The text it ships with is the absolute time.
-export function relTime(iso, text) {
-  return '<time data-rel datetime="' + esc(iso) + '" title="' + esc(fmtStamp(iso)) + '">' + (text || fmtShort(iso)) + "</time>";
+// `pre` is a label kept in front of the time ("Published "), also when the page re-renders the relative text.
+export function relTime(iso, text, pre) {
+  return '<time data-rel' + (pre ? ' data-pre="' + esc(pre) + '"' : "") + ' datetime="' + esc(iso) + '" title="' + esc(fmtStamp(iso)) + '">' + (pre || "") + (text || fmtShort(iso)) + "</time>";
 }
 
 function host(url) {
@@ -100,7 +101,8 @@ export function renderThreat(t) {
   h += '<p class="threat-scale" aria-hidden="true"><span>Low</span><span>Medium</span><span>High</span><span>Critical</span></p>';
   h += '<p class="threat-head">' + esc(t.headline) + "</p>";
   h += '<p class="threat-sum">' + esc(t.summary) + "</p>";
-  if (t.updated) h += '<p class="threat-stamp">Assessment reviewed ' + relTime(t.updated) + "</p>";
+  const reviewed = t.reviewedAt || t.updated;
+  if (reviewed) h += '<p class="threat-stamp">Assessment reviewed ' + relTime(reviewed) + "</p>";
   h += '<ol class="reasons">';
   for (const r of t.reasons || []) {
     h += '<li><span class="tag' + (r.label === "Confirmed" ? "" : " tag-open") + '">' + esc(r.label) + "</span> " + esc(r.text) + " " + ext(r.source.url, r.source.name + " ↗", "src") + "</li>";
@@ -157,7 +159,7 @@ export function renderLead(n) {
 export function feedItem(n) {
   const a = AILINK[n.aiLink] || AILINK.none;
   return '<li class="story" data-ai="' + esc(n.aiLink || "none") + '">' +
-    '<div class="story-meta">' + (n.publishedAt ? relTime(n.publishedAt) : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>") + "<span>" + esc(n.section) + "</span></div>" +
+    '<div class="story-meta">' + (n.publishedAt ? relTime(n.publishedAt, "", "Published ") : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>") + "<span>" + esc(n.section) + "</span></div>" +
     '<h3 class="story-title">' + storyLink(n) + "</h3>" +
     '<p class="story-sum">' + esc(n.summary) + "</p>" +
     '<div class="meta-row">' + badge(n.aiLink) + sourceChips(n.sources, 3) +

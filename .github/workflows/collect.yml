@@ -1,7 +1,11 @@
 name: Collect leads
 # Every 15 minutes (off the top of the hour, when GitHub queues are busiest), read
 # public feeds and save AI-related security headlines to the `inbox` branch.
-# Leads only: nothing here touches main or the live site.
+# It also writes status.json on `inbox` (last check, last threat review): the site header reads it live,
+# so the page shows "Checked 12 min ago" without a redeploy.
+# Leads only: it never publishes a story. The only thing it may commit to main is the automatic threat-level
+# review (scripts/review.mjs): when the level changes under the published rule, or when the review stamp baked
+# into the page is more than 3 hours old. Everything else stays on `inbox`.
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
@@ -35,15 +39,52 @@ jobs:
           fi
       - name: Collect
         run: node scripts/collect.mjs inbox-wt
-      - name: Save new leads
+      - name: Review the threat level
+        id: review
+        continue-on-error: true
+        run: |
+          # Deterministic rule in scripts/review.mjs (documented in scripts/REVIEW.md). Commits to main only when the
+          # level changes or the baked stamp is older than 3 hours; otherwise the working tree is left untouched.
+          for i in 1 2 3; do
+            git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD
+            report=$(node scripts/review.mjs --write)
+            echo "$report"
+            commit=$(echo "$report" | node -e 'const r=JSON.parse(require("fs").readFileSync(0,"utf8"));const age=r.previousReviewedAt?(Date.parse(r.reviewedAt)-Date.parse(r.previousReviewedAt))/36e5:99;console.log(r.changed||age>=3?"yes":"no")')
+            if [ "$commit" = "no" ]; then git checkout -q -- data; exit 0; fi
+            if [ "$(echo "$report" | node -p 'JSON.parse(require("fs").readFileSync(0,"utf8")).changed')" = "true" ]; then
+              python3 -m pip install --quiet pillow
+              python3 scripts/og.py
+            fi
+            node --test scripts/*.test.mjs
+            node scripts/build.mjs
+            git add -u
+            git commit -qm "Threat review (auto): $(echo "$report" | node -p 'const r=JSON.parse(require("fs").readFileSync(0,"utf8"));r.changed?r.from+" to "+r.to:"stamp refreshed"')"
+            git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Could not push the review to main"; exit 1
+      - name: Record the review in status
+        if: steps.review.outcome == 'success'
+        run: node scripts/review.mjs stamp inbox-wt/status.json --level "$(node -p 'require("./data/threat.json").level')"
+      - name: Save new leads and status
         working-directory: inbox-wt
         run: |
           printf '{\n  "git": { "deploymentEnabled": false }\n}\n' > vercel.json
           cp ../scripts/inbox-README.md README.md
           git add -A
-          if git diff --cached --quiet -- candidates.json && git rev-parse -q --verify HEAD >/dev/null; then
-            echo "No new leads."
+          if git diff --cached --quiet && git rev-parse -q --verify HEAD >/dev/null; then
+            echo "Nothing to save."
             exit 0
           fi
-          git commit -qm "Leads: $(node -e 'console.log(require("./candidates.json").count)') in inbox"
-          git push origin HEAD:inbox
+          if git diff --cached --quiet -- candidates.json; then
+            msg="Heartbeat: sources checked"
+          else
+            msg="Leads: $(node -e 'console.log(require("./candidates.json").count)') in inbox"
+          fi
+          git commit -qm "$msg"
+          for i in 1 2 3; do
+            git push origin HEAD:inbox && exit 0
+            git pull -q --rebase origin inbox || { git rebase --abort || true; }
+            sleep $((i * 3))
+          done
+          echo "::error::Could not push to inbox"; exit 1

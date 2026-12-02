@@ -12,7 +12,7 @@
    "lastModified": "Mon, 30 Nov 2026 19:44:39 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"1796233964\"",
    "lastModified": "Wed, 02 Dec 2026 17:52:44 GMT"
   },
@@ -21,46 +21,46 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "bb47b74bdd578b6263284a3e2cd5c0ca",
-   "lastModified": "Wed, 02 Dec 2026 18:08:57 GMT"
+   "etag": "0ac3675aee86df202c105bbeb79024f3",
+   "lastModified": "Wed, 02 Dec 2026 20:10:58 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 2 Dec 2026 17:34:50 GMT"
+   "lastModified": "Wed, 2 Dec 2026 19:30:19 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"f8752837e5823b6d39cb1b343f6ff213\"",
    "lastModified": "Wed, 02 Dec 2026 14:41:39 GMT"
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Wed, 02 Dec 2026 18:01:13 GMT"
+   "lastModified": "Wed, 02 Dec 2026 20:05:33 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"8da93c1b040989e854b8e92fdaf165be\"",
    "lastModified": "Wed, 02 Dec 2026 16:37:28 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 02 Dec 2026 18:14:59 GMT"
+   "lastModified": "Wed, 02 Dec 2026 20:15:14 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"6aee531f995ce463266057378c61ea9a\"",
-   "lastModified": "Wed, 02 Dec 2026 17:41:07 GMT"
+   "etag": "W/\"5bd86ed82999a8ac80c124199aa0b9f8\"",
+   "lastModified": "Wed, 02 Dec 2026 20:00:46 GMT"
   },
   "microsoft-security": {
    "lastStatus": 200,
-   "etag": "\"05a7ec86cba1f52e524a1c8161b0050d-gzip\"",
-   "lastModified": "Wed, 02 Dec 2026 17:07:29 GMT"
+   "etag": "\"f3fd3c81689788ff797fdd51d900e351-gzip\"",
+   "lastModified": "Wed, 02 Dec 2026 18:03:46 GMT"
   },
   "unit42": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"2c800578cafa868d3043de1765c05cbd-gzip\"",
    "lastModified": "Wed, 02 Dec 2026 16:36:21 GMT"
   },

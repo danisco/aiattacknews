@@ -10,7 +10,7 @@ export const TRUST = [
   { slug: "privacy", title: "Privacy", nav: "Privacy", description: "What data AI Attack News collects when you visit or contact us, and what it does not." }
 ];
 const SIZES = { "16x9": [1200, 675], "4x3": [1200, 900], "1x1": [1200, 1200] };
-export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#ai-attack-map">Map</a></nav>';
+export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#latest">Latest</a></nav>';
 
 export function tickerAssets(tickerHtml = "", assetVersion = "") {
   const v = assetVersion ? `?v=${assetVersion}` : "";
@@ -90,6 +90,7 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = 
     h = h.replace(/<\/main>/, "</main>" + footerHtml());
     if (!h.includes("<!--foot-->")) errors.push("could not place footer in " + n.url);
     if (!h.includes('property="og:image"')) errors.push("could not place og:image in " + n.url);
+    h = h.replace(/<nav aria-label="Sections">[\s\S]*?<\/nav>/, NAV);
     h = injectTicker(h, tickerHtml, assetVersion);
     if (!h.includes("<!--ticker-->") || !h.includes("/assets/ticker.css") || !h.includes("/assets/ticker.js")) errors.push("could not place ticker in " + n.url);
     if (h.includes("<!--foot-->") && h.includes("<!--ticker-->") && h !== before) { writeFileSync(file, h); changed++; }

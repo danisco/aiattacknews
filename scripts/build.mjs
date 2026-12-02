@@ -72,7 +72,8 @@ const casesPage = P.buildCasesPage({ root, SITE, cases: casesData.cases, updated
 const newsCount = P.newsSitemap({ root, SITE, news });
 
 const levelLabel = threat.level[0].toUpperCase() + threat.level.slice(1);
-const lead = news.items.find((n) => n.id === threat.lead);
+const items = R.withIncidentFacts(news.items, inc.incidents);
+const lead = R.selectLead(items) || items[0];
 const s = R.stats(inc.incidents, inc.updated);
 const typeCounts = {}, aiCounts = {};
 inc.incidents.forEach((i) => { typeCounts[i.type] = (typeCounts[i.type] || 0) + 1; aiCounts[i.aiLink] = (aiCounts[i.aiLink] || 0) + 1; });
@@ -85,7 +86,7 @@ const jsonld = {
   "@graph": [
     { "@type": "WebSite", "@id": SITE + "/#site", name: "AI Attack News", url: SITE + "/", inLanguage: "en" },
     { "@type": "NewsMediaOrganization", "@id": SITE + "/#org", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com", logo: SITE + "/icons/icon-512.png", publishingPrinciples: SITE + "/methodology.html", verificationFactCheckingPolicy: SITE + "/methodology.html", correctionsPolicy: SITE + "/corrections.html", actionableFeedbackPolicy: SITE + "/corrections.html", ethicsPolicy: SITE + "/about.html" },
-    { "@type": "ItemList", name: "Latest AI attack reports", itemListElement: news.items.slice(0, 10).map((n, k) => ({ "@type": "ListItem", position: k + 1, url: absUrl(n.url), name: n.title })) },
+    { "@type": "ItemList", name: "Latest AI attack reports", itemListElement: R.sortNews(news.items).slice(0, 10).map((n, k) => ({ "@type": "ListItem", position: k + 1, url: absUrl(n.url), name: n.title })) },
     { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: updated, creator: { "@id": SITE + "/#org" } }
   ]
 };
@@ -101,8 +102,8 @@ const vals = {
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
   checkedIso: checked, checkedShort: R.fmtShort(checked), checkedTitle: R.esc("Last checked " + R.fmtStamp(checked) + ". Newest report: " + R.fmtStamp(updated) + "."),
-  ticker: tickerHtml, lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
-  feed: R.renderFeed(news.items, "all", 12), map: R.renderMap(inc.incidents),
+  ticker: tickerHtml, lead: R.renderLead(lead), previous: R.renderPrevious(items, lead && lead.id), threat: R.renderThreat(threat), stats: R.renderStats(s),
+  feed: R.renderFeed(items, "all", 12, lead && lead.id),
   count: R.countLabel(inc.incidents.length, inc.incidents.length), typeOptions, aiOptions,
   db: R.renderDb(inc.incidents.slice().sort((a, b) => b.date.localeCompare(a.date))), scale
 };
@@ -111,13 +112,13 @@ let html = read("src/index.html").replace(/<!--@(\w+)-->/g, (m, k) => {
   return vals[k];
 });
 // The "Show more" button starts hidden when everything already fits.
-if (news.items.length <= 12) html = html.replace('id="feedMore"', 'id="feedMore" hidden');
+if (items.filter((n) => !lead || n.id !== lead.id).length <= 12) html = html.replace('id="feedMore"', 'id="feedMore" hidden');
 writeFileSync(root + "index.html", html);
 
 // ---------- RSS ----------
 const rfc822 = (iso) => new Date(iso + "T12:00:00Z").toUTCString();
 const x = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const items = news.items.slice(0, 40).map((n) => {
+const rssItems = news.items.slice(0, 40).map((n) => {
   const label = R.AILINK[n.aiLink || "none"].label;
   const srcs = n.sources.map((s) => s.name).join(", ");
   return `  <item>
@@ -138,7 +139,7 @@ writeFileSync(root + "feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
   <lastBuildDate>${new Date(updated).toUTCString()}</lastBuildDate>
-${items}
+${rssItems}
 </channel>
 </rss>
 `);

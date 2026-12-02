@@ -1,0 +1,23 @@
+{
+  "note": "Public feeds only. Each was checked on 2026-12-02: the URL is a published RSS/Atom feed or official data set, and robots.txt allows it. We store only title, link, date and source name, never article text. Remove a source if its terms change.",
+  "userAgent": "AIAttackNewsBot/1.0 (+https://aiattacknews.com/methodology.html; contact@aiattacknews.com)",
+  "sources": [
+    { "id": "cisa-advisories", "name": "CISA advisories", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "kind": "rss", "official": true },
+    { "id": "cisa-news", "name": "CISA news", "url": "https://www.cisa.gov/news.xml", "kind": "rss", "official": true },
+    { "id": "cisa-kev", "name": "CISA Known Exploited Vulnerabilities", "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json", "kind": "kev", "official": true },
+    { "id": "ncsc-uk", "name": "NCSC (UK)", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", "kind": "rss", "official": true },
+    { "id": "fbi-ic3", "name": "FBI IC3 advisories", "url": "https://www.ic3.gov/CSA/RSS", "kind": "rss", "official": true },
+    { "id": "bleepingcomputer", "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "kind": "rss" },
+    { "id": "thehackernews", "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "kind": "rss" },
+    { "id": "therecord", "name": "The Record", "url": "https://therecord.media/feed", "kind": "rss" },
+    { "id": "securityweek", "name": "SecurityWeek", "url": "https://www.securityweek.com/feed/", "kind": "rss" },
+    { "id": "krebs", "name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "kind": "rss" },
+    { "id": "cyberscoop", "name": "CyberScoop", "url": "https://www.cyberscoop.com/feed/", "kind": "rss" },
+    { "id": "darkreading", "name": "Dark Reading", "url": "https://www.darkreading.com/rss.xml", "kind": "rss" },
+    { "id": "techcrunch-security", "name": "TechCrunch Security", "url": "https://techcrunch.com/category/security/feed/", "kind": "rss" },
+    { "id": "microsoft-security", "name": "Microsoft Security Blog", "url": "https://www.microsoft.com/en-us/security/blog/feed/", "kind": "rss", "vendor": true },
+    { "id": "unit42", "name": "Unit 42 (Palo Alto Networks)", "url": "https://unit42.paloaltonetworks.com/feed/", "kind": "rss", "vendor": true },
+    { "id": "talos", "name": "Cisco Talos", "url": "https://blog.talosintelligence.com/rss/", "kind": "rss", "vendor": true },
+    { "id": "eset", "name": "ESET WeLiveSecurity", "url": "https://www.welivesecurity.com/en/rss/feed/", "kind": "rss", "vendor": true }
+  ]
+}

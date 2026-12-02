@@ -1,5 +1,8 @@
-"""Render the share card (og/home.png) and app icons from data/threat.json.
-Usage: python3 scripts/og.py   (needs Pillow)"""
+"""Render the share card (og/home.png) and app icons from data/threat.json,
+and one share image per story (og/news/<slug>-16x9|4x3|1x1.jpg).
+Usage: python3 scripts/og.py           home card and icons
+       python3 scripts/og.py stories   missing story images (--force to redraw all)
+Needs Pillow."""
 import json, re, os
 from datetime import datetime
 from PIL import Image, ImageDraw, ImageFont
@@ -103,7 +106,90 @@ def icon(size, pad, path, bg=(0, 0, 0)):
     d.ellipse((dx - dr, dy - dr, dx + dr, dy + dr), fill=ACC)
     im.resize((size, size), Image.LANCZOS).save(path, optimize=True)
 
+AILINK = {
+    "confirmed": ("AI ROLE CONFIRMED", (255, 91, 31)),
+    "claimed": ("VICTIM SAYS AI WAS USED", (255, 160, 90)),
+    "reported": ("RESEARCHER REPORTED", (255, 160, 90)),
+    "suspected": ("AI ROLE SUSPECTED, UNCONFIRMED", (229, 193, 91)),
+    "unverified": ("AI ROLE UNVERIFIED", (229, 193, 91)),
+    "contested": ("AI ROLE PARTLY CONTESTED", (229, 193, 91)),
+    "experimental": ("EXPERIMENTAL, NO VICTIM SHOWN", (156, 163, 175)),
+    "none": ("NO AI LINK ESTABLISHED", (156, 163, 175)),
+}
+STORY_SIZES = {"16x9": (1200, 675), "4x3": (1200, 900), "1x1": (1200, 1200)}
+
+def story_card(item, incident, W, H):
+    """Share image for one story: a world dot map with the incident location, the
+    section and the AI-link label. Deliberately little text (Discover prefers images
+    that are not text-heavy) and no third-party imagery."""
+    S = 2
+    im = Image.new("RGB", (W * S, H * S), (0, 0, 0))
+    d = ImageDraw.Draw(im)
+    src = open(P("assets", "render.js"), encoding="utf-8").read()
+    dots = [(int(a), int(b)) for a, b in re.findall(r"M(\d+) (\d+)h0", re.search(r'DOTS = "([^"]+)"', src).group(1))]
+    loc = (incident or {}).get("location")
+    # map spans the full width; vertical placement keeps the pin above the text block
+    sc = W / 1000 * 1.0
+    oy = max(H * 0.10, H * 0.40 - 170 * sc) - 30 * sc
+    pin = None
+    if loc:
+        pin = ((loc["lon"] + 180) / 360 * 1000, 227.5 - 2.5 * loc["lat"])
+    for x, y in dots:
+        if y < 30 or y > 370: continue
+        cx, cy = x * sc * S, (oy + y * sc) * S
+        near = pin and ((x - pin[0]) ** 2 + (y - pin[1]) ** 2) ** 0.5 < 60
+        r = 2.4 * sc * S
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(64, 40, 30) if near else (36, 36, 36))
+    label, col = AILINK.get(item.get("aiLink") or "none", AILINK["none"])
+    if pin:
+        cx, cy = pin[0] * sc * S, (oy + pin[1] * sc) * S
+        for rr, c in ((34, (40, 16, 6)), (22, (90, 34, 12)), (10, col)):
+            d.ellipse((cx - rr * S, cy - rr * S, cx + rr * S, cy + rr * S), fill=c)
+    # bottom fade for legibility
+    fade = Image.new("L", (W * S, H * S), 0)
+    fd = ImageDraw.Draw(fade)
+    top = int(H * S * 0.52)
+    for yy in range(top, H * S):
+        fd.line([(0, yy), (W * S, yy)], fill=min(235, int(235 * (yy - top) / (H * S * 0.22))))
+    im.paste((0, 0, 0), mask=fade)
+    d = ImageDraw.Draw(im)
+    m = 64 * S
+    d.ellipse((m, m - 6 * S, m + 34 * S, m + 28 * S), outline=(244, 244, 244), width=4 * S)
+    d.ellipse((m + 24 * S, m - 12 * S, m + 38 * S, m + 2 * S), fill=ACC)
+    d.text((m + 52 * S, m + 11 * S), "AI Attack News", font=font("Geist.ttf", 30 * S, b"SemiBold"), fill=(244, 244, 244), anchor="lm")
+    by = H * S - m
+    date = datetime.fromisoformat(item["date"]).strftime("%b %-d, %Y")
+    place = (loc or {}).get("label")
+    foot = " · ".join([x for x in (place, date) if x])
+    d.text((m, by), foot, font=font("GeistMono.ttf", 24 * S, b"Regular"), fill=(150, 150, 150), anchor="ls")
+    lf = font("GeistMono.ttf", 30 * S, b"Medium")
+    d.rounded_rectangle((m, by - 112 * S, m + 16 * S, by - 96 * S), radius=8 * S, fill=col)
+    d.text((m + 30 * S, by - 104 * S), label, font=lf, fill=(244, 244, 244), anchor="lm")
+    sec = (item.get("section") or "").upper()
+    if sec and sec != label:
+        d.text((m, by - 150 * S), sec, font=font("GeistMono.ttf", 24 * S, b"Medium"), fill=(140, 140, 140), anchor="ls")
+    d.rectangle((0, H * S - 6 * S, W * S, H * S), fill=ACC)
+    return im.resize((W, H), Image.LANCZOS)
+
+def stories(force=False):
+    news = json.load(open(P("data", "news.json"), encoding="utf-8"))["items"]
+    inc = {i["id"]: i for i in json.load(open(P("data", "incidents.json"), encoding="utf-8"))["incidents"]}
+    os.makedirs(P("og", "news"), exist_ok=True)
+    n = 0
+    for item in news:
+        if not item.get("internal"): continue
+        slug = item["url"].rsplit("/", 1)[1][:-5]
+        for name, (W, H) in STORY_SIZES.items():
+            out = P("og", "news", f"{slug}-{name}.jpg")
+            if os.path.exists(out) and not force: continue
+            story_card(item, inc.get(item.get("incident")), W, H).save(out, "JPEG", quality=78, optimize=True, progressive=True)
+            n += 1
+    print(f"{n} story images written to og/news/")
+
 if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "stories":
+        stories(force="--force" in sys.argv); sys.exit(0)
     card()
     os.makedirs(P("icons"), exist_ok=True)
     icon(192, 0.12, P("icons", "icon-192.png"))

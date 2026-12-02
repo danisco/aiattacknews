@@ -4,3 +4,4 @@ Disallow: /src/
 Disallow: /scripts/
 
 Sitemap: https://aiattacknews.com/sitemap.xml
+Sitemap: https://aiattacknews.com/news-sitemap.xml

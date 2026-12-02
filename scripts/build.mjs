@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import * as R from "../assets/render.js";
+import * as P from "./pages.mjs";
 
 const SITE = "https://aiattacknews.com";
 const root = new URL("..", import.meta.url).pathname;
@@ -51,6 +52,14 @@ if (errors.length) { console.error("Data errors:\n- " + errors.join("\n- ")); pr
 
 // ---------- homepage ----------
 const updated = [threat.updated, news.updated, inc.updated].sort((a, b) => new Date(b) - new Date(a))[0];
+// ---------- articles, trust pages, news sitemap ----------
+const site = existsSync(root + "data/site.json") ? json("data/site.json") : {};
+const pageErrors = [];
+const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors });
+if (pageErrors.length) { console.error("Page errors:\n- " + pageErrors.join("\n- ")); process.exit(1); }
+const trust = P.buildTrustPages({ root, SITE, R, threat, news, inc, updated });
+const newsCount = P.newsSitemap({ root, SITE, news });
+
 const levelLabel = threat.level[0].toUpperCase() + threat.level.slice(1);
 const lead = news.items.find((n) => n.id === threat.lead);
 const s = R.stats(inc.incidents, inc.updated);
@@ -64,7 +73,7 @@ const jsonld = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": SITE + "/#site", name: "AI Attack News", url: SITE + "/", inLanguage: "en" },
-    { "@type": "NewsMediaOrganization", "@id": SITE + "/#org", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com", logo: SITE + "/icons/icon-512.png" },
+    { "@type": "NewsMediaOrganization", "@id": SITE + "/#org", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com", logo: SITE + "/icons/icon-512.png", publishingPrinciples: SITE + "/methodology.html", verificationFactCheckingPolicy: SITE + "/methodology.html", correctionsPolicy: SITE + "/corrections.html", actionableFeedbackPolicy: SITE + "/corrections.html", ethicsPolicy: SITE + "/about.html" },
     { "@type": "ItemList", name: "Latest AI attack reports", itemListElement: news.items.slice(0, 10).map((n, k) => ({ "@type": "ListItem", position: k + 1, url: absUrl(n.url), name: n.title })) },
     { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: updated, creator: { "@id": SITE + "/#org" } }
   ]
@@ -73,7 +82,12 @@ const ogDesc = threat.headline + ". " + s.week + " AI-linked incidents in the la
 const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js")).digest("hex").slice(0, 8);
 const ogVersion = createHash("sha1").update(threat.level + threat.headline + threat.updated).digest("hex").slice(0, 8);
 const scale = R.renderScale(threat);
+const gsv = (site.googleSiteVerification || "").trim();
+if (gsv && !/^[A-Za-z0-9_-]{20,100}$/.test(gsv)) { console.error("data/site.json googleSiteVerification looks wrong"); process.exit(1); }
 const vals = {
+  robots: '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">',
+  verification: gsv ? `<meta name="google-site-verification" content="${gsv}">` : "",
+  trustLinks: P.TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join(""),
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
   updatedIso: updated, updatedShort: R.fmtShort(updated),
@@ -121,10 +135,19 @@ ${items}
 
 // ---------- sitemap ----------
 const pages = news.items.filter((n) => n.internal).map((n) => [SITE + n.url, n.updated || n.date]);
-const sm = [[SITE + "/", updated], ...pages].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
+const sm = [[SITE + "/", updated], ...pages, ...trust.urls].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
 writeFileSync(root + "sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sm}
 </urlset>
 `);
+writeFileSync(root + "robots.txt", `User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /scripts/
+
+Sitemap: ${SITE}/sitemap.xml
+Sitemap: ${SITE}/news-sitemap.xml
+`);
+console.log(`Pages: ${touched} articles updated, ${P.TRUST.length} trust pages, ${trust.corrections} corrections logged, ${newsCount} in news sitemap`);
 console.log(`Built: ${inc.incidents.length} incidents, ${news.items.length} news items, level ${levelLabel}, updated ${R.fmtStamp(updated)}`);

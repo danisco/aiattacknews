@@ -1,0 +1,154 @@
+/* Sitewide broadcast ticker. Self-contained so it looks the same on the dark homepage and the light article pages. */
+@font-face{font-family:"Geist";src:url(/assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(/assets/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+.ticker{
+  --tick-h:36px;
+  --tick-bg:#050505;
+  --tick-line:#1d1d1d;
+  --tick-tx:#f4f4f4;
+  --tick-muted:#7a7a7a;
+  --tick-acc:#ff8a5c;
+  --tick-break:#e10600;
+  --tick-sans:"Geist",ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --tick-mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  box-sizing:border-box;
+  height:var(--tick-h);
+  min-height:var(--tick-h);
+  max-height:var(--tick-h);
+  display:flex;
+  align-items:stretch;
+  background:var(--tick-bg);
+  color:var(--tick-tx);
+  border-bottom:1px solid var(--tick-line);
+  overflow:hidden;
+  position:sticky;
+  top:0;
+  z-index:20;
+  font-family:var(--tick-sans);
+  padding-left:env(safe-area-inset-left);
+  padding-right:env(safe-area-inset-right);
+}
+.ticker[hidden],.ticker:empty,.ticker:not(:has(.tick-bug)){display:none}
+.mast{position:sticky;top:0;z-index:20}
+.mast .ticker{position:relative;top:auto;z-index:auto}
+.tick-in{display:flex;align-items:stretch;min-width:0;flex:1;height:var(--tick-h)}
+
+.tick-bug{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  height:var(--tick-h);
+  padding:0 12px 0 14px;
+  font:600 11px/1 var(--tick-mono);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--tick-acc);
+  background:#111;
+  border-right:1px solid var(--tick-line);
+  white-space:nowrap;
+  z-index:1;
+}
+.tick-bug.is-breaking{background:var(--tick-break);color:#fff;border-right-color:var(--tick-break)}
+.tick-dot-live{
+  width:6px;height:6px;border-radius:50%;background:currentColor;flex:none;
+  box-shadow:0 0 0 0 currentColor;
+  animation:tick-ping 2.2s ease-out infinite;
+}
+@keyframes tick-ping{
+  0%{box-shadow:0 0 0 0 rgba(255,138,92,.55)}
+  70%{box-shadow:0 0 0 6px transparent}
+  100%{box-shadow:0 0 0 0 transparent}
+}
+.tick-bug.is-breaking .tick-dot-live{animation-name:tick-ping-break}
+@keyframes tick-ping-break{
+  0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}
+  70%{box-shadow:0 0 0 6px transparent}
+  100%{box-shadow:0 0 0 0 transparent}
+}
+
+.tick-view{
+  flex:1;
+  min-width:0;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 16px,#000 calc(100% - 20px),transparent);
+  mask-image:linear-gradient(to right,transparent,#000 16px,#000 calc(100% - 20px),transparent);
+}
+.tick-track{
+  display:flex;
+  width:max-content;
+  align-items:center;
+  animation:tick-scroll var(--tick-ms,40s) linear infinite;
+  will-change:transform;
+}
+.ticker:hover .tick-track,
+.ticker:focus-within .tick-track{animation-play-state:paused}
+.tick-seq{display:flex;align-items:center;flex:none;padding-right:8px}
+.tick-item{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  white-space:nowrap;
+  text-decoration:none;
+  color:var(--tick-tx);
+  font:550 13px/1 var(--tick-sans);
+  letter-spacing:-.01em;
+  padding:0 4px;
+  border-radius:3px;
+}
+.tick-item:hover{text-decoration:none}
+.tick-item:hover .tick-hl{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.tick-item:focus-visible{outline:2px solid var(--tick-acc);outline-offset:2px}
+.tick-tag{
+  font:600 10px/1 var(--tick-mono);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--tick-acc);
+}
+.tick-when, .tick-when time{
+  font:500 11px/1 var(--tick-mono);
+  color:var(--tick-muted);
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.tick-hl{max-width:none}
+.tick-sep{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:28px;
+  flex:none;
+  color:var(--tick-muted);
+  font-size:11px;
+  opacity:.85;
+}
+
+@keyframes tick-scroll{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+@media (max-width:560px){
+  .ticker{--tick-h:34px}
+  .tick-bug{padding:0 9px 0 10px;letter-spacing:.08em;font-size:10px}
+  .tick-item{font-size:12.5px;gap:6px}
+  .tick-sep{width:22px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .tick-track{animation:none!important;will-change:auto}
+  .tick-dot-live{animation:none!important}
+  .tick-seq + .tick-seq{display:none}
+  .tick-view{
+    overflow-x:auto;
+    overflow-y:hidden;
+    scrollbar-width:thin;
+    scrollbar-color:var(--tick-muted) transparent;
+    -webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 16px),transparent);
+    mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 16px),transparent);
+  }
+}

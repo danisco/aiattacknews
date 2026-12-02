@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "trojanpony-poisoned-ai-coding-skills",
+   "at": "2026-12-02T11:15:42-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+    "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+   ]
+  },
+  {
    "id": "artex-agent-hacked-by-its-targets",
    "at": "2026-12-02T10:14:57-05:00",
    "aiLink": "experimental",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:14:57-05:00",
+ "updated": "2026-12-02T11:15:42-05:00",
  "items": [
   {
    "id": "artex-agent-hacked-by-its-targets",
@@ -74,6 +74,30 @@
      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
     }
    ]
+  },
+  {
+   "id": "trojanpony-poisoned-ai-coding-skills",
+   "date": "2026-11-30",
+   "title": "Fake AI coding-agent skills spread a Windows stealer to nearly 500 GitHub repositories",
+   "summary": "Researchers at AIR Security say a campaign they call TrojanPony published working but booby-trapped copies of popular AI coding-agent skills, infecting developers with the MopsStealer trojan. They count 487 affected public repositories, with hundreds of copies still online.",
+   "section": "AI supply chain",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+    },
+    {
+     "name": "CSO Online",
+     "url": "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    }
+   ],
+   "updated": "2026-11-30",
+   "internal": true,
+   "url": "/news/trojanpony-poisoned-ai-coding-skills.html",
+   "incident": "trojanpony-poisoned-ai-coding-skills-2026",
+   "auto": true,
+   "publishedAt": "2026-12-02T11:15:42-05:00"
   },
   {
    "id": "react2keys-ai-credential-theft-campaign",

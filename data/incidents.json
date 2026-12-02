@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T10:14:57-05:00",
- "count": 49,
+ "updated": "2026-12-02T11:15:42-05:00",
+ "count": 50,
  "incidents": [
   {
    "id": "artex-agent-hacked-by-its-targets-2026",
@@ -99,6 +99,36 @@
      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
     }
    ]
+  },
+  {
+   "id": "trojanpony-poisoned-ai-coding-skills-2026",
+   "date": "2026-11-30",
+   "type": "supply-chain",
+   "aiRole": "AI coding-agent skills used as the malware delivery route, per AIR Security",
+   "aiLink": "reported",
+   "title": "Fake AI coding-agent skills spread a Windows stealer to nearly 500 GitHub repositories",
+   "summary": "Researchers at AIR Security say a campaign they call TrojanPony published working but booby-trapped copies of popular AI coding-agent skills, infecting developers with the MopsStealer trojan. They count 487 affected public repositories, with hundreds of copies still online.",
+   "notes": [
+    "The AI link is the delivery route: the malware hides in add-ons for AI coding assistants. Researchers do not say the attackers used AI to write or run the malware."
+   ],
+   "status": "Ongoing; copies still available as of Nov 26, per AIR Security",
+   "severity": "medium",
+   "target": "Developers using AI coding-agent skills and plug-ins",
+   "location": null,
+   "sources": [
+    {
+     "label": "Dark Reading",
+     "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+    },
+    {
+     "label": "CSO Online",
+     "url": "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    }
+   ],
+   "dateLabel": "Nov 30, 2026",
+   "story": "/news/trojanpony-poisoned-ai-coding-skills.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
   },
   {
    "id": "react2keys-ai-credential-theft-campaign-2026",

@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 15:14:57 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:15:42 GMT</lastBuildDate>
   <item>
     <title>Researchers turn the ARTEX AI attack agent against the machine it runs on</title>
     <link>https://aiattacknews.com/news/artex-agent-hacked-by-its-targets.html</link>
@@ -30,6 +30,14 @@
     <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Subscriber records were queried about seven minutes after the first recovered command, and web shells reached three peer servers within 13 minutes. Microsoft says the evidence does not show the attack was fully autonomous. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
+  </item>
+  <item>
+    <title>Fake AI coding-agent skills spread a Windows stealer to nearly 500 GitHub repositories</title>
+    <link>https://aiattacknews.com/news/trojanpony-poisoned-ai-coding-skills.html</link>
+    <guid isPermaLink="false">aiattacknews:trojanpony-poisoned-ai-coding-skills:2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <category>AI supply chain</category>
+    <description>Researchers at AIR Security say a campaign they call TrojanPony published working but booby-trapped copies of popular AI coding-agent skills, infecting developers with the MopsStealer trojan. They count 487 affected public repositories, with hundreds of copies still online. [Researcher reported] Sources: Dark Reading, CSO Online.</description>
   </item>
   <item>
     <title>CloudSEK says an AI-assisted crew stole 50,000+ keys from unpatched Next.js servers</title>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Incident report</category>
     <description>Amazon observed compromises across more than 55 countries between January 11 and February 18. The investigation points to weak access controls. [AI role confirmed] Sources: Amazon.</description>
-  </item>
-  <item>
-    <title>Google reports a credential-theft campaign assembled in under six hours</title>
-    <link>https://aiattacknews.com/news/google-ai-credential-theft.html</link>
-    <guid isPermaLink="false">aiattacknews:google-ai-credential-theft:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>Google says attackers used AI agents after gaining access to a cloud resource in the second quarter of 2026. [Researcher reported] Sources: Google Threat Intelligence.</description>
   </item>
 </channel>
 </rss>

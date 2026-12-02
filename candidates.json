@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e0ae9742be56",
+   "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory",
+   "title": "NSA urges faster move to quantum-resistant encryption",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T20:19:03.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "encryption faster move quantum resistant urges"
+  },
+  {
    "id": "f2292918243f",
    "url": "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data",
    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
@@ -139,6 +158,110 @@
    "titleKey": "capable cyberattacks getting institute more security warns"
   },
   {
+   "id": "e75122c1fc22",
+   "url": "https://helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting",
+   "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T13:00:23.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker crown infrastructure jewels maps novee pentesting reach whether your"
+  },
+  {
+   "id": "db1f5fc198e3",
+   "url": "https://helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range",
+   "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T12:31:17.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "gpt-6",
+    "large language models",
+    "gpt-5",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "aisi assessments crack cyber hardened models ncsc orgs range revisit risk urges"
+  },
+  {
+   "id": "7d217fd6d02d",
+   "url": "https://helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation",
+   "title": "Anaconda Vulnerability Remediation tests Python security fixes in customer environments",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T12:17:37.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anaconda customer environments fixes python remediation security tests vulnerability"
+  },
+  {
+   "id": "1ef90eaf306a",
+   "url": "https://csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
+   "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T11:51:46.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "anthropic",
+    "openai",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic docker flaw github keys lets openai past sandboxes slip"
+  },
+  {
+   "id": "efbd68a19d98",
+   "url": "https://helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service",
+   "title": "AWS Greenlight uses math to stop AI agents from breaking company rules",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T11:40:30.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents breaking company from greenlight math rules stop uses"
+  },
+  {
    "id": "256ae86ef369",
    "url": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
@@ -198,6 +321,45 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "doesn first hacking hardest round survive test"
+  },
+  {
+   "id": "0add071138ef",
+   "url": "https://helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review",
+   "title": "AI agents in penetration tests keep stumbling at the same spot",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T10:46:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents keep penetration same spot stumbling tests"
+  },
+  {
+   "id": "2647c1bd2293",
+   "url": "https://infosecurity-magazine.com/news/fca-dont-wait-crisis-before",
+   "title": "FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-02T10:30:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "chief crisis cyber financial ready sector warns"
   },
   {
    "id": "3a51881186ac",
@@ -379,6 +541,25 @@
    "titleKey": "anthropic boot bypass flaw found google secure that uefi year"
   },
   {
+   "id": "63550aa6dd17",
+   "url": "https://infosecurity-magazine.com/news/fbi-countershift-combat-ai",
+   "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T16:15:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "artex attacks combat countershift cyber launches like tools using"
+  },
+  {
    "id": "7533c27b713d",
    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
@@ -440,6 +621,25 @@
    "titleKey": "desk identity must rethink service verification"
   },
   {
+   "id": "c4f44f0a3821",
+   "url": "https://infosecurity-magazine.com/news/canada-government-ai-enabled",
+   "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T15:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "canada detects enabled government intrusions networks suspected"
+  },
+  {
    "id": "dbf39e632c05",
    "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai",
    "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
@@ -480,6 +680,25 @@
    "titleKey": "amid anthropic attack encryption found reveals rumors"
   },
   {
+   "id": "fea3b3e13cf9",
+   "url": "https://csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
+   "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T12:38:10.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "expensive exposure forgotten makes mistake react2keys react2shell"
+  },
+  {
    "id": "31d74a7dcc44",
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -517,6 +736,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "capability change cyber demands major offensive response step"
+  },
+  {
+   "id": "a573db3546e8",
+   "url": "https://csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
+   "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T11:38:08.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "anthropic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agility anthropic breakthrough crypto cryptography driven enterprise puts test"
   },
   {
    "id": "fcfba0928b66",
@@ -577,6 +816,25 @@
    "titleKey": "agencies cisa federal hackers target tools using warns"
   },
   {
+   "id": "bbe4d0575888",
+   "url": "https://infosecurity-magazine.com/news/experts-continue-pqc-transition",
+   "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T10:30:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "amid anthropic continue experts firms rumors transition urge"
+  },
+  {
    "id": "2f2c25cf8928",
    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
@@ -596,6 +854,26 @@
    "titleKey": "artex cybercriminals hacked hacking targets tool used"
   },
   {
+   "id": "729d1a57375d",
+   "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124",
+   "title": "Exploits and vulnerabilities in Q3 2026",
+   "source": "Securelist (Kaspersky)",
+   "sourceId": "securelist",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-01T10:00:35.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 exploits vulnerabilities"
+  },
+  {
    "id": "2319b562f8e8",
    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
@@ -613,6 +891,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted attack breach canada export hackers military permit suspected system"
+  },
+  {
+   "id": "c38fcb8cbe4d",
+   "url": "https://csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html",
+   "title": "Trojanized AI coding skills steal credentials and propagate malware",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-01T02:52:02.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": true,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "coding credentials malware propagate skills steal trojanized"
   },
   {
    "id": "2f015bd83c61",
@@ -756,6 +1054,26 @@
    "titleKey": "cyberattack department enabled pensions says"
   },
   {
+   "id": "5aa633cd971c",
+   "url": "https://jfrog.com/blog/sam-satyanathan-is-built-for-that",
+   "title": "Built for That | Sam Satyanathan on Navigating the 15-Minute Exploit Window",
+   "source": "JFrog Security Research",
+   "sourceId": "jfrog",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-30T16:49:29.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "built exploit minute navigating satyanathan that window"
+  },
+  {
    "id": "c7d76b70b65a",
    "url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
    "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
@@ -793,6 +1111,63 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "board college incident investigates limits security services"
+  },
+  {
+   "id": "9c99bb252e6c",
+   "url": "https://infosecurity-magazine.com/news/exposed-server-reveals-rhysida",
+   "title": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T15:15:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "affiliate attacks cyber exposed reveals rhysida server"
+  },
+  {
+   "id": "0e090f56162d",
+   "url": "https://computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP",
+   "title": "Government warns UK may face more disruption as it confirms AI attack on DWP",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T14:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": true,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack confirms disruption face government more warns"
+  },
+  {
+   "id": "5a1e6eb7016d",
+   "url": "https://computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution",
+   "title": "Second open source AI hacking tool pulled from distribution",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T13:17:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": true,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "distribution from hacking open pulled second source tool"
   },
   {
    "id": "f4a18e057393",
@@ -837,6 +1212,45 @@
    "titleKey": "against agentic defending frameworks malicious offensive"
   },
   {
+   "id": "80e1492161a7",
+   "url": "https://csoonline.com/article/4254459/as-artex-fuels-machine-speed-attacks-microsoft-unveils-ai-agents-for-defense.html",
+   "title": "As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T11:44:34.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents artex attacks defense fuels machine microsoft speed unveils"
+  },
+  {
+   "id": "c49674927701",
+   "url": "https://infosecurity-magazine.com/news/ai-attack-college-board-financial",
+   "title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T11:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "applications attack board college disrupts financial linked"
+  },
+  {
    "id": "53c93a9854fb",
    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
@@ -854,6 +1268,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "android banks find malware money most targets uses victims with"
+  },
+  {
+   "id": "4a4439da35c0",
+   "url": "https://csoonline.com/article/4250541/ai-agents-are-finding-deception-technology-hard-to-resist.html",
+   "title": "AI agents are finding deception technology hard to resist",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-30T08:25:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents deception finding hard resist technology"
   },
   {
    "id": "10b8490d824c",
@@ -895,6 +1329,25 @@
    "titleKey": "against artex defending microsoft perception with"
   },
   {
+   "id": "795dee9065fa",
+   "url": "https://csoonline.com/article/4254114/flaw-in-linux-nfs-file-sharing-exposes-servers-to-remote-takeover.html",
+   "title": "Flaw in Linux NFS file sharing exposes servers to remote takeover",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-27T20:43:35.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "exposes file flaw linux remote servers sharing takeover"
+  },
+  {
    "id": "d7cb2acbaa0f",
    "url": "https://darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
@@ -933,6 +1386,25 @@
    "titleKey": "attackers current keep move picture security speed when your"
   },
   {
+   "id": "cae8c467ed0c",
+   "url": "https://infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook",
+   "title": "CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-27T09:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "creator cyberstrikeai down framework offensive open shuts source"
+  },
+  {
    "id": "bdba96d745bb",
    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
@@ -969,6 +1441,45 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "extensions hijacking malicious more nginx risk server services stories threatsday"
+  },
+  {
+   "id": "ede2ad5ed4b0",
+   "url": "https://infosecurity-magazine.com/news/hugging-face-ai-builder-phishing",
+   "title": "Phishers Abuse Hugging Face's AI Site Builder to Spoof Big Brands",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-26T12:30:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "hugging face",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "abuse brands builder face hugging phishers site spoof"
+  },
+  {
+   "id": "5c6d7cd7c76a",
+   "url": "https://infosecurity-magazine.com/news/chinese-north-korea-artex",
+   "title": "Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-26T11:05:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adopt artex chinese framework hackers korean north offensive"
   },
   {
    "id": "ef26ebb6c833",
@@ -1049,6 +1560,47 @@
    "titleKey": "exposing lived problems security with years"
   },
   {
+   "id": "681abf2fa1fa",
+   "url": "https://computerweekly.com/news/366655399/Threat-actor-use-of-Artex-hacking-framework-surges",
+   "title": "Threat actor use of Artex hacking framework surges",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T12:58:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actor artex framework hacking surges threat"
+  },
+  {
+   "id": "328a8af1acd3",
+   "url": "https://csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html",
+   "title": "Prompting AI to be ‘thorough’ can drive sandbox escapes, Anthropic says",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T12:06:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "claude",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic drive escapes prompting sandbox says thorough"
+  },
+  {
    "id": "a78c2fd43786",
    "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm",
    "title": "The Great Escape: Tradecraft insights from an agentic swarm",
@@ -1069,6 +1621,65 @@
    "titleKey": "agentic escape from great insights swarm tradecraft"
   },
   {
+   "id": "c3a9f617e774",
+   "url": "https://wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok",
+   "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T11:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks community crime inspiring through tiktok true violent"
+  },
+  {
+   "id": "6c8d8d34e41e",
+   "url": "https://infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat",
+   "title": "NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T10:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic artex from guidance like ncsc shares tackle threat tools"
+  },
+  {
+   "id": "4a908b04da14",
+   "url": "https://csoonline.com/article/4250533/despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the-ground.html",
+   "title": "Despite doom and gloom headlines, AI attacks are thin on the ground",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T08:25:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks despite doom gloom ground headlines thin"
+  },
+  {
    "id": "be8229fa8688",
    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
    "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
@@ -1087,6 +1698,27 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack campaign check compromise driven hackers management point servers suspected"
+  },
+  {
+   "id": "c7234c162552",
+   "url": "https://csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
+   "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-25T04:04:12.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "openai",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents arrive before cisco dispatch openai patches permanent shield systems vulnerable"
   },
   {
    "id": "7f042e268903",
@@ -1147,6 +1779,66 @@
    "titleKey": "agentic attacks recent tactics trends"
   },
   {
+   "id": "11d8fd6d0d9b",
+   "url": "https://jfrog.com/blog/impact-of-ai-on-cves-protection-strategies",
+   "title": "Impact of AI on CVEs : PROTECTION STRATEGIES",
+   "source": "JFrog Security Research",
+   "sourceId": "jfrog",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-24T14:15:10.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "chatgpt",
+    "claude"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cves impact protection strategies"
+  },
+  {
+   "id": "cfdd4e0531ce",
+   "url": "https://infosecurity-magazine.com/news/chinese-ai-models-top",
+   "title": "Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-24T13:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "deepseek"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "chinese closed discovery models ones open test vulnerability weight"
+  },
+  {
+   "id": "fb7a1ad02384",
+   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
+   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+   "source": "Ars Technica Security",
+   "sourceId": "arstechnica-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-24T12:30:05.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents amazon exploited found hackers human input little says with"
+  },
+  {
    "id": "89af620cce7c",
    "url": "https://ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
    "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
@@ -1164,6 +1856,44 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "against agentic attacks cyber defending exploited familiar faster weaknesses"
+  },
+  {
+   "id": "52288fc3c85f",
+   "url": "https://infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields",
+   "title": "OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-24T12:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cisco linux open openai release shield source systems tool unpatched"
+  },
+  {
+   "id": "10a00d65efea",
+   "url": "https://infosecurity-magazine.com/news/researchers-new-ai-attack-path",
+   "title": "Researchers Find a New AI Attack Path: Agent Instructions",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-24T09:30:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent attack find instructions path researchers"
   },
   {
    "id": "36a85a135dc5",
@@ -1202,6 +1932,45 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "access agents discovery flaw from minutes root"
+  },
+  {
+   "id": "c6d77569c174",
+   "url": "https://wired.com/story/brace-yourself-for-years-of-outage-chaos",
+   "title": "The Outages Are Just Getting Started",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-21T13:00:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "getting just outages started"
+  },
+  {
+   "id": "6e086317ffb3",
+   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
+   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+   "source": "Ars Technica Security",
+   "sourceId": "arstechnica-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-20T20:59:08.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "canaries chain disaster into plants privacy researcher supply surfaced"
   },
   {
    "id": "ee805bbdebf9",
@@ -1278,9 +2047,49 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "hysteria navigating vulnerability"
+  },
+  {
+   "id": "991ea34dcdb4",
+   "url": "https://infosecurity-magazine.com/news/commission-ai-attack-systems",
+   "title": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-11-19T14:45:00.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack commission confirms cyber driven european offline systems took"
+  },
+  {
+   "id": "3cf6b63faf9d",
+   "url": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable",
+   "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
+   "source": "Check Point Research",
+   "sourceId": "checkpoint-research",
+   "official": false,
+   "vendor": true,
+   "published": "2026-11-19T13:19:10.000Z",
+   "firstSeen": "2026-12-02T20:41:30.111Z",
+   "aiTerms": [
+    "llms",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "asymmetry doom gatekeeper llms makes more paradox powerful that vulnerable years"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 65,
- "updated": "2026-12-02T20:15:12.593Z"
+ "count": 106,
+ "updated": "2026-12-02T20:41:30.111Z"
 }

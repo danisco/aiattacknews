@@ -38,7 +38,8 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors }) {
     const main = imgs[0];
     const loc = incById[n.incident]?.location?.label;
     const alt = `World map${loc ? " marking " + loc : ""}. ${n.section || ""}. ${R.AILINK[n.aiLink || "none"].label}.`.replace(/\s+/g, " ");
-    // robots
+    // icon (stops the /favicon.ico guess) and robots
+    if (!h.includes('rel="icon"')) h = h.replace(/(<link rel="stylesheet" href="\/news\/article.css">)/, '<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">$1');
     h = h.replace(/<meta name="robots"[^>]*>/, "");
     h = h.replace(/(<link rel="canonical"[^>]*>)/, `$1${ROBOTS}`);
     // og / twitter image

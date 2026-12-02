@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-02T17:19:01-05:00",
+ "updated": "2026-12-02T18:04:28-05:00",
  "items": [
+  {
+   "id": "ghana-financial-system-2026",
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "title": "Ghana directs taxpayers to 23 banks as digital payments remain disrupted",
+   "summary": "Taxpayers and importers can pay in person while some online transfers remain unavailable. The central bank says it has found no indication that customer deposits were compromised.",
+   "section": "Financial systems",
+   "url": "/news/ghana-bank-payments-disruption.html",
+   "internal": true,
+   "aiLink": "suspected",
+   "incident": "ghana-financial-system-2026",
+   "sources": [
+    {
+     "name": "Ghana Revenue Authority statement reported by Joy Business",
+     "url": "https://www.myjoyonline.com/cybersecurity-incident-gra-advises-taxpayers-and-importers-to-pay-taxes-directly-at-premises-of-23-banks/"
+    },
+    {
+     "name": "JoyNews Research on payment services",
+     "url": "https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%C2%A29bn-a-month-payment-channels-partly-offline/"
+    },
+    {
+     "name": "Bank of Ghana public notice",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf"
+    },
+    {
+     "name": "Governor Johnson Asiama’s November 28 address",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Keynote-Address-by-Governor-Dr-Johnson-Pandit-Asiama-at-the-2026-Governors-Day-Annual-Bankers-Dinner-281126.pdf"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+    }
+   ],
+   "publishedAt": "2026-12-02T18:04:28-05:00"
+  },
+  {
+   "id": "japan-medical-note-hospital-booking-breach",
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "title": "Japanese hospitals suspend online bookings after Medical Note breach",
+   "summary": "Patient names, contact details and appointment information were among 12,428 booking records that Medical Note says leaked or may have been exposed.",
+   "section": "Infrastructure watch",
+   "url": "/news/japan-medical-note-hospital-booking-breach.html",
+   "internal": true,
+   "aiLink": "none",
+   "incident": "japan-medical-note-hospital-booking-breach",
+   "sources": [
+    {
+     "name": "Medical Note, December 1",
+     "url": "https://medicalnote.co.jp/posts/klyniEA8"
+    },
+    {
+     "name": "Cancer Institute Hospital, December 2",
+     "url": "https://www.jfcr.or.jp/hospital/information/general/12380.html"
+    },
+    {
+     "name": "Kuma Hospital, December 2",
+     "url": "https://www.kuma-h.or.jp/news/show/643"
+    },
+    {
+     "name": "ITmedia News, December 2",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/"
+    }
+   ]
+  },
   {
    "id": "perplexity-autonomous-ai-attacker-bedrock",
    "date": "2026-12-02",
@@ -180,13 +245,13 @@
   {
    "id": "canada-nexcol-ai-enabled-breach",
    "date": "2026-11-30",
-   "updated": "2026-12-01",
-   "title": "Canada says AI-enabled tools were used to breach its export permit system",
-   "summary": "About 125,000 documents and 4,600 people and organizations were affected, officials said. The government has not published evidence for the AI link or named the attackers.",
+   "updated": "2026-12-02",
+   "title": "Canada says export permit breach affected about 125,000 documents",
+   "summary": "Officials say about 4,600 people and organizations were affected. Canada suspects AI-enabled tools were used in wider activity on government networks.",
    "section": "AI-assisted attacks",
    "url": "/news/canada-nexcol-ai-enabled-breach.html",
    "internal": true,
-   "aiLink": "claimed",
+   "aiLink": "suspected",
    "incident": "canada-nexcol-2026",
    "sources": [
     {
@@ -204,24 +269,6 @@
     {
      "name": "CBC / Reuters",
      "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795"
-    }
-   ]
-  },
-  {
-   "id": "ghana-financial-system-2026",
-   "date": "2026-11-30",
-   "updated": "2026-11-30",
-   "title": "Ghana limits bank and mobile-money withdrawals after cyberattacks on financial providers",
-   "summary": "The Bank of Ghana temporarily capped withdrawals after weekend attacks disrupted digital payments. The central bank said no customer money had been tampered with. Authorities believe the attacks were \"agent swarm\" attacks involving multiple AI agents; that assessment has not been independently confirmed.",
-   "section": "Financial systems",
-   "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go",
-   "internal": false,
-   "aiLink": "suspected",
-   "incident": "ghana-financial-system-2026",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
     }
    ]
   },
@@ -326,9 +373,9 @@
   {
    "id": "dwp-online-services-cyber-incident",
    "date": "2026-11-27",
-   "updated": "2026-11-30",
-   "title": "UK takes benefits services offline after cyber incident, says payments will continue",
-   "summary": "The Department for Work and Pensions says regular benefit and pension payments are on schedule. Some online services, including the Pension Credit calculator, are unavailable.",
+   "updated": "2026-12-02",
+   "title": "Universal Credit is back online after UK welfare cyberattack",
+   "summary": "The Department for Work and Pensions says people can access Universal Credit online again. Access may be intermittent as other services recover. Regular benefit and pension payments continue.",
    "section": "Infrastructure watch",
    "url": "/news/dwp-online-services-cyber-incident.html",
    "internal": true,
@@ -336,7 +383,7 @@
    "incident": "dwp-online-services-cyber-incident",
    "sources": [
     {
-     "name": "GOV.UK",
+     "name": "Department for Work and Pensions, December 2",
      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
     },
     {
@@ -508,15 +555,19 @@
   {
    "id": "lance-uranium-project-shutdown",
    "date": "2026-11-25",
-   "updated": "2026-11-26",
-   "title": "Peninsula Energy shares suspended after Wyoming uranium shutdown",
-   "summary": "Peninsula expects to update investors before Australian trading opens November 30. Its Wyoming plant and wells still need safety checks before production can resume.",
+   "updated": "2026-12-02",
+   "title": "Wyoming uranium operator restores control software and sets restart timetable",
+   "summary": "Peninsula Energy restored the Lance project’s control software from backups. On November 30 it estimated three to five days to restart extraction, subject to checks.",
    "section": "Infrastructure watch",
    "url": "/news/lance-uranium-project-shutdown.html",
    "internal": true,
    "aiLink": "none",
    "incident": "lance-uranium-2026",
    "sources": [
+    {
+     "name": "Peninsula Energy ASX filing",
+     "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf"
+    },
     {
      "name": "wcsecure.weblink.com.au",
      "url": "https://wcsecure.weblink.com.au/pdf/PEN/03166233.pdf"
@@ -586,15 +637,19 @@
   {
    "id": "colorado-digital-id-outage",
    "date": "2026-11-25",
-   "updated": "2026-11-25",
-   "title": "Colorado says myColorado breach involved documents from about 100,000 users",
-   "summary": "Files accessed included copies of passports, vehicle registrations and insurance cards. State officials said payment information was outside the breach.",
+   "updated": "2026-12-02",
+   "title": "Colorado sends breach notification list to Experian as digital ID app stays offline",
+   "summary": "Colorado gave Experian the information for about 100,000 people on November 30. The state said the vendor would verify addresses before mailing letters.",
    "section": "Infrastructure watch",
    "url": "/news/colorado-digital-id-outage.html",
    "internal": true,
    "aiLink": "none",
    "incident": "mycolorado-2026",
    "sources": [
+    {
+     "name": "State of Colorado",
+     "url": "https://mycolorado.gov/"
+    },
     {
      "name": "KOAA",
      "url": "https://www.koaa.com/news/local-news/mycolorado-breach-affected-passport-registration-and-insurance-data-state-says"
@@ -612,15 +667,19 @@
   {
    "id": "osaki-electric-smart-meter-outage",
    "date": "2026-11-25",
-   "updated": "2026-11-25",
-   "title": "Osaki Electric plans to restart smart-meter production after ransomware attack",
-   "summary": "The Japanese manufacturer expects production to resume in stages from November 27. Customers with orders already placed face a longer wait for shipments.",
+   "updated": "2026-12-02",
+   "title": "Osaki Electric resumes shipping existing orders after ransomware shutdown",
+   "summary": "The Japanese manufacturer restarted production in stages on November 27. Shipments began December 1 for orders cleared to leave the factory.",
    "section": "Infrastructure watch",
    "url": "/news/osaki-electric-smart-meter-outage.html",
    "internal": true,
    "aiLink": "none",
    "incident": "osaki-electric-2026",
    "sources": [
+    {
+     "name": "Osaki Electric",
+     "url": "https://www.osaki.co.jp/ja/notice/20261201.html"
+    },
     {
      "name": "Osaki Electric",
      "url": "https://www.osaki.co.jp/ja/notice/20261125.html"
@@ -880,15 +939,23 @@
   {
    "id": "faa-nationwide-ground-stop",
    "date": "2026-11-23",
-   "updated": "2026-11-24",
-   "title": "Senate to question Duffy on FAA ground stop that disrupted travel for 1.5 million",
-   "summary": "Transportation Secretary Sean Duffy is scheduled to testify December 2 about the November 13 ground stop and his $50 billion modernization request.",
+   "updated": "2026-12-02",
+   "title": "Duffy seeks investigation of L3Harris after nationwide FAA ground stop",
+   "summary": "The transportation secretary also asked for an audit of FAA oversight. He said the FAA had yet to receive network logs. L3Harris said agency staff had reviewed them on site.",
    "section": "Infrastructure watch",
    "url": "/news/faa-nationwide-ground-stop.html",
    "internal": true,
    "aiLink": "none",
    "incident": "faa-ground-stop-2026",
    "sources": [
+    {
+     "name": "US Department of Transportation",
+     "url": "https://www.transportation.gov/briefing-room/us-transportation-secretary-sean-p-duffy-asks-usdot-inspector-general-investigate"
+    },
+    {
+     "name": "Reuters, December 2",
+     "url": "https://www.reuters.com/business/autos-transportation/l3harris-refuses-turn-over-logs-november-ground-stop-issue-us-says-2026-12-02/"
+    },
     {
      "name": "commerce.senate.gov",
      "url": "https://www.commerce.senate.gov/meetings/preventing-the-next-ground-stop-modernizing-americas-air-traffic-control-system/"

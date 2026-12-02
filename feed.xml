@@ -6,7 +6,23 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 22:19:01 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 23:04:28 GMT</lastBuildDate>
+  <item>
+    <title>Ghana directs taxpayers to 23 banks as digital payments remain disrupted</title>
+    <link>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</link>
+    <guid isPermaLink="false">aiattacknews:ghana-financial-system-2026:2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Financial systems</category>
+    <description>Taxpayers and importers can pay in person while some online transfers remain unavailable. The central bank says it has found no indication that customer deposits were compromised. [Suspected, unconfirmed] Sources: Ghana Revenue Authority statement reported by Joy Business, JoyNews Research on payment services, Bank of Ghana public notice, Governor Johnson Asiama’s November 28 address, BBC News.</description>
+  </item>
+  <item>
+    <title>Japanese hospitals suspend online bookings after Medical Note breach</title>
+    <link>https://aiattacknews.com/news/japan-medical-note-hospital-booking-breach.html</link>
+    <guid isPermaLink="false">aiattacknews:japan-medical-note-hospital-booking-breach:2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Infrastructure watch</category>
+    <description>Patient names, contact details and appointment information were among 12,428 booking records that Medical Note says leaked or may have been exposed. [No AI link established] Sources: Medical Note, December 1, Cancer Institute Hospital, December 2, Kuma Hospital, December 2, ITmedia News, December 2.</description>
+  </item>
   <item>
     <title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</title>
     <link>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</link>
@@ -64,20 +80,12 @@
     <description>CISA says it has responded to numerous incidents involving agentic offensive frameworks such as ARTEX and Cyber Strike AI at federal agencies, state and local governments and critical infrastructure. The alert says the techniques are unchanged; the speed and scale are not. The FBI opened a 90-day defense campaign, Countershift, the same day. [AI role confirmed] Sources: CISA alert, BleepingComputer, SecurityWeek, CyberScoop (FBI Countershift).</description>
   </item>
   <item>
-    <title>Canada says AI-enabled tools were used to breach its export permit system</title>
+    <title>Canada says export permit breach affected about 125,000 documents</title>
     <link>https://aiattacknews.com/news/canada-nexcol-ai-enabled-breach.html</link>
-    <guid isPermaLink="false">aiattacknews:canada-nexcol-ai-enabled-breach:2026-12-01</guid>
+    <guid isPermaLink="false">aiattacknews:canada-nexcol-ai-enabled-breach:2026-12-02</guid>
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
-    <description>About 125,000 documents and 4,600 people and organizations were affected, officials said. The government has not published evidence for the AI link or named the attackers. [Victim says AI was used] Sources: Global Affairs Canada, Canadian Press, Global News, CBC / Reuters.</description>
-  </item>
-  <item>
-    <title>Ghana limits bank and mobile-money withdrawals after cyberattacks on financial providers</title>
-    <link>https://www.bbc.com/news/articles/ckj05e7gzq6go</link>
-    <guid isPermaLink="false">aiattacknews:ghana-financial-system-2026:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Financial systems</category>
-    <description>The Bank of Ghana temporarily capped withdrawals after weekend attacks disrupted digital payments. The central bank said no customer money had been tampered with. Authorities believe the attacks were "agent swarm" attacks involving multiple AI agents; that assessment has not been independently confirmed. [Suspected, unconfirmed] Sources: BBC News.</description>
+    <description>Officials say about 4,600 people and organizations were affected. Canada suspects AI-enabled tools were used in wider activity on government networks. [Suspected, unconfirmed] Sources: Global Affairs Canada, Canadian Press, Global News, CBC / Reuters.</description>
   </item>
   <item>
     <title>College Board says hackers used "sophisticated AI tools" to reach student accounts</title>
@@ -112,12 +120,12 @@
     <description>Secutec and SOCRadar reported that personal data linked to recycling parks in 82 Flemish municipalities, including national register and IBAN numbers, was taken from a poorly secured provider server. Municipal systems were not breached. Secutec later said more than 120 municipalities may be affected. [Researcher reported] Sources: The Brussels Times.</description>
   </item>
   <item>
-    <title>UK takes benefits services offline after cyber incident, says payments will continue</title>
+    <title>Universal Credit is back online after UK welfare cyberattack</title>
     <link>https://aiattacknews.com/news/dwp-online-services-cyber-incident.html</link>
-    <guid isPermaLink="false">aiattacknews:dwp-online-services-cyber-incident:2026-11-30</guid>
+    <guid isPermaLink="false">aiattacknews:dwp-online-services-cyber-incident:2026-12-02</guid>
     <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
-    <description>The Department for Work and Pensions says regular benefit and pension payments are on schedule. Some online services, including the Pension Credit calculator, are unavailable. [AI role confirmed] Sources: GOV.UK, The Guardian.</description>
+    <description>The Department for Work and Pensions says people can access Universal Credit online again. Access may be intermittent as other services recover. Regular benefit and pension payments continue. [AI role confirmed] Sources: Department for Work and Pensions, December 2, The Guardian.</description>
   </item>
   <item>
     <title>SAP investigates security incident after reports of source code access</title>
@@ -168,12 +176,12 @@
     <description>Graham Turner said most files held only a name. Some passport numbers were taken, and existing hotel bookings remain valid. [No AI link established] Sources: couriermail.com.au, ABC News, ASX, Reuters.</description>
   </item>
   <item>
-    <title>Peninsula Energy shares suspended after Wyoming uranium shutdown</title>
+    <title>Wyoming uranium operator restores control software and sets restart timetable</title>
     <link>https://aiattacknews.com/news/lance-uranium-project-shutdown.html</link>
-    <guid isPermaLink="false">aiattacknews:lance-uranium-project-shutdown:2026-11-26</guid>
+    <guid isPermaLink="false">aiattacknews:lance-uranium-project-shutdown:2026-12-02</guid>
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
-    <description>Peninsula expects to update investors before Australian trading opens November 30. Its Wyoming plant and wells still need safety checks before production can resume. [No AI link established] Sources: wcsecure.weblink.com.au, ASX, ASX.</description>
+    <description>Peninsula Energy restored the Lance project’s control software from backups. On November 30 it estimated three to five days to restart extraction, subject to checks. [No AI link established] Sources: Peninsula Energy ASX filing, wcsecure.weblink.com.au, ASX, ASX.</description>
   </item>
   <item>
     <title>Switzerland reports four break-ins from five AI-assisted attacks</title>
@@ -192,20 +200,20 @@
     <description>Names and sign-in email addresses were among the records copied. The company says customers can keep their passwords and Secret Keys and should watch for unexpected account recovery messages. [No AI link established] Sources: 1Password, BleepingComputer.</description>
   </item>
   <item>
-    <title>Colorado says myColorado breach involved documents from about 100,000 users</title>
+    <title>Colorado sends breach notification list to Experian as digital ID app stays offline</title>
     <link>https://aiattacknews.com/news/colorado-digital-id-outage.html</link>
-    <guid isPermaLink="false">aiattacknews:colorado-digital-id-outage:2026-11-25</guid>
+    <guid isPermaLink="false">aiattacknews:colorado-digital-id-outage:2026-12-02</guid>
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
-    <description>Files accessed included copies of passports, vehicle registrations and insurance cards. State officials said payment information was outside the breach. [No AI link established] Sources: KOAA, oit.colorado.gov, mycolorado.state.co.us.</description>
+    <description>Colorado gave Experian the information for about 100,000 people on November 30. The state said the vendor would verify addresses before mailing letters. [No AI link established] Sources: State of Colorado, KOAA, oit.colorado.gov, mycolorado.state.co.us.</description>
   </item>
   <item>
-    <title>Osaki Electric plans to restart smart-meter production after ransomware attack</title>
+    <title>Osaki Electric resumes shipping existing orders after ransomware shutdown</title>
     <link>https://aiattacknews.com/news/osaki-electric-smart-meter-outage.html</link>
-    <guid isPermaLink="false">aiattacknews:osaki-electric-smart-meter-outage:2026-11-25</guid>
+    <guid isPermaLink="false">aiattacknews:osaki-electric-smart-meter-outage:2026-12-02</guid>
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
-    <description>The Japanese manufacturer expects production to resume in stages from November 27. Customers with orders already placed face a longer wait for shipments. [No AI link established] Sources: Osaki Electric, Osaki Electric.</description>
+    <description>The Japanese manufacturer restarted production in stages on November 27. Shipments began December 1 for orders cleared to leave the factory. [No AI link established] Sources: Osaki Electric, Osaki Electric, Osaki Electric.</description>
   </item>
   <item>
     <title>Rackspace gives Spot customers until December 8 to move their data</title>
@@ -296,12 +304,12 @@
     <description>Amazon traced a university server takeover to AI agents using a flaw in MONAI Label. CISA’s catalog lists November 26 as the remediation date and calls for forensic checks. [AI role confirmed] Sources: Amazon, CISA.</description>
   </item>
   <item>
-    <title>Senate to question Duffy on FAA ground stop that disrupted travel for 1.5 million</title>
+    <title>Duffy seeks investigation of L3Harris after nationwide FAA ground stop</title>
     <link>https://aiattacknews.com/news/faa-nationwide-ground-stop.html</link>
-    <guid isPermaLink="false">aiattacknews:faa-nationwide-ground-stop:2026-11-24</guid>
+    <guid isPermaLink="false">aiattacknews:faa-nationwide-ground-stop:2026-12-02</guid>
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
-    <description>Transportation Secretary Sean Duffy is scheduled to testify December 2 about the November 13 ground stop and his $50 billion modernization request. [No AI link established] Sources: commerce.senate.gov, FAA, modernskies.com, Reuters.</description>
+    <description>The transportation secretary also asked for an audit of FAA oversight. He said the FAA had yet to receive network logs. L3Harris said agency staff had reviewed them on site. [No AI link established] Sources: US Department of Transportation, Reuters, December 2, commerce.senate.gov, FAA, modernskies.com, Reuters.</description>
   </item>
   <item>
     <title>Researchers saw attempts to retrieve private code linked in MiniMax prompts</title>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Incident report</category>
     <description>Anthropic says attackers used Claude Code against technology companies, financial institutions, manufacturers and government agencies. A small number of attempts succeeded. [Researcher reported] Sources: Anthropic.</description>
-  </item>
-  <item>
-    <title>Bell says breach exposed customer data across five Canadian telecom brands</title>
-    <link>https://aiattacknews.com/news/bell-canada-customer-data-breach.html</link>
-    <guid isPermaLink="false">aiattacknews:bell-canada-customer-data-breach:2026-11-23</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI role under investigation</category>
-    <description>Bell is contacting residential and business customers. Account and payment details may have been exposed, though Bell says credit card and bank account numbers were unaffected. [AI role unverified] Sources: Bell, vancouver.citynews.ca.</description>
   </item>
 </channel>
 </rss>

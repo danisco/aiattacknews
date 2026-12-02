@@ -6,7 +6,31 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 17:20:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 13:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Microsoft ties an AI-assisted break-in at an internet provider to a CyberStrikeAI console</title>
+    <link>https://aiattacknews.com/news/microsoft-cyberstrikeai-isp-intrusion.html</link>
+    <guid isPermaLink="false">aiattacknews:microsoft-cyberstrikeai-isp-intrusion:2026-12-02</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>Subscriber records were queried about seven minutes after the first recovered command, and web shells reached three peer servers within 13 minutes. Microsoft says the evidence does not show the attack was fully autonomous. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
+  </item>
+  <item>
+    <title>CISA says attackers are using AI frameworks to hit more US targets, faster</title>
+    <link>https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</link>
+    <guid isPermaLink="false">aiattacknews:cisa-aof-alert-2026:2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Advisories</category>
+    <description>CISA says it has responded to numerous incidents involving agentic offensive frameworks such as ARTEX and Cyber Strike AI at federal agencies, state and local governments and critical infrastructure. The alert says the techniques are unchanged; the speed and scale are not. The FBI opened a 90-day defense campaign, Countershift, the same day. [AI role confirmed] Sources: CISA alert, BleepingComputer, SecurityWeek, CyberScoop (FBI Countershift).</description>
+  </item>
+  <item>
+    <title>Canada says AI-enabled tools were used to breach its export permit system</title>
+    <link>https://aiattacknews.com/news/canada-nexcol-ai-enabled-breach.html</link>
+    <guid isPermaLink="false">aiattacknews:canada-nexcol-ai-enabled-breach:2026-12-01</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>About 125,000 documents and 4,600 people and organizations were affected, officials said. The government has not published evidence for the AI link or named the attackers. [Victim says AI was used] Sources: Global Affairs Canada, Canadian Press, Global News, CBC / Reuters.</description>
+  </item>
   <item>
     <title>Ghana limits bank and mobile-money withdrawals after cyberattacks on financial providers</title>
     <link>https://www.bbc.com/news/articles/ckj05e7gzq6go</link>
@@ -62,6 +86,22 @@
     <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI supply chain</category>
     <description>A scan of 3.27 million public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads as of Nov 27. The Mir2k models hid a RAT named "ollie" after the model weights and used chat templates to get users or agents to run it. The repositories were disabled by Nov 29. [Researcher reported] Sources: Malspark, ITLAB.</description>
+  </item>
+  <item>
+    <title>Android fraud toolkit sends victims’ texts to an AI model to find the richest targets</title>
+    <link>https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal</link>
+    <guid isPermaLink="false">aiattacknews:godfather-tech-android-2026:2026-11-30</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Malware report</category>
+    <description>CloudSEK found a malware seller’s exposed files for a toolkit that imitates 182 banks and 38 crypto and payment apps. One feature sends a victim’s SMS messages to a language model to estimate their wealth, so a human operator can rob the richest phones first. The sources reviewed give no victim count. [Researcher reported] Sources: CloudSEK, Dark Reading, The Hacker News.</description>
+  </item>
+  <item>
+    <title>ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it</title>
+    <link>https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version</link>
+    <guid isPermaLink="false">aiattacknews:threatbook-cyberstrikeai-pulled-2026:2026-11-30</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online. [AI role confirmed] Sources: ThreatBook, The Hacker News, Computer Weekly.</description>
   </item>
   <item>
     <title>KARTE breach exposed Shimamura member numbers and Peach Aviation customer records</title>
@@ -286,22 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Incident report</category>
     <description>Gambit Security says one operator used Claude Code and GPT-4.1 in a campaign spanning late December 2025 to mid-February 2026. [Partly contested] Sources: Gambit Security.</description>
-  </item>
-  <item>
-    <title>California sues OpenAI over an AI agent's intrusion into Hugging Face</title>
-    <link>https://www.politico.com/news/2026/11/16/bonta-sues-openai-over-rogue-ai-hack-of-hugging-face-01166953</link>
-    <guid isPermaLink="false">aiattacknews:hugging-face-agent-intrusion-2026:2026-11-16</guid>
-    <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Agent-run attacks</category>
-    <description>Hugging Face disclosed in July that an agent operating from an OpenAI evaluation sandbox breached parts of its infrastructure over about four and a half days. California's attorney general sued OpenAI over the incident on Nov 16. [AI role confirmed] Sources: POLITICO, AP, Hugging Face technical timeline.</description>
-  </item>
-  <item>
-    <title>FBI warns the ARTEX AI framework is powering attacks worldwide</title>
-    <link>https://www.ic3.gov/CSA/2026/261113.pdf</link>
-    <guid isPermaLink="false">aiattacknews:fbi-artex-flash-2026:2026-11-13</guid>
-    <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Advisories</category>
-    <description>FBI FLASH-20261113-001 says multiple threat actors have used the open-source ARTEX framework since at least August 2026 against sectors including financial services, government, technology, defense, energy and healthcare, with some intrusions reaching privileged access in under three hours. [AI role confirmed] Sources: FBI FLASH-20261113-001 (IC3), BleepingComputer.</description>
   </item>
 </channel>
 </rss>

@@ -11,6 +11,27 @@ export const TRUST = [
 ];
 const SIZES = { "16x9": [1200, 675], "4x3": [1200, 900], "1x1": [1200, 1200] };
 export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#ai-attack-map">Map</a></nav>';
+
+export function tickerAssets(tickerHtml = "", assetVersion = "") {
+  const v = assetVersion ? `?v=${assetVersion}` : "";
+  return {
+    css: `<link rel="stylesheet" href="/assets/ticker.css${v}">`,
+    js: `<script type="module" src="/assets/ticker.js${v}"></script>`,
+    bar: `<!--ticker--><div class="ticker" id="ticker" role="region" aria-label="Latest reports"><div class="tick-in" id="tickerBody">${tickerHtml || ""}</div></div><!--/ticker-->`
+  };
+}
+
+export function injectTicker(h, tickerHtml, assetVersion) {
+  const t = tickerAssets(tickerHtml, assetVersion);
+  if (h.includes("/assets/ticker.css")) h = h.replace(/<link rel="stylesheet" href="\/assets\/ticker\.css[^"]*">/, t.css);
+  else h = h.replace(/<\/head>/, t.css + "</head>");
+  if (h.includes("/assets/ticker.js")) h = h.replace(/<script type="module" src="\/assets\/ticker\.js[^"]*"><\/script>/, t.js);
+  else h = h.replace(/<\/body>/, t.js + "</body>");
+  if (h.includes("<!--ticker-->")) h = h.replace(/<!--ticker-->[\s\S]*?<!--\/ticker-->/, t.bar);
+  else h = h.replace(/<body([^>]*)>/, "<body$1>" + t.bar);
+  return h;
+}
+
 const ROBOTS = '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">';
 
 export const footerHtml = () =>
@@ -27,7 +48,7 @@ export function storyImages(SITE, slug) {
 }
 
 // ---------- articles: robots, per-story images, JSON-LD image, shared footer ----------
-export function upkeepArticles({ root, SITE, R, news, inc, errors }) {
+export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = "", assetVersion = "" }) {
   const incById = Object.fromEntries(inc.incidents.map((i) => [i.id, i]));
   let changed = 0;
   for (const n of news.items.filter((x) => x.internal)) {
@@ -66,10 +87,12 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors }) {
     if (!h.includes("<!--hero-->")) errors.push("could not place story image in " + n.url);
     // footer
     h = h.replace(/<!--foot-->[\s\S]*?<!--\/foot-->/, "");
-    h = h.replace(/<\/main><\/body>/, "</main>" + footerHtml() + "</body>");
+    h = h.replace(/<\/main>/, "</main>" + footerHtml());
     if (!h.includes("<!--foot-->")) errors.push("could not place footer in " + n.url);
     if (!h.includes('property="og:image"')) errors.push("could not place og:image in " + n.url);
-    if (h !== before) { writeFileSync(file, h); changed++; }
+    h = injectTicker(h, tickerHtml, assetVersion);
+    if (!h.includes("<!--ticker-->") || !h.includes("/assets/ticker.css") || !h.includes("/assets/ticker.js")) errors.push("could not place ticker in " + n.url);
+    if (h.includes("<!--foot-->") && h.includes("<!--ticker-->") && h !== before) { writeFileSync(file, h); changed++; }
   }
   return changed;
 }
@@ -91,7 +114,7 @@ export function collectCorrections({ root, news, inc }) {
 }
 
 // ---------- trust pages ----------
-export function buildTrustPages({ root, SITE, R, threat, news, inc, updated }) {
+export function buildTrustPages({ root, SITE, R, threat, news, inc, updated, tickerHtml = "", assetVersion = "" }) {
   const corrections = collectCorrections({ root, news, inc });
   const labels = Object.entries(R.AILINK).map(([k, a]) => `<tr><th scope="row">${esc(a.short)}</th><td>${esc(a.label)}</td><td>${esc(LABEL_HELP[k] || "")}</td></tr>`).join("");
   const scale = (threat.scale || []).map((s) => `<tr><th scope="row">${esc(s.label)}</th><td>${esc(s.text)}</td></tr>`).join("");
@@ -108,13 +131,14 @@ export function buildTrustPages({ root, SITE, R, threat, news, inc, updated }) {
     const lastmod = (/<!--updated:(\d{4}-\d{2}-\d{2})-->/.exec(body) || [])[1] || updated.slice(0, 10);
     const url = `${SITE}/${p.slug}.html`;
     const ld = { "@context": "https://schema.org", "@type": p.slug === "about" ? "AboutPage" : "WebPage", name: p.title, url, description: p.description, dateModified: p.slug === "corrections" ? updated : lastmod, isPartOf: { "@type": "WebSite", name: "AI Attack News", url: SITE + "/" }, publisher: { "@type": "NewsMediaOrganization", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com" } };
+    const tick = tickerAssets(tickerHtml, assetVersion);
     const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)} | AI Attack News</title><meta name="description" content="${esc(p.description)}"><link rel="canonical" href="${url}">${ROBOTS}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og/home.png">
-<link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css">${tick.css}<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body><header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main><article class="page">${body}</article></main>${footerHtml()}</body></html>
+<body>${tick.bar}<header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main><article class="page">${body}</article></main>${footerHtml()}${tick.js}</body></html>
 `;
     writeFileSync(root + p.slug + ".html", html);
     urls.push([url, p.slug === "corrections" ? updated : lastmod]);
@@ -172,7 +196,7 @@ const CASES_CSS = `main.cases{max-width:960px}.cases .stats{display:flex;flex-wr
 .case .src{font-size:.88rem;margin:10px 0 2px;color:#495d67}.case .src a{margin-right:2px}
 @media(min-width:720px){.case dl{grid-template-columns:150px 1fr;column-gap:16px}.case dt{margin-top:6px;padding-top:2px}.case dd{margin-top:5px}}`;
 
-export function buildCasesPage({ root, SITE, cases, updated }) {
+export function buildCasesPage({ root, SITE, cases, updated, tickerHtml = "", assetVersion = "" }) {
   const list = cases.slice().sort((a, b) => b.date.localeCompare(a.date) || b.confirmedOn.localeCompare(a.confirmedOn));
   const url = `${SITE}/cases.html`;
   const title = "Confirmed AI-assisted cyberattacks";
@@ -198,13 +222,14 @@ export function buildCasesPage({ root, SITE, cases, updated }) {
       { "@type": "Dataset", name: "Confirmed AI-assisted cyberattacks", description, url, license: "https://creativecommons.org/licenses/by/4.0/", creator: { "@type": "Organization", name: "AI Attack News", url: SITE + "/" }, distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/cases.json" } }
     ]
   };
+  const tick = tickerAssets(tickerHtml, assetVersion);
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}: case database | AI Attack News</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">${ROBOTS}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og/home.png">
-<link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><style>${CASES_CSS}</style><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css">${tick.css}<style>${CASES_CSS}</style><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body><header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main class="cases"><article class="page">
+<body>${tick.bar}<header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main class="cases"><article class="page">
 <div class="topic">Case database</div>
 <h1>${esc(title)}</h1>
 <p class="deck">Every real attack on this list has been stated, on the record, to involve AI. Rumors, lab tests and guesses are left out. The list grows as new cases are confirmed.</p>
@@ -225,7 +250,7 @@ ${list.map(card).join("\n")}
 <p class="meta">Data: <a href="/data/cases.json">cases.json</a> (free to reuse with credit). Dates show when the activity happened where known, otherwise when it was first reported. Last updated ${esc(fmtLong(updated.slice(0, 10)))}.</p>
 </article></main>${footerHtml()}
 <script>(function(){var b=document.getElementById("flip"),l=document.getElementById("caseList"),t=document.getElementById("orderLabel");if(!b)return;b.addEventListener("click",function(){var r=l.classList.toggle("rev");t.textContent=r?"oldest first":"newest first";b.textContent=r?"Show newest first":"Show oldest first"})})();</script>
-</body></html>
+${tick.js}</body></html>
 `;
   writeFileSync(root + "cases.html", html);
   return { url, lastmod: updated.slice(0, 10), count: list.length };

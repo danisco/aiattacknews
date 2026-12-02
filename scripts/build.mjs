@@ -55,13 +55,15 @@ if (errors.length) { console.error("Data errors:\n- " + errors.join("\n- ")); pr
 
 // ---------- homepage ----------
 const updated = [threat.updated, news.updated, inc.updated].sort((a, b) => new Date(b) - new Date(a))[0];
+const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js") + read("assets/ticker.css") + read("assets/ticker.js")).digest("hex").slice(0, 8);
+const tickerHtml = R.renderTicker(news.items);
 // ---------- articles, trust pages, news sitemap ----------
 const site = existsSync(root + "data/site.json") ? json("data/site.json") : {};
 const pageErrors = [];
-const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors });
+const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors, tickerHtml, assetVersion });
 if (pageErrors.length) { console.error("Page errors:\n- " + pageErrors.join("\n- ")); process.exit(1); }
-const trust = P.buildTrustPages({ root, SITE, R, threat, news, inc, updated });
-const casesPage = P.buildCasesPage({ root, SITE, cases: casesData.cases, updated: casesData.updated });
+const trust = P.buildTrustPages({ root, SITE, R, threat, news, inc, updated, tickerHtml, assetVersion });
+const casesPage = P.buildCasesPage({ root, SITE, cases: casesData.cases, updated: casesData.updated, tickerHtml, assetVersion });
 const newsCount = P.newsSitemap({ root, SITE, news });
 
 const levelLabel = threat.level[0].toUpperCase() + threat.level.slice(1);
@@ -83,7 +85,6 @@ const jsonld = {
   ]
 };
 const ogDesc = threat.headline + ". " + s.week + " AI-linked incidents in the last 7 days. Every item sourced.";
-const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js")).digest("hex").slice(0, 8);
 const ogVersion = createHash("sha1").update(threat.level + threat.headline + threat.updated).digest("hex").slice(0, 8);
 const scale = R.renderScale(threat);
 const gsv = (site.googleSiteVerification || "").trim();
@@ -95,7 +96,7 @@ const vals = {
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
   updatedIso: updated, updatedShort: R.fmtShort(updated),
-  ticker: R.renderTicker(news.items), lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
+  ticker: tickerHtml, lead: R.renderLead(lead), briefs: R.renderBriefs(news.items, threat.lead, 4), threat: R.renderThreat(threat), stats: R.renderStats(s),
   feed: R.renderFeed(news.items, "all", 12), map: R.renderMap(inc.incidents),
   count: R.countLabel(inc.incidents.length, inc.incidents.length), typeOptions, aiOptions,
   db: R.renderDb(inc.incidents.slice().sort((a, b) => b.date.localeCompare(a.date))), scale

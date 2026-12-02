@@ -164,14 +164,46 @@ export function feedItem(n) {
     (n.internal ? '<a class="chip chip-int" href="' + esc(n.url) + '">Our report</a>' : "") + "</div></li>";
 }
 
-// The "Latest" strip under the header: the newest reports, one at a time.
+// Broadcast ticker: newest headlines in a scrolling bar, used on every page.
+export const TICKER_COUNT = 12;
+export const TICKER_BREAKING_MS = 2 * 3600000;
+
 export function tickerItems(items, n) {
-  return items.filter((x) => x.publishedAt || x.date).slice(0, n || 5);
+  return (items || []).filter((x) => x.publishedAt || x.date).slice().sort((a, b) => {
+    const ta = Date.parse(a.publishedAt || a.date) || 0;
+    const tb = Date.parse(b.publishedAt || b.date) || 0;
+    return tb - ta;
+  }).slice(0, n || TICKER_COUNT);
 }
 
-export function tickerLine(n) {
-  const when = n.publishedAt ? relTime(n.publishedAt) : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
-  return when + " " + storyLink(n) + " " + badge(n.aiLink);
+export function tickerFresh(items, now) {
+  const t = now == null ? Date.now() : now;
+  return tickerItems(items, TICKER_COUNT).some((x) => {
+    if (!x.publishedAt) return false;
+    const ms = t - Date.parse(x.publishedAt);
+    return isFinite(ms) && ms >= 0 && ms < TICKER_BREAKING_MS;
+  });
+}
+
+export function tickerTag(link) {
+  return (AILINK[link] || AILINK.none).short.toUpperCase();
+}
+
+export function tickerItemHtml(n, now) {
+  const label = n.publishedAt ? (ago(n.publishedAt, now) || fmtShort(n.publishedAt)) : fmtDate(n.date);
+  const when = n.publishedAt
+    ? relTime(n.publishedAt, label)
+    : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
+  const inner =
+    '<span class="tick-tag">' + esc(tickerTag(n.aiLink)) + "</span>" +
+    '<span class="tick-when">' + when + "</span>" +
+    '<span class="tick-hl">' + esc(n.title) + "</span>";
+  const extra = n.internal ? "" : ' rel="noopener" target="_blank"';
+  return '<a class="tick-item" href="' + esc(n.url || "#") + '"' + extra + ">" + inner + "</a>";
+}
+
+export function tickerLine(n, now) {
+  return tickerItemHtml(n, now);
 }
 
 export function countRecent(items, hours, now) {
@@ -179,12 +211,23 @@ export function countRecent(items, hours, now) {
   return items.filter((x) => x.publishedAt && new Date(x.publishedAt).getTime() >= t).length;
 }
 
-export function renderTicker(items) {
-  const list = tickerItems(items, 5);
+export function renderTicker(items, now) {
+  const list = tickerItems(items, TICKER_COUNT);
   if (!list.length) return "";
-  return '<span class="tick-label"><span class="live-dot" aria-hidden="true"></span>Latest</span>' +
-    '<p class="tick-line" id="tickLine">' + tickerLine(list[0]) + "</p>" +
-    '<span class="tick-count" id="tickCount"></span>';
+  const fresh = tickerFresh(list, now);
+  const bug = fresh
+    ? '<span class="tick-bug is-breaking"><span class="tick-dot-live" aria-hidden="true"></span>Breaking</span>'
+    : '<span class="tick-bug"><span class="tick-dot-live" aria-hidden="true"></span>Latest</span>';
+  const sep = '<span class="tick-sep" aria-hidden="true">•</span>';
+  const seq = list.map((n) => tickerItemHtml(n, now)).join(sep);
+  const clone = seq.replace(/<a /g, '<a tabindex="-1" ');
+  return bug +
+    '<div class="tick-view">' +
+      '<div class="tick-track" id="tickTrack">' +
+        '<div class="tick-seq">' + seq + "</div>" +
+        '<div class="tick-seq" aria-hidden="true">' + clone + "</div>" +
+      "</div>" +
+    "</div>";
 }
 
 export function filterFeed(items, f) {

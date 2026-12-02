@@ -1,4 +1,4 @@
-import { renderThreat, renderStats, stats, renderLead, renderFeed, filterFeed, renderDb, renderMap, renderScale, renderBriefs, countLabel, fmtStamp, fmtShort, SEVERITY, ago, tickerItems, tickerLine, countRecent } from "/assets/render.js";
+import { renderThreat, renderStats, stats, renderLead, renderFeed, filterFeed, renderDb, renderMap, renderScale, renderBriefs, countLabel, fmtStamp, fmtShort, SEVERITY, ago } from "/assets/render.js";
 
 const $ = (s) => document.querySelector(s);
 const state = { feed: "all", limit: 12, news: null, inc: null, threat: null, updated: $("#updatedAt")?.getAttribute("datetime") };
@@ -25,28 +25,6 @@ function paintTimes() {
     const iso = t.getAttribute("datetime");
     if (Date.now() - new Date(iso).getTime() < 48 * 3600000) { const r = ago(iso); if (r) t.textContent = r; }
   });
-}
-
-// Ticker: newest reports, one at a time. Pauses on hover and focus; stays still for reduced-motion users.
-const tick = { i: 0, timer: null, paused: false };
-function paintTicker() {
-  const line = $("#tickLine");
-  if (!line || !state.news) return;
-  const list = tickerItems(state.news.items, 5);
-  if (!list.length) return;
-  tick.i = tick.i % list.length;
-  line.innerHTML = tickerLine(list[tick.i]);
-  const n = countRecent(state.news.items, 24);
-  $("#tickCount").textContent = n ? n + (n === 1 ? " new report" : " new reports") + " in 24 h" : "";
-  paintTimes();
-}
-function stepTicker() {
-  if (tick.paused || document.visibilityState !== "visible" || !state.news) return;
-  const line = $("#tickLine");
-  const list = tickerItems(state.news.items, 5);
-  if (!line || list.length < 2) return;
-  line.classList.add("out");
-  setTimeout(() => { tick.i = (tick.i + 1) % list.length; paintTicker(); line.classList.remove("out"); }, 220);
 }
 
 function paintFeed() {
@@ -93,7 +71,6 @@ function paintAll() {
   }
   paintFeed();
   paintDb();
-  paintTicker();
   paintUpdated();
 }
 
@@ -126,12 +103,6 @@ function openHash() {
 }
 window.addEventListener("hashchange", openHash);
 
-const tickEl = $("#ticker");
-if (tickEl) {
-  ["mouseenter", "focusin"].forEach((e) => tickEl.addEventListener(e, () => { tick.paused = true; }));
-  ["mouseleave", "focusout"].forEach((e) => tickEl.addEventListener(e, () => { tick.paused = false; }));
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) tick.timer = setInterval(stepTicker, 7000);
-}
 load(true).then(openHash);
 paintUpdated();
 setInterval(paintUpdated, 60000);

@@ -1,0 +1,60 @@
+name: Post to X
+# Posts new reports to X from the account that authorized the app. OFF by default.
+#   Repo variable X_POSTING_MODE:  unset or off or paused = this job does nothing
+#                                  dry  = rehearsal, prints what it would post, never touches X
+#                                  live = posts (needs the secrets below)
+# Kill switch: gh variable set X_POSTING_MODE --body paused
+# Secrets for live mode: X_CLIENT_ID, X_CLIENT_SECRET, X_REFRESH_TOKEN (first run only), X_TOKEN_KEY (64 hex chars).
+# Rules, caps and cost: scripts/social/README.md and data/social.json.
+on:
+  workflow_run:
+    workflows: ["Auto-publish"]
+    types: [completed]
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: xpost
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    if: ${{ vars.X_POSTING_MODE == 'dry' || vars.X_POSTING_MODE == 'live' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      X_POSTING_MODE: ${{ vars.X_POSTING_MODE }}
+      X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+      X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+      X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+      X_TOKEN_KEY: ${{ secrets.X_TOKEN_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check out the social branch (posted state + sealed token)
+        run: |
+          git config user.name "aiattacknews-social"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin social; then
+            git worktree add social-wt FETCH_HEAD
+          else
+            git worktree add --detach social-wt
+            cd social-wt && git checkout --orphan social && git rm -rfq . && cd ..
+          fi
+      - name: Post
+        run: node scripts/xpost.mjs --live --max 2 --wait 6 --state social-wt/x-posted.json --token-file social-wt/x-token.enc
+      - name: Save state
+        if: always()
+        working-directory: social-wt
+        run: |
+          printf '{\n  "git": { "deploymentEnabled": false }\n}\n' > vercel.json
+          git add -A
+          if git diff --cached --quiet && git rev-parse -q --verify HEAD >/dev/null; then echo "No state change."; exit 0; fi
+          git commit -qm "social state"
+          for i in 1 2 3; do git push origin HEAD:social && break || { git fetch -q origin social && git rebase -q origin/social; }; done

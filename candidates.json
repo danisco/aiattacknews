@@ -2465,28 +2465,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "industry missed nvidia rocks scandal what"
-  },
-  {
-   "id": "3c22a4a362d1",
-   "url": "https://darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-   "title": "Navigating Vulnerability Hysteria in the AI Era",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-19T19:46:44.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "hysteria navigating vulnerability"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 126,
- "updated": "2026-12-03T19:15:29.152Z"
+ "count": 125,
+ "updated": "2026-12-03T20:20:37.547Z"
 }

@@ -1,6 +1,125 @@
 {
  "items": [
   {
+   "id": "7a50dec380a2",
+   "url": "https://wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security",
+   "title": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T12:00:00.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "openai",
+    "anthropic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alarm among anthropic cyber global openai over security sound those"
+  },
+  {
+   "id": "3a601c8a08e9",
+   "url": "https://helpnetsecurity.com/2026/12/03/github-pull-request-security-checks",
+   "title": "GitHub scans the code your pull request never touched",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T11:03:16.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code github never pull request scans touched your"
+  },
+  {
+   "id": "d0d7e8ac2388",
+   "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain",
+   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "source": "Cisco Talos",
+   "sourceId": "talos",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-03T11:00:00.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "10147 attack chain countering observed operational reconstructing with"
+  },
+  {
+   "id": "8c3211a3e402",
+   "url": "https://infosecurity-magazine.com/news/attacker-bombards-perplexity-ai",
+   "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T10:45:00.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker bombards just minutes perplexity powered requests with"
+  },
+  {
+   "id": "b1332180b3a7",
+   "url": "https://helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack",
+   "title": "AI agent that failed to breach Perplexity compromised two other companies",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T10:42:54.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent breach companies compromised failed other perplexity that"
+  },
+  {
+   "id": "b1b814731a72",
+   "url": "https://csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+   "title": "Perplexity caught an AI attacker casing its cloud",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T09:48:38.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker casing caught cloud perplexity"
+  },
+  {
    "id": "11ba61ccb412",
    "url": "https://darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -18,6 +137,28 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "banks cyberattacks fears ghanaian spark swarms"
+  },
+  {
+   "id": "b504084c2aeb",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T08:56:46.000Z",
+   "firstSeen": "2026-12-03T12:14:47.365Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence",
+    "large language model",
+    "llm"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "autonomous breaches companies hacker other perplexity reportedly targets"
   },
   {
    "id": "80f056bd1301",
@@ -2248,6 +2389,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 114,
- "updated": "2026-12-03T09:22:20.134Z"
+ "count": 121,
+ "updated": "2026-12-03T12:14:47.365Z"
 }

@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 10:55:36 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:16:09 GMT</lastBuildDate>
+  <item>
+    <title>EU regulators say Meta let deepfake scam ads reach millions on Facebook and Instagram</title>
+    <link>https://aiattacknews.com/news/eu-meta-dsa-deepfake-scam-ads.html</link>
+    <guid isPermaLink="false">aiattacknews:eu-meta-dsa-deepfake-scam-ads:2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>EU regulators have issued a preliminary finding that Meta broke the Digital Services Act by not doing enough against scam ads, citing tactics such as deepfake ads with AI-manipulated likenesses of public figures. Meta rejects the allegations. [Researcher reported] Sources: European Commission, The Guardian.</description>
+  </item>
   <item>
     <title>Raksul says leaked Notion AI chats contained information on 3,929 people</title>
     <link>https://aiattacknews.com/news/raksul-notion-ai-fireworks-chat-exposure.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI supply chain</category>
     <description>JFrog researchers said a new account uploaded a fake 1B "fine-tuned" model whose files ran a credential stealer on load. The first stolen secrets belonged to the ARTEX agent that built the model. Hugging Face disabled the campaign's repositories after JFrog's report. [Researcher reported] Sources: JFrog Security Research.</description>
-  </item>
-  <item>
-    <title>CISA adds medical imaging flaw used in university attack to federal remediation list</title>
-    <link>https://aiattacknews.com/news/cairn-ai-agents-monai-label.html</link>
-    <guid isPermaLink="false">aiattacknews:cairn-ai-agents-monai-label:2026-11-24</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>Amazon traced a university server takeover to AI agents using a flaw in MONAI Label. CISA’s catalog lists November 26 as the remediation date and calls for forensic checks. [AI role confirmed] Sources: Amazon, CISA.</description>
   </item>
 </channel>
 </rss>

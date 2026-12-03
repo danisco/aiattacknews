@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "eu-meta-dsa-deepfake-scam-ads",
+   "at": "2026-12-03T10:16:09-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+    "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+   ]
+  },
+  {
    "id": "us-agencies-ai-cryptography-pqc-warning",
    "at": "2026-12-02T20:22:54-05:00",
    "aiLink": "experimental",

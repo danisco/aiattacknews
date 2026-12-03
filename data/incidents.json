@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:16:09-05:00",
+ "updated": "2026-12-03T11:56:11-05:00",
  "count": 57,
  "incidents": [
   {
@@ -8,8 +8,8 @@
    "type": "advisory",
    "aiRole": "According to the European Commission, scammers ran deepfake ads that used AI-manipulated likenesses of public figures to push investment schemes and miracle cures.",
    "aiLink": "reported",
-   "title": "EU preliminary DSA finding against Meta over deepfake scam ads",
-   "summary": "The European Commission says millions of scam ads on Facebook and Instagram reached billions of impressions in the EU, and that Meta did not adequately assess or reduce the risk, including from AI deepfake ads.",
+   "title": "EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes",
+   "summary": "The European Commission says millions of deceptive ads generated billions of impressions in the EU. It cited impersonation using deepfakes among the tactics. Meta disputes the preliminary findings.",
    "notes": [
     "Alleged: These are preliminary findings. Meta rejects them and can respond before any final decision."
    ],

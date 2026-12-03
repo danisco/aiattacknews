@@ -6,14 +6,14 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 15:16:09 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 16:56:11 GMT</lastBuildDate>
   <item>
-    <title>EU regulators say Meta let deepfake scam ads reach millions on Facebook and Instagram</title>
+    <title>EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes</title>
     <link>https://aiattacknews.com/news/eu-meta-dsa-deepfake-scam-ads.html</link>
     <guid isPermaLink="false">aiattacknews:eu-meta-dsa-deepfake-scam-ads:2026-12-03</guid>
     <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
-    <description>EU regulators have issued a preliminary finding that Meta broke the Digital Services Act by not doing enough against scam ads, citing tactics such as deepfake ads with AI-manipulated likenesses of public figures. Meta rejects the allegations. [Researcher reported] Sources: European Commission, The Guardian.</description>
+    <description>The European Commission says millions of deceptive ads generated billions of impressions in the EU. It cited impersonation using deepfakes among the tactics. Meta disputes the preliminary findings. [Researcher reported] Sources: European Commission, The Guardian.</description>
   </item>
   <item>
     <title>Raksul says leaked Notion AI chats contained information on 3,929 people</title>

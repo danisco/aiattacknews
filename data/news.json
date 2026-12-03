@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T10:16:09-05:00",
+ "updated": "2026-12-03T11:56:11-05:00",
  "items": [
   {
    "id": "eu-meta-dsa-deepfake-scam-ads",
    "date": "2026-12-03",
-   "title": "EU regulators say Meta let deepfake scam ads reach millions on Facebook and Instagram",
-   "summary": "EU regulators have issued a preliminary finding that Meta broke the Digital Services Act by not doing enough against scam ads, citing tactics such as deepfake ads with AI-manipulated likenesses of public figures. Meta rejects the allegations.",
+   "title": "EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes",
+   "summary": "The European Commission says millions of deceptive ads generated billions of impressions in the EU. It cited impersonation using deepfakes among the tactics. Meta disputes the preliminary findings.",
    "section": "AI-assisted attacks",
    "aiLink": "reported",
    "sources": [

@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "id": "11ba61ccb412",
+   "url": "https://darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T09:00:00.000Z",
+   "firstSeen": "2026-12-03T09:22:20.134Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "banks cyberattacks fears ghanaian spark swarms"
+  },
+  {
+   "id": "80f056bd1301",
+   "url": "https://helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence",
+   "title": "Akeyless traces exposed credentials to the systems they put at risk",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T08:35:28.000Z",
+   "firstSeen": "2026-12-03T09:22:20.134Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "akeyless credentials exposed risk systems they traces"
+  },
+  {
+   "id": "6c9fa3dbeb94",
+   "url": "https://helpnetsecurity.com/2026/12/03/cycode-offensive-security",
+   "title": "Cycode pairs AI pentesting with automated fixes for app and API flaws",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T07:29:53.000Z",
+   "firstSeen": "2026-12-03T09:22:20.134Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "automated cycode fixes flaws pairs pentesting with"
+  },
+  {
    "id": "29299c96e1e9",
    "url": "https://helpnetsecurity.com/2026/12/03/isc2-cissp-certification",
    "title": "30 years of change. One credential still leads",
@@ -2190,6 +2248,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 111,
- "updated": "2026-12-03T06:17:37.202Z"
+ "count": 114,
+ "updated": "2026-12-03T09:22:20.134Z"
 }

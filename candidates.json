@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "7348cc25e25b",
+   "url": "https://bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T21:39:06.000Z",
+   "firstSeen": "2026-12-03T22:21:02.398Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "american association battles cyberattack powered"
+  },
+  {
    "id": "d255b65f8b58",
    "url": "https://wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings",
    "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
@@ -18,6 +37,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "encryption tech understand warnings"
+  },
+  {
+   "id": "8ec3d30069e3",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T17:45:35.000Z",
+   "firstSeen": "2026-12-03T22:21:02.398Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks exploit firms hack hackers hackers more root stories threatsday"
   },
   {
    "id": "e1d559ef09a5",
@@ -2468,6 +2506,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 125,
- "updated": "2026-12-03T20:20:37.547Z"
+ "count": 127,
+ "updated": "2026-12-03T22:21:02.398Z"
 }

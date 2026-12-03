@@ -2386,28 +2386,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "hysteria navigating vulnerability"
-  },
-  {
-   "id": "991ea34dcdb4",
-   "url": "https://infosecurity-magazine.com/news/commission-ai-attack-systems",
-   "title": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-19T14:45:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack commission confirms cyber driven european offline systems took"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 122,
- "updated": "2026-12-03T14:22:36.954Z"
+ "count": 121,
+ "updated": "2026-12-03T15:14:40.488Z"
 }

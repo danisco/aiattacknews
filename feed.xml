@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 23:15:25 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 01:22:54 GMT</lastBuildDate>
+  <item>
+    <title>US agencies say AI labs found weaknesses in some encryption, urge faster post-quantum move</title>
+    <link>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</link>
+    <guid isPermaLink="false">aiattacknews:us-agencies-ai-cryptography-pqc-warning:2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Advisories</category>
+    <description>NSA, CISA and the White House cyber office said frontier AI companies privately disclosed discoveries affecting some encryption in use, but see no immediate, widespread threat. NSA urged faster post-quantum moves. The UK NCSC said Anthropic's related lattice research does not threaten ML-KEM or ML-DSA. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK).</description>
+  </item>
   <item>
     <title>Ghana directs taxpayers to 23 banks as digital payments remain disrupted</title>
     <link>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>The transportation secretary also asked for an audit of FAA oversight. He said the FAA had yet to receive network logs. L3Harris said agency staff had reviewed them on site. [No AI link established] Sources: US Department of Transportation, Reuters, December 2, commerce.senate.gov, FAA, modernskies.com, Reuters.</description>
-  </item>
-  <item>
-    <title>Researchers saw attempts to retrieve private code linked in MiniMax prompts</title>
-    <link>https://aiattacknews.com/news/openrouter-customer-prompt-exposure.html</link>
-    <guid isPermaLink="false">aiattacknews:openrouter-customer-prompt-exposure:2026-11-24</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI provider security</category>
-    <description>A private test link appeared in a chat weeks after researchers sent it to MiniMax. Atlas Cloud advised users of three models to revoke credentials they had submitted. [AI role confirmed] Sources: atlascloud.ai, Reuters, OpenRouter, together.ai.</description>
   </item>
 </channel>
 </rss>

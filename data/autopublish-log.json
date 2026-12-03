@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "id": "us-agencies-ai-cryptography-pqc-warning",
+   "at": "2026-12-02T20:22:54-05:00",
+   "aiLink": "experimental",
+   "sources": [
+    "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-s/",
+    "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
+    "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+   ]
+  },
+  {
    "id": "hugging-face-spaces-fake-game-cheats",
    "at": "2026-12-02T18:15:25-05:00",
    "aiLink": "none",

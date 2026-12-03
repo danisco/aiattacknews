@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-02T18:15:25-05:00",
- "count": 54,
+ "updated": "2026-12-02T20:22:54-05:00",
+ "count": 55,
  "incidents": [
+  {
+   "id": "us-agencies-ai-cryptography-pqc-warning-2026",
+   "date": "2026-12-02",
+   "type": "advisory",
+   "aiRole": "Frontier AI models produced research results on the mathematics behind some cryptography, per the AI companies and US agencies; no attack or victim is reported",
+   "aiLink": "experimental",
+   "title": "US agencies say AI labs found weaknesses in some encryption, urge faster post-quantum move",
+   "summary": "NSA, CISA and the White House cyber office said frontier AI companies privately disclosed discoveries affecting some encryption in use, but see no immediate, widespread threat. NSA urged faster post-quantum moves. The UK NCSC said Anthropic's related lattice research does not threaten ML-KEM or ML-DSA.",
+   "notes": [
+    "This is research and official guidance, not an attack. No source reports that anyone has used these findings against a real system.",
+    "The US joint statement does not name the AI companies or describe the discoveries. Anthropic's lattice papers are the only findings described in public so far, and the sources do not say whether they are the only disclosures the agencies mean."
+   ],
+   "status": "Advisories issued; agencies say no immediate, widespread threat to current cryptography",
+   "severity": "medium",
+   "target": "Cryptography protecting government, critical infrastructure and commercial systems",
+   "location": {
+    "label": "United States",
+    "lon": -77.04,
+    "lat": 38.9
+   },
+   "sources": [
+    {
+     "label": "CISA (joint NSA, CISA, ONCD statement)",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+     "label": "NSA",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-s/"
+    },
+    {
+     "label": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/"
+    },
+    {
+     "label": "NCSC (UK)",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+    }
+   ],
+   "dateLabel": "Dec 2, 2026",
+   "story": "/news/us-agencies-ai-cryptography-pqc-warning.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "perplexity-autonomous-ai-attacker-bedrock-2026",
    "date": "2026-12-02",

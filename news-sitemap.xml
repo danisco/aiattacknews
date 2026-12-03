@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/raksul-notion-ai-fireworks-chat-exposure.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>Raksul says leaked Notion AI chats contained information on 3,929 people</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>US agencies say AI labs found weaknesses in some encryption, urge faster post-quantum move</news:title>
+      <news:title>Eight tech companies back US call to speed up encryption upgrades</news:title>
     </news:news>
   </url>
   <url>

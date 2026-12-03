@@ -6,14 +6,22 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 02:04:55 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 10:55:36 GMT</lastBuildDate>
   <item>
-    <title>US agencies say AI labs found weaknesses in some encryption, urge faster post-quantum move</title>
+    <title>Raksul says leaked Notion AI chats contained information on 3,929 people</title>
+    <link>https://aiattacknews.com/news/raksul-notion-ai-fireworks-chat-exposure.html</link>
+    <guid isPermaLink="false">aiattacknews:raksul-notion-ai-fireworks-chat-exposure:2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI supply chain</category>
+    <description>Customers, job applicants, business contacts and employees were affected after an intruder accessed chat records at Fireworks AI, a Notion supplier. [No AI link established] Sources: Raksul’s December 2 disclosure, Notion’s incident timeline, Fireworks AI security bulletins.</description>
+  </item>
+  <item>
+    <title>Eight tech companies back US call to speed up encryption upgrades</title>
     <link>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</link>
-    <guid isPermaLink="false">aiattacknews:us-agencies-ai-cryptography-pqc-warning:2026-12-02</guid>
+    <guid isPermaLink="false">aiattacknews:us-agencies-ai-cryptography-pqc-warning:2026-12-03</guid>
     <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
     <category>Advisories</category>
-    <description>NSA, CISA and the White House cyber office said frontier AI companies privately disclosed discoveries affecting some encryption in use, but see no immediate, widespread threat. NSA urged faster post-quantum moves. The UK NCSC said Anthropic's related lattice research does not threaten ML-KEM or ML-DSA. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK).</description>
+    <description>Amazon, Apple and six other companies urged organizations to switch faster to post-quantum encryption standards. US agencies say they see no immediate, widespread threat to encryption now in use. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK), Reuters on the joint industry statement, Joint industry statement published by Anthropic.</description>
   </item>
   <item>
     <title>Ghana says suspended online banking services will return after security checks</title>
@@ -176,12 +184,12 @@
     <description>The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online. [AI role confirmed] Sources: ThreatBook, The Hacker News, Computer Weekly.</description>
   </item>
   <item>
-    <title>KARTE breach exposed Shimamura member numbers and Peach Aviation customer records</title>
+    <title>Raksul says KARTE breach may have exposed 5.11 million customer records</title>
     <link>https://aiattacknews.com/news/peach-aviation-karte-customer-records.html</link>
-    <guid isPermaLink="false">aiattacknews:peach-aviation-karte-customer-records:2026-11-27</guid>
+    <guid isPermaLink="false">aiattacknews:peach-aviation-karte-customer-records:2026-12-03</guid>
     <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
-    <description>Shimamura confirmed that about 50,000 membership numbers leaked. Peach Aviation had reported that up to 9.44 million of its customer records were exposed. [No AI link established] Sources: shimamura.gr.jp, corp.world.co.jp, flypeach.com, plaid.co.jp.</description>
+    <description>The Japanese company identified records across three of its services. They included membership IDs and, for some print customers, names. Raksul says it will contact people directly where it can. [No AI link established] Sources: Raksul, December 2, shimamura.gr.jp, corp.world.co.jp, flypeach.com, plaid.co.jp.</description>
   </item>
   <item>
     <title>Flight Centre CEO estimates hotel booking breach exposed 500,000 names</title>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Amazon traced a university server takeover to AI agents using a flaw in MONAI Label. CISA’s catalog lists November 26 as the remediation date and calls for forensic checks. [AI role confirmed] Sources: Amazon, CISA.</description>
-  </item>
-  <item>
-    <title>Duffy seeks investigation of L3Harris after nationwide FAA ground stop</title>
-    <link>https://aiattacknews.com/news/faa-nationwide-ground-stop.html</link>
-    <guid isPermaLink="false">aiattacknews:faa-nationwide-ground-stop:2026-12-02</guid>
-    <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>The transportation secretary also asked for an audit of FAA oversight. He said the FAA had yet to receive network logs. L3Harris said agency staff had reviewed them on site. [No AI link established] Sources: US Department of Transportation, Reuters, December 2, commerce.senate.gov, FAA, modernskies.com, Reuters.</description>
   </item>
 </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:22:54-05:00",
+ "updated": "2026-12-02T21:04:55-05:00",
  "count": 55,
  "incidents": [
   {
@@ -394,10 +394,10 @@
    "type": "disruption",
    "aiRole": "Governor described agent swarms; AI role unverified",
    "aiLink": "suspected",
-   "title": "Ghana directs taxpayers to 23 banks as digital payments remain disrupted",
-   "summary": "Taxpayers and importers can pay in person while some online transfers remain unavailable. The central bank says it has found no indication that customer deposits were compromised.",
+   "title": "Ghana says suspended online banking services will return after security checks",
+   "summary": "Some digital transfers remain unavailable. Taxpayers and importers can pay in person at 23 designated banks while the affected platforms undergo checks.",
    "notes": [],
-   "status": "Some payment services disrupted; in-person tax payments available",
+   "status": "Security assessment underway before affected services reopen",
    "severity": "critical",
    "target": "Financial service providers in Ghana",
    "activity": "Weekend of Nov 28–29, 2026",
@@ -409,6 +409,10 @@
    },
    "story": "/news/ghana-bank-payments-disruption.html",
    "sources": [
+    {
+     "label": "JoyNews interview with Ghana’s Cyber Security Authority",
+     "url": "https://www.myjoyonline.com/banks-online-platforms-to-be-restored-after-security-assessment-csa/"
+    },
     {
      "label": "Ghana Revenue Authority statement reported by Joy Business",
      "url": "https://www.myjoyonline.com/cybersecurity-incident-gra-advises-taxpayers-and-importers-to-pay-taxes-directly-at-premises-of-23-banks/"

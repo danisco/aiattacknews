@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 01:22:54 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 02:04:55 GMT</lastBuildDate>
   <item>
     <title>US agencies say AI labs found weaknesses in some encryption, urge faster post-quantum move</title>
     <link>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</link>
@@ -16,12 +16,12 @@
     <description>NSA, CISA and the White House cyber office said frontier AI companies privately disclosed discoveries affecting some encryption in use, but see no immediate, widespread threat. NSA urged faster post-quantum moves. The UK NCSC said Anthropic's related lattice research does not threaten ML-KEM or ML-DSA. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK).</description>
   </item>
   <item>
-    <title>Ghana directs taxpayers to 23 banks as digital payments remain disrupted</title>
+    <title>Ghana says suspended online banking services will return after security checks</title>
     <link>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</link>
     <guid isPermaLink="false">aiattacknews:ghana-financial-system-2026:2026-12-02</guid>
     <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
     <category>Financial systems</category>
-    <description>Taxpayers and importers can pay in person while some online transfers remain unavailable. The central bank says it has found no indication that customer deposits were compromised. [Suspected, unconfirmed] Sources: Ghana Revenue Authority statement reported by Joy Business, JoyNews Research on payment services, Bank of Ghana public notice, Governor Johnson Asiama’s November 28 address, BBC News.</description>
+    <description>Some digital transfers remain unavailable. Taxpayers and importers can pay in person at 23 designated banks while the affected platforms undergo checks. [Suspected, unconfirmed] Sources: JoyNews interview with Ghana’s Cyber Security Authority, Ghana Revenue Authority statement reported by Joy Business, JoyNews Research on payment services, Bank of Ghana public notice, Governor Johnson Asiama’s November 28 address, BBC News.</description>
   </item>
   <item>
     <title>Japanese hospitals suspend online bookings after Medical Note breach</title>

@@ -6,10 +6,16 @@ name: Collect leads
 # Leads only: it never publishes a story. The only thing it may commit to main is the automatic threat-level
 # review (scripts/review.mjs): when the level changes under the published rule, or when the review stamp baked
 # into the page is more than 3 hours old. Everything else stays on `inbox`.
+# GitHub's schedule event is best-effort and can miss slots; cron minutes were shifted (from 7/22/37/52)
+# so the default-branch schedule re-registers. Auto-publish completion is a zero-cost fallback trigger.
+# The editor routine still dispatches this workflow when the newest run is more than 30 minutes old.
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Auto-publish"]
+    types: [completed]
 permissions:
   contents: write
 concurrency:

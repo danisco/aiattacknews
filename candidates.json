@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "b0a67223f62e",
+   "url": "https://bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T13:30:00.000Z",
+   "firstSeen": "2026-12-03T14:22:36.954Z",
+   "aiTerms": [
+    "copilot",
+    "prompt injection",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks click copilot data enabled microsoft theft zero"
+  },
+  {
    "id": "e3a15fa83a76",
    "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
@@ -2387,6 +2408,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 121,
- "updated": "2026-12-03T13:21:49.536Z"
+ "count": 122,
+ "updated": "2026-12-03T14:22:36.954Z"
 }

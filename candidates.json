@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "d255b65f8b58",
+   "url": "https://wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings",
+   "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T19:07:46.000Z",
+   "firstSeen": "2026-12-03T19:15:29.152Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "encryption tech understand warnings"
+  },
+  {
    "id": "e1d559ef09a5",
    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
@@ -2468,6 +2487,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 125,
- "updated": "2026-12-03T18:21:13.943Z"
+ "count": 126,
+ "updated": "2026-12-03T19:15:29.152Z"
 }

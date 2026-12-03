@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "dbeb687fabb4",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T15:15:00.000Z",
+   "firstSeen": "2026-12-03T16:22:02.974Z",
+   "aiTerms": [
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agency anthropic confirms cyber encryption from research separate threat"
+  },
+  {
    "id": "b0a67223f62e",
    "url": "https://bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
@@ -2389,6 +2408,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 121,
- "updated": "2026-12-03T15:14:40.488Z"
+ "count": 122,
+ "updated": "2026-12-03T16:22:02.974Z"
 }

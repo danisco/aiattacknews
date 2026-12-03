@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e3a15fa83a76",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T12:34:55.000Z",
+   "firstSeen": "2026-12-03T13:21:49.536Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks exploit from hackers lessons real reveals webinar world"
+  },
+  {
    "id": "7a50dec380a2",
    "url": "https://wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security",
    "title": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security",
@@ -2365,30 +2384,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack commission confirms cyber driven european offline systems took"
-  },
-  {
-   "id": "3cf6b63faf9d",
-   "url": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable",
-   "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
-   "source": "Check Point Research",
-   "sourceId": "checkpoint-research",
-   "official": false,
-   "vendor": true,
-   "published": "2026-11-19T13:19:10.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "llms",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "asymmetry doom gatekeeper llms makes more paradox powerful that vulnerable years"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 121,
- "updated": "2026-12-03T12:14:47.365Z"
+ "updated": "2026-12-03T13:21:49.536Z"
 }

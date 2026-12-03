@@ -21,52 +21,52 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "f408cb2d02425bebd80b8a3c83836a7e",
-   "lastModified": "Thu, 03 Dec 2026 17:15:19 GMT"
+   "etag": "54fad9b46348b3c8820ea1325de7ca71",
+   "lastModified": "Thu, 03 Dec 2026 18:15:21 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Thu, 3 Dec 2026 16:05:25 GMT"
+   "lastModified": "Thu, 3 Dec 2026 17:43:58 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
    "lastModified": "Thu, 03 Dec 2026 16:51:40 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Thu, 03 Dec 2026 17:17:42 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"fd365d02c13ed4135ff33f4789f31548\"",
    "lastModified": "Thu, 03 Dec 2026 16:45:51 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 03 Dec 2026 17:18:57 GMT"
+   "lastModified": "Thu, 03 Dec 2026 18:21:16 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"b6005a3d81b83e2e405bf48cb43fb756\"",
-   "lastModified": "Thu, 03 Dec 2026 17:17:30 GMT"
+   "etag": "W/\"44ea54e667e33a4cb5c17454861d0e2c\"",
+   "lastModified": "Thu, 03 Dec 2026 18:10:01 GMT"
   },
   "microsoft-security": {
-   "lastStatus": 304,
-   "etag": "\"2a55f9e3021c94eaeac7abf5afe5d8e9-gzip\"",
-   "lastModified": "Thu, 03 Dec 2026 02:34:30 GMT"
+   "lastStatus": 200,
+   "etag": "\"d218198fd034041f5e885d0eac26f3eb-gzip\"",
+   "lastModified": "Thu, 03 Dec 2026 17:07:20 GMT"
   },
   "unit42": {
-   "lastStatus": 304,
-   "etag": "\"550d94aaece1d1df10c6a8ddfd1f233e-gzip\"",
-   "lastModified": "Wed, 02 Dec 2026 23:00:38 GMT"
+   "lastStatus": 200,
+   "etag": "\"5c0ebda3c548f679af838a02b24d5677-gzip\"",
+   "lastModified": "Thu, 03 Dec 2026 18:12:58 GMT"
   },
   "talos": {
-   "lastStatus": 304,
-   "etag": "W/\"9e911-LmGIWy8pQhspzkBKSm5LnWnIchA\""
+   "lastStatus": 200,
+   "etag": "W/\"9e923-6giF7nEGy9KcKQSJrO53SIn5xQ8\""
   },
   "eset": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 03 Dec 2026 17:18:59 GMT"
+   "lastModified": "Thu, 03 Dec 2026 18:19:40 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

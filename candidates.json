@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "e1d559ef09a5",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T17:04:49.000Z",
+   "firstSeen": "2026-12-03T18:21:13.943Z",
+   "aiTerms": [
+    "mcp servers",
+    "claude",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "claude crypto cursor fake github malware servers stealing target users with"
+  },
+  {
    "id": "b05b887b7baf",
    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
@@ -815,6 +836,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "black cybersecurity moment october this"
+  },
+  {
+   "id": "f63df77f51ba",
+   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point",
+   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-01T21:45:59.000Z",
+   "firstSeen": "2026-12-03T18:21:13.943Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic attacks decisions demand faster incident point response tipping"
   },
   {
    "id": "ee4a8dc06953",
@@ -2427,6 +2468,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 123,
- "updated": "2026-12-03T17:18:53.934Z"
+ "count": 125,
+ "updated": "2026-12-03T18:21:13.943Z"
 }

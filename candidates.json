@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "29299c96e1e9",
+   "url": "https://helpnetsecurity.com/2026/12/03/isc2-cissp-certification",
+   "title": "30 years of change. One credential still leads",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-03T06:00:32.000Z",
+   "firstSeen": "2026-12-03T06:17:37.202Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "change credential leads still years"
+  },
+  {
    "id": "c8708c9573cc",
    "url": "https://darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
    "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
@@ -2171,6 +2190,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 110,
- "updated": "2026-12-02T23:13:34.008Z"
+ "count": 111,
+ "updated": "2026-12-03T06:17:37.202Z"
 }

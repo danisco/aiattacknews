@@ -48,28 +48,4 @@
       <news:title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/artex-agent-hacked-by-its-targets.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Researchers turn the ARTEX AI attack agent against the machine it runs on</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/aisi-zero-energy-astra-cyber-range.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>UK institute says two OpenAI models solved its hardest simulated network attack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/microsoft-cyberstrikeai-isp-intrusion.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Microsoft ties an AI-assisted break-in at an internet provider to a CyberStrikeAI console</news:title>
-    </news:news>
-  </url>
 </urlset>

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T16:25:39-05:00",
+ "updated": "2026-12-04T18:18:58-05:00",
  "items": [
+  {
+   "id": "china-linked-hackers-artex-us-agencies-nyt",
+   "date": "2026-12-04",
+   "title": "US officials point to China-linked hackers using the Artex AI tool in CIA, FBI and USDA intrusions",
+   "summary": "Unnamed US officials told The New York Times that hackers tied to China most likely carried out recent break-ins at systems used by the CIA, the FBI and the Agriculture Department, aided by an AI hacking tool. The Verge, citing the Times, says the tool is the open-source Artex platform. No agency has confirmed the attribution.",
+   "section": "AI-assisted attacks",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports"
+    }
+   ],
+   "updated": "2026-12-04",
+   "internal": true,
+   "url": "/news/china-linked-hackers-artex-us-agencies-nyt.html",
+   "incident": "china-linked-hackers-artex-us-agencies-nyt-2026",
+   "auto": true,
+   "publishedAt": "2026-12-04T18:18:58-05:00"
+  },
   {
    "id": "aba-website-offline-ai-powered-activity",
    "date": "2026-12-04",

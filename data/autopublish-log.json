@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "china-linked-hackers-artex-us-agencies-nyt",
+   "at": "2026-12-04T18:18:58-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports"
+   ]
+  },
+  {
    "id": "aba-website-offline-ai-powered-activity",
    "at": "2026-12-04T16:25:39-05:00",
    "aiLink": "claimed",

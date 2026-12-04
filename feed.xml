@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 21:25:39 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 23:18:58 GMT</lastBuildDate>
+  <item>
+    <title>US officials point to China-linked hackers using the Artex AI tool in CIA, FBI and USDA intrusions</title>
+    <link>https://aiattacknews.com/news/china-linked-hackers-artex-us-agencies-nyt.html</link>
+    <guid isPermaLink="false">aiattacknews:china-linked-hackers-artex-us-agencies-nyt:2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Unnamed US officials told The New York Times that hackers tied to China most likely carried out recent break-ins at systems used by the CIA, the FBI and the Agriculture Department, aided by an AI hacking tool. The Verge, citing the Times, says the tool is the open-source Artex platform. No agency has confirmed the attribution. [Suspected, unconfirmed] Sources: The New York Times, The Verge.</description>
+  </item>
   <item>
     <title>American Bar Association keeps its website offline, blaming AI-powered malicious activity</title>
     <link>https://aiattacknews.com/news/aba-website-offline-ai-powered-activity.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI involvement suspected</category>
     <description>Researchers observed people directing the intrusions and suspect AI helped automate some tasks. They could not identify the operator or its motive. [AI role unverified] Sources: GreyNoise.</description>
-  </item>
-  <item>
-    <title>Microsoft sets one-hour recovery goal after outage left customers without email</title>
-    <link>https://aiattacknews.com/news/microsoft-365-outage-code-red.html</link>
-    <guid isPermaLink="false">aiattacknews:microsoft-365-outage-code-red:2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>Internal memos reviewed by Reuters describe a “Code Red” effort to shorten future outages. Microsoft traced the November 12–13 disruption to a Windows defect. [No AI link established] Sources: Reuters, tianyin.github.io.</description>
   </item>
 </channel>
 </rss>

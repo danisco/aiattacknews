@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-04T16:25:39-05:00",
- "count": 60,
+ "updated": "2026-12-04T18:18:58-05:00",
+ "count": 61,
  "incidents": [
+  {
+   "id": "china-linked-hackers-artex-us-agencies-nyt-2026",
+   "date": "2026-12-04",
+   "type": "agent",
+   "aiRole": "Officials cited by The New York Times suspect the Artex AI hacking framework was used in the intrusions",
+   "aiLink": "suspected",
+   "title": "China-linked hackers suspected of using Artex AI tool against CIA, FBI and USDA systems",
+   "summary": "According to US officials quoted anonymously by The New York Times on Dec. 4, 2026, China-affiliated hackers are the most likely culprits behind several recent intrusions into government systems used by the CIA, the FBI and the Department of Agriculture, carried out with an advanced AI hacking tool. The Verge reports that officials named the open-source Artex platform. How serious the breaches were is not clear.",
+   "notes": [
+    "Unconfirmed: the attribution to China-linked hackers and the use of Artex come from unnamed US officials speaking to The New York Times; no agency has confirmed either publicly.",
+    "Unconfirmed: the Times says it is unclear how significant the breaches were or whether China went beyond opportunistic probing."
+   ],
+   "status": "Under investigation; attribution reported by officials, not formally announced",
+   "severity": "high",
+   "target": "US government systems used by the CIA, FBI and Department of Agriculture",
+   "location": {
+    "label": "Washington, D.C., United States",
+    "lon": -77.04,
+    "lat": 38.9
+   },
+   "sources": [
+    {
+     "label": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports"
+    }
+   ],
+   "dateLabel": "Dec 4, 2026",
+   "story": "/news/china-linked-hackers-artex-us-agencies-nyt.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "aba-website-offline-ai-powered-activity-2026",
    "date": "2026-12-04",

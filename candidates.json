@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "66f5083adf4d",
+   "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security",
+   "title": "F5 to buy AI agent security firm Zenity for about $700 million",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T14:22:21.000Z",
+   "firstSeen": "2026-12-04T14:25:28.174Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "about agent firm million security zenity"
+  },
+  {
    "id": "93c434883adf",
    "url": "https://infosecurity-magazine.com/news/releak-vulnerabilities-microsoft",
    "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
@@ -2700,6 +2720,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 137,
- "updated": "2026-12-04T14:23:13.777Z"
+ "count": 138,
+ "updated": "2026-12-04T14:25:28.174Z"
 }

@@ -2796,28 +2796,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "everyone experts honey nearly right scheme susceptible trap warn"
-  },
-  {
-   "id": "976a01d36c82",
-   "url": "https://darkreading.com/cybersecurity-operations/security-words-matter",
-   "title": "In Security, Words Matter as Much as Tools — Maybe More",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-20T18:35:40.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "matter maybe more much security tools words"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 143,
- "updated": "2026-12-04T18:15:13.891Z"
+ "count": 142,
+ "updated": "2026-12-04T19:15:25.059Z"
 }

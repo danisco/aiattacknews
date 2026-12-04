@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "8c7df99845ca",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "title": "DoorDash says AI tools used to steal user data",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T16:47:00.000Z",
+   "firstSeen": "2026-12-04T17:18:37.874Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "data doordash says steal tools used user"
+  },
+  {
    "id": "dc00b031b3a2",
    "url": "https://securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -2775,28 +2794,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "matter maybe more much security tools words"
-  },
-  {
-   "id": "813ae3d9f9ad",
-   "url": "https://darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-   "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-20T17:04:04.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "industry missed nvidia rocks scandal what"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 142,
- "updated": "2026-12-04T16:23:10.568Z"
+ "updated": "2026-12-04T17:18:37.874Z"
 }

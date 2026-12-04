@@ -21,24 +21,24 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "44e26d48c57f821c1ee4eb31ef522d91",
-   "lastModified": "Fri, 04 Dec 2026 04:17:29 GMT"
+   "etag": "7d95f1dcbdcd85d1e71d3777073281ed",
+   "lastModified": "Fri, 04 Dec 2026 06:17:29 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Fri, 4 Dec 2026 03:52:39 GMT"
+   "lastModified": "Fri, 4 Dec 2026 05:39:35 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "W/\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
-   "lastModified": "Thu, 03 Dec 2026 16:51:40 GMT"
+   "lastStatus": 200,
+   "etag": "\"c10d2f6bc2610cee5f1db291cdb753c9\"",
+   "lastModified": "Fri, 04 Dec 2026 05:52:14 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Fri, 04 Dec 2026 01:06:06 GMT"
+   "lastStatus": 200,
+   "lastModified": "Fri, 04 Dec 2026 06:07:09 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,10 +47,10 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Fri, 04 Dec 2026 04:20:36 GMT"
+   "lastModified": "Fri, 04 Dec 2026 06:19:07 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"0f3276f843390bbc18011a5042daa8b7\"",
    "lastModified": "Fri, 04 Dec 2026 03:48:40 GMT"
   },
@@ -86,11 +86,11 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Fri, 04 Dec 2026 04:20:00 GMT"
+   "lastModified": "Fri, 04 Dec 2026 06:16:30 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 304,
-   "lastModified": "Thu, 03 Dec 2026 14:54:51 GMT"
+   "lastStatus": 200,
+   "lastModified": "Fri, 04 Dec 2026 06:05:26 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -111,8 +111,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"14cf-661c6681b2530-gzip\"",
-   "lastModified": "Fri, 04 Dec 2026 03:23:58 GMT"
+   "etag": "\"14cf-661c7eef7e2d3-gzip\"",
+   "lastModified": "Fri, 04 Dec 2026 05:13:15 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

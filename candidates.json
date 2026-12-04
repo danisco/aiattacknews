@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "2b53294bfda9",
+   "url": "https://helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security",
+   "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T06:00:15.000Z",
+   "firstSeen": "2026-12-04T06:19:05.640Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "checks flags iphone phone product scam security settings showcase signs"
+  },
+  {
+   "id": "3b45ef547ef4",
+   "url": "https://helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report",
+   "title": "AI has ended the assumption that an obscure OT device is a safe one",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T05:30:57.000Z",
+   "firstSeen": "2026-12-04T06:19:05.640Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assumption device ended obscure safe that"
+  },
+  {
    "id": "5a31efeaa633",
    "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -2525,6 +2563,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 128,
- "updated": "2026-12-04T01:14:54.711Z"
+ "count": 130,
+ "updated": "2026-12-04T06:19:05.640Z"
 }

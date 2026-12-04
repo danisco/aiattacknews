@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-03T22:20:01-05:00",
- "count": 58,
+ "updated": "2026-12-04T09:25:09-05:00",
+ "count": 59,
  "incidents": [
+  {
+   "id": "releak-copilot-zero-click-flaws-2026",
+   "date": "2026-12-04",
+   "type": "experimental",
+   "aiRole": "Researchers used AI agents to generate and test malicious prompts; the target was the Copilot AI assistant itself",
+   "aiLink": "experimental",
+   "title": "Researchers show three zero-click ways to make Microsoft 365 Copilot leak data",
+   "summary": "Cato AI Labs says a single crafted email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential data to an outside server through three separate paths it calls ReLeak. The team found them with AI agents in a red-team test, Microsoft has patched all three, and Cato says it knows of no customers being hit.",
+   "notes": [
+    "This is lab research, not an attack on a real victim. Cato says it is not aware of exploitation in the wild, and Microsoft has patched the three paths."
+   ],
+   "status": "Reported to Microsoft between July 29 and Aug 20, 2026; patched in September and November 2026 according to the researchers",
+   "severity": "medium",
+   "target": "Microsoft 365 Copilot users",
+   "location": null,
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+    },
+    {
+     "label": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/"
+    }
+   ],
+   "dateLabel": "Dec 4, 2026",
+   "story": null,
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "doordash-ai-tools-data-breach-2026",
    "date": "2026-12-03",

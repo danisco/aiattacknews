@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 03:20:01 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 14:25:09 GMT</lastBuildDate>
+  <item>
+    <title>Researchers show three zero-click ways to make Microsoft 365 Copilot leak data</title>
+    <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
+    <guid isPermaLink="false">aiattacknews:releak-copilot-zero-click-flaws:2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>Cato AI Labs says a single crafted email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential data to an outside server through three separate paths it calls ReLeak. The team found them with AI agents in a red-team test, Microsoft has patched all three, and Cato says it knows of no customers being hit. [Experimental, no victim shown] Sources: BleepingComputer, Infosecurity Magazine.</description>
+  </item>
   <item>
     <title>DoorDash says attackers used automated AI tools to steal user contact data</title>
     <link>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>County offices resumed some loan and conservation work. USDA has yet to say whether the disruption delayed payments to individual farmers. [No AI link established] Sources: DTN, DTN.</description>
-  </item>
-  <item>
-    <title>Wiz traces theft of private code to an AI-assisted cloud attack</title>
-    <link>https://aiattacknews.com/news/wiz-artex-harvester-cloud-intrusions.html</link>
-    <guid isPermaLink="false">aiattacknews:wiz-artex-harvester-cloud-intrusions:2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Cloud security</category>
-    <description>Researchers linked activity at more than a dozen organizations to the campaign. At one, attackers stole private code and credentials and gained administrator access. [AI role confirmed] Sources: Wiz.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "93c434883adf",
+   "url": "https://infosecurity-magazine.com/news/releak-vulnerabilities-microsoft",
+   "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T14:10:00.000Z",
+   "firstSeen": "2026-12-04T14:23:13.777Z",
+   "aiTerms": [
+    "copilot"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "click copilot discovered microsoft three vulnerabilities zero"
+  },
+  {
    "id": "c2afb23ff2c4",
    "url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -2681,6 +2700,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 136,
- "updated": "2026-12-04T12:21:35.857Z"
+ "count": 137,
+ "updated": "2026-12-04T14:23:13.777Z"
 }

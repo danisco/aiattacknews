@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "fb2194c8e103",
+   "url": "https://bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T15:00:10.000Z",
+   "firstSeen": "2026-12-04T15:15:49.656Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attackers hacking lowers tinkerers vibe"
+  },
+  {
+   "id": "bcab47825b16",
+   "url": "https://infosecurity-magazine.com/news/doordash-ai-attack-data-breached",
+   "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T15:00:00.000Z",
+   "firstSeen": "2026-12-04T15:15:49.656Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack breached customer data doordash"
+  },
+  {
    "id": "66f5083adf4d",
    "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security",
    "title": "F5 to buy AI agent security firm Zenity for about $700 million",
@@ -2720,6 +2758,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 138,
- "updated": "2026-12-04T14:25:28.174Z"
+ "count": 140,
+ "updated": "2026-12-04T15:15:49.656Z"
 }

@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "id": "92fb559cd08d",
+   "url": "https://csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
+   "title": "How CSOs can outrun the vulnerability tsunami",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T10:03:03.000Z",
+   "firstSeen": "2026-12-04T10:14:26.526Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "csos outrun tsunami vulnerability"
+  },
+  {
+   "id": "f6de395a067f",
+   "url": "https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools",
+   "title": "DoorDash breached by attackers using AI, user data accessed",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T09:35:54.000Z",
+   "firstSeen": "2026-12-04T10:14:26.526Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accessed attackers breached data doordash user using"
+  },
+  {
+   "id": "dcfb95d4ca1e",
+   "url": "https://helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection",
+   "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T09:17:04.000Z",
+   "firstSeen": "2026-12-04T10:14:26.526Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "llms",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic flaws linux macos previously rust tests uncover undisclosed"
+  },
+  {
    "id": "e2999f1a702b",
    "url": "https://csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
    "title": "What one political campaign’s inbox says about email security",
@@ -2582,6 +2643,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 131,
- "updated": "2026-12-04T09:20:59.247Z"
+ "count": 134,
+ "updated": "2026-12-04T10:14:26.526Z"
 }

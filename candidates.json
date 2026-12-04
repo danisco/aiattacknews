@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "c2afb23ff2c4",
+   "url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T11:50:11.000Z",
+   "firstSeen": "2026-12-04T12:21:35.857Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attack compromised doordash information user"
+  },
+  {
+   "id": "37dbaabe0bca",
+   "url": "https://helpnetsecurity.com/2026/12/04/method-140-million-funding",
+   "title": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T10:24:12.000Z",
+   "firstSeen": "2026-12-04T12:21:35.857Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyber defense deploy environments method million raises restricted security"
+  },
+  {
    "id": "92fb559cd08d",
    "url": "https://csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
    "title": "How CSOs can outrun the vulnerability tsunami",
@@ -2643,6 +2681,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 134,
- "updated": "2026-12-04T10:14:26.526Z"
+ "count": 136,
+ "updated": "2026-12-04T12:21:35.857Z"
 }

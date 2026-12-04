@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-03T11:56:11-05:00",
- "count": 57,
+ "updated": "2026-12-03T22:20:01-05:00",
+ "count": 58,
  "incidents": [
+  {
+   "id": "doordash-ai-tools-data-breach-2026",
+   "date": "2026-12-03",
+   "type": "assisted",
+   "aiRole": "DoorDash says the intruders used automated AI tools to gain access by exploiting a vulnerability",
+   "aiLink": "claimed",
+   "title": "DoorDash says attackers used automated AI tools to steal user contact data",
+   "summary": "DoorDash is notifying users that unauthorized actors, using what the company calls automated AI tools, exploited a vulnerability and took mostly contact details such as names, emails, phone numbers and delivery addresses between Oct 22 and Nov 25. The company says no passwords, card data or full bank details were exposed.",
+   "notes": [
+    "The AI link is DoorDash's own claim, made in its customer notice and help-center FAQ. The company has not said which AI tools were used, what the vulnerability was, or how the tools helped the intruders."
+   ],
+   "status": "Disclosed Dec 3, 2026; DoorDash says access was shut down, the flaw patched, law enforcement contacted and an outside security firm hired",
+   "severity": "high",
+   "target": "DoorDash users, including customers and some delivery drivers (Dashers)",
+   "location": null,
+   "sources": [
+    {
+     "label": "DoorDash Help Center",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    },
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+     "label": "Global News",
+     "url": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+    }
+   ],
+   "dateLabel": "Dec 3, 2026",
+   "story": "/news/doordash-ai-tools-data-breach.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "eu-meta-dsa-deepfake-scam-ads-2026",
    "date": "2026-12-03",

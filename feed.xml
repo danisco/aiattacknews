@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 16:56:11 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 03:20:01 GMT</lastBuildDate>
+  <item>
+    <title>DoorDash says attackers used automated AI tools to steal user contact data</title>
+    <link>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</link>
+    <guid isPermaLink="false">aiattacknews:doordash-ai-tools-data-breach:2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>DoorDash is notifying users that unauthorized actors, using what the company calls automated AI tools, exploited a vulnerability and took mostly contact details such as names, emails, phone numbers and delivery addresses between Oct 22 and Nov 25. The company says no passwords, card data or full bank details were exposed. [Victim says AI was used] Sources: DoorDash Help Center, BleepingComputer, Global News.</description>
+  </item>
   <item>
     <title>EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes</title>
     <link>https://aiattacknews.com/news/eu-meta-dsa-deepfake-scam-ads.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Cloud security</category>
     <description>Researchers linked activity at more than a dozen organizations to the campaign. At one, attackers stole private code and credentials and gained administrator access. [AI role confirmed] Sources: Wiz.</description>
-  </item>
-  <item>
-    <title>JFrog: an ARTEX agent published a credential-stealing model on Hugging Face and leaked its own keys</title>
-    <link>https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/</link>
-    <guid isPermaLink="false">aiattacknews:hf-artex-model-2026:2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI supply chain</category>
-    <description>JFrog researchers said a new account uploaded a fake 1B "fine-tuned" model whose files ran a credential stealer on load. The first stolen secrets belonged to the ARTEX agent that built the model. Hugging Face disabled the campaign's repositories after JFrog's report. [Researcher reported] Sources: JFrog Security Research.</description>
   </item>
 </channel>
 </rss>

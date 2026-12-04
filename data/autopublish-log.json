@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "doordash-ai-tools-data-breach",
+   "at": "2026-12-03T22:20:01-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+   ]
+  },
+  {
    "id": "eu-meta-dsa-deepfake-scam-ads",
    "at": "2026-12-03T10:16:09-05:00",
    "aiLink": "reported",

@@ -2757,48 +2757,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "getting just outages started"
-  },
-  {
-   "id": "6e086317ffb3",
-   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-   "source": "Ars Technica Security",
-   "sourceId": "arstechnica-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-20T20:59:08.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "llms"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "canaries chain disaster into plants privacy researcher supply surfaced"
-  },
-  {
-   "id": "ee805bbdebf9",
-   "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now",
-   "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-20T20:58:29.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "everyone experts honey nearly right scheme susceptible trap warn"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 142,
- "updated": "2026-12-04T19:15:25.059Z"
+ "count": 140,
+ "updated": "2026-12-04T21:23:10.141Z"
 }

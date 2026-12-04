@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "dc00b031b3a2",
+   "url": "https://securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T15:13:53.000Z",
+   "firstSeen": "2026-12-04T16:23:10.568Z",
+   "aiTerms": [
+    "ai",
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted bugs exploited hacking linux news other plc2shell veeam vulnerabilities"
+  },
+  {
    "id": "fb2194c8e103",
    "url": "https://bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -57,6 +77,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "about agent firm million security zenity"
+  },
+  {
+   "id": "27e3209c884d",
+   "url": "https://darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T14:14:58.000Z",
+   "firstSeen": "2026-12-04T16:23:10.568Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "armor cracks cryptographic finds migration mounts pressure"
   },
   {
    "id": "93c434883adf",
@@ -2758,6 +2797,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 140,
- "updated": "2026-12-04T15:15:49.656Z"
+ "count": 142,
+ "updated": "2026-12-04T16:23:10.568Z"
 }

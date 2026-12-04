@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e2999f1a702b",
+   "url": "https://csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
+   "title": "What one political campaign’s inbox says about email security",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T09:00:00.000Z",
+   "firstSeen": "2026-12-04T09:20:59.247Z",
+   "aiTerms": [
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "about campaign email inbox political says security what"
+  },
+  {
    "id": "2b53294bfda9",
    "url": "https://helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security",
    "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
@@ -2563,6 +2582,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 130,
- "updated": "2026-12-04T06:19:05.640Z"
+ "count": 131,
+ "updated": "2026-12-04T09:20:59.247Z"
 }

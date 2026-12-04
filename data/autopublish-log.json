@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "aba-website-offline-ai-powered-activity",
+   "at": "2026-12-04T16:25:39-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+   ]
+  },
+  {
    "id": "releak-copilot-zero-click-flaws",
    "at": "2026-12-04T09:25:09-05:00",
    "aiLink": "experimental",

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/aba-website-offline-ai-powered-activity.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>American Bar Association keeps its website offline, blaming AI-powered malicious activity</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

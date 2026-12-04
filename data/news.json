@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T09:25:09-05:00",
+ "updated": "2026-12-04T16:25:39-05:00",
  "items": [
+  {
+   "id": "aba-website-offline-ai-powered-activity",
+   "date": "2026-12-04",
+   "title": "American Bar Association keeps its website offline, blaming AI-powered malicious activity",
+   "summary": "The ABA says it took its website down on Nov. 24 after a high volume of what it calls AI-powered malicious activity, and it has given no date for a return. It has not said how AI was used or whether any data was taken.",
+   "section": "AI-assisted attacks",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    }
+   ],
+   "updated": "2026-12-04",
+   "internal": true,
+   "url": "/news/aba-website-offline-ai-powered-activity.html",
+   "incident": "aba-website-offline-ai-powered-activity-2026",
+   "auto": true,
+   "publishedAt": "2026-12-04T16:25:39-05:00"
+  },
   {
    "id": "releak-copilot-zero-click-flaws",
    "date": "2026-12-04",

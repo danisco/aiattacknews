@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 14:25:09 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 21:25:39 GMT</lastBuildDate>
+  <item>
+    <title>American Bar Association keeps its website offline, blaming AI-powered malicious activity</title>
+    <link>https://aiattacknews.com/news/aba-website-offline-ai-powered-activity.html</link>
+    <guid isPermaLink="false">aiattacknews:aba-website-offline-ai-powered-activity:2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>The ABA says it took its website down on Nov. 24 after a high volume of what it calls AI-powered malicious activity, and it has given no date for a return. It has not said how AI was used or whether any data was taken. [Victim says AI was used] Sources: BleepingComputer, The Record.</description>
+  </item>
   <item>
     <title>Researchers show three zero-click ways to make Microsoft 365 Copilot leak data</title>
     <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>Internal memos reviewed by Reuters describe a “Code Red” effort to shorten future outages. Microsoft traced the November 12–13 disruption to a Windows defect. [No AI link established] Sources: Reuters, tianyin.github.io.</description>
-  </item>
-  <item>
-    <title>Some USDA farm office systems return after cybersecurity shutdown</title>
-    <link>https://aiattacknews.com/news/usda-farm-office-systems.html</link>
-    <guid isPermaLink="false">aiattacknews:usda-farm-office-systems:2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>County offices resumed some loan and conservation work. USDA has yet to say whether the disruption delayed payments to individual farmers. [No AI link established] Sources: DTN, DTN.</description>
   </item>
 </channel>
 </rss>

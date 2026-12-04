@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-04T09:25:09-05:00",
- "count": 59,
+ "updated": "2026-12-04T16:25:39-05:00",
+ "count": 60,
  "incidents": [
+  {
+   "id": "aba-website-offline-ai-powered-activity-2026",
+   "date": "2026-12-04",
+   "type": "disruption",
+   "aiRole": "The ABA says the activity was AI-powered; it has not described what the AI did",
+   "aiLink": "claimed",
+   "title": "American Bar Association website offline after what it calls AI-powered malicious activity",
+   "summary": "The American Bar Association says it shut its own website down on Nov. 24, 2026 in response to a large wave of malicious traffic it calls AI-powered, and the site was still down on Dec. 4 while remediation and testing continued. Online membership renewals are suspended. The ABA has not explained the AI element or said whether systems were breached.",
+   "notes": [
+    "Claimed: the AI-powered description comes from the ABA itself; neither outlet independently verified how AI was involved.",
+    "Alleged: a source told BleepingComputer the ABA suffered a breach and received an extortion demand; BleepingComputer could not verify this and the ABA declined to address it."
+   ],
+   "status": "Website offline since Nov. 24, 2026; no restoration date given as of Dec. 4",
+   "severity": "medium",
+   "target": "American Bar Association website (legal professional body)",
+   "location": {
+    "label": "United States",
+    "lon": -98.6,
+    "lat": 39.8
+   },
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+    },
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    }
+   ],
+   "dateLabel": "Dec 4, 2026",
+   "story": "/news/aba-website-offline-ai-powered-activity.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "releak-copilot-zero-click-flaws-2026",
    "date": "2026-12-04",

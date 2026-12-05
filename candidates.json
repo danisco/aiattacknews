@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "615036abdf2c",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-05T11:16:48.000Z",
+   "firstSeen": "2026-12-05T12:17:35.266Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cybersecurity state"
+  },
+  {
    "id": "7c960bcaf5fc",
    "url": "https://csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
    "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
@@ -2779,6 +2798,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 141,
- "updated": "2026-12-04T22:14:01.516Z"
+ "count": 142,
+ "updated": "2026-12-05T12:17:35.266Z"
 }

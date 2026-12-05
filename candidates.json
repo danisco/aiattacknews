@@ -2776,28 +2776,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "access agents discovery flaw from minutes root"
-  },
-  {
-   "id": "c6d77569c174",
-   "url": "https://wired.com/story/brace-yourself-for-years-of-outage-chaos",
-   "title": "The Outages Are Just Getting Started",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-21T13:00:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "getting just outages started"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 142,
- "updated": "2026-12-05T12:17:35.266Z"
+ "count": 141,
+ "updated": "2026-12-05T13:14:55.989Z"
 }

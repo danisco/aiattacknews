@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "d256ccd11961",
+   "url": "https://securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-05T18:48:22.000Z",
+   "firstSeen": "2026-12-05T18:56:54.498Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "ahead british catastrophic chief cyber disruption risks warns"
+  },
+  {
    "id": "adfec11ac3ac",
    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -2799,6 +2819,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 142,
- "updated": "2026-12-05T18:17:32.089Z"
+ "count": 143,
+ "updated": "2026-12-05T18:56:54.498Z"
 }

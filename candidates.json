@@ -79,6 +79,44 @@
    "titleKey": "credentials exploited flaw jetbrains steal teamcity wild"
   },
   {
+   "id": "a4eb492b75f1",
+   "url": "https://darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T18:59:17.000Z",
+   "firstSeen": "2026-12-05T20:21:24.989Z",
+   "aiTerms": [
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "about change cybersecurity everything frontier models nothing"
+  },
+  {
+   "id": "245779293662",
+   "url": "https://darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-04T18:15:04.000Z",
+   "firstSeen": "2026-12-05T20:21:24.989Z",
+   "aiTerms": [
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "frontier guide model security skeptic speculation"
+  },
+  {
    "id": "c498cc24d6b3",
    "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline",
    "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
@@ -2819,6 +2857,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 143,
- "updated": "2026-12-05T18:56:54.498Z"
+ "count": 145,
+ "updated": "2026-12-05T20:21:24.989Z"
 }

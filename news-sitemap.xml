@@ -17,6 +17,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://aiattacknews.com/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>AWS honeypot logs suspected AI agent running a 94-step intrusion attempt in under 13 minutes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:18:58-05:00",
+ "updated": "2026-12-05T08:16:54-05:00",
  "items": [
   {
    "id": "china-linked-hackers-artex-us-agencies-nyt",
@@ -72,6 +72,34 @@
    "incident": "releak-copilot-zero-click-flaws-2026",
    "auto": true,
    "publishedAt": "2026-12-04T09:25:09-05:00"
+  },
+  {
+   "id": "aws-madpot-ai-agent-94-action-honeypot-intrusion",
+   "date": "2026-12-03",
+   "title": "AWS honeypot logs suspected AI agent running a 94-step intrusion attempt in under 13 minutes",
+   "summary": "AWS says a decoy MCP server in its MadPot honeypot network was worked over by what it judges, with moderate confidence, to be an autonomous AI agent: it stole fake cloud credentials, set up persistence and tried five ways to pull out data in 12.7 minutes. No real customer was hit.",
+   "section": "AI-assisted attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "AWS (Amy Herzog, CISO)",
+     "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+    },
+    {
+     "name": "AWS Japan blog (translation of the AWS post)",
+     "url": "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+    }
+   ],
+   "updated": "2026-12-03",
+   "internal": true,
+   "url": "/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html",
+   "incident": "aws-madpot-ai-agent-94-action-honeypot-intrusion-2026",
+   "auto": true,
+   "publishedAt": "2026-12-05T08:16:54-05:00"
   },
   {
    "id": "doordash-ai-tools-data-breach",

@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "aws-madpot-ai-agent-94-action-honeypot-intrusion",
+   "at": "2026-12-05T08:16:54-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+    "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/",
+    "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+   ]
+  },
+  {
    "id": "china-linked-hackers-artex-us-agencies-nyt",
    "at": "2026-12-04T18:18:58-05:00",
    "aiLink": "suspected",

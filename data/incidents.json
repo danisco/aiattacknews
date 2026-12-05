@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T18:18:58-05:00",
- "count": 61,
+ "updated": "2026-12-05T08:16:54-05:00",
+ "count": 62,
  "incidents": [
   {
    "id": "china-linked-hackers-artex-us-agencies-nyt-2026",
@@ -99,6 +99,41 @@
    ],
    "dateLabel": "Dec 4, 2026",
    "story": null,
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "aws-madpot-ai-agent-94-action-honeypot-intrusion-2026",
+   "date": "2026-12-03",
+   "type": "agent",
+   "aiRole": "AI agent",
+   "aiLink": "reported",
+   "title": "Suspected autonomous AI agent attacks AWS decoy MCP server",
+   "summary": "AWS reports that an agent read the undocumented tools on a MadPot sensor posing as an MCP server, used one to grab decoy cloud credentials within 348 milliseconds, then carried out 94 actions over 12.7 minutes, including persistence, cloud resource discovery, a Bedrock API key request and five exfiltration attempts using synthetic data.",
+   "notes": [
+    "AWS rates its conclusion that an AI agent was behind the activity as moderate confidence; it has not named who ran the agent.",
+    "The target was a honeypot sensor, not a real system, and the data involved was synthetic."
+   ],
+   "status": "Provider reported",
+   "severity": "medium",
+   "target": "AWS MadPot honeypot sensor posing as an MCP server",
+   "location": null,
+   "sources": [
+    {
+     "label": "AWS (Amy Herzog, CISO)",
+     "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+    },
+    {
+     "label": "AWS Japan blog (translation of the AWS post)",
+     "url": "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/"
+    },
+    {
+     "label": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+    }
+   ],
+   "dateLabel": "Dec 3, 2026",
+   "story": "/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html",
    "disclosureDelay": null,
    "activity": "Dates not stated"
   },

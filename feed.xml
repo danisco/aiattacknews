@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 23:18:58 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:16:54 GMT</lastBuildDate>
   <item>
     <title>US officials point to China-linked hackers using the Artex AI tool in CIA, FBI and USDA intrusions</title>
     <link>https://aiattacknews.com/news/china-linked-hackers-artex-us-agencies-nyt.html</link>
@@ -30,6 +30,14 @@
     <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Cato AI Labs says a single crafted email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential data to an outside server through three separate paths it calls ReLeak. The team found them with AI agents in a red-team test, Microsoft has patched all three, and Cato says it knows of no customers being hit. [Experimental, no victim shown] Sources: BleepingComputer, Infosecurity Magazine.</description>
+  </item>
+  <item>
+    <title>AWS honeypot logs suspected AI agent running a 94-step intrusion attempt in under 13 minutes</title>
+    <link>https://aiattacknews.com/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html</link>
+    <guid isPermaLink="false">aiattacknews:aws-madpot-ai-agent-94-action-honeypot-intrusion:2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>AWS says a decoy MCP server in its MadPot honeypot network was worked over by what it judges, with moderate confidence, to be an autonomous AI agent: it stole fake cloud credentials, set up persistence and tried five ways to pull out data in 12.7 minutes. No real customer was hit. [Researcher reported] Sources: AWS (Amy Herzog, CISO), AWS Japan blog (translation of the AWS post), The Register.</description>
   </item>
   <item>
     <title>DoorDash says attackers used automated AI tools to steal user contact data</title>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>The FAA canceled its program delaying Chicago-bound flights. By 7:47 p.m. Central it listed general airborne arrival delays of 15 minutes or less. [No AI link established] Sources: FAA, ABC7 Chicago, Reuters, FAA.</description>
-  </item>
-  <item>
-    <title>GreyNoise finds data from 24 Check Point servers in campaign affecting at least 22 organizations</title>
-    <link>https://aiattacknews.com/news/greynoise-check-point-intrusions.html</link>
-    <guid isPermaLink="false">aiattacknews:greynoise-check-point-intrusions:2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI involvement suspected</category>
-    <description>Researchers observed people directing the intrusions and suspect AI helped automate some tasks. They could not identify the operator or its motive. [AI role unverified] Sources: GreyNoise.</description>
   </item>
 </channel>
 </rss>

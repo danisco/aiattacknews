@@ -20,7 +20,7 @@
    "lastStatus": 200
   },
   "bleepingcomputer": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "fc7eb7d4d6fb09cbebb5139313e9eadc",
    "lastModified": "Sat, 05 Dec 2026 20:19:11 GMT"
   },
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Sat, 05 Dec 2026 20:21:28 GMT"
+   "lastModified": "Sat, 05 Dec 2026 20:23:29 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"38207f0b689b1615bea24c07ae78ab27\"",
-   "lastModified": "Sat, 05 Dec 2026 19:23:29 GMT"
+   "etag": "W/\"c55a8665ad82a9144e979338a84478dd\"",
+   "lastModified": "Sat, 05 Dec 2026 20:22:48 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -85,7 +85,7 @@
    "lastModified": "Sat, 05 Dec 2026 01:25:06 GMT"
   },
   "computerweekly-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Sat, 05 Dec 2026 20:21:29 GMT"
   },
   "helpnetsecurity": {

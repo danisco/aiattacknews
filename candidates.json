@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "4e3a8ed43e49",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-05T20:22:40.000Z",
+   "firstSeen": "2026-12-05T20:23:27.521Z",
+   "aiTerms": [
+    "openai",
+    "anthropic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic aren cryptography immediate newfound openai threat vulnerabilities"
+  },
+  {
    "id": "d256ccd11961",
    "url": "https://securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead",
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -2857,6 +2878,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 145,
- "updated": "2026-12-05T20:21:24.989Z"
+ "count": 146,
+ "updated": "2026-12-05T20:23:27.521Z"
 }

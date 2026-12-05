@@ -40,36 +40,4 @@
       <news:title>Raksul says leaked Notion AI chats contained information on 3,929 people</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Eight tech companies back US call to speed up encryption upgrades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Ghana says suspended online banking services will return after security checks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/japan-medical-note-hospital-booking-breach.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Japanese hospitals suspend online bookings after Medical Note breach</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</news:title>
-    </news:news>
-  </url>
 </urlset>

@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "fbi-psa-super-intelligence-automated-attacks",
+   "at": "2026-12-05T13:19:17-05:00",
+   "aiLink": "confirmed",
+   "sources": [
+    "https://www.ic3.gov/PSA/2026/PSA261205",
+    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+   ]
+  },
+  {
    "id": "aws-madpot-ai-agent-94-action-honeypot-intrusion",
    "at": "2026-12-05T08:16:54-05:00",
    "aiLink": "reported",

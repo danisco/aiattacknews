@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 13:16:54 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:19:17 GMT</lastBuildDate>
+  <item>
+    <title>FBI public alert says AI agent frameworks now drive largely automated intrusions, adds law enforcement to target list</title>
+    <link>https://aiattacknews.com/news/fbi-psa-super-intelligence-automated-attacks.html</link>
+    <guid isPermaLink="false">aiattacknews:fbi-psa-super-intelligence-automated-attacks:2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Advisories</category>
+    <description>A Dec 5 FBI public service announcement says attackers have used ARTEX and similar agentic AI frameworks since at least October to run intrusions from scouting to data theft against government, law enforcement and other critical sectors. It lists 102 IP addresses and behavioral signs, and urges automated containment. [AI role confirmed] Sources: FBI IC3 (PSA I-120526-PSA), The Hacker News.</description>
+  </item>
   <item>
     <title>US officials point to China-linked hackers using the Artex AI tool in CIA, FBI and USDA intrusions</title>
     <link>https://aiattacknews.com/news/china-linked-hackers-artex-us-agencies-nyt.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>A person familiar with the inquiry told Reuters that investigators have found no sign of a breach of the two databases. FinCEN confirmed intruders reached some of its systems. [No AI link established] Sources: Reuters, theverge.com, fincen.gov.</description>
-  </item>
-  <item>
-    <title>O’Hare ground stop lifted after radar problem delays inbound flights</title>
-    <link>https://aiattacknews.com/news/chicago-ohare-radar-ground-stop.html</link>
-    <guid isPermaLink="false">aiattacknews:chicago-ohare-radar-ground-stop:2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>The FAA canceled its program delaying Chicago-bound flights. By 7:47 p.m. Central it listed general airborne arrival delays of 15 minutes or less. [No AI link established] Sources: FAA, ABC7 Chicago, Reuters, FAA.</description>
   </item>
 </channel>
 </rss>

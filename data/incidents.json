@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-05T08:16:54-05:00",
- "count": 62,
+ "updated": "2026-12-05T13:19:17-05:00",
+ "count": 63,
  "incidents": [
+  {
+   "id": "fbi-psa-super-intelligence-automated-attacks-2026",
+   "date": "2026-12-05",
+   "type": "advisory",
+   "aiRole": "The FBI says attackers use agentic AI frameworks, ARTEX among them, to automate intrusion steps from reconnaissance to exfiltration",
+   "aiLink": "confirmed",
+   "title": "FBI public alert says AI agent frameworks now drive largely automated intrusions, adds law enforcement to target list",
+   "summary": "A Dec 5 FBI public service announcement says attackers have used ARTEX and similar agentic AI frameworks since at least October to run intrusions from scouting to data theft against government, law enforcement and other critical sectors. It lists 102 IP addresses and behavioral signs, and urges automated containment.",
+   "notes": [
+    "The FBI names no victims and gives no count of incidents or successful break-ins.",
+    "The IP addresses are historical; the FBI says cloud addresses can be reassigned and should be checked against current telemetry before blocking."
+   ],
+   "status": "Advisory issued",
+   "severity": "high",
+   "target": "US government, law enforcement, critical infrastructure and private-sector organizations",
+   "location": {
+    "label": "United States",
+    "lon": -77.04,
+    "lat": 38.9
+   },
+   "sources": [
+    {
+     "label": "FBI IC3 (PSA I-120526-PSA)",
+     "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    }
+   ],
+   "dateLabel": "Dec 5, 2026",
+   "story": "/news/fbi-psa-super-intelligence-automated-attacks.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "china-linked-hackers-artex-us-agencies-nyt-2026",
    "date": "2026-12-04",

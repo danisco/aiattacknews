@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:19:17 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 20:23:09 GMT</lastBuildDate>
+  <item>
+    <title>OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning</title>
+    <link>https://aiattacknews.com/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html</link>
+    <guid isPermaLink="false">aiattacknews:openai-anthropic-confirm-ai-found-crypto-weaknesses:2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Advisories</category>
+    <description>In a joint statement, the two AI companies say researchers testing unreleased models separately found long-standing mathematical weaknesses in some widely used internet cryptography and reported them to the US government. They say post-quantum standards are not affected and there is no immediate public threat, but they are not naming the algorithms. [Experimental, no victim shown] Sources: OpenAI (joint statement with Anthropic), The Hacker News, The Verge.</description>
+  </item>
   <item>
     <title>FBI public alert says AI agent frameworks now drive largely automated intrusions, adds law enforcement to target list</title>
     <link>https://aiattacknews.com/news/fbi-psa-super-intelligence-automated-attacks.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>The New York Times reported that the breach also affected the National Geospatial-Intelligence Agency. Sources familiar with the intrusion suspected use of the AI tool ARTEX. [Suspected, unconfirmed] Sources: The New York Times, AP, Reuters, Nextgov/FCW.</description>
-  </item>
-  <item>
-    <title>No evidence of breach in two FinCEN databases, source tells Reuters</title>
-    <link>https://aiattacknews.com/news/fincen-unauthorized-access.html</link>
-    <guid isPermaLink="false">aiattacknews:fincen-unauthorized-access:2026-11-25</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>A person familiar with the inquiry told Reuters that investigators have found no sign of a breach of the two databases. FinCEN confirmed intruders reached some of its systems. [No AI link established] Sources: Reuters, theverge.com, fincen.gov.</description>
   </item>
 </channel>
 </rss>

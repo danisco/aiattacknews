@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-05T13:19:17-05:00",
- "count": 63,
+ "updated": "2026-12-05T15:23:09-05:00",
+ "count": 64,
  "incidents": [
+  {
+   "id": "openai-anthropic-confirm-ai-found-crypto-weaknesses-2026",
+   "date": "2026-12-05",
+   "type": "experimental",
+   "aiRole": "Unreleased AI models, during in-house testing by the two companies, surfaced weaknesses in existing public-key cryptography.",
+   "aiLink": "experimental",
+   "title": "OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning",
+   "summary": "In a joint statement, the two AI companies say researchers testing unreleased models separately found long-standing mathematical weaknesses in some widely used internet cryptography and reported them to the US government. They say post-quantum standards are not affected and there is no immediate public threat, but they are not naming the algorithms.",
+   "notes": [
+    "Lab finding during model testing. No attack or victim has been reported, and the affected algorithms have not been named."
+   ],
+   "status": "Disclosed to the US government; details withheld",
+   "severity": "medium",
+   "target": "Widely used internet cryptography (algorithms not named)",
+   "location": {
+    "label": "United States",
+    "lon": -77.04,
+    "lat": 38.9
+   },
+   "sources": [
+    {
+     "label": "OpenAI (joint statement with Anthropic)",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    }
+   ],
+   "dateLabel": "Dec 5, 2026",
+   "story": "/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "fbi-psa-super-intelligence-automated-attacks-2026",
    "date": "2026-12-05",

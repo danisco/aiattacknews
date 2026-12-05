@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/fbi-psa-super-intelligence-automated-attacks.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

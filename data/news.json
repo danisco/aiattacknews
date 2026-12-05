@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-05T13:19:17-05:00",
+ "updated": "2026-12-05T15:23:09-05:00",
  "items": [
+  {
+   "id": "openai-anthropic-confirm-ai-found-crypto-weaknesses",
+   "date": "2026-12-05",
+   "title": "OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning",
+   "summary": "In a joint statement, the two AI companies say researchers testing unreleased models separately found long-standing mathematical weaknesses in some widely used internet cryptography and reported them to the US government. They say post-quantum standards are not affected and there is no immediate public threat, but they are not naming the algorithms.",
+   "section": "Advisories",
+   "aiLink": "experimental",
+   "sources": [
+    {
+     "name": "OpenAI (joint statement with Anthropic)",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    }
+   ],
+   "updated": "2026-12-05",
+   "internal": true,
+   "url": "/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html",
+   "incident": "openai-anthropic-confirm-ai-found-crypto-weaknesses-2026",
+   "auto": true,
+   "publishedAt": "2026-12-05T15:23:09-05:00"
+  },
   {
    "id": "fbi-psa-super-intelligence-automated-attacks",
    "date": "2026-12-05",

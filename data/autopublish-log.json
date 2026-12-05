@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "openai-anthropic-confirm-ai-found-crypto-weaknesses",
+   "at": "2026-12-05T15:23:09-05:00",
+   "aiLink": "experimental",
+   "sources": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   ]
+  },
+  {
    "id": "fbi-psa-super-intelligence-automated-attacks",
    "at": "2026-12-05T13:19:17-05:00",
    "aiLink": "confirmed",

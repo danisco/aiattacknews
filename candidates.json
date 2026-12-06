@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "8c063fafacdd",
+   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration",
+   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-06T15:27:03.000Z",
+   "firstSeen": "2026-12-06T16:13:29.777Z",
+   "aiTerms": [
+    "openai",
+    "anthropic",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic cryptography immediate nonpublic openai presents public research their threat"
+  },
+  {
    "id": "81bd67227166",
    "url": "https://helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast",
    "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
@@ -2897,6 +2919,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 147,
- "updated": "2026-12-06T09:19:16.990Z"
+ "count": 148,
+ "updated": "2026-12-06T16:13:29.777Z"
 }

@@ -21,18 +21,18 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "22307ed6e7c4bff5473dbebb14840337",
-   "lastModified": "Sun, 06 Dec 2026 19:15:09 GMT"
+   "etag": "e389352308cf1b16bdb807ba1365567f",
+   "lastModified": "Sun, 06 Dec 2026 20:15:09 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Sun, 6 Dec 2026 19:14:52 GMT"
+   "lastModified": "Sun, 6 Dec 2026 20:19:35 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"7e027c23fa67927ad63c7ec2e6dfb10e\"",
    "lastModified": "Sun, 06 Dec 2026 19:09:35 GMT"
   },
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Sun, 06 Dec 2026 19:19:09 GMT"
+   "lastModified": "Sun, 06 Dec 2026 20:20:46 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"472e958d726aa402d91e79bb2497e918\"",
-   "lastModified": "Sun, 06 Dec 2026 18:33:09 GMT"
+   "etag": "W/\"8df2ebed30125f9cca865c944e689436\"",
+   "lastModified": "Sun, 06 Dec 2026 20:04:14 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -80,13 +80,13 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 304,
-   "etag": "W/\"b10ac0a728923354eab99ad48b5c184a\"",
-   "lastModified": "Sun, 06 Dec 2026 13:52:29 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"aed5e00721c8d90704446079c335ce25\"",
+   "lastModified": "Sun, 06 Dec 2026 20:09:40 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Sun, 06 Dec 2026 19:16:05 GMT"
+   "lastModified": "Sun, 06 Dec 2026 20:16:35 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -115,9 +115,9 @@
    "lastModified": "Sun, 06 Dec 2026 07:24:35 GMT"
   },
   "jfrog": {
-   "lastStatus": 304,
-   "etag": "W/\"483154db6a1cdf2e6b3eff5457daace6e3ec91e2\"",
-   "lastModified": "Wed, 02 Dec 2026 13:30:54 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"3dc028b301640c12796fe418f8d9aed4e234f6df\"",
+   "lastModified": "Sun, 06 Dec 2026 19:50:58 GMT"
   }
  }
 }

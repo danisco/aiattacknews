@@ -32,36 +32,4 @@
       <news:title>American Bar Association keeps its website offline, blaming AI-powered malicious activity</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>AWS honeypot logs suspected AI agent running a 94-step intrusion attempt in under 13 minutes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>DoorDash says attackers used automated AI tools to steal user contact data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/eu-meta-dsa-deepfake-scam-ads.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/raksul-notion-ai-fireworks-chat-exposure.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Raksul says leaked Notion AI chats contained information on 3,929 people</news:title>
-    </news:news>
-  </url>
 </urlset>

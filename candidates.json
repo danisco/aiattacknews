@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "81bd67227166",
+   "url": "https://helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast",
+   "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-06T09:00:13.000Z",
+   "firstSeen": "2026-12-06T09:19:16.990Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breach environment forecast github lipped patch review tight tuesday week"
+  },
+  {
    "id": "4e3a8ed43e49",
    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -2878,6 +2897,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 146,
- "updated": "2026-12-05T20:23:27.521Z"
+ "count": 147,
+ "updated": "2026-12-06T09:19:16.990Z"
 }

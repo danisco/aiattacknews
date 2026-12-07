@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "2f1f12f8b6d5",
+   "url": "https://csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html",
+   "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T12:08:05.000Z",
+   "firstSeen": "2026-12-07T12:20:53.684Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accelerate clock cryptography labs post quantum shift starts ticking"
+  },
+  {
+   "id": "2cf095239ef8",
+   "url": "https://helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing",
+   "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T11:55:53.000Z",
+   "firstSeen": "2026-12-07T12:20:53.684Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents anthropic digital escaping sandboxes tests their tripwires"
+  },
+  {
+   "id": "188447178aba",
+   "url": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift",
+   "title": "The FBI wants machine-speed defense. Can you trust the machine?",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T11:00:00.000Z",
+   "firstSeen": "2026-12-07T12:20:53.684Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "defense machine machine speed trust wants"
+  },
+  {
+   "id": "32930b5e3002",
+   "url": "https://infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber",
+   "title": "MI6 Boss Warns of “Complex Cyber Disruption Ahead”",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T10:00:00.000Z",
+   "firstSeen": "2026-12-07T12:20:53.684Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "ahead boss complex cyber disruption warns"
+  },
+  {
    "id": "c98abe70fa3c",
    "url": "https://csoonline.com/article/4257009/how-cisos-can-close-the-ai-skills-gap.html",
    "title": "How CISOs can close the AI skills gap",
@@ -3039,6 +3120,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 154,
- "updated": "2026-12-07T09:20:58.873Z"
+ "count": 158,
+ "updated": "2026-12-07T12:20:53.684Z"
 }

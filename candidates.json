@@ -61,6 +61,25 @@
    "titleKey": "apereo experienced hacker hacks hard open show source tools with"
   },
   {
+   "id": "138887a2efe2",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T13:44:30.000Z",
+   "firstSeen": "2026-12-07T15:23:40.808Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attackers close detection driven exploiting"
+  },
+  {
    "id": "2df48137da08",
    "url": "https://helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool",
    "title": "Google previews a tool to catch AI assistants running up your bills",
@@ -3201,6 +3220,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 162,
- "updated": "2026-12-07T14:28:23.935Z"
+ "count": 163,
+ "updated": "2026-12-07T15:23:40.808Z"
 }

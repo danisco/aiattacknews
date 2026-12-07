@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:04:28-05:00",
+ "updated": "2026-12-07T09:28:03-05:00",
  "cases": [
   {
    "id": "ms-isp-cyberstrikeai-2026",
@@ -26,38 +26,6 @@
     {
      "label": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    }
-   ]
-  },
-  {
-   "id": "cisa-agentic-frameworks-us-2026",
-   "date": "2026-11",
-   "dateLabel": "Observed as of Nov 2026",
-   "dateKind": "activity",
-   "confirmedOn": "2026-11-30",
-   "title": "CISA says it has responded to incidents driven by AI attack frameworks across the US",
-   "attacker": "Multiple actors, not named.",
-   "victim": "US federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure organizations.",
-   "aiKind": "agent",
-   "aiUse": "Agentic offensive frameworks (it names ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI) used to run intrusions faster and at larger scale.",
-   "basis": "government",
-   "basisText": "CISA alert, Nov 30, 2026: the agency says it has observed and responded to numerous incidents.",
-   "summary": "CISA says the frameworks do not change attackers' methods or the flaws they target. They raise the speed and the number of organizations hit.",
-   "caveat": "CISA gives no count of incidents and names no victims.",
-   "incident": "cisa-aof-alert-2026",
-   "story": null,
-   "sources": [
-    {
-     "label": "CISA alert",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
-    },
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
-    },
-    {
-     "label": "SecurityWeek",
-     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
     }
    ]
   },
@@ -122,6 +90,34 @@
    ]
   },
   {
+   "id": "ms-artex-state-and-criminal-actors-2026",
+   "date": "2026-11-25",
+   "dateLabel": "Reported Nov 25, 2026",
+   "dateKind": "disclosed",
+   "confirmedOn": "2026-11-25",
+   "title": "Microsoft sees state-backed and criminal groups using the ARTEX AI framework",
+   "attacker": "Several groups named by Microsoft, including Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon.",
+   "victim": "Organizations worldwide. One Storm-0940 campaign hit Microsoft 365 tenants.",
+   "aiKind": "agent",
+   "aiUse": "ARTEX agents ran password spraying, directory reconnaissance and credential and role abuse for the attackers.",
+   "basis": "vendor",
+   "basisText": "Microsoft Threat Intelligence's own observations as of November 2026.",
+   "summary": "In one Storm-0940 campaign Microsoft recorded more than 151,000 failed sign-ins, peaking at 2,900 a minute. In multiple Storm-0940 intrusions, privileged access came less than three hours after first targeting.",
+   "caveat": "Microsoft stresses that ARTEX activity comes from many unrelated operators and is not one campaign.",
+   "incident": "microsoft-artex-actors-2026",
+   "story": null,
+   "sources": [
+    {
+     "label": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "label": "The Register",
+     "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433"
+    }
+   ]
+  },
+  {
    "id": "swiss-ncsc-agents-2026",
    "date": "2026-11-24",
    "dateLabel": "Reported Nov 24, 2026",
@@ -154,30 +150,34 @@
    ]
   },
   {
-   "id": "ms-artex-state-and-criminal-actors-2026",
-   "date": "2026-11-25",
-   "dateLabel": "Reported Nov 25, 2026",
-   "dateKind": "disclosed",
-   "confirmedOn": "2026-11-25",
-   "title": "Microsoft sees state-backed and criminal groups using the ARTEX AI framework",
-   "attacker": "Several groups named by Microsoft, including Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon.",
-   "victim": "Organizations worldwide. One Storm-0940 campaign hit Microsoft 365 tenants.",
+   "id": "cisa-agentic-frameworks-us-2026",
+   "date": "2026-11",
+   "dateLabel": "Observed as of Nov 2026",
+   "dateKind": "activity",
+   "confirmedOn": "2026-11-30",
+   "title": "CISA says it has responded to incidents driven by AI attack frameworks across the US",
+   "attacker": "Multiple actors, not named.",
+   "victim": "US federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure organizations.",
    "aiKind": "agent",
-   "aiUse": "ARTEX agents ran password spraying, directory reconnaissance and credential and role abuse for the attackers.",
-   "basis": "vendor",
-   "basisText": "Microsoft Threat Intelligence's own observations as of November 2026.",
-   "summary": "In one Storm-0940 campaign Microsoft recorded more than 151,000 failed sign-ins, peaking at 2,900 a minute. In multiple Storm-0940 intrusions, privileged access came less than three hours after first targeting.",
-   "caveat": "Microsoft stresses that ARTEX activity comes from many unrelated operators and is not one campaign.",
-   "incident": "microsoft-artex-actors-2026",
+   "aiUse": "Agentic offensive frameworks (it names ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI) used to run intrusions faster and at larger scale.",
+   "basis": "government",
+   "basisText": "CISA alert, Nov 30, 2026: the agency says it has observed and responded to numerous incidents.",
+   "summary": "CISA says the frameworks do not change attackers' methods or the flaws they target. They raise the speed and the number of organizations hit.",
+   "caveat": "CISA gives no count of incidents and names no victims.",
+   "incident": "cisa-aof-alert-2026",
    "story": null,
    "sources": [
     {
-     "label": "Microsoft Security Blog",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+     "label": "CISA alert",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
     },
     {
-     "label": "The Register",
-     "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433"
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+     "label": "SecurityWeek",
+     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
     }
    ]
   },
@@ -210,30 +210,30 @@
    ]
   },
   {
-   "id": "fbi-artex-flash-2026",
-   "date": "2026-08",
-   "dateLabel": "Since at least Aug 2026",
+   "id": "crowdstrike-llm-assisted-apereo-cas-intrusions",
+   "date": "2026-10",
+   "dateLabel": "Oct 4-9, 2026",
    "dateKind": "activity",
-   "confirmedOn": "2026-11-13",
-   "title": "FBI warns that criminals and others are running attacks with the ARTEX AI framework",
-   "attacker": "Multiple unrelated actors. The FBI does not name them.",
-   "victim": "Organizations in many sectors. The FBI names attacks on South Korean financial institutions (personal data of about 67,000 people) and on ConnectWise Cloud Backup customers (sign-in attempts at more than 2,250 downstream tenants).",
+   "confirmedOn": "2026-12-07",
+   "title": "Human-guided LLM agent used in three Apereo CAS intrusions",
+   "attacker": "Unattributed.",
+   "victim": "A U.S. logistics company, a multinational insurer and a U.S. insurer (not named)",
    "aiKind": "agent",
-   "aiUse": "ARTEX, an open-source framework in which AI agents handle reconnaissance, exploitation, privilege escalation and data theft from plain-language goals.",
-   "basis": "government",
-   "basisText": "FBI FLASH-20261113-001, released Nov 13, 2026.",
-   "summary": "The FBI says some intrusions went from first targeting to privileged access in under three hours. The tool's developer pulled the code on Oct 8, but copies and forks remain.",
-   "caveat": "The FBI does not say how many incidents there were overall.",
-   "incident": "fbi-artex-flash-2026",
-   "story": null,
+   "aiUse": "An LLM agent executed reconnaissance, credential theft and lateral-movement commands at machine speed, with a human operator redirecting it between phases.",
+   "basis": "vendor",
+   "basisText": "CrowdStrike Counter Adversary Operations, which observed the intrusions, in its Dec. 7, 2026 research blog.",
+   "summary": "CrowdStrike says one actor used LLM assistance across three successive compromises of Apereo CAS servers in October 2026, getting more capable each time.",
+   "caveat": "CrowdStrike's AI finding rests on behavioral analysis and is worded as almost certain, not proven; the model used is a moderate-confidence assessment and no group is named.",
+   "incident": "crowdstrike-llm-assisted-apereo-cas-intrusions-2026",
+   "story": "/news/crowdstrike-llm-assisted-apereo-cas-intrusions.html",
    "sources": [
     {
-     "label": "FBI FLASH (IC3)",
-     "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+     "label": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
     },
     {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
+     "label": "CyberScoop",
+     "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
     }
    ]
   },
@@ -270,6 +270,34 @@
     {
      "label": "SecurityWeek",
      "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/"
+    }
+   ]
+  },
+  {
+   "id": "fbi-artex-flash-2026",
+   "date": "2026-08",
+   "dateLabel": "Since at least Aug 2026",
+   "dateKind": "activity",
+   "confirmedOn": "2026-11-13",
+   "title": "FBI warns that criminals and others are running attacks with the ARTEX AI framework",
+   "attacker": "Multiple unrelated actors. The FBI does not name them.",
+   "victim": "Organizations in many sectors. The FBI names attacks on South Korean financial institutions (personal data of about 67,000 people) and on ConnectWise Cloud Backup customers (sign-in attempts at more than 2,250 downstream tenants).",
+   "aiKind": "agent",
+   "aiUse": "ARTEX, an open-source framework in which AI agents handle reconnaissance, exploitation, privilege escalation and data theft from plain-language goals.",
+   "basis": "government",
+   "basisText": "FBI FLASH-20261113-001, released Nov 13, 2026.",
+   "summary": "The FBI says some intrusions went from first targeting to privileged access in under three hours. The tool's developer pulled the code on Oct 8, but copies and forks remain.",
+   "caveat": "The FBI does not say how many incidents there were overall.",
+   "incident": "fbi-artex-flash-2026",
+   "story": null,
+   "sources": [
+    {
+     "label": "FBI FLASH (IC3)",
+     "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
     }
    ]
   },
@@ -466,38 +494,6 @@
    ]
   },
   {
-   "id": "arup-deepfake-cfo-2024",
-   "date": "2024-01",
-   "dateLabel": "Early 2024",
-   "dateKind": "activity",
-   "confirmedOn": "2024-05-16",
-   "title": "Deepfake video call of a company's finance chief leads to a $25 million transfer",
-   "attacker": "Unattributed. No arrests had been reported as of May 2024.",
-   "victim": "Arup, the UK engineering group, through an employee in its Hong Kong office.",
-   "aiKind": "impersonation",
-   "aiUse": "Fake voices and images: a video conference in which the CFO and other colleagues were digitally cloned.",
-   "basis": "victim",
-   "basisText": "Arup confirmed to the press that \"fake voices and images were used\". Hong Kong police had described the case in February without naming the company.",
-   "summary": "After the call the employee made 15 transfers to five Hong Kong bank accounts, about HK$200 million (roughly US$25 million).",
-   "caveat": "A fraud by impersonation, not a network break-in: Arup said none of its internal systems were compromised.",
-   "incident": null,
-   "story": null,
-   "sources": [
-    {
-     "label": "CNN",
-     "url": "https://www.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk"
-    },
-    {
-     "label": "The Guardian",
-     "url": "https://www.theguardian.com/technology/article/2024/may/17/uk-engineering-arup-deepfake-scam-hong-kong-ai-video"
-    },
-    {
-     "label": "Financial Times",
-     "url": "https://www.ft.com/content/b977e8d4-664c-4ae4-8a8e-eb93bdf785ea"
-    }
-   ]
-  },
-  {
    "id": "ms-openai-state-actors-2024",
    "date": "2024-02-14",
    "dateLabel": "Reported Feb 14, 2024",
@@ -526,6 +522,38 @@
     {
      "label": "The Record",
      "url": "https://therecord.media/openai-microsoft-shut-down-accounts-linked-to-nation-state-hackers-china-russia-iran-north-korea"
+    }
+   ]
+  },
+  {
+   "id": "arup-deepfake-cfo-2024",
+   "date": "2024-01",
+   "dateLabel": "Early 2024",
+   "dateKind": "activity",
+   "confirmedOn": "2024-05-16",
+   "title": "Deepfake video call of a company's finance chief leads to a $25 million transfer",
+   "attacker": "Unattributed. No arrests had been reported as of May 2024.",
+   "victim": "Arup, the UK engineering group, through an employee in its Hong Kong office.",
+   "aiKind": "impersonation",
+   "aiUse": "Fake voices and images: a video conference in which the CFO and other colleagues were digitally cloned.",
+   "basis": "victim",
+   "basisText": "Arup confirmed to the press that \"fake voices and images were used\". Hong Kong police had described the case in February without naming the company.",
+   "summary": "After the call the employee made 15 transfers to five Hong Kong bank accounts, about HK$200 million (roughly US$25 million).",
+   "caveat": "A fraud by impersonation, not a network break-in: Arup said none of its internal systems were compromised.",
+   "incident": null,
+   "story": null,
+   "sources": [
+    {
+     "label": "CNN",
+     "url": "https://www.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/technology/article/2024/may/17/uk-engineering-arup-deepfake-scam-hong-kong-ai-video"
+    },
+    {
+     "label": "Financial Times",
+     "url": "https://www.ft.com/content/b977e8d4-664c-4ae4-8a8e-eb93bdf785ea"
     }
    ]
   }

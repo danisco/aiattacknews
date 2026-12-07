@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "crowdstrike-llm-assisted-apereo-cas-intrusions",
+   "at": "2026-12-07T09:28:03-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
+   ]
+  },
+  {
    "id": "openai-anthropic-confirm-ai-found-crypto-weaknesses",
    "at": "2026-12-05T15:23:09-05:00",
    "aiLink": "experimental",

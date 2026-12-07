@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-05T15:23:09-05:00",
- "count": 64,
+ "updated": "2026-12-07T09:28:03-05:00",
+ "count": 65,
  "incidents": [
+  {
+   "id": "crowdstrike-llm-assisted-apereo-cas-intrusions-2026",
+   "date": "2026-12-07",
+   "type": "agent",
+   "aiRole": "According to CrowdStrike, an LLM agent ran commands at machine speed during the intrusions while a human operator paused it, reviewed stolen data and set the next objective.",
+   "aiLink": "reported",
+   "title": "LLM-assisted campaign against Apereo CAS single sign-on servers",
+   "summary": "CrowdStrike says one unnamed attacker steered an LLM agent through three break-ins at companies running Apereo CAS single sign-on servers between Oct. 4 and Oct. 9, 2026, with each intrusion faster and more capable than the one before.",
+   "notes": [
+    "CrowdStrike's AI finding is an assessment from observed command timing and behavior; it says the activity was almost certainly agent-driven but has not attributed it to a named group."
+   ],
+   "status": "Disclosed by CrowdStrike on Dec. 7, 2026; victims not named",
+   "severity": "high",
+   "target": "A U.S. logistics company, a multinational insurer and a U.S. insurer running Apereo CAS",
+   "location": {
+    "label": "United States",
+    "lon": -98.6,
+    "lat": 39.8
+   },
+   "sources": [
+    {
+     "label": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+    },
+    {
+     "label": "CyberScoop",
+     "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
+    }
+   ],
+   "dateLabel": "Dec 7, 2026",
+   "story": "/news/crowdstrike-llm-assisted-apereo-cas-intrusions.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "openai-anthropic-confirm-ai-found-crypto-weaknesses-2026",
    "date": "2026-12-05",

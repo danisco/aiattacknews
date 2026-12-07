@@ -1,6 +1,65 @@
 {
  "items": [
   {
+   "id": "c98abe70fa3c",
+   "url": "https://csoonline.com/article/4257009/how-cisos-can-close-the-ai-skills-gap.html",
+   "title": "How CISOs can close the AI skills gap",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T08:27:58.000Z",
+   "firstSeen": "2026-12-07T09:20:58.873Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cisos close skills"
+  },
+  {
+   "id": "f6acf93e7fb6",
+   "url": "https://helpnetsecurity.com/2026/12/07/ai-agent-workflow-security",
+   "title": "How workflow changes increase agent security exposure",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T07:00:40.000Z",
+   "firstSeen": "2026-12-07T09:20:58.873Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent changes exposure increase security workflow"
+  },
+  {
+   "id": "a8d91b3007ea",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T05:42:14.000Z",
+   "firstSeen": "2026-12-07T09:20:58.873Z",
+   "aiTerms": [
+    "machine learning"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apache critical patch planned rated submarine vulnerability warns with"
+  },
+  {
    "id": "347e1eccf040",
    "url": "https://helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection",
    "title": "Want an AI agent to do something it refused? Put the request in its plan",
@@ -2980,6 +3039,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 151,
- "updated": "2026-12-07T06:15:26.824Z"
+ "count": 154,
+ "updated": "2026-12-07T09:20:58.873Z"
 }

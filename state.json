@@ -12,7 +12,7 @@
    "lastModified": "Fri, 04 Dec 2026 18:49:17 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"1796655224\"",
    "lastModified": "Mon, 07 Dec 2026 14:53:44 GMT"
   },
@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "1663c70661f1b873eb563a69cbde2ec4",
-   "lastModified": "Mon, 07 Dec 2026 15:21:42 GMT"
+   "etag": "fd8b74fb8e85968716da06fec543dc20",
+   "lastModified": "Mon, 07 Dec 2026 16:11:42 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,22 +37,22 @@
    "lastModified": "Mon, 07 Dec 2026 14:26:46 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 07 Dec 2026 12:05:04 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 07 Dec 2026 16:14:07 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"573d89e36b5e1c6cc51f754f2254a7d0\"",
    "lastModified": "Mon, 07 Dec 2026 15:15:11 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 07 Dec 2026 15:23:43 GMT"
+   "lastModified": "Mon, 07 Dec 2026 16:17:48 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"f512daff39f6bf2aeb9df05873157d11\"",
-   "lastModified": "Mon, 07 Dec 2026 14:35:32 GMT"
+   "etag": "W/\"f3a76493adf3ae064851b24caa281466\"",
+   "lastModified": "Mon, 07 Dec 2026 15:47:39 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -80,16 +80,16 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"bd9c4ee2cfb5b506a40849dbe604ab72\"",
    "lastModified": "Mon, 07 Dec 2026 14:34:38 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 07 Dec 2026 15:19:41 GMT"
+   "lastModified": "Mon, 07 Dec 2026 16:17:49 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Mon, 07 Dec 2026 14:41:54 GMT"
   },
   "infosecurity-magazine": {
@@ -101,18 +101,18 @@
    "lastModified": "Mon, 07 Dec 2026 12:14:33 GMT"
   },
   "checkpoint-research": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"a71b32148bd8f76890d606bba8ae7d50\"",
    "lastModified": "Mon, 07 Dec 2026 15:08:54 GMT"
   },
   "sentinelone-labs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"1dbd936d34d6397158539d6de74246b3\""
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"151a-6620c71f76ebc-gzip\"",
-   "lastModified": "Mon, 07 Dec 2026 14:57:31 GMT"
+   "etag": "\"151a-6620c72cd7bc0-gzip\"",
+   "lastModified": "Mon, 07 Dec 2026 14:57:45 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

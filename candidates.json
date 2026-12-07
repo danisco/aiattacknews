@@ -3198,28 +3198,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "acquire billion crowdstrike zscaler"
-  },
-  {
-   "id": "41a56e5d4842",
-   "url": "https://darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-23T16:17:21.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "access agents discovery flaw from minutes root"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 163,
- "updated": "2026-12-07T15:23:40.808Z"
+ "count": 162,
+ "updated": "2026-12-07T16:17:45.523Z"
 }

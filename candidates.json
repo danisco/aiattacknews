@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "d045c31613bf",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T17:50:04.000Z",
+   "firstSeen": "2026-12-07T19:50:36.892Z",
+   "aiTerms": [
+    "ai",
+    "large language model",
+    "llm",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "about apereo assisted breaches hacker secrets servers steals"
+  },
+  {
    "id": "2859342fb0ce",
    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -3202,6 +3224,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 162,
- "updated": "2026-12-07T17:14:43.562Z"
+ "count": 163,
+ "updated": "2026-12-07T19:50:36.892Z"
 }

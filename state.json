@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "4b5b4f6acf0b610dfaa0a8027f8989a4",
-   "lastModified": "Mon, 07 Dec 2026 22:15:18 GMT"
+   "etag": "d4ea2ebff3ab46bbfdd0af2d8a9b6f74",
+   "lastModified": "Mon, 07 Dec 2026 23:12:02 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Mon, 7 Dec 2026 21:47:21 GMT"
+   "lastModified": "Mon, 7 Dec 2026 22:34:02 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 07 Dec 2026 22:18:30 GMT"
+   "lastModified": "Mon, 07 Dec 2026 23:15:50 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"3b2be774d2248be1bb37409d1dcf543e\"",
-   "lastModified": "Mon, 07 Dec 2026 21:52:23 GMT"
+   "etag": "W/\"0fb6542117b9e5ae14629b988ded2a99\"",
+   "lastModified": "Mon, 07 Dec 2026 22:54:51 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -60,9 +60,9 @@
    "lastModified": "Thu, 03 Dec 2026 18:00:57 GMT"
   },
   "unit42": {
-   "lastStatus": 304,
-   "etag": "\"781142aed42754c4e86a0c18cb42bb8d-gzip\"",
-   "lastModified": "Thu, 03 Dec 2026 23:00:13 GMT"
+   "lastStatus": 200,
+   "etag": "\"a116e059e75e93e35f832cfdeba1ea08-gzip\"",
+   "lastModified": "Mon, 07 Dec 2026 23:00:42 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -73,20 +73,20 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"076ea7988e3058915d604f8c15c15a29\"",
-   "lastModified": "Mon, 07 Dec 2026 22:07:54 GMT"
+   "etag": "\"8b00d064e28ae3ff94cca12552931774\"",
+   "lastModified": "Mon, 07 Dec 2026 22:51:18 GMT"
   },
   "wired-security": {
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"91328ce74f9737c5e72f011c156404f3\"",
    "lastModified": "Mon, 07 Dec 2026 22:02:13 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 07 Dec 2026 22:15:26 GMT"
+   "lastModified": "Mon, 07 Dec 2026 23:12:05 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

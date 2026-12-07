@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "2df48137da08",
+   "url": "https://helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool",
+   "title": "Google previews a tool to catch AI assistants running up your bills",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T13:06:01.000Z",
+   "firstSeen": "2026-12-07T13:20:06.706Z",
+   "aiTerms": [
+    "ai",
+    "gemini",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assistants bills catch google previews running tool your"
+  },
+  {
    "id": "2f1f12f8b6d5",
    "url": "https://csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html",
    "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
@@ -3120,6 +3141,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 158,
- "updated": "2026-12-07T12:20:53.684Z"
+ "count": 159,
+ "updated": "2026-12-07T13:20:06.706Z"
 }

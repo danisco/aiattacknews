@@ -3179,28 +3179,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent attack find instructions path researchers"
-  },
-  {
-   "id": "36a85a135dc5",
-   "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion",
-   "title": "CrowdStrike to acquire Zscaler for $44 billion",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-23T16:20:11.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "acquire billion crowdstrike zscaler"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 162,
- "updated": "2026-12-07T16:17:45.523Z"
+ "count": 161,
+ "updated": "2026-12-07T16:20:16.332Z"
 }

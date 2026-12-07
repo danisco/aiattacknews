@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "74314a7b5719",
+   "url": "https://helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations",
+   "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T14:15:17.000Z",
+   "firstSeen": "2026-12-07T14:25:34.251Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "1secure agents behind credentials identities maps netwrix"
+  },
+  {
+   "id": "ede3f55c8c1d",
+   "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools",
+   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T14:00:00.000Z",
+   "firstSeen": "2026-12-07T14:25:34.251Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apereo experienced hacker hacks hard open show source tools with"
+  },
+  {
    "id": "2df48137da08",
    "url": "https://helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool",
    "title": "Google previews a tool to catch AI assistants running up your bills",
@@ -3141,6 +3182,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 159,
- "updated": "2026-12-07T13:20:06.706Z"
+ "count": 161,
+ "updated": "2026-12-07T14:25:34.251Z"
 }

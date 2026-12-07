@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "347e1eccf040",
+   "url": "https://helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection",
+   "title": "Want an AI agent to do something it refused? Put the request in its plan",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T05:30:09.000Z",
+   "firstSeen": "2026-12-07T06:15:26.824Z",
+   "aiTerms": [
+    "ai",
+    "chatbot",
+    "openai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent plan refused request something want"
+  },
+  {
    "id": "e5d7161e0e1d",
    "url": "https://bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -2958,6 +2980,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 150,
- "updated": "2026-12-06T22:23:04.599Z"
+ "count": 151,
+ "updated": "2026-12-07T06:15:26.824Z"
 }

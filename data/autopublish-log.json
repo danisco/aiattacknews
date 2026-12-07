@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "interac-ai-assisted-reporting-tools-breach",
+   "at": "2026-12-07T14:44:35-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+    "https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/",
+    "https://globalnews.ca/news/12181781/interac-ai-cyberattack/"
+   ]
+  },
+  {
    "id": "crowdstrike-llm-assisted-apereo-cas-intrusions",
    "at": "2026-12-07T09:28:03-05:00",
    "aiLink": "reported",

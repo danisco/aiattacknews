@@ -9,6 +9,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://aiattacknews.com/news/interac-ai-assisted-reporting-tools-breach.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Interac says an intruder using AI-assisted methods reached its back-office reporting tools</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

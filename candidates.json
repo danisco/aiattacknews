@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "43c74e3ee705",
+   "url": "https://csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html",
+   "title": "FBI: Automate response to AI attacks first, review actions later",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-07T20:53:30.000Z",
+   "firstSeen": "2026-12-07T21:14:28.918Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actions attacks automate first later response review"
+  },
+  {
    "id": "d045c31613bf",
    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -3224,6 +3244,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 163,
- "updated": "2026-12-07T19:50:36.892Z"
+ "count": 164,
+ "updated": "2026-12-07T21:14:28.918Z"
 }

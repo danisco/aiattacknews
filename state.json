@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "f71ba37b83b3075fb8373bfdee08824d",
-   "lastModified": "Tue, 08 Dec 2026 20:15:17 GMT"
+   "etag": "3ac49492942e2ef54cd8f10f72afcef0",
+   "lastModified": "Tue, 08 Dec 2026 21:18:55 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -42,22 +42,22 @@
   },
   "cyberscoop": {
    "lastStatus": 200,
-   "etag": "W/\"7e553ea07e8dd786ba52d2ede120fdd2\"",
-   "lastModified": "Tue, 08 Dec 2026 20:05:57 GMT"
+   "etag": "W/\"42cf363fccfa7513b14e1517e8478ca7\"",
+   "lastModified": "Tue, 08 Dec 2026 20:50:38 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 08 Dec 2026 20:18:12 GMT"
+   "lastModified": "Tue, 08 Dec 2026 21:22:57 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"d0842aeb93ae1c7af50f0f636304672d\"",
-   "lastModified": "Tue, 08 Dec 2026 19:56:09 GMT"
+   "etag": "W/\"1cdf73f66bd1e629aba4a24cca3a08e5\"",
+   "lastModified": "Tue, 08 Dec 2026 20:35:17 GMT"
   },
   "microsoft-security": {
-   "lastStatus": 304,
-   "etag": "\"2012c5367f5fdf43a39fb8cf0114abe3-gzip\"",
-   "lastModified": "Thu, 03 Dec 2026 18:00:57 GMT"
+   "lastStatus": 200,
+   "etag": "\"7613948a525c261a1d62d2faa4853579-gzip\"",
+   "lastModified": "Tue, 08 Dec 2026 19:31:36 GMT"
   },
   "unit42": {
    "lastStatus": 304,
@@ -75,8 +75,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"665173816d45cc44c173d88e5509baca\"",
-   "lastModified": "Tue, 08 Dec 2026 20:04:38 GMT"
+   "etag": "\"61e0241406361a69a586af40b7d0aa62\"",
+   "lastModified": "Tue, 08 Dec 2026 21:14:54 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -88,7 +88,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 08 Dec 2026 20:17:02 GMT"
+   "lastModified": "Tue, 08 Dec 2026 21:20:37 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -112,7 +112,7 @@
    "etag": "W/\"c1e54f05858ba669ff4ee4a9a007481d\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"14f0-6622415f71f96-gzip\"",
    "lastModified": "Tue, 08 Dec 2026 19:09:47 GMT"
   },

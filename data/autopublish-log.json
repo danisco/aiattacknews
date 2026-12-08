@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach",
+   "at": "2026-12-08T11:23:37-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+    "https://www.hani.co.kr/arti/economy/it/1290862.html"
+   ]
+  },
+  {
    "id": "fortra-ai-driven-event-cobalt-strike-licenses-revoked",
    "at": "2026-12-08T08:22:13-05:00",
    "aiLink": "claimed",

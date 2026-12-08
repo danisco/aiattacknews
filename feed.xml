@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 13:22:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:23:37 GMT</lastBuildDate>
   <item>
     <title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</title>
     <link>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</link>
@@ -14,6 +14,14 @@
     <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI role under investigation</category>
     <description>Fortra says it detected an "AI-driven cybersecurity event," shut down its Cobalt Strike download site on Nov. 30, 2026, and is reissuing license keys to all customers. The company has not explained what role AI played. [Victim says AI was used] Sources: BleepingComputer, Help Net Security.</description>
+  </item>
+  <item>
+    <title>Attackers got into South Korea's national AI data center through a GPU driver flaw, NHN Cloud says</title>
+    <link>https://aiattacknews.com/news/nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach.html</link>
+    <guid isPermaLink="false">aiattacknews:nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach:2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Infrastructure watch</category>
+    <description>NHN Cloud, which runs the government-backed AI data center in Gwangju, says an outside attacker abused an NVIDIA GPU driver vulnerability to reach a container, plant malware and compromise some hypervisors. No personal data leak has been confirmed, and no source says AI was used in the attack. [No AI link established] Sources: BleepingComputer, The Register, Hankyoreh (Korean).</description>
   </item>
   <item>
     <title>CrowdStrike: human-guided AI agent broke into three Apereo CAS login servers in five days</title>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>Colorado gave Experian the information for about 100,000 people on November 30. The state said the vendor would verify addresses before mailing letters. [No AI link established] Sources: State of Colorado, KOAA, oit.colorado.gov, mycolorado.state.co.us.</description>
-  </item>
-  <item>
-    <title>Osaki Electric resumes shipping existing orders after ransomware shutdown</title>
-    <link>https://aiattacknews.com/news/osaki-electric-smart-meter-outage.html</link>
-    <guid isPermaLink="false">aiattacknews:osaki-electric-smart-meter-outage:2026-12-02</guid>
-    <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>The Japanese manufacturer restarted production in stages on November 27. Shipments began December 1 for orders cleared to leave the factory. [No AI link established] Sources: Osaki Electric, Osaki Electric, Osaki Electric.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "ce2dbcb0d7c8",
+   "url": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T07:36:09.000Z",
+   "firstSeen": "2026-12-08T09:17:31.358Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after cobalt cyberattack fortra keys license revokes strike"
+  },
+  {
+   "id": "ac3925415c02",
+   "url": "https://helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities",
+   "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T07:30:59.000Z",
+   "firstSeen": "2026-12-08T09:17:31.358Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "build discovery inside pipeline runs vulnerability windows"
+  },
+  {
+   "id": "2a15343bfc22",
+   "url": "https://helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions",
+   "title": "Most risky AI agent behavior needs no attacker",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T06:30:55.000Z",
+   "firstSeen": "2026-12-08T09:17:31.358Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "anthropic",
+    "prompt injection"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent attacker behavior most needs risky"
+  },
+  {
    "id": "3974968de383",
    "url": "https://helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes",
    "title": "AI agents escape significantly less once you close the door",
@@ -3283,6 +3343,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 166,
- "updated": "2026-12-08T06:18:55.340Z"
+ "count": 169,
+ "updated": "2026-12-08T09:17:31.358Z"
 }

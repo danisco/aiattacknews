@@ -8,28 +8,4 @@
       <news:title>CrowdStrike: human-guided AI agent broke into three Apereo CAS login servers in five days</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/interac-ai-assisted-reporting-tools-breach.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Interac says an intruder using AI-assisted methods reached its back-office reporting tools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/fbi-psa-super-intelligence-automated-attacks.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>FBI public alert says AI agent frameworks now drive largely automated intrusions, adds law enforcement to target list</news:title>
-    </news:news>
-  </url>
 </urlset>

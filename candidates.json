@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "795e55418cf2",
+   "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning",
+   "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T05:00:00.000Z",
+   "firstSeen": "2026-12-08T05:13:28.663Z",
+   "aiTerms": [
+    "machine learning"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alerts debuts learning machine meta powered scam whatsapp"
+  },
+  {
    "id": "43c74e3ee705",
    "url": "https://csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html",
    "title": "FBI: Automate response to AI attacks first, review actions later",
@@ -3244,6 +3263,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 164,
- "updated": "2026-12-07T21:14:28.918Z"
+ "count": 165,
+ "updated": "2026-12-08T05:13:28.663Z"
 }

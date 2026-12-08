@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "b8c9c88f32c8",
+   "url": "https://bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T22:26:09.000Z",
+   "firstSeen": "2026-12-08T23:16:05.549Z",
+   "aiTerms": [
+    "ai",
+    "llm",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apereo assisted attacks auth hackers secrets stole"
+  },
+  {
    "id": "ebc1544cf3ef",
    "url": "https://darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
@@ -3420,6 +3441,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 173,
- "updated": "2026-12-08T22:16:13.491Z"
+ "count": 174,
+ "updated": "2026-12-08T23:16:05.549Z"
 }

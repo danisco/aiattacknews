@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "3974968de383",
+   "url": "https://helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes",
+   "title": "AI agents escape significantly less once you close the door",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T06:00:35.000Z",
+   "firstSeen": "2026-12-08T06:18:55.340Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents close door escape less once significantly"
+  },
+  {
    "id": "795e55418cf2",
    "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning",
    "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
@@ -3263,6 +3283,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 165,
- "updated": "2026-12-08T05:13:28.663Z"
+ "count": 166,
+ "updated": "2026-12-08T06:18:55.340Z"
 }

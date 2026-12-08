@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "1271f3280534",
+   "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+   "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T13:58:00.000Z",
+   "firstSeen": "2026-12-08T14:20:16.812Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after cobalt driven fortra incident licenses revokes security strike"
+  },
+  {
    "id": "790414631327",
    "url": "https://helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident",
    "title": "Cobalt Strike licenses revoked by Fortra after security incident",
@@ -3281,30 +3300,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agentic attacks recent tactics trends"
-  },
-  {
-   "id": "11d8fd6d0d9b",
-   "url": "https://jfrog.com/blog/impact-of-ai-on-cves-protection-strategies",
-   "title": "Impact of AI on CVEs : PROTECTION STRATEGIES",
-   "source": "JFrog Security Research",
-   "sourceId": "jfrog",
-   "official": false,
-   "vendor": true,
-   "published": "2026-11-24T14:15:10.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "chatgpt",
-    "claude"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cves impact protection strategies"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 167,
- "updated": "2026-12-08T13:21:03.535Z"
+ "updated": "2026-12-08T14:20:16.812Z"
 }

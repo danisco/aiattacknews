@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "7255740098b9",
+   "url": "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement",
+   "title": "Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T18:14:31.000Z",
+   "firstSeen": "2026-12-08T18:21:53.147Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "ahead behind chiefs cisos confirmation cyber davies former kirsten rally vote"
+  },
+  {
    "id": "968112973c61",
    "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
@@ -3337,28 +3357,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "chasing grail hacking holy like what"
-  },
-  {
-   "id": "ef2ea07a8f96",
-   "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
-   "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-24T18:02:59.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cyberattacks driven exposing security warns weak years"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 170,
- "updated": "2026-12-08T16:55:56.857Z"
+ "updated": "2026-12-08T18:21:53.147Z"
 }

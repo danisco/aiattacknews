@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "ebc1544cf3ef",
+   "url": "https://darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T21:38:32.000Z",
+   "firstSeen": "2026-12-08T22:16:13.491Z",
+   "aiTerms": [
+    "mcp servers",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "coded ecosystem insecure jeopardizing servers vibe"
+  },
+  {
    "id": "7255740098b9",
    "url": "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement",
    "title": "Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote",
@@ -3400,6 +3420,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 172,
- "updated": "2026-12-08T19:19:43.197Z"
+ "count": 173,
+ "updated": "2026-12-08T22:16:13.491Z"
 }

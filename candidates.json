@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "968112973c61",
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T16:41:00.000Z",
+   "firstSeen": "2026-12-08T16:55:56.857Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "a16z crypto cybersecurity from fundamental problem raised solve thrive wunderkind"
+  },
+  {
+   "id": "0489adc05096",
+   "url": "https://securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding",
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T16:29:40.000Z",
+   "firstSeen": "2026-12-08T16:55:56.857Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "emerges from funding kora million mode security stealth with"
+  },
+  {
    "id": "50aef5ea3af6",
    "url": "https://securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity",
    "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
@@ -3321,6 +3359,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 168,
- "updated": "2026-12-08T16:23:56.034Z"
+ "count": 170,
+ "updated": "2026-12-08T16:55:56.857Z"
 }

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "d410b84f7ecc",
+   "url": "https://infosecurity-magazine.com/news/attacker-ai-target-companies-via",
+   "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T12:15:00.000Z",
+   "firstSeen": "2026-12-08T12:15:58.897Z",
+   "aiTerms": [
+    "ai",
+    "large language models"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker companies open sign single source target three tool uses"
+  },
+  {
    "id": "ce2dbcb0d7c8",
    "url": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack",
    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
@@ -3283,66 +3303,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents amazon exploited found hackers human input little says with"
-  },
-  {
-   "id": "89af620cce7c",
-   "url": "https://ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-   "source": "NCSC (UK)",
-   "sourceId": "ncsc-uk",
-   "official": true,
-   "vendor": false,
-   "published": "2026-11-24T12:00:00.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "agentic"
-   ],
-   "priority": "high",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "against agentic attacks cyber defending exploited familiar faster weaknesses"
-  },
-  {
-   "id": "52288fc3c85f",
-   "url": "https://infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields",
-   "title": "OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-24T12:00:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cisco linux open openai release shield source systems tool unpatched"
-  },
-  {
-   "id": "10a00d65efea",
-   "url": "https://infosecurity-magazine.com/news/researchers-new-ai-attack-path",
-   "title": "Researchers Find a New AI Attack Path: Agent Instructions",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-24T09:30:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent attack find instructions path researchers"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 169,
- "updated": "2026-12-08T09:17:31.358Z"
+ "count": 167,
+ "updated": "2026-12-08T12:15:58.897Z"
 }

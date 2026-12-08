@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/crowdstrike-llm-assisted-apereo-cas-intrusions.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

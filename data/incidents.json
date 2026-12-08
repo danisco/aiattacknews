@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T14:44:35-05:00",
- "count": 66,
+ "updated": "2026-12-08T08:22:13-05:00",
+ "count": 67,
  "incidents": [
   {
    "id": "crowdstrike-llm-assisted-apereo-cas-intrusions-2026",
@@ -638,6 +638,36 @@
      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
     }
    ]
+  },
+  {
+   "id": "fortra-ai-driven-event-cobalt-strike-licenses-revoked-2026",
+   "date": "2026-11-30",
+   "type": "unverified",
+   "aiRole": "Fortra, the victim, describes the incident as \"AI-driven\" but has not said how AI was used.",
+   "aiLink": "claimed",
+   "title": "Fortra revokes every Cobalt Strike license after what it calls an \"AI-driven\" security event",
+   "summary": "According to Fortra, an AI-driven security event led it to shut down its Cobalt Strike download site on Nov. 30, 2026, disable some external services for four products, and revoke all Cobalt Strike license keys. Fortra says it has seen no evidence that customer data or download packages were affected.",
+   "notes": [
+    "Unconfirmed: the AI link rests only on Fortra's own description. Fortra has not said what AI did, how the attacker got in, or who was behind it."
+   ],
+   "status": "Under investigation with an outside incident response firm; new 4.13.1 licenses being issued.",
+   "severity": "medium",
+   "target": "Fortra (maker of Cobalt Strike)",
+   "location": null,
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    },
+    {
+     "label": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/"
+    }
+   ],
+   "dateLabel": "Nov 30, 2026",
+   "story": "/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
   },
   {
    "id": "trojanpony-poisoned-ai-coding-skills-2026",

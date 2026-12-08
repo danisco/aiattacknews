@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 19:44:35 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:22:13 GMT</lastBuildDate>
+  <item>
+    <title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</title>
+    <link>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</link>
+    <guid isPermaLink="false">aiattacknews:fortra-ai-driven-event-cobalt-strike-licenses-revoked:2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI role under investigation</category>
+    <description>Fortra says it detected an "AI-driven cybersecurity event," shut down its Cobalt Strike download site on Nov. 30, 2026, and is reissuing license keys to all customers. The company has not explained what role AI played. [Victim says AI was used] Sources: BleepingComputer, Help Net Security.</description>
+  </item>
   <item>
     <title>CrowdStrike: human-guided AI agent broke into three Apereo CAS login servers in five days</title>
     <link>https://aiattacknews.com/news/crowdstrike-llm-assisted-apereo-cas-intrusions.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>The Japanese manufacturer restarted production in stages on November 27. Shipments began December 1 for orders cleared to leave the factory. [No AI link established] Sources: Osaki Electric, Osaki Electric, Osaki Electric.</description>
-  </item>
-  <item>
-    <title>Rackspace gives Spot customers until December 8 to move their data</title>
-    <link>https://aiattacknews.com/news/rackspace-spot-shutdown.html</link>
-    <guid isPermaLink="false">aiattacknews:rackspace-spot-shutdown:2026-11-25</guid>
-    <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>Rackspace says it will shut down the cloud service at 5 p.m. Central after a breach exposed customer systems. Applications still running on Spot will stop at the deadline. [No AI link established] Sources: BleepingComputer.</description>
   </item>
 </channel>
 </rss>

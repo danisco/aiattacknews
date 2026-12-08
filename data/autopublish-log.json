@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "fortra-ai-driven-event-cobalt-strike-licenses-revoked",
+   "at": "2026-12-08T08:22:13-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/"
+   ]
+  },
+  {
    "id": "interac-ai-assisted-reporting-tools-breach",
    "at": "2026-12-07T14:44:35-05:00",
    "aiLink": "claimed",

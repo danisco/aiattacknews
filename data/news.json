@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T14:44:35-05:00",
+ "updated": "2026-12-08T08:22:13-05:00",
  "items": [
+  {
+   "id": "fortra-ai-driven-event-cobalt-strike-licenses-revoked",
+   "date": "2026-12-08",
+   "title": "Fortra revokes every Cobalt Strike license after what it calls an \"AI-driven\" security event",
+   "summary": "Fortra says it detected an \"AI-driven cybersecurity event,\" shut down its Cobalt Strike download site on Nov. 30, 2026, and is reissuing license keys to all customers. The company has not explained what role AI played.",
+   "section": "AI role under investigation",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/"
+    }
+   ],
+   "updated": "2026-12-08",
+   "internal": true,
+   "url": "/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html",
+   "incident": "fortra-ai-driven-event-cobalt-strike-licenses-revoked-2026",
+   "auto": true,
+   "publishedAt": "2026-12-08T08:22:13-05:00"
+  },
   {
    "id": "crowdstrike-llm-assisted-apereo-cas-intrusions",
    "date": "2026-12-07",

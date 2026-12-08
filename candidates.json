@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "50aef5ea3af6",
+   "url": "https://securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-08T16:00:00.000Z",
+   "firstSeen": "2026-12-08T16:21:12.615Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agricultural cyberattacks cybersecurity food hacks refrigeration supply"
+  },
+  {
    "id": "1271f3280534",
    "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
    "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
@@ -3283,6 +3302,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 166,
- "updated": "2026-12-08T15:15:41.238Z"
+ "count": 167,
+ "updated": "2026-12-08T16:21:12.615Z"
 }

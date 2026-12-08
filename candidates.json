@@ -177,6 +177,25 @@
    "titleKey": "agents close door escape less once significantly"
   },
   {
+   "id": "04eaef56afda",
+   "url": "https://crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "source": "CrowdStrike Blog",
+   "sourceId": "crowdstrike",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-08T06:00:00.000Z",
+   "firstSeen": "2026-12-08T16:23:56.034Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "advance autonomous crowdstrike cyber cylab defense partners science with"
+  },
+  {
    "id": "795e55418cf2",
    "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning",
    "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
@@ -3302,6 +3321,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 167,
- "updated": "2026-12-08T16:21:12.615Z"
+ "count": 168,
+ "updated": "2026-12-08T16:23:56.034Z"
 }

@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-09T08:20:26-05:00",
- "count": 70,
+ "updated": "2026-12-09T11:23:26-05:00",
+ "count": 71,
  "incidents": [
+  {
+   "id": "dragos-turntag-water-utility-malware-likely-llm-written-2026",
+   "date": "2026-12-09",
+   "type": "malware",
+   "aiRole": "Dragos suspects, with low confidence, that the group used a large language model to help write the TURNTAG Python scripts and to generate target values and configuration files. A Dragos researcher told WIRED nothing suggests an AI agent ran the attacks.",
+   "aiLink": "suspected",
+   "title": "TURNTAG: Python malware that altered PLC values at US water and industrial sites",
+   "summary": "Dragos says TURNTAG, a small Python tool, was run between July 28 and 31, 2026 against about 300 internet-exposed Rockwell CompactLogix controllers, overwriting tag values to silence alarms, force equipment on and push processes toward their limits. It followed an earlier lockout wave against roughly 1,800 MicroLogix controllers, many at US water utilities.",
+   "notes": [
+    "Unconfirmed: the AI link is a Dragos assessment. The Hacker News reports it is held with low confidence; WIRED reports it rests largely on the style of comments in the code.",
+    "Alleged: WIRED reports the US government has attributed the July water utility attacks to Iranian state-backed hackers. Dragos tracks the operators as a new group, STRUVITE; reports differ on how closely it overlaps with the Iran-linked CyberAv3ngers persona, and WIRED says Dragos found no technical evidence tying the two."
+   ],
+   "status": "Disclosed by Dragos on Dec 9, 2026; attacks took place in July 2026",
+   "severity": "medium",
+   "target": "Internet-exposed Rockwell Automation PLCs at water, wastewater, oil and gas and manufacturing sites",
+   "location": {
+    "label": "United States",
+    "lon": -98.6,
+    "lat": 39.8
+   },
+   "sources": [
+    {
+     "label": "WIRED",
+     "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    }
+   ],
+   "dateLabel": "Dec 9, 2026",
+   "story": "/news/dragos-turntag-water-utility-malware-likely-llm-written.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges-2026",
    "date": "2026-12-08",

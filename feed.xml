@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 09 Dec 2026 13:20:26 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 16:23:26 GMT</lastBuildDate>
+  <item>
+    <title>Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM</title>
+    <link>https://aiattacknews.com/news/dragos-turntag-water-utility-malware-likely-llm-written.html</link>
+    <guid isPermaLink="false">aiattacknews:dragos-turntag-water-utility-malware-likely-llm-written:2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Industrial security firm Dragos says a low-skill group it calls STRUVITE used new malware, TURNTAG, to rewrite settings on roughly 300 Rockwell controllers in July. Dragos suspects, with low confidence, that a large language model helped write the scripts and pick the values. [Suspected, unconfirmed] Sources: WIRED, The Hacker News.</description>
+  </item>
   <item>
     <title>UK AI Security Institute: open-weight Kimi K3.1 Pro hacks test networks as well as Claude Mythos 5</title>
     <link>https://aiattacknews.com/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>Peninsula Energy restored the Lance project’s control software from backups. On November 30 it estimated three to five days to restart extraction, subject to checks. [No AI link established] Sources: Peninsula Energy ASX filing, wcsecure.weblink.com.au, ASX, ASX.</description>
-  </item>
-  <item>
-    <title>Switzerland reports four break-ins from five AI-assisted attacks</title>
-    <link>https://aiattacknews.com/news/swiss-ai-agent-intrusions.html</link>
-    <guid isPermaLink="false">aiattacknews:swiss-ai-agent-intrusions:2026-11-26</guid>
-    <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>Three critical infrastructure operators were among the targets. The Swiss cybersecurity chief said the attacks caused no major outages. [AI role confirmed] Sources: Reuters, SRF, Swiss NCSC, csirt.regione.toscana.it.</description>
   </item>
 </channel>
 </rss>

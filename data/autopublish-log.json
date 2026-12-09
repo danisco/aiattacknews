@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "dragos-turntag-water-utility-malware-likely-llm-written",
+   "at": "2026-12-09T11:23:26-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+    "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+   ]
+  },
+  {
    "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges",
    "at": "2026-12-09T08:20:26-05:00",
    "aiLink": "experimental",

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T08:20:26-05:00",
+ "updated": "2026-12-09T11:23:26-05:00",
  "items": [
+  {
+   "id": "dragos-turntag-water-utility-malware-likely-llm-written",
+   "date": "2026-12-09",
+   "title": "Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM",
+   "summary": "Industrial security firm Dragos says a low-skill group it calls STRUVITE used new malware, TURNTAG, to rewrite settings on roughly 300 Rockwell controllers in July. Dragos suspects, with low confidence, that a large language model helped write the scripts and pick the values.",
+   "section": "AI-assisted attacks",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "WIRED",
+     "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    }
+   ],
+   "updated": "2026-12-09",
+   "internal": true,
+   "url": "/news/dragos-turntag-water-utility-malware-likely-llm-written.html",
+   "incident": "dragos-turntag-water-utility-malware-likely-llm-written-2026",
+   "auto": true,
+   "publishedAt": "2026-12-09T11:23:26-05:00"
+  },
   {
    "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges",
    "date": "2026-12-08",

@@ -3419,28 +3419,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents arrive before cisco dispatch openai patches permanent shield systems vulnerable"
-  },
-  {
-   "id": "7f042e268903",
-   "url": "https://darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
-   "title": "What Chasing the Holy Grail of Hacking Was Like",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-24T23:30:19.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "chasing grail hacking holy like what"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 174,
- "updated": "2026-12-08T23:16:05.549Z"
+ "count": 173,
+ "updated": "2026-12-09T00:15:05.939Z"
 }

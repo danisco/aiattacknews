@@ -1,6 +1,68 @@
 {
  "items": [
   {
+   "id": "0db1a43947d8",
+   "url": "https://helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness",
+   "title": "Three questions your board will ask about AI agents in 2027 Standfirst",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T06:00:56.000Z",
+   "firstSeen": "2026-12-09T06:23:15.704Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 about agents board questions standfirst three will your"
+  },
+  {
+   "id": "cd32ebc61c21",
+   "url": "https://helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access",
+   "title": "AI agent governance has an off switch problem",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T05:00:35.000Z",
+   "firstSeen": "2026-12-09T06:23:15.704Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent governance problem switch"
+  },
+  {
+   "id": "2e324e0132d8",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T04:52:38.000Z",
+   "firstSeen": "2026-12-09T06:23:15.704Z",
+   "aiTerms": [
+    "anthropic",
+    "claude",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic attacks bans claude cryptography develop used widely"
+  },
+  {
    "id": "4e4755a29f22",
    "url": "https://csoonline.com/article/4258156/december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html",
    "title": "December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record",
@@ -3420,6 +3482,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 173,
- "updated": "2026-12-09T04:21:16.658Z"
+ "count": 176,
+ "updated": "2026-12-09T06:23:15.704Z"
 }

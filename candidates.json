@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "4e4755a29f22",
+   "url": "https://csoonline.com/article/4258156/december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html",
+   "title": "December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T02:39:17.000Z",
+   "firstSeen": "2026-12-09T03:21:38.728Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "almost annual closes december fixed having holes microsoft patch record report tuesday with year"
+  },
+  {
    "id": "b8c9c88f32c8",
    "url": "https://bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
@@ -3422,6 +3441,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 173,
- "updated": "2026-12-09T00:15:05.939Z"
+ "count": 174,
+ "updated": "2026-12-09T03:21:38.728Z"
 }

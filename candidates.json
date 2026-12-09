@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "e1edf236ba72",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T11:30:00.000Z",
+   "firstSeen": "2026-12-09T12:15:53.888Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 penetration predictions testing"
+  },
+  {
+   "id": "fb9a7c04cef9",
+   "url": "https://helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents",
+   "title": "Anthropic tests giving Claude agents their own credentials",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T11:05:17.000Z",
+   "firstSeen": "2026-12-09T12:15:53.888Z",
+   "aiTerms": [
+    "anthropic",
+    "claude",
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents anthropic claude credentials giving tests their"
+  },
+  {
+   "id": "69b1893e4083",
+   "url": "https://helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update",
+   "title": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T09:36:58.000Z",
+   "firstSeen": "2026-12-09T12:15:53.888Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "details guidance infer never nist privacy sensitive shared updates"
+  },
+  {
    "id": "3e0063800cd5",
    "url": "https://csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html",
    "title": "Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks",
@@ -3444,89 +3504,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "actor artex framework hacking surges threat"
-  },
-  {
-   "id": "328a8af1acd3",
-   "url": "https://csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html",
-   "title": "Prompting AI to be ‘thorough’ can drive sandbox escapes, Anthropic says",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T12:06:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "anthropic",
-    "claude",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic drive escapes prompting sandbox says thorough"
-  },
-  {
-   "id": "a78c2fd43786",
-   "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm",
-   "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-   "source": "Cisco Talos",
-   "sourceId": "talos",
-   "official": false,
-   "vendor": true,
-   "published": "2026-11-25T11:00:00.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "agentic",
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agentic escape from great insights swarm tradecraft"
-  },
-  {
-   "id": "c3a9f617e774",
-   "url": "https://wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok",
-   "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T11:00:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks community crime inspiring through tiktok true violent"
-  },
-  {
-   "id": "6c8d8d34e41e",
-   "url": "https://infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat",
-   "title": "NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T10:00:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agentic artex from guidance like ncsc shares tackle threat tools"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 178,
- "updated": "2026-12-09T09:22:21.472Z"
+ "count": 177,
+ "updated": "2026-12-09T12:15:53.888Z"
 }

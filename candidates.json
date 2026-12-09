@@ -1,6 +1,92 @@
 {
  "items": [
   {
+   "id": "3e0063800cd5",
+   "url": "https://csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html",
+   "title": "Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T08:27:47.000Z",
+   "firstSeen": "2026-12-09T09:22:21.472Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "again alto bets networks palo platformization risks tame this time"
+  },
+  {
+   "id": "58cfd1a42b53",
+   "url": "https://helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting",
+   "title": "Microsoft’s AI safety framework treats AI agents as insider risks",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T07:30:53.000Z",
+   "firstSeen": "2026-12-09T09:22:21.472Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents framework insider microsoft risks safety treats"
+  },
+  {
+   "id": "fbfb3b770b40",
+   "url": "https://helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security",
+   "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T07:00:50.000Z",
+   "firstSeen": "2026-12-09T09:22:21.472Z",
+   "aiTerms": [
+    "claude",
+    "ai",
+    "agentic",
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "claude code does open rawtrail records source tool what"
+  },
+  {
+   "id": "454cc33bf63c",
+   "url": "https://helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform",
+   "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T06:30:47.000Z",
+   "firstSeen": "2026-12-09T09:22:21.472Z",
+   "aiTerms": [
+    "ai",
+    "claude",
+    "copilot",
+    "mcp servers",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accelerates adversa agent aidr coding damage development platform product showcase stops"
+  },
+  {
    "id": "0db1a43947d8",
    "url": "https://helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness",
    "title": "Three questions your board will ask about AI agents in 2027 Standfirst",
@@ -3438,50 +3524,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agentic artex from guidance like ncsc shares tackle threat tools"
-  },
-  {
-   "id": "4a908b04da14",
-   "url": "https://csoonline.com/article/4250533/despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the-ground.html",
-   "title": "Despite doom and gloom headlines, AI attacks are thin on the ground",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T08:25:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "anthropic",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks despite doom gloom ground headlines thin"
-  },
-  {
-   "id": "be8229fa8688",
-   "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T06:50:19.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack campaign check compromise driven hackers management point servers suspected"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 176,
- "updated": "2026-12-09T06:23:15.704Z"
+ "count": 178,
+ "updated": "2026-12-09T09:22:21.472Z"
 }

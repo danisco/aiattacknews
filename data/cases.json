@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-07T09:28:03-05:00",
+ "updated": "2026-12-09T08:20:04-05:00",
  "cases": [
+  {
+   "id": "clickfix-opencode-ai-agent-crypto-users",
+   "date": "2026-12-08",
+   "dateLabel": "Dec 8, 2026",
+   "dateKind": "disclosed",
+   "confirmedOn": "2026-12-09",
+   "title": "ClickFix campaign runs the OpenCode AI agent on victims' PCs to steal browser data",
+   "attacker": "Unattributed.",
+   "victim": "Cryptocurrency users on Windows; Microsoft gave no count.",
+   "aiKind": "agent",
+   "aiUse": "A legitimate AI coding agent was installed and run unattended with remotely hosted prompts telling it to collect system details and browser cookie databases and upload them.",
+   "basis": "vendor",
+   "basisText": "Microsoft Threat Intelligence analyzed the campaign and described the agent's role in a Dec 8, 2026 blog post.",
+   "summary": "A fake CAPTCHA leads victims to run PowerShell, which installs a fake PDF Viewer extension and an AI task runner that launches OpenCode with automatic approval.",
+   "caveat": "Microsoft named no actor and gave neither a start date nor an infection count.",
+   "incident": "clickfix-opencode-ai-agent-crypto-users-2026",
+   "story": "/news/clickfix-opencode-ai-agent-crypto-users.html",
+   "sources": [
+    {
+     "label": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+     "label": "CSO Online",
+     "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+    }
+   ]
+  },
   {
    "id": "ms-isp-cyberstrikeai-2026",
    "date": "2026-12-01",

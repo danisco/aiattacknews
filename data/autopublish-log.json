@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "clickfix-opencode-ai-agent-crypto-users",
+   "at": "2026-12-09T08:20:04-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+   ]
+  },
+  {
    "id": "nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach",
    "at": "2026-12-08T11:23:37-05:00",
    "aiLink": "none",

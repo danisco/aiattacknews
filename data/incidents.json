@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-08T11:23:37-05:00",
- "count": 68,
+ "updated": "2026-12-09T08:20:04-05:00",
+ "count": 69,
  "incidents": [
+  {
+   "id": "clickfix-opencode-ai-agent-crypto-users-2026",
+   "date": "2026-12-08",
+   "type": "agent",
+   "aiRole": "Legitimate OpenCode coding agent run unattended with attacker-supplied prompts to gather and upload data, per Microsoft",
+   "aiLink": "reported",
+   "title": "ClickFix campaign uses the OpenCode AI agent as a remotely tasked data stealer",
+   "summary": "Microsoft says victims looking up crypto prices see a fake CAPTCHA that has them paste a PowerShell command. The installer adds a fake PDF Viewer extension and a task runner that starts OpenCode with every permission allowed, pulling its instructions from the attacker's server.",
+   "notes": [
+    "Microsoft did not name the group behind it, say when the activity began, or estimate the number of infected machines."
+   ],
+   "status": "Disclosed by Microsoft on Dec 8, 2026",
+   "severity": "medium",
+   "target": "Cryptocurrency users on Windows",
+   "location": null,
+   "sources": [
+    {
+     "label": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+     "label": "CSO Online",
+     "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+    }
+   ],
+   "dateLabel": "Dec 8, 2026",
+   "story": "/news/clickfix-opencode-ai-agent-crypto-users.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach-2026",
    "date": "2026-12-07",

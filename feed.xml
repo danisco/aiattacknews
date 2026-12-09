@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:23:37 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:20:04 GMT</lastBuildDate>
+  <item>
+    <title>Microsoft: ClickFix campaign plants the OpenCode AI agent on PCs and feeds it data-theft prompts</title>
+    <link>https://aiattacknews.com/news/clickfix-opencode-ai-agent-crypto-users.html</link>
+    <guid isPermaLink="false">aiattacknews:clickfix-opencode-ai-agent-crypto-users:2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Agent-run attacks</category>
+    <description>Microsoft Threat Intelligence says a campaign aimed at cryptocurrency users tricks victims into running PowerShell, installs a fake PDF Viewer browser extension, and launches the open-source OpenCode coding agent with auto-approval to run attacker prompts that collect browser cookies and system details. [Researcher reported] Sources: Microsoft Security Blog, CSO Online.</description>
+  </item>
   <item>
     <title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</title>
     <link>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>Names and sign-in email addresses were among the records copied. The company says customers can keep their passwords and Secret Keys and should watch for unexpected account recovery messages. [No AI link established] Sources: 1Password, BleepingComputer.</description>
-  </item>
-  <item>
-    <title>Colorado sends breach notification list to Experian as digital ID app stays offline</title>
-    <link>https://aiattacknews.com/news/colorado-digital-id-outage.html</link>
-    <guid isPermaLink="false">aiattacknews:colorado-digital-id-outage:2026-12-02</guid>
-    <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>Colorado gave Experian the information for about 100,000 people on November 30. The state said the vendor would verify addresses before mailing letters. [No AI link established] Sources: State of Colorado, KOAA, oit.colorado.gov, mycolorado.state.co.us.</description>
   </item>
 </channel>
 </rss>

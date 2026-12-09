@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T11:23:37-05:00",
+ "updated": "2026-12-09T08:20:04-05:00",
  "items": [
+  {
+   "id": "clickfix-opencode-ai-agent-crypto-users",
+   "date": "2026-12-08",
+   "title": "Microsoft: ClickFix campaign plants the OpenCode AI agent on PCs and feeds it data-theft prompts",
+   "summary": "Microsoft Threat Intelligence says a campaign aimed at cryptocurrency users tricks victims into running PowerShell, installs a fake PDF Viewer browser extension, and launches the open-source OpenCode coding agent with auto-approval to run attacker prompts that collect browser cookies and system details.",
+   "section": "Agent-run attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+     "name": "CSO Online",
+     "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+    }
+   ],
+   "updated": "2026-12-08",
+   "internal": true,
+   "url": "/news/clickfix-opencode-ai-agent-crypto-users.html",
+   "incident": "clickfix-opencode-ai-agent-crypto-users-2026",
+   "auto": true,
+   "publishedAt": "2026-12-09T08:20:04-05:00"
+  },
   {
    "id": "fortra-ai-driven-event-cobalt-strike-licenses-revoked",
    "date": "2026-12-08",

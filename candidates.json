@@ -3584,28 +3584,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cyber defense divide have haves insurers nots"
-  },
-  {
-   "id": "09e84b5e0d59",
-   "url": "https://darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "title": "AI Is Exposing Problems Security Has Lived With for Years",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T14:06:06.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "exposing lived problems security with years"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 182,
- "updated": "2026-12-09T13:16:08.407Z"
+ "count": 181,
+ "updated": "2026-12-09T14:23:34.002Z"
 }

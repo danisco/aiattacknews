@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T08:20:04-05:00",
+ "updated": "2026-12-09T08:20:26-05:00",
  "items": [
+  {
+   "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges",
+   "date": "2026-12-08",
+   "title": "UK AI Security Institute: open-weight Kimi K3.1 Pro hacks test networks as well as Claude Mythos 5",
+   "summary": "In lab tests on new hardened cyber ranges, the UK AI Security Institute found Moonshot AI's downloadable Kimi K3.1 Pro performed about as well as Anthropic's restricted Claude Mythos 5, and never refused a task. Neither model broke its hardest range.",
+   "section": "Threat intelligence",
+   "aiLink": "experimental",
+   "sources": [
+    {
+     "name": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/china-anthropic-mythos-kimi"
+    }
+   ],
+   "updated": "2026-12-08",
+   "internal": true,
+   "url": "/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html",
+   "incident": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges-2026",
+   "auto": true,
+   "publishedAt": "2026-12-09T08:20:26-05:00"
+  },
   {
    "id": "clickfix-opencode-ai-agent-crypto-users",
    "date": "2026-12-08",

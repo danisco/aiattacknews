@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-09T08:20:04-05:00",
- "count": 69,
+ "updated": "2026-12-09T08:20:26-05:00",
+ "count": 70,
  "incidents": [
+  {
+   "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges-2026",
+   "date": "2026-12-08",
+   "type": "experimental",
+   "aiRole": "Lab test (no victim)",
+   "aiLink": "experimental",
+   "title": "Open-weight Kimi K3.1 Pro matches Claude Mythos 5 on UK cyber ranges",
+   "summary": "The UK AI Security Institute says Kimi K3.1 Pro, an open-weight model, matched Claude Mythos 5 on three new simulated corporate networks with baseline defenses, without any jailbreak. Neither completed the hardest range, Zero Energy.",
+   "notes": [
+    "This was a controlled test in simulated networks with no active defenders. It is not an attack on a real organization."
+   ],
+   "status": "Results published",
+   "severity": "low",
+   "target": "Simulated company networks (AISI test ranges)",
+   "location": {
+    "label": "United Kingdom",
+    "lon": -1.5,
+    "lat": 52.5
+   },
+   "sources": [
+    {
+     "label": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/china-anthropic-mythos-kimi"
+    }
+   ],
+   "dateLabel": "Dec 8, 2026",
+   "story": "/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "clickfix-opencode-ai-agent-crypto-users-2026",
    "date": "2026-12-08",

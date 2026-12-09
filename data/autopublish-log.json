@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges",
+   "at": "2026-12-09T08:20:26-05:00",
+   "aiLink": "experimental",
+   "sources": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "https://therecord.media/china-anthropic-mythos-kimi"
+   ]
+  },
+  {
    "id": "clickfix-opencode-ai-agent-crypto-users",
    "at": "2026-12-09T08:20:04-05:00",
    "aiLink": "reported",

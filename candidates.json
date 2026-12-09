@@ -3417,30 +3417,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack campaign check compromise driven hackers management point servers suspected"
-  },
-  {
-   "id": "c7234c162552",
-   "url": "https://csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
-   "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T04:04:12.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "openai",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents arrive before cisco dispatch openai patches permanent shield systems vulnerable"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 174,
- "updated": "2026-12-09T03:21:38.728Z"
+ "count": 173,
+ "updated": "2026-12-09T04:21:16.658Z"
 }

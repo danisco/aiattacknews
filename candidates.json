@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "id": "8cd0f7181b1a",
+   "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape",
+   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-09T17:40:58.000Z",
+   "firstSeen": "2026-12-09T18:14:49.527Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic changing cyberthreat healthcare landscape"
+  },
+  {
+   "id": "50a27d094eee",
+   "url": "https://darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T16:58:35.000Z",
+   "firstSeen": "2026-12-09T18:14:49.527Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack dolos hides images inside instructions malicious"
+  },
+  {
    "id": "c85d3332b7a5",
    "url": "https://infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets",
    "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
@@ -421,6 +460,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "almost annual closes december fixed having holes microsoft patch record report tuesday with year"
+  },
+  {
+   "id": "d79d9076e64a",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "title": "CISA adds CVE-2026-144435 (F5 AI Guardrails and Red Team) to Known Exploited Vulnerabilities",
+   "source": "CISA Known Exploited Vulnerabilities",
+   "sourceId": "cisa-kev",
+   "official": true,
+   "vendor": false,
+   "published": "2026-12-09T00:00:00.000Z",
+   "firstSeen": "2026-12-09T18:14:49.527Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "high",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "144435 2026 adds cisa exploited guardrails known team vulnerabilities"
   },
   {
    "id": "b8c9c88f32c8",
@@ -3602,29 +3660,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "adopt artex chinese framework hackers korean north offensive"
-  },
-  {
-   "id": "ef26ebb6c833",
-   "url": "https://microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "source": "Microsoft Security Blog",
-   "sourceId": "microsoft-security",
-   "official": false,
-   "vendor": true,
-   "published": "2026-11-25T18:09:06.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "agentic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": true,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "about abuse actors agentic artex defenders framework know need threat what"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 183,
- "updated": "2026-12-09T16:21:11.503Z"
+ "count": 185,
+ "updated": "2026-12-09T18:14:49.527Z"
 }

@@ -1,6 +1,124 @@
 {
  "items": [
   {
+   "id": "73e090e83b0c",
+   "url": "https://therecord.media/china-anthropic-mythos-kimi",
+   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T13:00:00.000Z",
+   "firstSeen": "2026-12-09T13:16:08.407Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic chinese find hacking matches model mythos open tests weight"
+  },
+  {
+   "id": "715daf26af9e",
+   "url": "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T13:00:00.000Z",
+   "firstSeen": "2026-12-09T13:16:08.407Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "coded disruptive hack iran likely malware simple used utilities water"
+  },
+  {
+   "id": "5dcc2206b291",
+   "url": "https://helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber",
+   "title": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T12:43:36.000Z",
+   "firstSeen": "2026-12-09T13:16:08.407Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "driven human incident oversight pairs pomeroy response smartcyber with"
+  },
+  {
+   "id": "f0a9a45fe409",
+   "url": "https://securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident",
+   "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T12:41:11.000Z",
+   "firstSeen": "2026-12-09T13:16:08.407Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after cobalt fortra incident licenses mysterious revoked security strike"
+  },
+  {
+   "id": "740f6ca18c78",
+   "url": "https://helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations",
+   "title": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T12:35:51.000Z",
+   "firstSeen": "2026-12-09T13:16:08.407Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actions after agent gives incident retrace security teams zscaler"
+  },
+  {
+   "id": "fa4aef9561f0",
+   "url": "https://csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html",
+   "title": "Attackers turn OpenCode AI agent into data thief in ClickFix campaign",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T12:33:25.000Z",
+   "firstSeen": "2026-12-09T13:16:08.407Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent attackers campaign clickfix data into opencode thief turn"
+  },
+  {
    "id": "e1edf236ba72",
    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
@@ -3485,28 +3603,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "exposing lived problems security with years"
-  },
-  {
-   "id": "681abf2fa1fa",
-   "url": "https://computerweekly.com/news/366655399/Threat-actor-use-of-Artex-hacking-framework-surges",
-   "title": "Threat actor use of Artex hacking framework surges",
-   "source": "Computer Weekly Security",
-   "sourceId": "computerweekly-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-25T12:58:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "actor artex framework hacking surges threat"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 177,
- "updated": "2026-12-09T12:15:53.888Z"
+ "count": 182,
+ "updated": "2026-12-09T13:16:08.407Z"
 }

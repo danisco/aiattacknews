@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "07b732040e52",
+   "url": "https://darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-09T21:14:07.000Z",
+   "firstSeen": "2026-12-09T22:16:27.154Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cobalt confirms cyberattack disruption fortra strike"
+  },
+  {
    "id": "c160f028c5c1",
    "url": "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
@@ -3702,6 +3721,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 187,
- "updated": "2026-12-09T20:22:01.555Z"
+ "count": 188,
+ "updated": "2026-12-09T22:16:27.154Z"
 }

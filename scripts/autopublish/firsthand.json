@@ -5,7 +5,7 @@
     "wiz.io", "jfrog.com", "kaspersky.com", "securelist.com", "cloudsek.com", "checkpoint.com", "sophos.com", "eset.com",
     "welivesecurity.com", "trendmicro.com", "fortinet.com", "sentinelone.com", "proofpoint.com", "rapid7.com", "zimperium.com",
     "cleafy.com", "greynoise.io", "recordedfuture.com", "cloudflare.com", "okta.com", "amazon.com", "github.blog", "dragos.com",
-    "huntress.com", "threatbook.io", "shadowserver.org", "infoblox.com"
+    "huntress.com", "threatbook.io", "shadowserver.org", "infoblox.com", "zscaler.com"
   ],
   "ai-lab": [
     "openai.com", "anthropic.com", "deepmind.google", "huggingface.co", "meta.com", "mistral.ai", "x.ai"

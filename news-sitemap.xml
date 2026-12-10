@@ -32,20 +32,4 @@
       <news:title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Attackers got into South Korea's national AI data center through a GPU driver flaw, NHN Cloud says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/crowdstrike-llm-assisted-apereo-cas-intrusions.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>CrowdStrike: human-guided AI agent broke into three Apereo CAS login servers in five days</news:title>
-    </news:news>
-  </url>
 </urlset>

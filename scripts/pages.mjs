@@ -2,6 +2,7 @@
 // Called from scripts/build.mjs; no dependencies.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { BASIS, AIKIND } from "./cases.mjs";
+import * as G from "./growth.mjs";
 
 export const TRUST = [
   { slug: "about", title: "About AI Attack News", nav: "About", description: "Who publishes AI Attack News, what we cover and how to reach us." },
@@ -10,7 +11,7 @@ export const TRUST = [
   { slug: "privacy", title: "Privacy", nav: "Privacy", description: "What data AI Attack News collects when you visit or contact us, and what it does not." }
 ];
 const SIZES = { "16x9": [1200, 675], "4x3": [1200, 900], "1x1": [1200, 1200] };
-export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#latest">Latest</a></nav>';
+export const NAV = G.NAV;
 
 export function tickerAssets(tickerHtml = "", assetVersion = "") {
   const v = assetVersion ? `?v=${assetVersion}` : "";
@@ -37,7 +38,7 @@ const ROBOTS = '<meta name="robots" content="index, follow, max-image-preview:la
 export const footerHtml = () =>
   '<!--foot--><footer class="site-foot"><nav aria-label="About AI Attack News">' +
   '<a href="/cases.html">Confirmed cases</a>' + TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join("") +
-  '<a href="mailto:contact@aiattacknews.com">Contact</a><a href="/feed.xml">RSS</a></nav>' +
+  '<a href="mailto:contact@aiattacknews.com">Contact</a><a href="/feed.xml">RSS</a>' + `<a href="${G.X_PROFILE}" rel="noopener">@${G.X_HANDLE} on X</a></nav>` +
   "<p>AI Attack News · Independent reporting on AI-enabled cyberattacks. Every item links to its original source.</p></footer><!--/foot-->";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -111,12 +112,27 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = 
       h = h.replace(/<aside>Sources · [\s\S]*?<\/aside>/, "<aside>Sources · " + n.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(" · ") + "</aside>");
       h = h.replace(/Updated <time datetime="[^"]*">[^<]*<\/time>/, `Updated <time datetime="${esc(n.upgradedAt || n.updated || n.date)}">${esc(fmtLong(n.updated || n.date))}</time>`);
     }
+    // growth: header with Follow, share row, "What to do", end-of-story follow call to action
+    const pageUrl = `${SITE}/news/${slug}.html`;
+    h = h.replace(/<header[\s\S]*?<\/header>/, G.headerHtml());
+    h = h.replace(/<meta name="twitter:site"[^>]*>/g, "");
+    h = h.replace(/(<meta name="twitter:card"[^>]*>)/, `$1${G.twitterSite}`);
+    h = h.replace(/<!--share-top-->[\s\S]*?<!--\/share-top-->/, "");
+    h = h.replace(/<!--(dev|hero)-->/, (m) => G.topShare({ url: pageUrl, title: n.title }) + m);
+    if (!/data-wtd="editor"/.test(h)) {
+      h = h.replace(/<!--wtd-->[\s\S]*?<!--\/wtd-->/, "");
+      const wtd = G.wtdBlock(G.deriveWhatToDo(h), "derived");
+      if (wtd) h = /<p class="meta">Prepared by/.test(h) ? h.replace(/(<p class="meta">Prepared by)/, wtd + "$1") : h.replace(/(<aside>Sources)/, wtd + "$1");
+    }
+    h = h.replace(/<!--cta-->[\s\S]*?<!--\/cta-->/, "");
+    h = h.replace(/<\/article>/, G.ctaBlock({ url: pageUrl, title: n.title }) + "</article>");
+    for (const miss of G.socialMetaMissing(h)) errors.push(`social card tag missing in ${n.url}: ${miss}`);
+    if (!h.includes("<!--share-top-->") || !h.includes("<!--cta-->")) errors.push("could not place share buttons in " + n.url);
     // footer
     h = h.replace(/<!--foot-->[\s\S]*?<!--\/foot-->/, "");
     h = h.replace(/<\/main>/, "</main>" + footerHtml());
     if (!h.includes("<!--foot-->")) errors.push("could not place footer in " + n.url);
     if (!h.includes('property="og:image"')) errors.push("could not place og:image in " + n.url);
-    h = h.replace(/<nav aria-label="Sections">[\s\S]*?<\/nav>/, NAV);
     h = injectTicker(h, tickerHtml, assetVersion);
     if (!h.includes("<!--ticker-->") || !h.includes("/assets/ticker.css") || !h.includes("/assets/ticker.js")) errors.push("could not place ticker in " + n.url);
     if (h.includes("<!--foot-->") && h.includes("<!--ticker-->") && h !== before) { writeFileSync(file, h); changed++; }
@@ -162,10 +178,10 @@ export function buildTrustPages({ root, SITE, R, threat, news, inc, updated, tic
     const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)} | AI Attack News</title><meta name="description" content="${esc(p.description)}"><link rel="canonical" href="${url}">${ROBOTS}
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og/home.png">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@${G.X_HANDLE}"><meta name="twitter:title" content="${esc(p.title)}"><meta name="twitter:description" content="${esc(p.description)}"><meta name="twitter:image" content="${SITE}/og/home.png">
 <link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css">${tick.css}<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>${tick.bar}<header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main><article class="page">${body}</article></main>${footerHtml()}${tick.js}</body></html>
+<body>${tick.bar}${G.headerHtml()}<main><article class="page">${body}</article></main>${footerHtml()}${tick.js}</body></html>
 `;
     writeFileSync(root + p.slug + ".html", html);
     urls.push([url, p.slug === "corrections" ? updated : lastmod]);
@@ -211,16 +227,16 @@ ${body}
 }
 
 // ---------- /cases.html: confirmed AI-assisted cyberattacks, rendered from data/cases.json ----------
-const CASES_CSS = `main.cases{max-width:960px}.cases .stats{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;color:#495d67;margin:6px 0 18px}.cases .stats strong{color:#172636}
-.std{background:#fff;border:1px solid #cbd4da;border-radius:10px;padding:4px 18px 8px;margin:18px 0}.std h2{margin-top:14px}.std ul{padding-left:20px;margin:6px 0 10px}
-.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 10px;flex-wrap:wrap}.tools h2{margin:0}.tools button{font:inherit;font-size:.87rem;border:1px solid #9fb0b8;background:#fff;color:#172636;border-radius:999px;padding:6px 14px;cursor:pointer}.tools button:hover{border-color:#136451}
+const CASES_CSS = `main.cases{max-width:960px}.cases .stats{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;color:var(--tx2);margin:6px 0 18px}.cases .stats strong{color:var(--tx)}
+.std{background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:4px 18px 8px;margin:18px 0}.std h2{margin-top:14px}.std ul{padding-left:20px;margin:6px 0 10px}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 10px;flex-wrap:wrap}.tools h2{margin:0}.tools button{font:inherit;font-size:.87rem;border:1px solid var(--line2);background:var(--bg3);color:var(--tx);border-radius:999px;padding:8px 14px;cursor:pointer}.tools button:hover{border-color:var(--acc)}
 #caseList{display:flex;flex-direction:column;gap:14px}#caseList.rev{flex-direction:column-reverse}
-.case{background:#fff;border:1px solid #cbd4da;border-radius:10px;padding:14px 18px 12px;scroll-margin-top:16px}.case:target{border-color:#136451;box-shadow:0 0 0 2px #cfe6df}
-.case-top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:.8rem}.case-top time{font-weight:650;color:#172636;margin-right:4px}
-.tag{border-radius:999px;padding:2px 10px;background:#e8eef1;color:#2b4150;white-space:nowrap}.tag.b{background:#dcefe9;color:#0e4a3c}
-.case h3{font-size:1.14rem;line-height:1.3;margin:8px 0 6px}.case h3 a{color:#172636;text-decoration:none}.case h3 a:hover{text-decoration:underline}.case p{margin:6px 0 10px}
-.case dl{margin:8px 0;display:grid;grid-template-columns:1fr;gap:0}.case dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:#495d67;margin-top:8px}.case dd{margin:1px 0 0;font-size:.95rem}
-.case .src{font-size:.88rem;margin:10px 0 2px;color:#495d67}.case .src a{margin-right:2px}
+.case{background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:14px 18px 12px;scroll-margin-top:16px}.case:target{border-color:var(--acc);box-shadow:0 0 0 2px rgba(255,91,31,.25)}
+.case-top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:.8rem}.case-top time{font-weight:650;color:var(--tx);margin-right:4px}
+.tag{border-radius:999px;padding:2px 10px;background:var(--bg3);border:1px solid var(--line2);color:var(--tx2);white-space:nowrap}.tag.b{background:rgba(255,91,31,.12);border-color:rgba(255,91,31,.35);color:var(--acc2)}
+.case h3{font-size:1.14rem;line-height:1.3;margin:8px 0 6px}.case h3 a{color:var(--tx);text-decoration:none}.case h3 a:hover{text-decoration:underline}.case p{margin:6px 0 10px}
+.case dl{margin:8px 0;display:grid;grid-template-columns:1fr;gap:0}.case dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--tx3);margin-top:8px}.case dd{margin:1px 0 0;font-size:.95rem}
+.case .src{font-size:.88rem;margin:10px 0 2px;color:var(--tx2)}.case .src a{margin-right:2px}
 @media(min-width:720px){.case dl{grid-template-columns:150px 1fr;column-gap:16px}.case dt{margin-top:6px;padding-top:2px}.case dd{margin-top:5px}}`;
 
 export function buildCasesPage({ root, SITE, cases, updated, tickerHtml = "", assetVersion = "" }) {
@@ -253,10 +269,10 @@ export function buildCasesPage({ root, SITE, cases, updated, tickerHtml = "", as
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}: case database | AI Attack News</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">${ROBOTS}
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og/home.png">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta property="og:image" content="${SITE}/og/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@${G.X_HANDLE}"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${SITE}/og/home.png">
 <link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css">${tick.css}<style>${CASES_CSS}</style><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>${tick.bar}<header><a href="/"><strong>AI Attack News</strong></a>${NAV}</header><main class="cases"><article class="page">
+<body>${tick.bar}${G.headerHtml()}<main class="cases"><article class="page">
 <div class="topic">Case database</div>
 <h1>${esc(title)}</h1>
 <p class="deck">Every real attack on this list has been stated, on the record, to involve AI. Rumors, lab tests and guesses are left out. The list grows as new cases are confirmed.</p>

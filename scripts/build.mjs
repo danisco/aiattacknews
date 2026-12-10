@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import * as R from "../assets/render.js";
 import * as P from "./pages.mjs";
 import { validateCases } from "./cases.mjs";
+import * as G from "./growth.mjs";
 
 const SITE = "https://aiattacknews.com";
 const root = new URL("..", import.meta.url).pathname;
@@ -103,6 +104,7 @@ if (gsv && !/^[A-Za-z0-9_-]{20,100}$/.test(gsv)) { console.error("data/site.json
 const vals = {
   robots: '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">',
   verification: gsv ? `<meta name="google-site-verification" content="${gsv}">` : "",
+  followBtn: G.followButton(), followLg: G.followButton("follow-lg"),
   trustLinks: P.TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join(""),
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),

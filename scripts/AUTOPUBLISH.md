@@ -32,6 +32,10 @@ Auto-publish workflow         .github/workflows/autopublish.yml  -> rules check 
 
 `page` may be `null` for a short feed item that links to the primary source.
 
+Optional "What to do" box: add `"whatToDo": ["..."]` (1 to 5 plain-text items, 25 to 400 characters each) and `"whatToDoFrom": ["<cited source url>"]` inside `page`. Every item must restate defensive guidance that a cited source gives; the check requires `whatToDoFrom` to be URLs already in `news.sources`, and the page links those sources under the box. Leave both out when the sources give no guidance. Without them, the build derives a box from sentences already in the story that give guidance (quoted unchanged, `scripts/growth.mjs`) or shows no box.
+
+Every story page also gets, at build time: a Follow @AIAttackNews button in the header and at the end, share buttons (X, copy link, LinkedIn, Reddit, WhatsApp, native share) with `utm_source` and `utm_medium=share`, `twitter:site`, and a check that og:title, og:description, og:url, og:image and twitter:card are present. All of this lives in `scripts/growth.mjs` and `scripts/pages.mjs` (`upkeepArticles`), so new and old stories get it from the build, not from the editor.
+
 ### Developing lane: one first-hand source
 
 For important, fresh news where only one source exists so far. Add `"developing": true` at the top level, cite exactly ONE source in

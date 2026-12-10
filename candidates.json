@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "id": "bcd84b9f99a5",
+   "url": "https://helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues",
+   "title": "Just 7% of organizations using AI agents can track, stop and identify them",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T05:30:37.000Z",
+   "firstSeen": "2026-12-10T05:55:49.536Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents identify just organizations stop them track using"
+  },
+  {
+   "id": "cbc975862b5b",
+   "url": "https://helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report",
+   "title": "At most companies AppSec teams aren’t the ones securing AI features",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T05:00:33.000Z",
+   "firstSeen": "2026-12-10T05:55:49.536Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "appsec aren companies features most ones securing teams"
+  },
+  {
    "id": "07b732040e52",
    "url": "https://darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -3721,6 +3760,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 188,
- "updated": "2026-12-09T22:16:27.154Z"
+ "count": 190,
+ "updated": "2026-12-10T05:55:49.536Z"
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T11:23:26-05:00",
- "count": 71,
+ "updated": "2026-12-09T23:33:50-05:00",
+ "count": 72,
  "incidents": [
   {
    "id": "dragos-turntag-water-utility-malware-likely-llm-written-2026",
@@ -34,6 +34,53 @@
    ],
    "dateLabel": "Dec 9, 2026",
    "story": "/news/dragos-turntag-water-utility-malware-likely-llm-written.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "microsoft-brad-smith-ai-safety-cant-wait-lone-attackers-2026",
+   "date": "2026-12-08",
+   "type": "advisory",
+   "aiRole": "Microsoft President Brad Smith says AI models' growing skill at finding software flaws has come with a surge in cyberattacks, and that AI agents now give lone attackers a capability that two years ago only nation-states had. He names no specific incident.",
+   "aiLink": "reported",
+   "title": "Microsoft's Brad Smith warns AI is \"veering off course\" and sets out five AI safety steps",
+   "summary": "Smith's Dec 8 essay \"AI safety can't wait\" and a Washington speech warned that AI is slipping beyond human control and that misuse by bad actors is spreading. Microsoft asked Congress for bipartisan AI safety legislation in the first half of 2027 and proposed five policy steps.",
+   "notes": [
+    "Policy statement, not a new incident. Smith's essay and speech describe trends and name no specific attack or victim.",
+    "According to The Verge, Smith told the Washington event that cyberattacks had \"essentially doubled in the last half of the year\"; the essay itself does not give a figure."
+   ],
+   "status": "Essay, white paper and speech published Dec 8, 2026; no legislation proposed by Microsoft",
+   "severity": "low",
+   "target": "Policy debate on AI safety and AI-enabled cyberattacks (no specific victim)",
+   "location": {
+    "label": "United States",
+    "lon": -77.04,
+    "lat": 38.9
+   },
+   "sources": [
+    {
+     "label": "Microsoft (Official Microsoft Blog, Brad Smith)",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+     "label": "PCMag",
+     "url": "https://uk.pcmag.com/ai/168964/microsoft-president-says-ai-is-veering-off-course-calls-for-regulation"
+    },
+    {
+     "label": "The National",
+     "url": "https://www.thenational.scot/news/26801028.microsoft-president-issues-stark-warning-ai-veering-off-course/"
+    },
+    {
+     "label": "Herald Business",
+     "url": "https://biz.heraldcorp.com/article/10963476"
+    }
+   ],
+   "dateLabel": "Dec 8, 2026",
+   "story": "/news/microsoft-brad-smith-ai-safety-cant-wait-lone-attackers.html",
    "disclosureDelay": null,
    "activity": "Dates not stated"
   },

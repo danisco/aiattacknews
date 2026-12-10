@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:23:26-05:00",
+ "updated": "2026-12-09T23:33:50-05:00",
  "items": [
   {
    "id": "dragos-turntag-water-utility-malware-likely-llm-written",
@@ -24,6 +24,42 @@
    "incident": "dragos-turntag-water-utility-malware-likely-llm-written-2026",
    "auto": true,
    "publishedAt": "2026-12-09T11:23:26-05:00"
+  },
+  {
+   "id": "microsoft-brad-smith-ai-safety-cant-wait-lone-attackers",
+   "date": "2026-12-08",
+   "title": "Microsoft's Brad Smith: \"AI safety can't wait\" as AI agents give lone attackers nation-state hacking power",
+   "summary": "In a Dec 8 essay and Washington speech, Microsoft President Brad Smith said AI is \"veering off course\" and that agents now give lone attackers hacking power once limited to nation-states. Microsoft proposed five steps, from legal limits on dangerous AI uses to cloud know-your-customer checks.",
+   "section": "Advisories",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "Microsoft (Official Microsoft Blog, Brad Smith)",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+     "name": "PCMag",
+     "url": "https://uk.pcmag.com/ai/168964/microsoft-president-says-ai-is-veering-off-course-calls-for-regulation"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenational.scot/news/26801028.microsoft-president-issues-stark-warning-ai-veering-off-course/"
+    },
+    {
+     "name": "Herald Business",
+     "url": "https://biz.heraldcorp.com/article/10963476"
+    }
+   ],
+   "updated": "2026-12-08",
+   "internal": true,
+   "url": "/news/microsoft-brad-smith-ai-safety-cant-wait-lone-attackers.html",
+   "incident": "microsoft-brad-smith-ai-safety-cant-wait-lone-attackers-2026",
+   "auto": true,
+   "publishedAt": "2026-12-09T23:33:50-05:00"
   },
   {
    "id": "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges",

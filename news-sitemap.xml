@@ -9,6 +9,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://aiattacknews.com/news/microsoft-brad-smith-ai-safety-cant-wait-lone-attackers.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Microsoft's Brad Smith: "AI safety can't wait" as AI agents give lone attackers nation-state hacking power</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

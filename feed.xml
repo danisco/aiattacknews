@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 09 Dec 2026 16:23:26 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:33:50 GMT</lastBuildDate>
   <item>
     <title>Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM</title>
     <link>https://aiattacknews.com/news/dragos-turntag-water-utility-malware-likely-llm-written.html</link>
@@ -14,6 +14,14 @@
     <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Industrial security firm Dragos says a low-skill group it calls STRUVITE used new malware, TURNTAG, to rewrite settings on roughly 300 Rockwell controllers in July. Dragos suspects, with low confidence, that a large language model helped write the scripts and pick the values. [Suspected, unconfirmed] Sources: WIRED, The Hacker News.</description>
+  </item>
+  <item>
+    <title>Microsoft's Brad Smith: "AI safety can't wait" as AI agents give lone attackers nation-state hacking power</title>
+    <link>https://aiattacknews.com/news/microsoft-brad-smith-ai-safety-cant-wait-lone-attackers.html</link>
+    <guid isPermaLink="false">aiattacknews:microsoft-brad-smith-ai-safety-cant-wait-lone-attackers:2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Advisories</category>
+    <description>In a Dec 8 essay and Washington speech, Microsoft President Brad Smith said AI is "veering off course" and that agents now give lone attackers hacking power once limited to nation-states. Microsoft proposed five steps, from legal limits on dangerous AI uses to cloud know-your-customer checks. [Researcher reported] Sources: Microsoft (Official Microsoft Blog, Brad Smith), The Verge, PCMag, The National, Herald Business.</description>
   </item>
   <item>
     <title>UK AI Security Institute: open-weight Kimi K3.1 Pro hacks test networks as well as Claude Mythos 5</title>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>Graham Turner said most files held only a name. Some passport numbers were taken, and existing hotel bookings remain valid. [No AI link established] Sources: couriermail.com.au, ABC News, ASX, Reuters.</description>
-  </item>
-  <item>
-    <title>Wyoming uranium operator restores control software and sets restart timetable</title>
-    <link>https://aiattacknews.com/news/lance-uranium-project-shutdown.html</link>
-    <guid isPermaLink="false">aiattacknews:lance-uranium-project-shutdown:2026-12-02</guid>
-    <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>Peninsula Energy restored the Lance project’s control software from backups. On November 30 it estimated three to five days to restart extraction, subject to checks. [No AI link established] Sources: Peninsula Energy ASX filing, wcsecure.weblink.com.au, ASX, ASX.</description>
   </item>
 </channel>
 </rss>

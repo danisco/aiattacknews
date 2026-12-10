@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "id": "microsoft-brad-smith-ai-safety-cant-wait-lone-attackers",
+   "at": "2026-12-09T23:33:50-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "https://uk.pcmag.com/ai/168964/microsoft-president-says-ai-is-veering-off-course-calls-for-regulation",
+    "https://www.thenational.scot/news/26801028.microsoft-president-issues-stark-warning-ai-veering-off-course/",
+    "https://biz.heraldcorp.com/article/10963476"
+   ]
+  },
+  {
    "id": "dragos-turntag-water-utility-malware-likely-llm-written",
    "at": "2026-12-09T11:23:26-05:00",
    "aiLink": "suspected",

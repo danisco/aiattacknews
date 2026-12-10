@@ -1,6 +1,14 @@
 {
  "entries": [
   {
+   "id": "zscaler-cairn-chinese-speaking-actor-50-organizations",
+   "at": "2026-12-10T06:22:08-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+   ]
+  },
+  {
    "id": "us-states-unemployment-systems-reported-ai-attacks",
    "at": "2026-12-10T06:20:27-05:00",
    "aiLink": "unverified",

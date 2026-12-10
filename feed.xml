@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 11:20:27 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 11:22:08 GMT</lastBuildDate>
+  <item>
+    <title>Zscaler: Chinese-speaking actor used the Cairn AI framework against 50+ organizations, with a zero-day</title>
+    <link>https://aiattacknews.com/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html</link>
+    <guid isPermaLink="false">aiattacknews:zscaler-cairn-chinese-speaking-actor-50-organizations:2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Agent-run attacks</category>
+    <description>Zscaler ThreatLabz says an unidentified Chinese-speaking actor ran the open-source Cairn agentic framework from September to November 2026 against more than 50 organizations, mostly in Taiwan and Southeast Asia, using Claude Code as the harness and an unreleased DeepSeek model. Zscaler says the agents exploited at least one zero-day, in Power BI Report Server. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: Zscaler ThreatLabz.</description>
+  </item>
   <item>
     <title>At least 17 US states' unemployment systems hit by attacks, with AI blamed by an unnamed official</title>
     <link>https://aiattacknews.com/news/us-states-unemployment-systems-reported-ai-attacks.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online. [AI role confirmed] Sources: ThreatBook, The Hacker News, Computer Weekly.</description>
-  </item>
-  <item>
-    <title>Raksul says KARTE breach may have exposed 5.11 million customer records</title>
-    <link>https://aiattacknews.com/news/peach-aviation-karte-customer-records.html</link>
-    <guid isPermaLink="false">aiattacknews:peach-aviation-karte-customer-records:2026-12-03</guid>
-    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>The Japanese company identified records across three of its services. They included membership IDs and, for some print customers, names. Raksul says it will contact people directly where it can. [No AI link established] Sources: Raksul, December 2, shimamura.gr.jp, corp.world.co.jp, flypeach.com, plaid.co.jp.</description>
   </item>
 </channel>
 </rss>

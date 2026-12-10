@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-10T06:20:27-05:00",
- "count": 73,
+ "updated": "2026-12-10T06:22:08-05:00",
+ "count": 74,
  "incidents": [
+  {
+   "id": "zscaler-cairn-chinese-speaking-actor-50-organizations-2026",
+   "date": "2026-12-09",
+   "type": "agent",
+   "aiRole": "Zscaler ThreatLabz says the actor used Cairn, an open-source agentic offensive framework set up with Claude Code as the harness and the DeepSeek-Flash-Cyber model through the DeepSeek API, to carry out reconnaissance and exploitation, and separately used a DeepSeek harness to help build malware, exploits and evasion techniques.",
+   "aiLink": "reported",
+   "title": "Zscaler ThreatLabz reports a Chinese-speaking actor running Cairn AI agents against 50+ organizations",
+   "summary": "According to Zscaler ThreatLabz, the campaign ran from September to November 2026 with espionage and financial theft as its aims, targeting government, cryptocurrency, aviation and religious organizations. The researchers say the agents achieved remote code execution on several systems and exploited a zero-day in Power BI Report Server.",
+   "notes": [
+    "Developing: based only on Zscaler ThreatLabz's Dec 9, 2026 research post; no independent trusted outlet had reported it when published.",
+    "The operator set objectives, wrote rules and added hints, so the campaign was guided by a human rather than fully hands-off.",
+    "ThreatLabz does not link the actor to a known intrusion set. It notes overlaps in tools and techniques with UNC5174 but says those tools may not be exclusive to that group."
+   ],
+   "status": "Disclosed by Zscaler ThreatLabz on Dec 9, 2026; activity from September to November 2026",
+   "severity": "high",
+   "target": "More than 50 organizations, mostly in Taiwan and Southeast Asia, including government ministries, semiconductor, telecom, aviation, cryptocurrency and religious organizations",
+   "location": {
+    "label": "Taiwan and Southeast Asia",
+    "lon": 121,
+    "lat": 23.7
+   },
+   "sources": [
+    {
+     "label": "Zscaler ThreatLabz",
+     "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+    }
+   ],
+   "developing": true,
+   "dateLabel": "Dec 9, 2026",
+   "story": "/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "us-states-unemployment-systems-reported-ai-attacks-2026",
    "date": "2026-12-09",

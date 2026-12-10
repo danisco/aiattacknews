@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-10T06:20:27-05:00",
+ "updated": "2026-12-10T06:22:08-05:00",
  "items": [
+  {
+   "id": "zscaler-cairn-chinese-speaking-actor-50-organizations",
+   "date": "2026-12-09",
+   "title": "Zscaler: Chinese-speaking actor used the Cairn AI framework against 50+ organizations, with a zero-day",
+   "summary": "Zscaler ThreatLabz says an unidentified Chinese-speaking actor ran the open-source Cairn agentic framework from September to November 2026 against more than 50 organizations, mostly in Taiwan and Southeast Asia, using Claude Code as the harness and an unreleased DeepSeek model. Zscaler says the agents exploited at least one zero-day, in Power BI Report Server.",
+   "section": "Agent-run attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "Zscaler ThreatLabz",
+     "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+     "firstHand": "vendor-research"
+    }
+   ],
+   "developing": true,
+   "updated": "2026-12-09",
+   "internal": true,
+   "url": "/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html",
+   "incident": "zscaler-cairn-chinese-speaking-actor-50-organizations-2026",
+   "auto": true,
+   "publishedAt": "2026-12-10T06:22:08-05:00"
+  },
   {
    "id": "us-states-unemployment-systems-reported-ai-attacks",
    "date": "2026-12-09",

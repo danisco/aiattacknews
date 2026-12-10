@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "6c5d920ecae5",
+   "url": "https://securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
+   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T10:47:11.000Z",
+   "firstSeen": "2026-12-10T11:17:37.527Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "exploited patches security vulnerabilities"
+  },
+  {
    "id": "c747251cabd2",
    "url": "https://helpnetsecurity.com/2026/12/10/hirundo-activationguard",
    "title": "Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models",
@@ -3779,28 +3798,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "abuse brands builder face hugging phishers site spoof"
-  },
-  {
-   "id": "5c6d7cd7c76a",
-   "url": "https://infosecurity-magazine.com/news/chinese-north-korea-artex",
-   "title": "Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-26T11:05:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "adopt artex chinese framework hackers korean north offensive"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 192,
- "updated": "2026-12-10T09:22:10.717Z"
+ "updated": "2026-12-10T11:17:37.527Z"
 }

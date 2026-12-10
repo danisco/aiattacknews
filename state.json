@@ -12,7 +12,7 @@
    "lastModified": "Wed, 09 Dec 2026 20:16:27 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"1796890202\"",
    "lastModified": "Thu, 10 Dec 2026 08:10:02 GMT"
   },
@@ -21,23 +21,23 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "0ff168f74e7071f54f2fd99871f69365",
-   "lastModified": "Thu, 10 Dec 2026 09:13:38 GMT"
+   "etag": "8d7d7b5103a5e0a98e0f33f487ef8121",
+   "lastModified": "Thu, 10 Dec 2026 11:12:59 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Thu, 10 Dec 2026 08:45:45 GMT"
+   "lastModified": "Thu, 10 Dec 2026 10:34:43 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
    "lastStatus": 200,
-   "etag": "\"2da6328b8765620f975d9b391cbb0b62\"",
-   "lastModified": "Thu, 10 Dec 2026 07:41:53 GMT"
+   "etag": "W/\"f2b75d70295943b62742547292db08b8\"",
+   "lastModified": "Thu, 10 Dec 2026 11:10:11 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Thu, 10 Dec 2026 09:19:29 GMT"
   },
   "cyberscoop": {
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 10 Dec 2026 09:22:13 GMT"
+   "lastModified": "Thu, 10 Dec 2026 11:17:39 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -81,16 +81,16 @@
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"0ac880178917d9d82082965ca2ff405b\"",
-   "lastModified": "Thu, 10 Dec 2026 09:03:19 GMT"
+   "etag": "W/\"f16fed9f3ef72019adc39774a88f6131\"",
+   "lastModified": "Thu, 10 Dec 2026 11:07:07 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 10 Dec 2026 09:22:14 GMT"
+   "lastModified": "Thu, 10 Dec 2026 11:14:53 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Thu, 10 Dec 2026 08:43:11 GMT"
+   "lastModified": "Thu, 10 Dec 2026 10:34:41 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -111,7 +111,7 @@
    "etag": "W/\"640d273c6c1489a2619b7805a3909457\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"1513-662420ec325da-gzip\"",
    "lastModified": "Thu, 10 Dec 2026 06:55:15 GMT"
   },

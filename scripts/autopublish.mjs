@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateCases, caseText } from "./cases.mjs";
+import * as G from "./growth.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..") + "/";
 const SITE = "https://aiattacknews.com";
@@ -91,6 +92,7 @@ export function etIso(d = new Date()) {
 export function proposalText(p) {
   const out = [p.news?.title, p.news?.summary, p.incident?.title, p.incident?.summary, ...(p.incident?.notes || []), ...(p.case ? caseText(p.case) : [])];
   for (const s of p.page?.sections || []) out.push(s.h2, ...(s.paragraphs || []), ...(s.bullets || []));
+  if (Array.isArray(p.page?.whatToDo)) out.push(...p.page.whatToDo.filter((x) => typeof x === "string"));
   return out.filter(Boolean);
 }
 
@@ -195,6 +197,13 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
     if (wc < 180 || wc > 900) bad(`page length ${wc} words; need 180-900`);
     if (!secs.some((s) => /not (yet )?known|unknown|unconfirmed|we (do not|don.t) know|limits|what is (still )?unclear/i.test(s.h2))) bad('page needs a section like "What is not known"');
     if (secs.some((s) => !s.h2 || (!(s.paragraphs || []).length && !(s.bullets || []).length))) bad("every section needs a heading and text");
+    // optional "What to do" box: defensive guidance written only from the cited sources
+    if (p.page.whatToDo !== undefined) {
+      const w = p.page.whatToDo, from = p.page.whatToDoFrom;
+      if (!Array.isArray(w) || w.length < 1 || w.length > 5 || w.some((t) => typeof t !== "string" || t.length < 25 || t.length > 400)) bad("page.whatToDo must be 1-5 strings of 25-400 characters, or left out");
+      const cited = new Set((n.sources || []).map((x) => canon(x.url)));
+      if (!Array.isArray(from) || !from.length || from.some((u) => typeof u !== "string" || !cited.has(canon(u)))) bad("page.whatToDoFrom must list the cited source URLs the guidance comes from");
+    } else if (p.page.whatToDoFrom !== undefined) bad("page.whatToDoFrom needs page.whatToDo");
     for (const r of p.page.related || []) if (!/^\/news\/[a-z0-9-]+\.html$/.test(r.url) || !existsSync(root + r.url.slice(1))) bad("related link must point to an existing /news/ page: " + r.url);
   } else if (i.story) bad("incident.story must be empty when there is no page");
 
@@ -324,15 +333,17 @@ export function renderPage(p) {
   const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, description: n.summary, url, mainEntityOfPage: url, datePublished: n.date, dateModified: n.updated || n.date, author: { "@type": "Organization", name: "AI Attack News", url: SITE + "/" }, citation: n.sources.map((s) => s.url), articleSection: n.section };
   const body = p.page.sections.map((s) => `<h2>${esc(s.h2)}</h2>` + (s.paragraphs || []).map((t) => `<p>${esc(t)}</p>`).join("") + ((s.bullets || []).length ? "<ul>" + s.bullets.map((t) => `<li>${esc(t)}</li>`).join("") + "</ul>" : "")).join("\n");
   const aside = n.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(" · ");
+  const bySrc = new Map(n.sources.map((x) => [canon(x.url), x]));
+  const wtd = (p.page.whatToDo || []).length ? G.wtdBlock(p.page.whatToDo, "editor", (p.page.whatToDoFrom || []).map((u) => bySrc.get(canon(u))).filter(Boolean)) : "";
   const rel = (p.page.related || []).length ? `<h2>Related coverage</h2><ul>${p.page.related.map((r) => `<li><a href="${r.url}">${esc(r.label)}</a></li>`).join("")}</ul>` : "";
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(n.title)} | AI Attack News</title><meta name="description" content="${esc(n.summary)}"><link rel="canonical" href="${url}">
-<meta property="og:type" content="article"><meta property="og:title" content="${esc(n.title)}"><meta property="og:description" content="${esc(n.summary)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(n.title)}"><meta name="twitter:description" content="${esc(n.summary)}"><link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><link rel="stylesheet" href="/assets/ticker.css"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
+<meta property="og:type" content="article"><meta property="og:title" content="${esc(n.title)}"><meta property="og:description" content="${esc(n.summary)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta name="twitter:card" content="summary_large_image">${G.twitterSite}<meta name="twitter:title" content="${esc(n.title)}"><meta name="twitter:description" content="${esc(n.summary)}"><link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><link rel="stylesheet" href="/assets/ticker.css"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body><!--ticker--><div class="ticker" id="ticker" role="region" aria-label="Latest reports"><div class="tick-in" id="tickerBody"></div></div><!--/ticker--><header><a href="/"><strong>AI Attack News</strong></a><nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#latest">Latest</a></nav></header><main><article><div class="topic">${esc(n.section)}</div><h1>${esc(n.title)}</h1><p class="deck">${esc(n.summary)}</p><p class="meta">AI Attack News · Published <time datetime="${n.date}">${longDate(n.date)}</time> · Updated <time datetime="${n.updated || n.date}">${longDate(n.updated || n.date)}</time></p>
+<body><!--ticker--><div class="ticker" id="ticker" role="region" aria-label="Latest reports"><div class="tick-in" id="tickerBody"></div></div><!--/ticker-->${G.headerHtml()}<main><article><div class="topic">${esc(n.section)}</div><h1>${esc(n.title)}</h1><p class="deck">${esc(n.summary)}</p><p class="meta">AI Attack News · Published <time datetime="${n.date}">${longDate(n.date)}</time> · Updated <time datetime="${n.updated || n.date}">${longDate(n.updated || n.date)}</time></p>
 ${body}
-<p class="meta">Prepared by our AI editorial assistant and published after automated checks for sources, duplicates and wording. The AI-involvement label above is our assessment of what the sources establish. <a href="/methodology.html">How we work</a> · <a href="/corrections.html">Corrections</a></p>
+${wtd}<p class="meta">Prepared by our AI editorial assistant and published after automated checks for sources, duplicates and wording. The AI-involvement label above is our assessment of what the sources establish. <a href="/methodology.html">How we work</a> · <a href="/corrections.html">Corrections</a></p>
 <aside>Sources · ${aside}</aside></article>${rel}</main><script type="module" src="/assets/ticker.js"></script></body></html>
 `;
 }

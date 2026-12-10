@@ -12,7 +12,7 @@
    "lastModified": "Wed, 09 Dec 2026 20:16:27 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"1796901341\"",
    "lastModified": "Thu, 10 Dec 2026 11:15:41 GMT"
   },
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 10 Dec 2026 11:20:50 GMT"
+   "lastModified": "Thu, 10 Dec 2026 11:22:33 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 10 Dec 2026 11:19:13 GMT"
+   "lastModified": "Thu, 10 Dec 2026 11:21:55 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

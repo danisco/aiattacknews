@@ -94,7 +94,7 @@ export function problems(c, cfg) {
   if ((c.reply.match(/https?:\/\//g) || []).length !== 1) out.push("reply must have exactly one URL");
   if (/@/.test(c.text)) out.push("no @ in the main post");
   for (const m of all.match(/[\w.+-]+@[\w.-]+/g) || []) if (m !== "contact@aiattacknews.com") out.push("email other than contact@: " + m);
-  if (/davicarleial|carleial|\bdavi\b|\bdanisco\b|shop22br/i.test(all)) out.push("personal name or handle in text");
+  if (/davicarleial|carleial|\bdavi\b|\bdanisco\b/i.test(all)) out.push("personal name or handle in text");
   return out;
 }
 

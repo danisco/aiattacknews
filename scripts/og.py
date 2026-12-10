@@ -141,6 +141,8 @@ def story_card(item, incident, W, H):
         r = 2.4 * sc * S
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(64, 40, 30) if near else (36, 36, 36))
     label, col = AILINK.get(item.get("aiLink") or "none", AILINK["none"])
+    if item.get("developing"):
+        label, col = "DEVELOPING · ONE FIRST-HAND SOURCE", ACC
     if pin:
         cx, cy = pin[0] * sc * S, (oy + pin[1] * sc) * S
         for rr, c in ((34, (40, 16, 6)), (22, (90, 34, 12)), (10, col)):

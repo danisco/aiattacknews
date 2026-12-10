@@ -1,4 +1,4 @@
-<!--updated:2026-12-02-->
+<!--updated:2026-12-09-->
 <div class="topic">Standards</div>
 <h1>How we work</h1>
 <p class="deck">Our sourcing rules, the labels we put on every incident, how the threat level is set, and where automation and AI fit in.</p>
@@ -12,21 +12,30 @@
 <h2>AI-link labels</h2>
 <p>The hardest question in this beat is whether AI really played a role. Every incident carries one of these labels:</p>
 <table><thead><tr><th scope="col">Label</th><th scope="col">Full name</th><th scope="col">What it means</th></tr></thead><tbody><!--@labels--></tbody></table>
+<h2 id="developing">Developing reports</h2>
+<p>Some news is too important to hold for hours while a second outlet catches up. When the only source so far is a first-hand one, we may publish a short report right away and mark it <strong>Developing: one first-hand source, awaiting independent confirmation</strong>. The label appears on the home page, in the news ticker, on the report itself and in its share image.</p>
+<ul>
+<li>Only these count as first-hand: a government or law-enforcement advisory (for example CISA, the FBI or the UK's NCSC), the security vendor's own published research, the AI company's own post, or the affected organization's official statement. A single news article, a social media post or an anonymous claim never qualifies.</li>
+<li>The report says who the claim comes from, carries an AI-link label like every other item, and must pass the same automated checks for wording, duplicates and freshness. A single source can support only some labels: a vendor or AI company can report AI use, a victim can claim it, and only a government body can confirm it on its own.</li>
+<li>Developing reports never move the threat level and never go on the confirmed cases list.</li>
+<li>When a second, independent and reputable source confirms the report, we add that source, remove the Developing label and show a dated update line explaining what changed. The original text stays as it was.</li>
+<li>If no second source appears within 48 hours, the report says so and is flagged for an editor to review, update or correct.</li>
+</ul>
 <h2>Confirmed cases list</h2>
 <p>Our <a href="/cases.html">confirmed AI-assisted cyberattacks</a> page is a stricter list than the tracker. A case is added only when it is a real attack, a government body, the victim or a vendor with first-hand evidence says AI was used, at least two reliable sources report it, and the AI did work for the attacker. Each entry states what is not established. Lab tests, rumors, expert guesses and single-source claims stay in the tracker with their own labels.</p>
 <h2>Threat level</h2>
 <p>The threat level on the home page summarizes what has been confirmed recently, not what might happen. Each change comes with the reasons and their sources.</p>
-<p>The level is reviewed automatically and regularly by a fixed rule, not by AI. It rises to High when a <em>confirmed</em> incident rated high severity appears in our database within 7 days, and to Medium when any confirmed incident or confirmed case does. Claims, reports, suspicions and lab tests never move it. It only falls after 14 days without a qualifying event. Critical is set only by an editor. The &ldquo;reviewed&rdquo; time on the card is the last time this check ran.</p>
+<p>The level is reviewed automatically and regularly by a fixed rule, not by AI. It rises to High when a <em>confirmed</em> incident rated high severity appears in our database within 7 days, and to Medium when any confirmed incident or confirmed case does. Claims, reports, suspicions, lab tests and Developing reports never move it. It only falls after 14 days without a qualifying event. Critical is set only by an editor. The &ldquo;reviewed&rdquo; time on the card is the last time this check ran.</p>
 <table><thead><tr><th scope="col">Level</th><th scope="col">Definition</th></tr></thead><tbody><!--@scale--></tbody></table>
 <h2>Automation and AI</h2>
 <p>We use automation and AI tools, and we want to be clear about how:</p>
 <ul>
 <li>Automated software checks public RSS feeds and official data sets, such as CISA's Known Exploited Vulnerabilities catalog, every few minutes. It saves only headlines, links and dates as leads for our editors; it never republishes anyone's text.</li>
 <li>AI agents help sort those leads, open the original sources, draft summaries and check that links work.</li>
-<li>Since December 2, 2026, new reports can be published automatically. An AI editorial assistant drafts each one from the sources it links, and our software refuses to publish unless fixed checks pass: at least two independent, reputable sources; a visible AI-link label; no duplicate of an existing story; no passage copied from a source; and a recent date. Unconfirmed claims and rumors are labeled as such. Reports prepared this way say so on the page.</li>
+<li>Since December 2, 2026, new reports can be published automatically. An AI editorial assistant drafts each one from the sources it links, and our software refuses to publish unless fixed checks pass: at least two independent, reputable sources (or, for a Developing report, one first-hand source, labeled as such until a second source confirms it); a visible AI-link label; no duplicate of an existing story; no passage copied from a source; and a recent date. Unconfirmed claims and rumors are labeled as such. Reports prepared this way say so on the page.</li>
 <li>Threat-level changes, corrections to existing reports, and anything we rate critical are not automatic. A person makes those changes. A pause switch can stop automatic publishing at any time.</li>
 <li>Story images are generated from our own map and data. They are not photographs of events, and we do not use stock or third-party images.</li>
 </ul>
 <h2>Corrections</h2>
 <p>We fix errors quickly and say what changed. See the <a href="/corrections.html">corrections log</a>. To report an error, write to <a href="mailto:contact@aiattacknews.com">contact@aiattacknews.com</a>.</p>
-<p class="meta">Last updated December 2, 2026.</p>
+<p class="meta">Last updated December 9, 2026.</p>

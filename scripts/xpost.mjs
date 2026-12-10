@@ -47,6 +47,7 @@ export function pickNext({ news, incidents, threat, state, now = Date.now(), cfg
     if (!it.internal || !it.publishedAt) { continue; }                      // only our own, timestamped reports
     if (now - Date.parse(it.publishedAt) > cfg.maxAgeHours * 3600000) { continue; }
     if (!cfg.postableAiLinks.includes(it.aiLink)) { why("ai link " + it.aiLink + " is not postable"); continue; }
+    if (it.developing) { why("developing story (one source); not auto-posted"); continue; }
     const breaking = isBreaking(it, incById.get(it.incident), threat, now, cfg);
     candidates.push({ item: it, kind: breaking ? "breaking" : "regular" });
   }

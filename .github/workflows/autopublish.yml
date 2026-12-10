@@ -3,6 +3,8 @@ name: Auto-publish
 # auto/<slug>. This workflow checks it against the hard rules in scripts/autopublish.mjs. If it passes it
 # builds the page and images, commits to main (Vercel then deploys) and deletes the branch.
 # If it fails nothing is published; the reasons are in this run's log and the branch is kept for 7 days.
+# The same path handles the Developing lane (one first-hand source, "developing": true) and upgrade proposals
+# (proposals/upgrade-<slug>.json) that add the second source to a Developing story. See scripts/AUTOPUBLISH.md.
 # Kill switch: set repo variable AUTOPUBLISH_PAUSED=true, or "autoPublish": {"enabled": false} in data/site.json.
 on:
   push:
@@ -41,7 +43,7 @@ jobs:
       - name: Check proposals against the rules
         id: check
         run: |
-          node --test scripts/autopublish.test.mjs
+          node --test scripts/*.test.mjs
           node scripts/autopublish.mjs check proposals/*.json | tee check.log
       - name: Install image dependencies
         run: python3 -m pip install --quiet pillow
@@ -56,6 +58,8 @@ jobs:
           rm -f review.log
           python3 scripts/og.py stories
           node scripts/build.mjs
+          # Developing stories past the review window show up as warnings on this run
+          node scripts/autopublish.mjs developing --warn | grep '^::warning' || true
           git config user.name "aiattacknews-editor"
           git config user.email "contact@aiattacknews.com"
           git add -A

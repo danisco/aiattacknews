@@ -48,7 +48,22 @@ export function storyImages(SITE, slug) {
 }
 
 // ---------- articles: robots, per-story images, JSON-LD image, shared footer ----------
-export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = "", assetVersion = "" }) {
+// Developing lane banner (or the "upgraded" line once a second source confirmed the story). Rebuilt from data on every build.
+export function devBlock(n, { R, now = new Date(), expiryHours = 48 } = {}) {
+  if (n.developing) {
+    const since = n.publishedAt;
+    const overdue = since && (now - Date.parse(since)) >= expiryHours * 3600000;
+    return '<!--dev--><div class="dev-banner" role="note" aria-label="Developing story"><p class="dev-tag"><span class="dev-dot" aria-hidden="true"></span>Developing</p>' +
+      `<p>${esc(R.DEV_LABEL)}. This report rests on a single first-hand source${since ? `, published ${esc(R.fmtStamp(since))}` : ""}. We will update it when a second, independent source confirms it.</p>` +
+      (overdue ? `<p class="dev-flag">Still unconfirmed after ${expiryHours} hours. Flagged for editor review.</p>` : "") + "</div><!--/dev-->";
+  }
+  if (n.upgradedAt) {
+    return `<!--dev--><p class="dev-upgraded"><strong>Update, ${esc(R.fmtStamp(n.upgradedAt))}: no longer Developing.</strong> ${esc(n.upgradeNote || "A second, independent source has confirmed this report.")}</p><!--/dev-->`;
+  }
+  return "";
+}
+
+export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = "", assetVersion = "", now = new Date(), expiryHours = 48 }) {
   const incById = Object.fromEntries(inc.incidents.map((i) => [i.id, i]));
   let changed = 0;
   for (const n of news.items.filter((x) => x.internal)) {
@@ -78,6 +93,9 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = 
       d.isAccessibleForFree = true;
       d.publisher = { "@type": "NewsMediaOrganization", name: "AI Attack News", url: SITE + "/", logo: { "@type": "ImageObject", url: SITE + "/icons/icon-512.png", width: 512, height: 512 } };
       if (!d.dateModified && n.updated && n.updated !== n.date) d.dateModified = n.updated;
+      if (n.developing) d.creativeWorkStatus = "Developing"; else delete d.creativeWorkStatus;
+      if (n.developing || n.upgradedAt) d.citation = n.sources.map((s) => s.url);
+      if (n.upgradedAt) d.dateModified = n.upgradedAt;
       return '<script type="application/ld+json">' + JSON.stringify(d).replace(/</g, "\\u003c") + "</script>";
     });
     // visible story image under the byline (same file as og:image; fixed size, no layout shift)
@@ -85,6 +103,14 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = 
     const hero = `<!--hero--><figure class="hero"><img src="/og/news/${slug}-16x9.jpg" width="1200" height="675" alt="${esc(alt)}" decoding="async" fetchpriority="high"></figure><!--/hero-->`;
     h = h.replace(/(<p class="meta">[\s\S]*?<\/p>)/, `$1${hero}`);
     if (!h.includes("<!--hero-->")) errors.push("could not place story image in " + n.url);
+    // Developing banner / upgrade line, and the source list for stories that went through the lane
+    h = h.replace(/<!--dev-->[\s\S]*?<!--\/dev-->/, "");
+    const dev = devBlock(n, { R, now, expiryHours });
+    if (dev) h = h.replace("<!--hero-->", dev + "<!--hero-->");
+    if (n.developing || n.upgradedAt) {
+      h = h.replace(/<aside>Sources · [\s\S]*?<\/aside>/, "<aside>Sources · " + n.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(" · ") + "</aside>");
+      h = h.replace(/Updated <time datetime="[^"]*">[^<]*<\/time>/, `Updated <time datetime="${esc(n.upgradedAt || n.updated || n.date)}">${esc(fmtLong(n.updated || n.date))}</time>`);
+    }
     // footer
     h = h.replace(/<!--foot-->[\s\S]*?<!--\/foot-->/, "");
     h = h.replace(/<\/main>/, "</main>" + footerHtml());

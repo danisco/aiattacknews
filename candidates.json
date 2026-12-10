@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "c747251cabd2",
+   "url": "https://helpnetsecurity.com/2026/12/10/hirundo-activationguard",
+   "title": "Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T08:33:50.000Z",
+   "firstSeen": "2026-12-10T09:22:10.717Z",
+   "aiTerms": [
+    "prompt injection",
+    "ai",
+    "anthropic",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "activationguard cyber detects hirundo injection misuse models open prompt"
+  },
+  {
+   "id": "d9556e38583a",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T06:25:53.000Z",
+   "firstSeen": "2026-12-10T09:22:10.717Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actively critical exploited flaws including vulnerability warns"
+  },
+  {
    "id": "bcd84b9f99a5",
    "url": "https://helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues",
    "title": "Just 7% of organizations using AI agents can track, stop and identify them",
@@ -3760,6 +3801,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 190,
- "updated": "2026-12-10T05:55:49.536Z"
+ "count": 192,
+ "updated": "2026-12-10T09:22:10.717Z"
 }

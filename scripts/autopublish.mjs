@@ -3,8 +3,11 @@
 //   node scripts/autopublish.mjs apply proposals/a.json ...
 // A proposal is data only (JSON). It is checked against hard rules; if it passes, `apply`
 // adds it to data/*.json, renders the article page from a fixed template, and the build
-// regenerates the site. Nothing here can edit an existing story or the threat level.
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+// regenerates the site. Nothing here can edit an existing story or the threat level, with one
+// narrow exception: a story published in the Developing lane (one first-hand source) can be
+// upgraded once to a full story by an upgrade proposal that adds an independent second source.
+//   node scripts/autopublish.mjs developing [--warn]   lists open Developing stories and flags overdue ones
+import { readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateCases, caseText } from "./cases.mjs";
@@ -17,7 +20,7 @@ const SAVE = (p, d) => writeFileSync(root + p, JSON.stringify(d, null, 1) + "\n"
 export const AILINK = ["confirmed", "claimed", "reported", "suspected", "unverified", "contested", "experimental", "none"];
 const RUMOR = ["suspected", "unverified", "contested"];
 const TYPES = ["assisted", "agent", "malware", "supply-chain", "advisory", "experimental", "unverified", "disruption"];
-const SECTIONS = ["AI-assisted attacks", "Agent-run attacks", "AI supply chain", "Advisories", "Threat intelligence", "Malware report", "Infrastructure watch", "Public services", "Financial systems", "Cloud security", "AI provider security", "Incident report", "AI role unverified", "AI involvement suspected", "AI role under investigation", "AI use confirmed"];
+const SECTIONS = ["AI-assisted attacks", "Agent-run attacks", "AI supply chain", "Advisories", "Threat intelligence", "Malware report", "Infrastructure watch", "Public services", "Financial systems", "Cloud security", "AI provider security", "Incident report", "AI role unverified", "AI involvement suspected", "AI role under investigation", "AI use confirmed", "Warnings and policy"];
 const GOV = /(^|\.)(gov|mil|gov\.uk|gc\.ca|canada\.ca|europa\.eu|admin\.ch|gov\.au|go\.jp|gouv\.fr|bund\.de|gov\.sg|govt\.nz)$/;
 const trusted = new Set(J("scripts/autopublish/trusted.json").domains);
 const SECOND_LEVEL = new Set(["co.uk", "com.au", "co.jp", "co.nz", "gov.uk", "org.uk", "ac.uk", "com.br", "gc.ca"]);
@@ -31,6 +34,46 @@ export function regDomain(url) {
 const PRIMARY = /(gov|ncsc|cisa|fbi|ic3|microsoft|google|mandiant|crowdstrike|paloalto|cisco|wiz|jfrog|kaspersky|cloudsek|threatbook|anthropic|openai|amazon|checkpoint|sophos|eset|trendmicro|fortinet|sentinelone|proofpoint|rapid7|greynoise|zimperium|cleafy)/;
 const isPrimary = (s) => isTrusted(s.url) && PRIMARY.test(regDomain(s.url));
 export const isTrusted = (url) => { const d = regDomain(url); return trusted.has(d) || GOV.test(d) || GOV.test(new URL(url).hostname.replace(/^www\./, "")); };
+const isGov = (url) => GOV.test(regDomain(url)) || GOV.test(new URL(url).hostname.replace(/^www\./, ""));
+const isSocial = (u) => /(^|\.)(x\.com|twitter\.com|facebook\.com|reddit\.com|t\.me|youtube\.com|linkedin\.com|medium\.com|substack\.com)$/.test(new URL(u).hostname);
+const ATTRIB = /\b(say|says|said|claim|claims|claimed|alleg\w*|according to|assess\w*|report|reports|reported|warn|warns|warned|wrote|writes|disclosed|announced)\b/i;
+
+// ---- Developing lane: one first-hand source, clearly labeled, upgraded when a second source appears ----
+const FIRSTHAND = J("scripts/autopublish/firsthand.json");
+export const DEV_LABEL = "Developing: one first-hand source, awaiting independent confirmation";
+export const DEV_DEFAULTS = { enabled: true, expiryHours: 48, maxOpen: 6 };
+export const FIRSTHAND_KINDS = ["vendor-research", "government", "victim-statement", "ai-lab"];
+// AI-link labels each kind of single first-hand source can support. "contested" needs several sources by
+// definition, and only a government body can confirm on its own.
+export const DEV_LINKS = {
+  "government": ["confirmed", "claimed", "reported", "suspected", "unverified", "experimental", "none"],
+  "vendor-research": ["reported", "suspected", "unverified", "experimental", "none"],
+  "ai-lab": ["reported", "suspected", "unverified", "experimental", "none"],
+  "victim-statement": ["claimed", "none"]
+};
+const LISTED = new Set([...FIRSTHAND["vendor-research"], ...FIRSTHAND["ai-lab"]]);
+
+// Returns null when the source is an acceptable first-hand source for a Developing story, else the reason.
+export function firstHandProblem(s, aiLink) {
+  const kind = s && s.firstHand;
+  if (!FIRSTHAND_KINDS.includes(kind)) return `source needs "firstHand": one of ${FIRSTHAND_KINDS.join(", ")}`;
+  if (!/^https:\/\/[^\s]+$/.test(s.url || "")) return "the first-hand source must be an https URL";
+  if (isSocial(s.url)) return "social media posts cannot be the first-hand source";
+  const d = regDomain(s.url);
+  if (kind === "government" && !isGov(s.url)) return `${d} is not a government domain`;
+  if ((kind === "vendor-research" || kind === "ai-lab") && !FIRSTHAND[kind].includes(d)) return `${d} is not on the ${kind} allow-list (scripts/autopublish/firsthand.json)`;
+  if (kind === "victim-statement" && trusted.has(d) && !LISTED.has(d) && !isGov(s.url)) return `${d} is a news outlet, not the victim's own statement`;
+  if (!DEV_LINKS[kind].includes(aiLink)) return `AI link "${aiLink}" is not allowed with a single ${kind} source (allowed: ${DEV_LINKS[kind].join(", ")})`;
+  return null;
+}
+
+// Open Developing stories, oldest first, with age and whether they passed the review window.
+export function developingReport(items, { now = new Date(), expiryHours = DEV_DEFAULTS.expiryHours } = {}) {
+  return items.filter((x) => x.developing).map((x) => {
+    const age = (now - Date.parse(x.publishedAt || x.date + "T12:00:00Z")) / 36e5;
+    return { id: x.id, title: x.title, publishedAt: x.publishedAt || null, source: (x.sources || [])[0]?.url || null, ageHours: Math.round(age * 10) / 10, overdue: age >= expiryHours };
+  }).sort((a, b) => b.ageHours - a.ageHours);
+}
 
 const words = (s) => String(s).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").split(/\s+/).filter(Boolean);
 const stripQuotes = (s) => String(s).replace(/“[^”]*”/g, " ").replace(/"[^"]*"/g, " ");
@@ -68,11 +111,16 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
   const site = existsSync(root + "data/site.json") ? J("data/site.json") : {};
   const ap = { enabled: true, maxPerRun: 3, maxPerDay: 24, ...(site.autoPublish || {}), ...(cfg || {}) };
   if (ap.enabled === false || process.env.AUTOPUBLISH_PAUSED === "true") return { ok: false, paused: true, reasons: ["paused by kill switch"], checks };
+  if (p && p.upgrade !== undefined) return checkUpgrade(p, { offline, now, cfg });
+  const dv = { ...DEV_DEFAULTS, ...(site.developing || {}), ...((cfg && cfg.developing) || {}) };
 
   const n = p.news, i = p.incident, slug = p.slug;
+  const dev = p.developing === true;
   if (!n || !i || !slug) return { ok: false, reasons: ["proposal needs slug, news and incident"], checks };
   if (!/^[a-z0-9]+(-[a-z0-9]+){1,9}$/.test(slug) || slug.length > 80) bad("slug must be lowercase words joined by hyphens");
   const news = J("data/news.json"), inc = J("data/incidents.json");
+  if (p.developing !== undefined && typeof p.developing !== "boolean") bad("developing must be true or false");
+  for (const k of ["developing", "upgradedAt", "developingSince", "upgradeNote"]) if (n[k] !== undefined || i[k] !== undefined) bad(`news and incident cannot set ${k}; use the top-level "developing" flag`);
 
   // shape
   if (!SECTIONS.includes(n.section)) bad("unknown section " + n.section);
@@ -108,6 +156,11 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
 
   // sources
   for (const [label, list] of [["news", n.sources], ["incident", i.sources]]) {
+    if (dev) {
+      if (!Array.isArray(list) || list.length !== 1) bad(`${label}: a Developing story cites exactly 1 source, the first-hand one`);
+      else if (!/^https:\/\/[^\s]+$/.test(list[0].url || "")) bad(`${label}: every source must be an https URL`);
+      continue;
+    }
     if (!Array.isArray(list) || list.length < 2) { bad(`${label}: at least 2 sources required`); continue; }
     const urls = list.map((s) => s.url);
     if (urls.some((u) => !/^https:\/\/[^\s]+$/.test(u || ""))) { bad(`${label}: every source must be an https URL`); continue; }
@@ -115,7 +168,17 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
     if (doms.size < 2) bad(`${label}: need 2 independent reputable domains (found ${doms.size}: ${[...doms].join(", ") || "none"})`);
   }
   const srcUrls = [...new Set([...(n.sources || []), ...(i.sources || [])].map((s) => s.url).filter(Boolean))];
-  const isSocial = (u) => /(^|\.)(x\.com|twitter\.com|facebook\.com|reddit\.com|t\.me|youtube\.com|linkedin\.com|medium\.com|substack\.com)$/.test(new URL(u).hostname);
+  // Developing lane: one first-hand source from the allow-list, attributed, never a case, capped
+  if (dev) {
+    if (dv.enabled === false) bad("the Developing lane is switched off in data/site.json");
+    const s0 = (n.sources || [])[0] || {}, i0 = (i.sources || [])[0] || {};
+    if (s0.url && i0.url && canon(s0.url) !== canon(i0.url)) bad("developing: news and incident must cite the same first-hand source");
+    const why = firstHandProblem(s0, n.aiLink); if (why) bad("developing: " + why);
+    if (!ATTRIB.test(n.summary || "")) bad("developing: the summary must say who the claim comes from (says, said, according to, reported)");
+    if (p.case) bad("developing stories never go on the confirmed-cases list");
+    const open = news.items.filter((x) => x.developing).length;
+    if (open >= dv.maxOpen) bad(`developing: ${open} stories are already waiting for confirmation (limit ${dv.maxOpen}); upgrade or review those first`);
+  } else if ((n.sources || []).some((s) => s && s.firstHand !== undefined && !FIRSTHAND_KINDS.includes(s.firstHand))) bad("unknown firstHand kind on a source");
   if (srcUrls.some((u) => /^https:/.test(u) && isSocial(u))) bad("social media posts and blogs-for-hire cannot be sources");
 
   // duplicates
@@ -172,9 +235,85 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
       okSources++;
       if (r.text) { const sw = words(r.text); for (let k = 0; k + 10 <= sw.length; k++) if (grams.has(sw.slice(k, k + 10).join(" "))) { bad(`10+ words copied from ${u}: "${sw.slice(k, k + 10).join(" ")}"; rewrite in our own words or put the passage in quotation marks`); break; } }
     }
-    if (okSources < 2) bad("fewer than 2 reachable sources");
+    if (okSources < (dev ? 1 : 2)) bad(dev ? "the first-hand source is not reachable" : "fewer than 2 reachable sources");
   }
   return { ok: reasons.length === 0, reasons, checks };
+}
+
+// ---- Upgrade a Developing story to a full story ----
+// Proposal: { "upgrade": "<slug>", "sources": [{ "name", "url" }], "note": "...", "aiLink"?: "...", "notes"?: ["Unconfirmed: ..."] }
+// Only adds sources (and optionally re-labels); never rewrites the story text.
+const UPGRADE_KEYS = new Set(["upgrade", "sources", "note", "aiLink", "notes"]);
+export async function checkUpgrade(p, { offline = false, now = new Date(), cfg, data } = {}) {
+  const reasons = [], checks = [];
+  const bad = (m) => reasons.push(m);
+  const site = existsSync(root + "data/site.json") ? J("data/site.json") : {};
+  const ap = { enabled: true, ...(site.autoPublish || {}), ...(cfg || {}) };
+  if (ap.enabled === false || process.env.AUTOPUBLISH_PAUSED === "true") return { ok: false, paused: true, reasons: ["paused by kill switch"], checks };
+  const news = (data && data.news) || J("data/news.json"), inc = (data && data.inc) || J("data/incidents.json");
+  const n = news.items.find((x) => x.id === p.upgrade);
+  if (!n) return { ok: false, reasons: [`upgrade target not found: ${p.upgrade}`], checks, upgrade: true };
+  const i = inc.incidents.find((x) => x.id === n.incident);
+  if (!n.developing) bad("only a Developing story can be upgraded; this one is already a full story");
+  if (!i) bad("the story's incident record is missing");
+  for (const k of Object.keys(p)) if (!UPGRADE_KEYS.has(k)) bad(`upgrade proposals may only set ${[...UPGRADE_KEYS].join(", ")} (found ${k})`);
+  const add = Array.isArray(p.sources) ? p.sources : [];
+  if (add.length < 1 || add.length > 4) bad("upgrade needs 1 to 4 new sources");
+  for (const s of add) {
+    if (!s || !s.name || !/^https:\/\/[^\s]+$/.test(s.url || "")) { bad("every new source needs a name and an https URL"); continue; }
+    if (isSocial(s.url)) bad("social media posts cannot be sources");
+    else if (!isTrusted(s.url)) bad(`${regDomain(s.url)} is not on the reputable list; the confirming source must be (scripts/autopublish/trusted.json)`);
+  }
+  const good = add.filter((s) => s && /^https:\/\/[^\s]+$/.test(s.url || "") && !isSocial(s.url));
+  const orig = new Set((n.sources || []).map((s) => regDomain(s.url)));
+  if (!good.some((s) => isTrusted(s.url) && !orig.has(regDomain(s.url)))) bad("upgrade needs a second source from a different reputable domain than the first-hand source");
+  const seen = new Map(); for (const e of [...news.items, ...inc.incidents]) for (const s of e.sources || []) seen.set(canon(s.url), e.id);
+  for (const s of good) if (seen.has(canon(s.url))) bad(`source already used by story ${seen.get(canon(s.url))}: ${s.url}`);
+  const link = p.aiLink === undefined ? n.aiLink : p.aiLink;
+  if (!AILINK.includes(link)) bad("unknown aiLink " + link);
+  const notes = [...((i && i.notes) || []), ...(Array.isArray(p.notes) ? p.notes : [])];
+  if (p.notes !== undefined && (!Array.isArray(p.notes) || p.notes.some((x) => typeof x !== "string"))) bad("notes must be a list of strings");
+  if (RUMOR.includes(link) && !notes.some((x) => /^(Unconfirmed|Rumor|Alleged):/.test(x))) bad(`aiLink ${link} needs a note starting "Unconfirmed:", "Alleged:" or "Rumor:"`);
+  if (link === "claimed" && !ATTRIB.test(n.summary || "")) bad("claimed items must attribute the claim in the summary");
+  const allInc = [...((i && i.sources) || []), ...good.map((s) => ({ label: s.name, url: s.url }))];
+  if (link === "confirmed" && !allInc.some(isPrimary)) bad("confirmed needs a primary source (government, affected company or the researching vendor)");
+  if (typeof p.note !== "string" || p.note.length < 20 || p.note.length > 400) bad("note (the dated update line shown on the story) must be 20-400 characters");
+  const texts = [p.note, ...(p.notes || []), ...add.map((s) => s && s.name)].filter((x) => typeof x === "string");
+  const all = texts.join("\n") + JSON.stringify(add);
+  if (/[<>]/.test(texts.join(""))) bad("HTML characters are not allowed in text");
+  const emails = all.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) || [];
+  if (emails.some((x) => x.toLowerCase() !== "contact@aiattacknews.com")) bad("email address found; only contact@aiattacknews.com may appear");
+  if (/davicarleial|carleial|\bdavi\b/i.test(all)) bad("owner's personal name or address must never appear");
+  if (!offline && !reasons.length) {
+    const grams = new Set(); const w = words(stripQuotes(texts.join(" ")));
+    for (let k = 0; k + 10 <= w.length; k++) grams.add(w.slice(k, k + 10).join(" "));
+    for (const s of good) {
+      const r = await fetchText(s.url); checks.push({ url: s.url, status: r.status });
+      const reachable = (r.status >= 200 && r.status < 400) || ([401, 403, 429].includes(r.status) && isTrusted(s.url));
+      if (!reachable) { bad(`source not reachable (${r.status || r.error}): ${s.url}`); continue; }
+      if (r.text) { const sw = words(r.text); for (let k = 0; k + 10 <= sw.length; k++) if (grams.has(sw.slice(k, k + 10).join(" "))) { bad(`10+ words copied from ${s.url}; rewrite in our own words or quote it`); break; } }
+    }
+  }
+  return { ok: reasons.length === 0, reasons, checks, upgrade: true };
+}
+
+export function applyUpgrade(p, now = new Date()) {
+  const news = J("data/news.json"), inc = J("data/incidents.json");
+  const stamp = etIso(now);
+  const n = news.items.find((x) => x.id === p.upgrade), i = inc.incidents.find((x) => x.id === n.incident);
+  const add = p.sources.map((s) => ({ name: s.name, url: s.url }));
+  n.sources = [...n.sources, ...add];
+  i.sources = [...i.sources, ...add.map((s) => ({ label: s.name, url: s.url }))];
+  if (p.aiLink !== undefined) { n.aiLink = p.aiLink; i.aiLink = p.aiLink; }
+  if (Array.isArray(p.notes) && p.notes.length) i.notes = [...(i.notes || []), ...p.notes];
+  n.developingSince = n.publishedAt || null; n.upgradedAt = stamp; n.upgradeNote = p.note; n.updated = etDate(now);
+  delete n.developing; delete i.developing;
+  news.updated = stamp; inc.updated = stamp;
+  SAVE("data/news.json", news); SAVE("data/incidents.json", inc);
+  // the share image carries the Developing label; drop it so `og.py stories` redraws it
+  if (n.internal) { const slug = n.url.split("/").pop().replace(/\.html$/, ""); for (const k of ["16x9", "4x3", "1x1"]) rmSync(root + `og/news/${slug}-${k}.jpg`, { force: true }); }
+  const logPath = "data/autopublish-log.json"; const log = existsSync(root + logPath) ? J(logPath) : { entries: [] };
+  log.entries.unshift({ id: n.id, at: stamp, upgrade: true, aiLink: n.aiLink, sources: add.map((s) => s.url) }); log.entries = log.entries.slice(0, 300); SAVE(logPath, log);
 }
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -199,8 +338,10 @@ ${body}
 }
 
 export function applyProposal(p, now = new Date()) {
+  if (p.upgrade !== undefined) return applyUpgrade(p, now);
   const news = J("data/news.json"), inc = J("data/incidents.json");
   const stamp = etIso(now), n = { ...p.news }, i = { ...p.incident };
+  if (p.developing === true) { n.developing = true; i.developing = true; }
   n.updated = n.updated || n.date;
   n.internal = !!p.page; n.url = p.page ? `/news/${p.slug}.html` : n.sources[0].url;
   n.incident = i.id; n.auto = true; n.publishedAt = stamp;
@@ -221,6 +362,14 @@ export function applyProposal(p, now = new Date()) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [cmd, ...rest] = process.argv.slice(2); const offline = rest.includes("--offline");
+  if (cmd === "developing") {
+    const site = existsSync(root + "data/site.json") ? J("data/site.json") : {};
+    const dv = { ...DEV_DEFAULTS, ...(site.developing || {}) };
+    const list = developingReport(J("data/news.json").items, { expiryHours: dv.expiryHours });
+    console.log(JSON.stringify({ expiryHours: dv.expiryHours, open: list.length, overdue: list.filter((x) => x.overdue).length, items: list }, null, 1));
+    if (rest.includes("--warn")) for (const x of list.filter((y) => y.overdue)) console.log(`::warning::Developing story ${x.id} is ${x.ageHours} h old with one source; upgrade it or flag it for the owner`);
+    process.exit(0);
+  }
   const files = rest.filter((x) => !x.startsWith("--"));
   const run = async () => {
     let published = 0, failed = 0, held = 0; const site = existsSync(root + "data/site.json") ? J("data/site.json") : {};
@@ -231,7 +380,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       if (r.paused) { console.log("PAUSED: kill switch is on; nothing published"); process.exit(0); }
       if (r.hold) { console.log(`HOLD ${f}: ${r.reasons.join("; ")}`); held++; continue; }
       if (!r.ok) { console.log(`REJECT ${f}:\n  - ${r.reasons.join("\n  - ")}`); failed++; continue; }
-      if (cmd === "check") { console.log(`PASS ${f}`); continue; }
+      if (cmd === "check") { console.log(`PASS ${f}${r.upgrade ? " (upgrade)" : p.developing ? " (developing)" : ""}`); continue; }
       if (published >= max) { console.log(`SKIP ${f}: per-run limit ${max}`); continue; }
       applyProposal(p); published++; console.log(`APPLIED ${f}`);
     }

@@ -51,6 +51,10 @@ for (const n of news.items) {
   for (const s of n.sources || []) if (!/^https:\/\//.test(s.url)) w("bad source url " + s.url);
   if (n.aiLink && !R.AILINK[n.aiLink]) w("unknown aiLink");
   if (n.incident && !ids.has(n.incident)) w("unknown incident " + n.incident);
+  if (n.developing !== undefined && n.developing !== true) w("developing must be true when present");
+  if (n.developing && n.sources?.length !== 1) w("a Developing story must cite exactly one source");
+  if (n.developing && n.upgradedAt) w("a story cannot be Developing and upgraded at once");
+  if (n.upgradedAt && isNaN(new Date(n.upgradedAt))) w("bad upgradedAt");
 }
 for (const m of validateCases(casesData.cases, { incidentIds: ids, exists: (p) => existsSync(root + p) })) errors.push(m);
 if (!news.items.some((n) => n.id === threat.lead)) errors.push("threat.lead not in news");
@@ -65,7 +69,8 @@ const tickerHtml = R.renderTicker(news.items);
 // ---------- articles, trust pages, news sitemap ----------
 const site = existsSync(root + "data/site.json") ? json("data/site.json") : {};
 const pageErrors = [];
-const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors, tickerHtml, assetVersion });
+const devCfg = { expiryHours: 48, ...(site.developing || {}) };
+const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors, tickerHtml, assetVersion, expiryHours: devCfg.expiryHours });
 if (pageErrors.length) { console.error("Page errors:\n- " + pageErrors.join("\n- ")); process.exit(1); }
 const trust = P.buildTrustPages({ root, SITE, R, threat, news, inc, updated, tickerHtml, assetVersion });
 const casesPage = P.buildCasesPage({ root, SITE, cases: casesData.cases, updated: casesData.updated, tickerHtml, assetVersion });
@@ -119,7 +124,7 @@ writeFileSync(root + "index.html", html);
 const rfc822 = (iso) => new Date(iso + "T12:00:00Z").toUTCString();
 const x = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const rssItems = news.items.slice(0, 40).map((n) => {
-  const label = R.AILINK[n.aiLink || "none"].label;
+  const label = (n.developing ? R.DEV_LABEL + "; " : "") + R.AILINK[n.aiLink || "none"].label;
   const srcs = n.sources.map((s) => s.name).join(", ");
   return `  <item>
     <title>${x(n.title)}</title>

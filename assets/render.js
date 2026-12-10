@@ -24,6 +24,15 @@ export const TYPES = {
 };
 
 export const SEVERITY = { low: 1, medium: 2, high: 3, critical: 4 };
+
+// Developing lane: a story out with one first-hand source, waiting for an independent second source.
+export const DEV_LABEL = "Developing: one first-hand source, awaiting independent confirmation";
+export function devBadge(x) {
+  return x && x.developing ? '<span class="badge b-dev" title="' + esc(DEV_LABEL) + '"><i aria-hidden="true"></i>Developing</span>' : "";
+}
+function devNote(x) {
+  return x && x.developing ? '<p class="dev-note">' + esc(DEV_LABEL) + ".</p>" : "";
+}
 export const LEVELS = ["low", "medium", "high", "critical"];
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -128,7 +137,7 @@ export function selectLead(items, now, opts) {
 
 export function formerLeads(items, leadId, limit) {
   // Previous highlights: confirmed or claimed only. High severity alone does not qualify a rumor.
-  return sortNews(items).filter((x) => x.id !== leadId && LEAD_QUALITY[x.aiLink]).slice(0, limit || 5);
+  return sortNews(items).filter((x) => x.id !== leadId && LEAD_QUALITY[x.aiLink] && !x.developing).slice(0, limit || 5);
 }
 
 // Copy target and severity from a linked incident when the story itself does not have them. Never invents values.
@@ -233,7 +242,7 @@ export function stats(incidents, updated) {
   const countries = new Set(incidents.filter((i) => i.location).map((i) => i.location.label));
   return {
     week: week.length,
-    weekConfirmed: week.filter((i) => i.aiLink === "confirmed").length,
+    weekConfirmed: week.filter((i) => i.aiLink === "confirmed" && !i.developing).length,
     total: incidents.length,
     sources: urls.size,
     countries: countries.size
@@ -259,18 +268,18 @@ function sourceChips(list, max) {
 export function renderLead(n) {
   if (!n) return "";
   const dek = oneLine(n.summary);
-  return '<p class="lead-kicker"><span class="eyebrow">Lead story</span>' + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) + storyWhen(n) + "</p>" +
+  return '<p class="lead-kicker"><span class="eyebrow">Lead story</span>' + devBadge(n) + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) + storyWhen(n) + "</p>" +
     '<h1 class="lead-title">' + storyLink(n) + "</h1>" +
-    (dek ? '<p class="lead-dek">' + esc(dek) + "</p>" : "");
+    (dek ? '<p class="lead-dek">' + esc(dek) + "</p>" : "") + devNote(n);
 }
 
 export function feedItem(n) {
   const dek = oneLine(n.summary);
-  return '<li class="story" data-ai="' + esc(n.aiLink || "none") + '">' +
-    '<div class="story-meta">' + storyWhen(n) + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) +
+  return '<li class="story' + (n.developing ? " is-dev" : "") + '" data-ai="' + esc(n.aiLink || "none") + '">' +
+    '<div class="story-meta">' + storyWhen(n) + devBadge(n) + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) +
     (n.section ? '<span class="story-sec">' + esc(n.section) + "</span>" : "") + "</div>" +
     '<h3 class="story-title">' + storyLink(n) + "</h3>" +
-    (dek ? '<p class="story-sum">' + esc(dek) + "</p>" : "") +
+    (dek ? '<p class="story-sum">' + esc(dek) + "</p>" : "") + devNote(n) +
     "</li>";
 }
 
@@ -304,7 +313,7 @@ export function tickerItemHtml(n, now) {
   const when = n.publishedAt
     ? relTime(n.publishedAt, label)
     : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
-  const inner =
+  const inner = (n.developing ? '<span class="tick-tag tick-dev" title="' + esc(DEV_LABEL) + '">DEVELOPING</span>' : "") +
     '<span class="tick-tag">' + esc(tickerTag(n.aiLink)) + "</span>" +
     '<span class="tick-when">' + when + "</span>" +
     '<span class="tick-hl">' + esc(n.title) + "</span>";
@@ -341,7 +350,7 @@ export function renderTicker(items, now) {
 }
 
 export function filterFeed(items, f) {
-  if (f === "confirmed") return items.filter((n) => n.aiLink === "confirmed");
+  if (f === "confirmed") return items.filter((n) => n.aiLink === "confirmed" && !n.developing);
   if (f === "unconfirmed") return items.filter((n) => (AILINK[n.aiLink] || {}).rumor || n.aiLink === "claimed" || n.aiLink === "reported");
   if (f === "context") return items.filter((n) => !n.aiLink || n.aiLink === "none");
   return items;
@@ -367,7 +376,7 @@ export function dbRow(i) {
   const a = AILINK[i.aiLink] || AILINK.none;
   const sev = i.severity ? '<span class="sev">' + meter(i.severity) + '<span>' + esc(i.severity.charAt(0).toUpperCase() + i.severity.slice(1)) + "</span></span>" : '<span class="sev sev-na">Not rated</span>';
   let h = '<details class="rec" id="rec-' + esc(i.id) + '" data-id="' + esc(i.id) + '" data-type="' + esc(i.type) + '" data-ai="' + esc(i.aiLink) + '" data-sev="' + (SEVERITY[i.severity] || 0) + '" data-date="' + esc(i.date) + '">';
-  h += '<summary><span class="rec-date">' + esc(i.dateLabel || fmtDate(i.date)) + '</span><span class="rec-title">' + esc(i.title) + '</span><span class="rec-type">' + esc(TYPES[i.type] || i.type) + "</span>" + badge(i.aiLink) + sev + "</summary>";
+  h += '<summary><span class="rec-date">' + esc(i.dateLabel || fmtDate(i.date)) + '</span><span class="rec-title">' + esc(i.title) + '</span><span class="rec-type">' + esc(TYPES[i.type] || i.type) + "</span>" + devBadge(i) + badge(i.aiLink) + sev + "</summary>";
   h += '<div class="rec-body"><p>' + esc(i.summary) + "</p>";
   for (const n of i.notes || []) h += '<p class="note">' + esc(n) + "</p>";
   h += "<dl>";
@@ -426,5 +435,5 @@ export function renderBriefs(items, leadId, n) {
   const lead = items.find((x) => x.id === leadId) || {};
   const list = items.filter((x) => x.id !== leadId && !(lead.incident && x.incident === lead.incident)).slice(0, n || 4);
   return '<p class="eyebrow">Also developing</p><ul class="briefs-list">' + list.map((x) =>
-    '<li><time datetime="' + esc(x.date) + '">' + fmtDate(x.date).replace(/, \d{4}$/, "") + '</time><span class="brief-t">' + storyLink(x) + "</span>" + badge(x.aiLink) + "</li>").join("") + "</ul>";
+    '<li><time datetime="' + esc(x.date) + '">' + fmtDate(x.date).replace(/, \d{4}$/, "") + '</time><span class="brief-t">' + storyLink(x) + "</span>" + devBadge(x) + badge(x.aiLink) + "</li>").join("") + "</ul>";
 }

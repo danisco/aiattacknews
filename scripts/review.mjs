@@ -26,6 +26,7 @@ const rank = (l) => LEVELS.indexOf(l);
 // `critical` is never reached automatically, because it is about several countries and sustained loss of
 // essential services, which needs editorial judgement.
 export function signals({ incidents = [], cases = [], today, windowDays }) {
+  incidents = incidents.filter((i) => !i.developing); // Developing stories (one source) never move the level
   const within = (d) => { const n = dayDiff(today, d); return n >= 0 && n <= windowDays; };
   const high = incidents.filter((i) => i.aiLink === "confirmed" && RULE.highSeverities.includes(i.severity) && within(i.date));
   const confirmed = incidents.filter((i) => i.aiLink === "confirmed" && within(i.date));

@@ -1,0 +1,13 @@
+{
+  "note": "Allow-list for the Developing lane: a story may go out with ONE source only when that source is first-hand. Government domains (.gov, .mil, gov.uk, europa.eu and the other suffixes in autopublish.mjs) always count as 'government'. 'victim-statement' is the affected organization's own site and is checked by rule (not a news outlet, not social media). Change this list by pull request only.",
+  "vendor-research": [
+    "microsoft.com", "google.com", "mandiant.com", "crowdstrike.com", "paloaltonetworks.com", "cisco.com", "talosintelligence.com",
+    "wiz.io", "jfrog.com", "kaspersky.com", "securelist.com", "cloudsek.com", "checkpoint.com", "sophos.com", "eset.com",
+    "welivesecurity.com", "trendmicro.com", "fortinet.com", "sentinelone.com", "proofpoint.com", "rapid7.com", "zimperium.com",
+    "cleafy.com", "greynoise.io", "recordedfuture.com", "cloudflare.com", "okta.com", "amazon.com", "github.blog", "dragos.com",
+    "huntress.com", "threatbook.io", "shadowserver.org", "infoblox.com"
+  ],
+  "ai-lab": [
+    "openai.com", "anthropic.com", "deepmind.google", "huggingface.co", "meta.com", "mistral.ai", "x.ai"
+  ]
+}

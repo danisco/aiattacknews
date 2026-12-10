@@ -32,6 +32,48 @@ Auto-publish workflow         .github/workflows/autopublish.yml  -> rules check 
 
 `page` may be `null` for a short feed item that links to the primary source.
 
+### Developing lane: one first-hand source
+
+For important, fresh news where only one source exists so far. Add `"developing": true` at the top level, cite exactly ONE source in
+`news.sources` and `incident.sources` (the same URL) and mark what kind of first-hand source it is:
+
+```json
+"developing": true,
+"news": { ..., "sources": [ { "name": "Microsoft Threat Intelligence", "url": "https://www.microsoft.com/en-us/security/blog/...", "firstHand": "vendor-research" } ] }
+```
+
+| `firstHand` | Accepted when | AI-link labels allowed |
+| --- | --- | --- |
+| `government` | a government domain (`.gov`, `.mil`, `gov.uk`, `europa.eu`, `canada.ca`, ...) | all except `contested` |
+| `vendor-research` | the domain is on the `vendor-research` list in `scripts/autopublish/firsthand.json` | `reported`, `suspected`, `unverified`, `experimental`, `none` |
+| `ai-lab` | the domain is on the `ai-lab` list in the same file | `reported`, `suspected`, `unverified`, `experimental`, `none` |
+| `victim-statement` | the affected organization's own site; never a news outlet or social media | `claimed`, `none` |
+
+Extra rules: the summary must attribute the claim; no `case`; at most `maxOpen` (default 6) Developing stories at once; every other hard rule
+below still applies (label, freshness, duplicates, wording, copy check, reachable source). Developing stories show the label
+"Developing: one first-hand source, awaiting independent confirmation" on the homepage, ticker, story page, share image and RSS, carry
+`creativeWorkStatus: "Developing"` in their JSON-LD, are never auto-posted to X, never move the threat level and never enter the cases list.
+After `expiryHours` (default 48) without a second source the story page says so and `node scripts/autopublish.mjs developing --warn` flags it.
+Settings: `"developing": { "enabled": true, "expiryHours": 48, "maxOpen": 6 }` in `data/site.json` (defaults apply when absent).
+
+### Upgrading a Developing story
+
+`proposals/upgrade-<slug>.json`, pushed to `auto/upgrade-<slug>`:
+
+```json
+{ "upgrade": "<slug of the Developing story>",
+  "sources": [ { "name": "The Record", "url": "https://therecord.media/..." } ],
+  "note": "The Record independently reported the same campaign on Dec 9, citing two affected companies.",
+  "aiLink": "reported",
+  "notes": [] }
+```
+
+`aiLink` and `notes` are optional. Rules: the target must still be Developing; 1 to 4 new reputable sources, at least one from a domain
+different from the first-hand source; no source already used elsewhere; the label rules (rumor note, claimed attribution, confirmed needs
+a primary source) are re-checked on the combined sources; the note is 20-400 characters in our own words. Applying it adds the sources,
+removes the Developing label, records `upgradedAt`, `developingSince` and `upgradeNote`, shows a dated update line on the story and redraws
+its share image. The story text itself is never rewritten. After the upgrade the story counts like any other full story.
+
 ### Optional: add the story to the confirmed-cases list (`/cases.html`, `data/cases.json`)
 
 Add a top-level `"case"` to the proposal. It is checked with every rule above plus the case rules below, then appended to `data/cases.json`
@@ -52,7 +94,7 @@ every text field is plain text, written in our own words, with no email other th
 
 ## Hard rules (enforced in `scripts/autopublish.mjs`, tested in `scripts/autopublish.test.mjs`)
 
-1. At least 2 sources from 2 different reputable domains (`scripts/autopublish/trusted.json`, plus government domains). No social posts.
+1. At least 2 sources from 2 different reputable domains (`scripts/autopublish/trusted.json`, plus government domains). No social posts. The only exception is a Developing story (above): exactly one first-hand source, clearly labeled, until an upgrade adds the second.
 2. Every source must load (4xx/5xx rejects; 401/403/429 is accepted only for trusted domains).
 3. An AI-link label is required. Rumor labels (`suspected`, `unverified`, `contested`) need a note starting `Unconfirmed:`, `Alleged:` or `Rumor:`. `claimed` must attribute the claim. `confirmed` needs a primary source.
 4. Fresh only: date within the last 3 days, not in the future.
@@ -60,7 +102,7 @@ every text field is plain text, written in our own words, with no email other th
 6. No passage of 10+ words copied from a source unless it is in quotation marks.
 7. Pages need 3-8 sections, 180-900 words, and a section such as "What is not known". Pages are rendered from a fixed template (text only, no HTML).
 8. Only contact@aiattacknews.com may appear as an email. The owner's name or personal address is rejected.
-9. Severity `critical` is held for a human. Existing stories and corrections can never change through this path, and a proposal cannot touch the threat level. The level is reviewed separately by the fixed rule in `scripts/REVIEW.md` (the publish workflow runs it after each publish).
+9. Severity `critical` is held for a human. Existing stories and corrections can never change through this path (except the upgrade of a Developing story, which only adds sources, a note and a label), and a proposal cannot touch the threat level. The level is reviewed separately by the fixed rule in `scripts/REVIEW.md` (the publish workflow runs it after each publish).
 10. Limits: `maxPerRun` and `maxPerDay` in `data/site.json`.
 
 ## Kill switch

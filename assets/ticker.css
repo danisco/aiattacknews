@@ -108,6 +108,7 @@
   text-transform:uppercase;
   color:var(--tick-acc);
 }
+.tick-tag.tick-dev{color:#000;background:var(--tick-acc);padding:3px 5px;border-radius:3px}
 .tick-when, .tick-when time{
   font:500 11px/1 var(--tick-mono);
   color:var(--tick-muted);

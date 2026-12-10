@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-09T23:33:50-05:00",
- "count": 72,
+ "updated": "2026-12-10T06:20:27-05:00",
+ "count": 73,
  "incidents": [
+  {
+   "id": "us-states-unemployment-systems-reported-ai-attacks-2026",
+   "date": "2026-12-09",
+   "type": "unverified",
+   "aiRole": "An official in an affected state, speaking to the AP without authorization to comment publicly, described the wave as artificial intelligence attacks. How AI was used, if at all, has not been described.",
+   "aiLink": "unverified",
+   "title": "Attack wave on state unemployment insurance systems across at least 17 US states",
+   "summary": "Since Dec. 4, 2026, unemployment insurance systems in at least 17 states have been targeted, the AP reports. Reported signs include a jump in claims tied to deceased people and unusual edits to claimants' email and bank details. Texas and Maryland have confirmed cyber incidents, and the US Labor Department has opened a criminal investigation, according to BleepingComputer, citing the Washington Post.",
+   "notes": [
+    "Unconfirmed: the AI link rests on one unnamed state official quoted by the AP. The US Labor Department and the affected states have not publicly said AI was used."
+   ],
+   "status": "Ongoing as of Dec. 9, 2026; portals offline in several states",
+   "severity": "high",
+   "target": "State unemployment insurance systems in at least 17 US states",
+   "location": {
+    "label": "United States",
+    "lon": -77,
+    "lat": 38.9
+   },
+   "sources": [
+    {
+     "label": "The Guardian (Associated Press)",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+    },
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    }
+   ],
+   "dateLabel": "Dec 9, 2026",
+   "story": "/news/us-states-unemployment-systems-reported-ai-attacks.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "dragos-turntag-water-utility-malware-likely-llm-written-2026",
    "date": "2026-12-09",

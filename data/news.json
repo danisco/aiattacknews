@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T23:33:50-05:00",
+ "updated": "2026-12-10T06:20:27-05:00",
  "items": [
+  {
+   "id": "us-states-unemployment-systems-reported-ai-attacks",
+   "date": "2026-12-09",
+   "title": "At least 17 US states' unemployment systems hit by attacks, with AI blamed by an unnamed official",
+   "summary": "Attacks since Dec. 4 have hit unemployment insurance systems in at least 17 US states, with at least seven taking portals offline, the AP reports. Texas and Maryland confirmed cyber incidents. An unnamed state official told the AP the attacks used AI; no agency has publicly confirmed that.",
+   "section": "AI role unverified",
+   "aiLink": "unverified",
+   "sources": [
+    {
+     "name": "The Guardian (Associated Press)",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    }
+   ],
+   "updated": "2026-12-09",
+   "internal": true,
+   "url": "/news/us-states-unemployment-systems-reported-ai-attacks.html",
+   "incident": "us-states-unemployment-systems-reported-ai-attacks-2026",
+   "auto": true,
+   "publishedAt": "2026-12-10T06:20:27-05:00"
+  },
   {
    "id": "dragos-turntag-water-utility-malware-likely-llm-written",
    "date": "2026-12-09",

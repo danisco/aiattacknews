@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 04:33:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 11:20:27 GMT</lastBuildDate>
+  <item>
+    <title>At least 17 US states' unemployment systems hit by attacks, with AI blamed by an unnamed official</title>
+    <link>https://aiattacknews.com/news/us-states-unemployment-systems-reported-ai-attacks.html</link>
+    <guid isPermaLink="false">aiattacknews:us-states-unemployment-systems-reported-ai-attacks:2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI role unverified</category>
+    <description>Attacks since Dec. 4 have hit unemployment insurance systems in at least 17 US states, with at least seven taking portals offline, the AP reports. Texas and Maryland confirmed cyber incidents. An unnamed state official told the AP the attacks used AI; no agency has publicly confirmed that. [AI role unverified] Sources: The Guardian (Associated Press), BleepingComputer.</description>
+  </item>
   <item>
     <title>Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM</title>
     <link>https://aiattacknews.com/news/dragos-turntag-water-utility-malware-likely-llm-written.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>The Japanese company identified records across three of its services. They included membership IDs and, for some print customers, names. Raksul says it will contact people directly where it can. [No AI link established] Sources: Raksul, December 2, shimamura.gr.jp, corp.world.co.jp, flypeach.com, plaid.co.jp.</description>
-  </item>
-  <item>
-    <title>Flight Centre CEO estimates hotel booking breach exposed 500,000 names</title>
-    <link>https://aiattacknews.com/news/flight-centre-hotel-booking-data-incident.html</link>
-    <guid isPermaLink="false">aiattacknews:flight-centre-hotel-booking-data-incident:2026-11-26</guid>
-    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>Graham Turner said most files held only a name. Some passport numbers were taken, and existing hotel bookings remain valid. [No AI link established] Sources: couriermail.com.au, ABC News, ASX, Reuters.</description>
   </item>
 </channel>
 </rss>

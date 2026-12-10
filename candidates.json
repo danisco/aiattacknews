@@ -1,6 +1,242 @@
 {
  "items": [
   {
+   "id": "72d6dfe47c6a",
+   "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T21:43:49.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents games into offensive playing researchers trick video"
+  },
+  {
+   "id": "afbdc823127b",
+   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai",
+   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T18:59:49.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after cyberattacks least leveraged offline remain state systems unemployment"
+  },
+  {
+   "id": "fd233be8ebdc",
+   "url": "https://therecord.media/national-cyber-director-trump",
+   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T18:45:00.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2020 about address chief cyber dodges election escalating nominee questions threats trump vows"
+  },
+  {
+   "id": "2871dee3b193",
+   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T18:07:02.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "antivirus backdoor click driver killing linux more nvidia returns stories threatsday zero"
+  },
+  {
+   "id": "5788999d8be2",
+   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T17:43:18.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code downloads execution flaws library million monthly python unpatched with"
+  },
+  {
+   "id": "f253b2e6f297",
+   "url": "https://helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed",
+   "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T14:50:46.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alto attacks confirm fortinet networks palo products their"
+  },
+  {
+   "id": "ab578839fffd",
+   "url": "https://securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T14:28:05.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "llm",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "added assisted attacks cisa flaw kernel linux targeted"
+  },
+  {
+   "id": "dfcb86bdf445",
+   "url": "https://helpnetsecurity.com/2026/12/10/bitgo-managed-security",
+   "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T13:56:40.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "asset bitgo brings code digital expertise penetration reviews security testing"
+  },
+  {
+   "id": "6bf983719b0a",
+   "url": "https://helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights",
+   "title": "ITRS adds conversational incident investigation to Agentic SRE",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T13:39:08.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "agentic",
+    "mcp server",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adds agentic conversational incident investigation itrs"
+  },
+  {
+   "id": "dfa978de5d08",
+   "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T12:29:25.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks least offline portals says source states systems take unemployment"
+  },
+  {
+   "id": "94fa541daff1",
+   "url": "https://csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
+   "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T12:20:07.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actively bugs exploited products security warns"
+  },
+  {
+   "id": "4165525a57b7",
+   "url": "https://csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
+   "title": "AI coding agents undo post-quantum protections while trying to improve security",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T11:50:40.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai",
+    "claude",
+    "anthropic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents coding improve post protections quantum security trying undo while"
+  },
+  {
    "id": "6c5d920ecae5",
    "url": "https://securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
    "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
@@ -18,6 +254,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "exploited patches security vulnerabilities"
+  },
+  {
+   "id": "9c30a7e47502",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T10:45:54.000Z",
+   "firstSeen": "2026-12-10T22:28:47.446Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent attack captchas coding fake hackers into opencode tool turn using"
   },
   {
    "id": "c747251cabd2",
@@ -3759,48 +4015,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted breached confirms critical cyberattacks infrastructure operators switzerland"
-  },
-  {
-   "id": "2cde4a64c5de",
-   "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-26T19:39:57.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "extensions hijacking malicious more nginx risk server services stories threatsday"
-  },
-  {
-   "id": "ede2ad5ed4b0",
-   "url": "https://infosecurity-magazine.com/news/hugging-face-ai-builder-phishing",
-   "title": "Phishers Abuse Hugging Face's AI Site Builder to Spoof Big Brands",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-26T12:30:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "hugging face",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "abuse brands builder face hugging phishers site spoof"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 192,
- "updated": "2026-12-10T11:17:37.527Z"
+ "count": 203,
+ "updated": "2026-12-10T22:28:47.446Z"
 }

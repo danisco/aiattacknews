@@ -1,6 +1,182 @@
 {
  "items": [
   {
+   "id": "239c872d02f5",
+   "url": "https://csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
+   "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T10:39:54.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apps code execution expose flaws forged orjson python tokens unpatched"
+  },
+  {
+   "id": "08ea715365fd",
+   "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219",
+   "title": "How we use ML tools to detect lateral movement",
+   "source": "Securelist (Kaspersky)",
+   "sourceId": "securelist",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-11T10:00:07.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai",
+    "machine learning"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "detect lateral movement tools"
+  },
+  {
+   "id": "31c0da9d2a6d",
+   "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T09:34:17.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks days exploited security warns zero"
+  },
+  {
+   "id": "b11d130ae60d",
+   "url": "https://infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2",
+   "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T09:00:00.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adoption contributes cuts cybersecurity finds isc2"
+  },
+  {
+   "id": "ca1c5b665adb",
+   "url": "https://helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys",
+   "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T07:30:11.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "aims credentials framework make minutes security stolen verimorph worthless"
+  },
+  {
+   "id": "c83da5b00963",
+   "url": "https://helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks",
+   "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T06:30:39.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "change cheaper cyberattacks getting security spending"
+  },
+  {
+   "id": "50e628d3460e",
+   "url": "https://helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report",
+   "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T06:00:11.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents controlled human kill maintain organizations required should switch"
+  },
+  {
+   "id": "f72e3419f0d4",
+   "url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report",
+   "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-11T05:30:59.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent both common firms identity incidents losses million more"
+  },
+  {
+   "id": "078f79e5b7e2",
+   "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure",
+   "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-10T22:56:15.000Z",
+   "firstSeen": "2026-12-11T11:45:54.811Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accuse asleep being cyber democrats experts feds hacks wheel"
+  },
+  {
    "id": "72d6dfe47c6a",
    "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -3958,66 +4134,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cybersecurity data fight india lands largest matters risks round series"
-  },
-  {
-   "id": "415efee3262b",
-   "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-27T10:32:18.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attackers current keep move picture security speed when your"
-  },
-  {
-   "id": "cae8c467ed0c",
-   "url": "https://infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook",
-   "title": "CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-27T09:00:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "creator cyberstrikeai down framework offensive open shuts source"
-  },
-  {
-   "id": "bdba96d745bb",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-27T06:04:20.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted breached confirms critical cyberattacks infrastructure operators switzerland"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 203,
- "updated": "2026-12-10T22:28:47.446Z"
+ "count": 209,
+ "updated": "2026-12-11T11:45:54.811Z"
 }

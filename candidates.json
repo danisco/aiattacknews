@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "fded04303c7e",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-12T03:20:24.000Z",
+   "firstSeen": "2026-12-12T04:36:35.837Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against artex attacks beyond business enabled like patching protecting your"
+  },
+  {
    "id": "98b8304d8e8c",
    "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si",
    "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
@@ -4214,6 +4234,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 213,
- "updated": "2026-12-12T02:24:25.580Z"
+ "count": 214,
+ "updated": "2026-12-12T04:36:35.837Z"
 }

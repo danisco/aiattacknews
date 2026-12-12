@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-10T06:22:08-05:00",
- "count": 74,
+ "updated": "2026-12-11T21:24:53-05:00",
+ "count": 75,
  "incidents": [
+  {
+   "id": "crowdstrike-vapor-panda-global-artex-campaign-2026",
+   "date": "2026-12-10",
+   "type": "agent",
+   "aiRole": "CrowdStrike says the China-nexus actor VAPOR PANDA runs the ARTEX agentic framework to carry out intrusions, with a likely single operator steering the agents through about 200 short Chinese-language prompts across 9,068 sessions and at least 357,953 LLM calls.",
+   "aiLink": "reported",
+   "title": "CrowdStrike reports VAPOR PANDA's ARTEX agent campaign has grown to about 290 organizations in almost 60 countries",
+   "summary": "CrowdStrike's Dec 10 update says the campaign, running since October 2026, added a phishing component in November that included a Microsoft 365 device code page, plus identity-layer theft at two telecom providers and two newly reported malware families the firm calls Pressgang and Graphode.",
+   "notes": [
+    "Developing: based only on CrowdStrike's Dec 10, 2026 research post; no independent trusted outlet had reported it when published.",
+    "The scale figures (about 290 organizations, almost 60 countries and territories, 9,068 sessions, at least 357,953 LLM calls) are CrowdStrike's own counts from its telemetry.",
+    "CrowdStrike assesses a likely single human operator directed the agents, so the campaign was steered rather than fully hands-off.",
+    "This entry updates CrowdStrike's original Oct 29, 2026 VAPOR PANDA post. The firm's Dec 9, 2026 ARTEX analysis and defense guide covers the same campaign and is folded into this entry rather than listed separately."
+   ],
+   "status": "Disclosed by CrowdStrike on Dec 10, 2026; activity since October 2026",
+   "severity": "high",
+   "target": "About 290 organizations in almost 60 countries and territories, including two telecom providers",
+   "sources": [
+    {
+     "label": "CrowdStrike (CrowdStrike Intelligence)",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+    }
+   ],
+   "activity": "Since October 2026",
+   "developing": true,
+   "dateLabel": "Dec 10, 2026",
+   "story": "/news/crowdstrike-vapor-panda-global-artex-campaign.html",
+   "disclosureDelay": null,
+   "location": null
+  },
   {
    "id": "zscaler-cairn-chinese-speaking-actor-50-organizations-2026",
    "date": "2026-12-09",

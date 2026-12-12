@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-
+  <url>
+    <loc>https://aiattacknews.com/news/crowdstrike-vapor-panda-global-artex-campaign.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>CrowdStrike: VAPOR PANDA's ARTEX agent campaign reaches about 290 organizations in almost 60 countries</news:title>
+    </news:news>
+  </url>
 </urlset>

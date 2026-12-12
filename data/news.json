@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-10T06:22:08-05:00",
+ "updated": "2026-12-11T21:24:53-05:00",
  "items": [
+  {
+   "id": "crowdstrike-vapor-panda-global-artex-campaign",
+   "date": "2026-12-10",
+   "title": "CrowdStrike: VAPOR PANDA's ARTEX agent campaign reaches about 290 organizations in almost 60 countries",
+   "summary": "CrowdStrike says a China-nexus actor it calls VAPOR PANDA has run the ARTEX agentic framework against about 290 organizations in almost 60 countries since October 2026, logging at least 357,953 LLM calls across 9,068 sessions, and added a phishing component in November.",
+   "section": "Agent-run attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+     "firstHand": "vendor-research"
+    }
+   ],
+   "developing": true,
+   "updated": "2026-12-10",
+   "internal": true,
+   "url": "/news/crowdstrike-vapor-panda-global-artex-campaign.html",
+   "incident": "crowdstrike-vapor-panda-global-artex-campaign-2026",
+   "auto": true,
+   "publishedAt": "2026-12-11T21:24:53-05:00"
+  },
   {
    "id": "zscaler-cairn-chinese-speaking-actor-50-organizations",
    "date": "2026-12-09",

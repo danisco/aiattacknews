@@ -1,6 +1,14 @@
 {
  "entries": [
   {
+   "id": "crowdstrike-vapor-panda-global-artex-campaign",
+   "at": "2026-12-11T21:24:53-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+   ]
+  },
+  {
    "id": "zscaler-cairn-chinese-speaking-actor-50-organizations",
    "at": "2026-12-10T06:22:08-05:00",
    "aiLink": "reported",

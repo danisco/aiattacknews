@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 11:22:08 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 02:24:53 GMT</lastBuildDate>
+  <item>
+    <title>CrowdStrike: VAPOR PANDA's ARTEX agent campaign reaches about 290 organizations in almost 60 countries</title>
+    <link>https://aiattacknews.com/news/crowdstrike-vapor-panda-global-artex-campaign.html</link>
+    <guid isPermaLink="false">aiattacknews:crowdstrike-vapor-panda-global-artex-campaign:2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Agent-run attacks</category>
+    <description>CrowdStrike says a China-nexus actor it calls VAPOR PANDA has run the ARTEX agentic framework against about 290 organizations in almost 60 countries since October 2026, logging at least 357,953 LLM calls across 9,068 sessions, and added a phishing component in November. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: CrowdStrike.</description>
+  </item>
   <item>
     <title>Zscaler: Chinese-speaking actor used the Cairn AI framework against 50+ organizations, with a zero-day</title>
     <link>https://aiattacknews.com/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
     <category>Malware report</category>
     <description>CloudSEK found a malware seller’s exposed files for a toolkit that imitates 182 banks and 38 crypto and payment apps. One feature sends a victim’s SMS messages to a language model to estimate their wealth, so a human operator can rob the richest phones first. The sources reviewed give no victim count. [Researcher reported] Sources: CloudSEK, Dark Reading, The Hacker News.</description>
-  </item>
-  <item>
-    <title>ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it</title>
-    <link>https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version</link>
-    <guid isPermaLink="false">aiattacknews:threatbook-cyberstrikeai-pulled-2026:2026-11-30</guid>
-    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online. [AI role confirmed] Sources: ThreatBook, The Hacker News, Computer Weekly.</description>
   </item>
 </channel>
 </rss>

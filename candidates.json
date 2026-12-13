@@ -4327,48 +4327,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents deception finding hard resist technology"
-  },
-  {
-   "id": "10b8490d824c",
-   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
-   "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-29T18:49:02.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cryptographers discoveries encryption form group midst over review rumors"
-  },
-  {
-   "id": "523c9f6067cd",
-   "url": "https://microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception",
-   "title": "Defending against ARTEX with Microsoft Perception",
-   "source": "Microsoft Security Blog",
-   "sourceId": "microsoft-security",
-   "official": false,
-   "vendor": true,
-   "published": "2026-11-29T18:15:41.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "against artex defending microsoft perception with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-13T15:11:51.981Z"
+ "count": 219,
+ "updated": "2026-12-13T18:48:57.104Z"
 }

@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-12T20:35:44-05:00",
- "count": 78,
+ "updated": "2026-12-12T21:28:15-05:00",
+ "count": 79,
  "incidents": [
+  {
+   "id": "posthog-attack-329-ai-provider-keys-mcp-server-2026",
+   "date": "2026-12-11",
+   "type": "supply-chain",
+   "aiRole": "AI was the target rather than the tool: PostHog says the attacker entered through a bug in its MCP server and hunted for AI provider keys stored in plain text in LLM traces, AI chats and query logs. PostHog does not say the attacker used AI.",
+   "aiLink": "none",
+   "title": "PostHog says an attacker chained bugs, starting with its MCP server, to steal 329 AI provider keys",
+   "summary": "Analytics company PostHog says an attacker chained several bugs, beginning with a flaw in its MCP server, to reach internal systems between Dec 6 and Dec 8, 2026. PostHog says the attacker mainly wanted AI inference keys and took 329 of them from plain-text data such as LLM traces.",
+   "notes": [
+    "Developing: based only on PostHog's own Dec 11, 2026 disclosure; no independent trusted outlet had reported it when published.",
+    "PostHog says the keys could let an attacker run AI models on the key owners' accounts without paying."
+   ],
+   "status": "Disclosed by PostHog on Dec 11, 2026; known routes closed and exposed keys revoked with providers",
+   "severity": "medium",
+   "target": "PostHog internal systems and AI provider keys belonging to its customers and their users",
+   "location": null,
+   "sources": [
+    {
+     "label": "PostHog",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    }
+   ],
+   "developing": true,
+   "dateLabel": "Dec 11, 2026",
+   "story": "/news/posthog-attack-329-ai-provider-keys-mcp-server.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "australia-albanese-ai-major-factor-cyberattack-wave-2026",
    "date": "2026-12-11",

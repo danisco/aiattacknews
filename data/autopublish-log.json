@@ -1,6 +1,14 @@
 {
  "entries": [
   {
+   "id": "posthog-attack-329-ai-provider-keys-mcp-server",
+   "at": "2026-12-12T21:28:15-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://posthog.com/blog/posthog-attack-dec-2026"
+   ]
+  },
+  {
    "id": "australia-albanese-ai-major-factor-cyberattack-wave",
    "at": "2026-12-12T20:35:44-05:00",
    "aiLink": "claimed",

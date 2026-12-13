@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 01:35:44 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 02:28:15 GMT</lastBuildDate>
+  <item>
+    <title>PostHog says an attacker chained bugs, starting with its MCP server, to steal 329 AI provider keys</title>
+    <link>https://aiattacknews.com/news/posthog-attack-329-ai-provider-keys-mcp-server.html</link>
+    <guid isPermaLink="false">aiattacknews:posthog-attack-329-ai-provider-keys-mcp-server:2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI provider security</category>
+    <description>Analytics company PostHog says an attacker chained several bugs, beginning with a flaw in its MCP server, to reach internal systems between Dec 6 and Dec 8, 2026. PostHog says the attacker mainly wanted AI inference keys and took 329 of them from plain-text data such as LLM traces. [Developing: one first-hand source, awaiting independent confirmation; No AI link established] Sources: PostHog.</description>
+  </item>
   <item>
     <title>Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government</title>
     <link>https://aiattacknews.com/news/australia-albanese-ai-major-factor-cyberattack-wave.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
     <category>Agent-run attacks</category>
     <description>Secutec and SOCRadar reported that personal data linked to recycling parks in 82 Flemish municipalities, including national register and IBAN numbers, was taken from a poorly secured provider server. Municipal systems were not breached. Secutec later said more than 120 municipalities may be affected. [Researcher reported] Sources: The Brussels Times.</description>
-  </item>
-  <item>
-    <title>Universal Credit is back online after UK welfare cyberattack</title>
-    <link>https://aiattacknews.com/news/dwp-online-services-cyber-incident.html</link>
-    <guid isPermaLink="false">aiattacknews:dwp-online-services-cyber-incident:2026-12-02</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>The Department for Work and Pensions says people can access Universal Credit online again. Access may be intermittent as other services recover. Regular benefit and pension payments continue. [AI role confirmed] Sources: Department for Work and Pensions, December 2, The Guardian.</description>
   </item>
 </channel>
 </rss>

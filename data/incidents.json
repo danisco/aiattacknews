@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-10T06:22:08-05:00",
- "count": 74,
+ "updated": "2026-12-12T19:51:06-05:00",
+ "count": 76,
  "incidents": [
+  {
+   "id": "microsoft-artex-agents-nemesiis-aspnet-key-hunting-2026",
+   "date": "2026-12-11",
+   "type": "agent",
+   "aiRole": "Microsoft says ARTEX, an agentic offensive framework in which a planner hands short tasks to worker AI agents, ran post-exploitation steps on servers broken into through NemesIIS, searching for secrets and testing how far access could reach.",
+   "aiLink": "reported",
+   "title": "Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch",
+   "summary": "Microsoft says its threat analysts saw the open-source ARTEX agentic framework in many of the attacks exploiting NemesIIS (CVE-2026-142748), a critical ASP.NET flaw. On hacked servers the agents searched for machine keys, database credentials and other secrets, which Microsoft warns can keep attackers inside after patching.",
+   "notes": [
+    "The ARTEX link comes from Microsoft Threat Intelligence and is echoed by Sophos, Bitdefender and eSentire as reported by The Hacker News; who is running ARTEX against NemesIIS has not been established.",
+    "Microsoft's analysis does not say whether any of the agents' searches for keys and credentials succeeded.",
+    "Server and organization counts cited in coverage (for example Huntress's tally) are each company's own telemetry."
+   ],
+   "status": "Disclosed by Microsoft on Dec 11, 2026; security updates available for both ASP.NET and IIS flaws",
+   "severity": "high",
+   "target": "Internet-facing IIS servers running classic ASP.NET on the .NET Framework, including Exchange and SharePoint servers",
+   "location": null,
+   "sources": [
+    {
+     "label": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    }
+   ],
+   "dateLabel": "Dec 11, 2026",
+   "story": "/news/microsoft-artex-agents-nemesiis-aspnet-key-hunting.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "crowdstrike-vapor-panda-global-artex-campaign-2026",
+   "date": "2026-12-10",
+   "type": "agent",
+   "aiRole": "CrowdStrike says the China-nexus actor VAPOR PANDA runs the ARTEX agentic framework to carry out intrusions, with a likely single operator steering the agents through about 200 short Chinese-language prompts across 9,068 sessions and at least 357,953 LLM calls.",
+   "aiLink": "reported",
+   "title": "CrowdStrike reports VAPOR PANDA's ARTEX agent campaign has grown to about 290 organizations in almost 60 countries",
+   "summary": "CrowdStrike's Dec 10 update says the campaign, running since October 2026, added a phishing component in November that included a Microsoft 365 device code page, plus identity-layer theft at two telecom providers and two newly reported malware families the firm calls Pressgang and Graphode.",
+   "notes": [
+    "Developing: based only on CrowdStrike's Dec 10, 2026 research post; no independent trusted outlet had reported it when published.",
+    "The scale figures (about 290 organizations, almost 60 countries and territories, 9,068 sessions, at least 357,953 LLM calls) are CrowdStrike's own counts from its telemetry.",
+    "CrowdStrike assesses a likely single human operator directed the agents, so the campaign was steered rather than fully hands-off.",
+    "This entry updates CrowdStrike's original Oct 29, 2026 VAPOR PANDA post. The firm's Dec 9, 2026 ARTEX analysis and defense guide covers the same campaign and is folded into this entry rather than listed separately."
+   ],
+   "status": "Disclosed by CrowdStrike on Dec 10, 2026; activity since October 2026",
+   "severity": "high",
+   "target": "About 290 organizations in almost 60 countries and territories, including two telecom providers",
+   "sources": [
+    {
+     "label": "CrowdStrike (CrowdStrike Intelligence)",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+    }
+   ],
+   "activity": "Since October 2026",
+   "developing": true,
+   "dateLabel": "Dec 10, 2026",
+   "story": "/news/crowdstrike-vapor-panda-global-artex-campaign.html",
+   "disclosureDelay": null,
+   "location": null
+  },
   {
    "id": "zscaler-cairn-chinese-speaking-actor-50-organizations-2026",
    "date": "2026-12-09",

@@ -1,59 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://aiattacknews.com/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html</loc>
+    <loc>https://aiattacknews.com/news/microsoft-artex-agents-nemesiis-aspnet-key-hunting.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Zscaler: Chinese-speaking actor used the Cairn AI framework against 50+ organizations, with a zero-day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/us-states-unemployment-systems-reported-ai-attacks.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>At least 17 US states' unemployment systems hit by attacks, with AI blamed by an unnamed official</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/dragos-turntag-water-utility-malware-likely-llm-written.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/microsoft-brad-smith-ai-safety-cant-wait-lone-attackers.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Microsoft's Brad Smith: "AI safety can't wait" as AI agents give lone attackers nation-state hacking power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>UK AI Security Institute: open-weight Kimi K3.1 Pro hacks test networks as well as Claude Mythos 5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/clickfix-opencode-ai-agent-crypto-users.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Microsoft: ClickFix campaign plants the OpenCode AI agent on PCs and feeds it data-theft prompts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch</news:title>
     </news:news>
   </url>
 </urlset>

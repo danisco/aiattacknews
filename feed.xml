@@ -6,7 +6,23 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 11:22:08 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 00:51:06 GMT</lastBuildDate>
+  <item>
+    <title>Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch</title>
+    <link>https://aiattacknews.com/news/microsoft-artex-agents-nemesiis-aspnet-key-hunting.html</link>
+    <guid isPermaLink="false">aiattacknews:microsoft-artex-agents-nemesiis-aspnet-key-hunting:2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Microsoft says its threat analysts saw the open-source ARTEX agentic framework in many of the attacks exploiting NemesIIS (CVE-2026-142748), a critical ASP.NET flaw. On hacked servers the agents searched for machine keys, database credentials and other secrets, which Microsoft warns can keep attackers inside after patching. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
+  </item>
+  <item>
+    <title>CrowdStrike: VAPOR PANDA's ARTEX agent campaign reaches about 290 organizations in almost 60 countries</title>
+    <link>https://aiattacknews.com/news/crowdstrike-vapor-panda-global-artex-campaign.html</link>
+    <guid isPermaLink="false">aiattacknews:crowdstrike-vapor-panda-global-artex-campaign:2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Agent-run attacks</category>
+    <description>CrowdStrike says a China-nexus actor it calls VAPOR PANDA has run the ARTEX agentic framework against about 290 organizations in almost 60 countries since October 2026, logging at least 357,953 LLM calls across 9,068 sessions, and added a phishing component in November. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: CrowdStrike.</description>
+  </item>
   <item>
     <title>Zscaler: Chinese-speaking actor used the Cairn AI framework against 50+ organizations, with a zero-day</title>
     <link>https://aiattacknews.com/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html</link>
@@ -310,22 +326,6 @@
     <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI supply chain</category>
     <description>A scan of 3.27 million public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads as of Nov 27. The Mir2k models hid a RAT named "ollie" after the model weights and used chat templates to get users or agents to run it. The repositories were disabled by Nov 29. [Researcher reported] Sources: Malspark, ITLAB.</description>
-  </item>
-  <item>
-    <title>Android fraud toolkit sends victims’ texts to an AI model to find the richest targets</title>
-    <link>https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal</link>
-    <guid isPermaLink="false">aiattacknews:godfather-tech-android-2026:2026-11-30</guid>
-    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Malware report</category>
-    <description>CloudSEK found a malware seller’s exposed files for a toolkit that imitates 182 banks and 38 crypto and payment apps. One feature sends a victim’s SMS messages to a language model to estimate their wealth, so a human operator can rob the richest phones first. The sources reviewed give no victim count. [Researcher reported] Sources: CloudSEK, Dark Reading, The Hacker News.</description>
-  </item>
-  <item>
-    <title>ThreatBook pulls the open-source CyberStrikeAI tool after attackers used it</title>
-    <link>https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version</link>
-    <guid isPermaLink="false">aiattacknews:threatbook-cyberstrikeai-pulled-2026:2026-11-30</guid>
-    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>The Singapore and Hong Kong security firm says it removed the AI penetration-testing platform from GitHub on Nov 26 because attackers worldwide were using it to automate intrusions. A paid version stays available to verified enterprises, and forks of the open-source code are still online. [AI role confirmed] Sources: ThreatBook, The Hacker News, Computer Weekly.</description>
   </item>
 </channel>
 </rss>

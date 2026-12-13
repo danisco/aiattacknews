@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-12T19:51:06-05:00",
- "count": 76,
+ "updated": "2026-12-12T20:06:22-05:00",
+ "count": 77,
  "incidents": [
+  {
+   "id": "maryland-state-of-emergency-ai-driven-cyber-incidents-2026",
+   "date": "2026-12-11",
+   "type": "advisory",
+   "aiRole": "Maryland's governor says the incidents hitting state systems are AI-driven and that attackers' AI tools let them spot and abuse weaknesses quicker than defenders can react; the state has not described what the AI did in these attacks.",
+   "aiLink": "claimed",
+   "title": "Maryland declares a state of emergency over what Governor Moore calls AI-driven cyber incidents",
+   "summary": "Maryland Governor Wes Moore declared a state of emergency on Dec 11, 2026. He says the state faces coordinated AI-driven cyber incidents, including one that knocked its unemployment insurance system, BEACON, offline. National Guard cyber personnel are helping. The state has not published technical evidence of how AI was used.",
+   "notes": [
+    "The AI link is the Maryland governor's own characterization; The Guardian describes the attacks as suspected of being carried out with AI help.",
+    "No technical details, attacker name or count of affected records had been released when this was published."
+   ],
+   "status": "State of emergency declared Dec 11, 2026; BEACON unemployment portal offline while the state investigates",
+   "severity": "high",
+   "target": "Maryland state systems, including the BEACON unemployment insurance portal",
+   "location": {
+    "label": "Maryland, US",
+    "lon": -76.5,
+    "lat": 39
+   },
+   "sources": [
+    {
+     "label": "Office of Governor Wes Moore",
+     "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+    }
+   ],
+   "dateLabel": "Dec 11, 2026",
+   "story": "/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "microsoft-artex-agents-nemesiis-aspnet-key-hunting-2026",
    "date": "2026-12-11",

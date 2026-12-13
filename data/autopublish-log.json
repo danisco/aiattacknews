@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "maryland-state-of-emergency-ai-driven-cyber-incidents",
+   "at": "2026-12-12T20:06:22-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+   ]
+  },
+  {
    "id": "microsoft-artex-agents-nemesiis-aspnet-key-hunting",
    "at": "2026-12-12T19:51:06-05:00",
    "aiLink": "reported",

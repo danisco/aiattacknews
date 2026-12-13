@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T19:51:06-05:00",
+ "updated": "2026-12-12T20:06:22-05:00",
  "items": [
+  {
+   "id": "maryland-state-of-emergency-ai-driven-cyber-incidents",
+   "date": "2026-12-11",
+   "title": "Maryland declares a state of emergency over what Governor Moore calls AI-driven cyber incidents",
+   "summary": "Maryland Governor Wes Moore declared a state of emergency on Dec 11, 2026. He says the state faces coordinated AI-driven cyber incidents, including one that knocked its unemployment insurance system, BEACON, offline. National Guard cyber personnel are helping. The state has not published technical evidence of how AI was used.",
+   "section": "Warnings and policy",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "Office of Governor Wes Moore",
+     "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+    }
+   ],
+   "updated": "2026-12-11",
+   "internal": true,
+   "url": "/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html",
+   "incident": "maryland-state-of-emergency-ai-driven-cyber-incidents-2026",
+   "auto": true,
+   "publishedAt": "2026-12-12T20:06:22-05:00"
+  },
   {
    "id": "microsoft-artex-agents-nemesiis-aspnet-key-hunting",
    "date": "2026-12-11",

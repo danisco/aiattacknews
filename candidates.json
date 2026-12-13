@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "7377e575d7b1",
+   "url": "https://helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached",
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-13T09:00:12.000Z",
+   "firstSeen": "2026-12-13T09:07:59.816Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack breached flaw microsoft review rushes terraform under week"
+  },
+  {
    "id": "9b3dc7516fcc",
    "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -4331,6 +4350,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-12T20:06:37.410Z"
+ "count": 220,
+ "updated": "2026-12-13T09:07:59.816Z"
 }

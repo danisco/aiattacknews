@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11T21:24:53-05:00",
- "count": 75,
+ "updated": "2026-12-12T19:51:06-05:00",
+ "count": 76,
  "incidents": [
+  {
+   "id": "microsoft-artex-agents-nemesiis-aspnet-key-hunting-2026",
+   "date": "2026-12-11",
+   "type": "agent",
+   "aiRole": "Microsoft says ARTEX, an agentic offensive framework in which a planner hands short tasks to worker AI agents, ran post-exploitation steps on servers broken into through NemesIIS, searching for secrets and testing how far access could reach.",
+   "aiLink": "reported",
+   "title": "Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch",
+   "summary": "Microsoft says its threat analysts saw the open-source ARTEX agentic framework in many of the attacks exploiting NemesIIS (CVE-2026-142748), a critical ASP.NET flaw. On hacked servers the agents searched for machine keys, database credentials and other secrets, which Microsoft warns can keep attackers inside after patching.",
+   "notes": [
+    "The ARTEX link comes from Microsoft Threat Intelligence and is echoed by Sophos, Bitdefender and eSentire as reported by The Hacker News; who is running ARTEX against NemesIIS has not been established.",
+    "Microsoft's analysis does not say whether any of the agents' searches for keys and credentials succeeded.",
+    "Server and organization counts cited in coverage (for example Huntress's tally) are each company's own telemetry."
+   ],
+   "status": "Disclosed by Microsoft on Dec 11, 2026; security updates available for both ASP.NET and IIS flaws",
+   "severity": "high",
+   "target": "Internet-facing IIS servers running classic ASP.NET on the .NET Framework, including Exchange and SharePoint servers",
+   "location": null,
+   "sources": [
+    {
+     "label": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    }
+   ],
+   "dateLabel": "Dec 11, 2026",
+   "story": "/news/microsoft-artex-agents-nemesiis-aspnet-key-hunting.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "crowdstrike-vapor-panda-global-artex-campaign-2026",
    "date": "2026-12-10",

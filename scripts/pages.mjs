@@ -37,7 +37,7 @@ const ROBOTS = '<meta name="robots" content="index, follow, max-image-preview:la
 
 export const footerHtml = () =>
   '<!--foot--><footer class="site-foot"><nav aria-label="About AI Attack News">' +
-  '<a href="/cases.html">Confirmed cases</a>' + TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join("") +
+  '<a href="/map.html">AI Attack Map</a><a href="/cases.html">Confirmed cases</a>' + TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join("") +
   '<a href="mailto:contact@aiattacknews.com">Contact</a><a href="/feed.xml">RSS</a>' + `<a href="${G.X_PROFILE}" rel="noopener">@${G.X_HANDLE} on X</a></nav>` +
   "<p>AI Attack News · Independent reporting on AI-enabled cyberattacks. Every item links to its original source.</p></footer><!--/foot-->";
 

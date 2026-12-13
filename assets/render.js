@@ -397,7 +397,8 @@ export function project(lon, lat) {
   return [Math.round((lon + 180) / 360 * 1000), Math.round(227.5 - 2.5 * lat)];
 }
 
-export function renderMap(incidents) {
+export function renderMap(incidents, opts) {
+  const o = opts || {};
   const by = {};
   for (const i of incidents) {
     if (!i.location) continue;
@@ -407,14 +408,22 @@ export function renderMap(incidents) {
     if (aiLinked(i)) by[k].ai++;
   }
   const places = Object.values(by).sort((a, b) => b.n - a.n);
-  let svg = '<svg class="map" viewBox="0 30 1000 330" role="img" aria-labelledby="mapTitle mapDesc"><title id="mapTitle">Incident locations</title><desc id="mapDesc">' +
-    esc(places.map((p) => p.label + ": " + p.n + " records, " + p.ai + " AI-linked").join("; ")) + '</desc><path class="dots" d="' + DOTS + '"/>';
+  const title = o.title || "Incident locations";
+  const titleId = o.titleId || "mapTitle";
+  const descId = o.descId || "mapDesc";
+  const desc = places.map((p) => p.label + ": " + p.n + " records, " + p.ai + " AI-linked").join("; ") + (o.desc ? ". " + o.desc : "");
+  const a11y = o.hidden
+    ? ' aria-hidden="true" focusable="false"'
+    : ' role="img" aria-labelledby="' + titleId + " " + descId + '"';
+  let svg = '<svg class="map" viewBox="0 30 1000 330"' + a11y + '><title id="' + titleId + '">' + esc(title) + '</title><desc id="' + descId + '">' +
+    esc(desc) + '</desc><path class="dots" d="' + DOTS + '"/>';
   for (const p of places) {
     const [x, y] = project(p.lon, p.lat);
     const r = 5 + Math.sqrt(p.n) * 3;
     svg += '<g class="pin' + (p.ai ? " pin-ai" : "") + '" transform="translate(' + x + "," + y + ')"><circle class="halo" r="' + (r + 7).toFixed(1) + '"/><circle r="' + r.toFixed(1) + '"/></g>';
   }
   svg += "</svg>";
+  if (o.list === false) return svg;
   let list = '<ul class="places">';
   for (const p of places) list += '<li><span class="pl-dot' + (p.ai ? " pl-ai" : "") + '" aria-hidden="true"></span>' + esc(p.label) + '<span class="pl-n">' + p.n + (p.ai ? " · " + p.ai + " AI-linked" : "") + "</span></li>";
   list += "</ul>";

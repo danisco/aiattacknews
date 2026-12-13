@@ -188,10 +188,53 @@ def stories(force=False):
             n += 1
     print(f"{n} story images written to og/news/")
 
+def map_card():
+    """Share image for /map.html. Drawn from our dotted map and incident coordinates. No photographs."""
+    W, H, S = 1200, 630, 2
+    im = Image.new("RGB", (W * S, H * S), (0, 0, 0))
+    d = ImageDraw.Draw(im)
+    src = open(P("assets", "render.js"), encoding="utf-8").read()
+    dots = [(int(a), int(b)) for a, b in re.findall(r"M(\d+) (\d+)h0", re.search(r'DOTS = "([^"]+)"', src).group(1))]
+    ox, oy, sc = 70, 28, 1.05
+    for x, y in dots:
+        if y < 30 or y > 370:
+            continue
+        cx, cy = (ox + x * sc) * S, (oy + (y - 30) * sc) * S
+        d.ellipse((cx - 2.1 * S, cy - 2.1 * S, cx + 2.1 * S, cy + 2.1 * S), fill=(46, 52, 66))
+    rank = {"low": 1, "medium": 2, "high": 3, "critical": 4}
+    col = {"low": (156, 163, 175), "medium": (229, 193, 91), "high": (255, 138, 61), "critical": (255, 59, 48)}
+    inc = json.load(open(P("data", "incidents.json"), encoding="utf-8"))["incidents"]
+    best = {}
+    for i in inc:
+        loc = i.get("location") or {}
+        if not isinstance(loc.get("lon"), (int, float)) or not isinstance(loc.get("lat"), (int, float)):
+            continue
+        sev = i.get("severity") if i.get("severity") in rank else None
+        key = loc.get("label") or f"{loc['lon']},{loc['lat']}"
+        prev = best.get(key)
+        if prev and rank.get(prev[2], 0) >= rank.get(sev, 0):
+            continue
+        best[key] = (round((loc["lon"] + 180) / 360 * 1000), round(227.5 - 2.5 * loc["lat"]), sev)
+    for x, y, sev in best.values():
+        cx, cy = (ox + x * sc) * S, (oy + (y - 30) * sc) * S
+        c = col.get(sev, (141, 141, 141))
+        d.ellipse((cx - 14 * S, cy - 14 * S, cx + 14 * S, cy + 14 * S), fill=(32, 16, 8))
+        d.ellipse((cx - 6 * S, cy - 6 * S, cx + 6 * S, cy + 6 * S), fill=c)
+    m = 56 * S
+    base = H * S - 28 * S
+    d.text((m, base - 78 * S), "AI ATTACK MAP", font=font("GeistMono.ttf", 22 * S, b"Medium"), fill=(255, 138, 92))
+    d.text((m, base - 18 * S), "AI Attack Map", font=font("Geist.ttf", 52 * S, b"SemiBold"), fill=(244, 244, 244), anchor="ls")
+    d.text((W * S - m, base - 22 * S), "Stories we reported. Not live telemetry.", font=font("Geist.ttf", 22 * S, b"Regular"), fill=(150, 150, 150), anchor="rs")
+    d.rectangle((0, H * S - 6 * S, W * S, H * S), fill=ACC)
+    im.resize((W, H), Image.LANCZOS).save(P("og", "map.png"), "PNG", optimize=True)
+    print("og/map.png written")
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 1 and sys.argv[1] == "stories":
         stories(force="--force" in sys.argv); sys.exit(0)
+    if len(sys.argv) > 1 and sys.argv[1] == "map":
+        map_card(); sys.exit(0)
     card()
     os.makedirs(P("icons"), exist_ok=True)
     icon(192, 0.12, P("icons", "icon-192.png"))

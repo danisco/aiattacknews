@@ -21,7 +21,7 @@ Static site for [aiattacknews.com](https://aiattacknews.com): a sourced, live-up
 4. For a new report page, run `python3 scripts/og.py stories` to draw its share images (`og/news/<slug>-16x9|4x3|1x1.jpg`). The build fails if they are missing.
 5. Commit and push to `main`. New reports normally go through the automatic path (see `scripts/AUTOPUBLISH.md`). The threat level follows the automatic rule (`scripts/REVIEW.md`); Critical and corrections are made by hand.
 
-The build also keeps every report page in shape (robots meta, per-story `og:image`, `image` in the NewsArticle JSON-LD, story image, shared footer), regenerates the trust pages from `src/pages/` (About, How we work, Corrections with an automatic log, Privacy), writes `news-sitemap.xml` (reports from the last two days) and `robots.txt`.
+The build also keeps every report page in shape (Follow button, share buttons, optional "What to do" box and X card tags from `scripts/growth.mjs`; robots meta, per-story `og:image`, `image` in the NewsArticle JSON-LD, story image, shared footer), regenerates the trust pages from `src/pages/` (About, How we work, Corrections with an automatic log, Privacy), writes `news-sitemap.xml` (reports from the last two days) and `robots.txt`.
 
 ## Lead collector
 

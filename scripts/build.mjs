@@ -3,9 +3,11 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import * as R from "../assets/render.js";
+import { validateMapFields, mapStories } from "../assets/map-model.js";
 import * as P from "./pages.mjs";
 import { validateCases } from "./cases.mjs";
 import * as G from "./growth.mjs";
+import { homepageMapHtml, buildMapDocument, writeMapData } from "./map.mjs";
 
 const SITE = "https://aiattacknews.com";
 const root = new URL("..", import.meta.url).pathname;
@@ -40,6 +42,7 @@ for (const i of inc.incidents) {
   for (const s of i.sources || []) if (!isUrl(s.url)) w("bad source url " + s.url);
   if (i.story && !existsSync(root + i.story.slice(1))) w("story page missing " + i.story);
   if (i.location && (typeof i.location.lon !== "number" || typeof i.location.lat !== "number")) w("bad location");
+  for (const msg of validateMapFields(i, "incident")) w(msg);
 }
 const nids = new Set();
 for (const n of news.items) {
@@ -56,6 +59,7 @@ for (const n of news.items) {
   if (n.developing && n.sources?.length !== 1) w("a Developing story must cite exactly one source");
   if (n.developing && n.upgradedAt) w("a story cannot be Developing and upgraded at once");
   if (n.upgradedAt && isNaN(new Date(n.upgradedAt))) w("bad upgradedAt");
+  for (const msg of validateMapFields(n, "news")) w(msg);
 }
 for (const m of validateCases(casesData.cases, { incidentIds: ids, exists: (p) => existsSync(root + p) })) errors.push(m);
 if (!news.items.some((n) => n.id === threat.lead)) errors.push("threat.lead not in news");
@@ -65,7 +69,10 @@ if (errors.length) { console.error("Data errors:\n- " + errors.join("\n- ")); pr
 const updated = [threat.updated, news.updated, inc.updated].sort((a, b) => new Date(b) - new Date(a))[0];
 // Header pill: the last check (collector or publish run), never earlier than the newest story.
 const checked = [status.checkedAt, updated].filter(Boolean).sort((a, b) => new Date(b) - new Date(a))[0];
-const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js") + read("assets/ticker.css") + read("assets/ticker.js")).digest("hex").slice(0, 8);
+const mapItems = mapStories(news.items, inc.incidents);
+writeMapData(root, mapItems, updated);
+const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js") + read("assets/ticker.css") + read("assets/ticker.js") + read("assets/map.css") + read("assets/map.js") + read("assets/map-model.js")).update(readFileSync(root + "assets/map-earth.png")).digest("hex").slice(0, 8);
+const earthUrl = "/assets/map-earth.png?v=" + assetVersion;
 const tickerHtml = R.renderTicker(news.items);
 // ---------- articles, trust pages, news sitemap ----------
 const site = existsSync(root + "data/site.json") ? json("data/site.json") : {};
@@ -93,7 +100,8 @@ const jsonld = {
     { "@type": "WebSite", "@id": SITE + "/#site", name: "AI Attack News", url: SITE + "/", inLanguage: "en" },
     { "@type": "NewsMediaOrganization", "@id": SITE + "/#org", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com", logo: SITE + "/icons/icon-512.png", publishingPrinciples: SITE + "/methodology.html", verificationFactCheckingPolicy: SITE + "/methodology.html", correctionsPolicy: SITE + "/corrections.html", actionableFeedbackPolicy: SITE + "/corrections.html", ethicsPolicy: SITE + "/about.html" },
     { "@type": "ItemList", name: "Latest AI attack reports", itemListElement: R.sortNews(news.items).slice(0, 10).map((n, k) => ({ "@type": "ListItem", position: k + 1, url: absUrl(n.url), name: n.title })) },
-    { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: updated, creator: { "@id": SITE + "/#org" } }
+    { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: updated, creator: { "@id": SITE + "/#org" } },
+    { "@type": "WebPage", name: "AI Attack Map", url: SITE + "/map.html", description: "AI-related attacks reported in AI Attack News stories, plotted on a globe. Not live telemetry.", isPartOf: { "@id": SITE + "/#site" } }
   ]
 };
 const ogDesc = threat.headline + ". " + s.week + " AI-linked incidents in the last 7 days. Every item sourced.";
@@ -109,7 +117,7 @@ const vals = {
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),
   checkedIso: checked, checkedShort: R.fmtShort(checked), checkedTitle: R.esc("Last checked " + R.fmtStamp(checked) + ". Newest report: " + R.fmtStamp(updated) + "."),
-  ticker: tickerHtml, lead: R.renderLead(lead), previous: R.renderPrevious(items, lead && lead.id), threat: R.renderThreat(threat), stats: R.renderStats(s),
+  ticker: tickerHtml, attackMap: homepageMapHtml({ stories: mapItems, incidents: inc.incidents, earthUrl, updated }), lead: R.renderLead(lead), previous: R.renderPrevious(items, lead && lead.id), threat: R.renderThreat(threat), stats: R.renderStats(s),
   feed: R.renderFeed(items, "all", 12, lead && lead.id),
   count: R.countLabel(inc.incidents.length, inc.incidents.length), typeOptions, aiOptions,
   db: R.renderDb(inc.incidents.slice().sort((a, b) => b.date.localeCompare(a.date))), scale
@@ -152,8 +160,10 @@ ${rssItems}
 `);
 
 // ---------- sitemap ----------
+const mapPage = buildMapDocument({ SITE, stories: mapItems, incidents: inc.incidents, updated, earthUrl, tickerHtml, assetVersion, levelLabel });
+writeFileSync(root + "map.html", mapPage);
 const pages = news.items.filter((n) => n.internal).map((n) => [SITE + n.url, n.updated || n.date]);
-const sm = [[SITE + "/", updated], [casesPage.url, casesPage.lastmod], ...pages, ...trust.urls].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
+const sm = [[SITE + "/", updated], [SITE + "/map.html", updated], [casesPage.url, casesPage.lastmod], ...pages, ...trust.urls].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
 writeFileSync(root + "sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sm}
@@ -168,4 +178,4 @@ Sitemap: ${SITE}/sitemap.xml
 Sitemap: ${SITE}/news-sitemap.xml
 `);
 console.log(`Pages: ${touched} articles updated, ${P.TRUST.length} trust pages, ${trust.corrections} corrections logged, ${casesPage.count} confirmed cases, ${newsCount} in news sitemap`);
-console.log(`Built: ${inc.incidents.length} incidents, ${news.items.length} news items, level ${levelLabel}, updated ${R.fmtStamp(updated)}`);
+console.log(`Built: ${inc.incidents.length} incidents, ${news.items.length} news items, ${mapItems.length} on the AI Attack Map, level ${levelLabel}, updated ${R.fmtStamp(updated)}`);

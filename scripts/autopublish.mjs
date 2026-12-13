@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateCases, caseText } from "./cases.mjs";
+import { validateMapFields } from "../assets/map-model.js";
 import * as G from "./growth.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..") + "/";
@@ -134,6 +135,8 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
   if (i.severity === "critical") return { ok: false, hold: true, reasons: ["severity critical needs a human editor"], checks };
   if (i.severity && !["low", "medium", "high"].includes(i.severity)) bad("bad severity");
   if (i.location && (typeof i.location.lon !== "number" || typeof i.location.lat !== "number" || !i.location.label)) bad("bad location");
+  for (const msg of validateMapFields(n, "news")) bad(msg);
+  for (const msg of validateMapFields(i, "incident")) bad(msg);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(n.date || "")) bad("bad date");
   else {
     const today = etDate(now), age = (Date.parse(today) - Date.parse(n.date)) / 864e5;

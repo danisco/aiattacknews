@@ -32,6 +32,7 @@
 <link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/app.css?v=<!--@assetVersion-->">
 <link rel="stylesheet" href="/assets/ticker.css?v=<!--@assetVersion-->">
+<link rel="stylesheet" href="/assets/map.css?v=<!--@assetVersion-->">
 <link rel="modulepreload" href="/assets/render.js">
 <script type="application/ld+json"><!--@jsonld--></script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -47,7 +48,7 @@
       <span>AI Attack News</span>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#latest">Latest</a><a href="#threat">Threat</a><a href="#tracker">Database</a><a href="/cases.html">Cases</a><a href="#contact">Contact</a>
+      <a href="/map.html">AI Attack Map</a><a href="#latest">Latest</a><a href="#threat">Threat</a><a href="#tracker">Database</a><a href="/cases.html">Cases</a><a href="#contact">Contact</a>
     </nav>
     <p class="live" aria-live="polite"><span class="live-dot" aria-hidden="true"></span><span id="liveText"><span class="live-word">Checked </span><time id="updatedAt" datetime="<!--@checkedIso-->" title="<!--@checkedTitle-->"><!--@checkedShort--></time></span></p>
     <!--@followBtn-->
@@ -56,6 +57,7 @@
 </div>
 
 <main id="main">
+<!--@attackMap-->
   <section class="hero wrap" aria-label="Today">
     <section class="threat" id="threat" aria-labelledby="threatH"><h2 class="sr" id="threatH">AI threat level</h2><div id="threatBody"><!--@threat--></div></section>
     <div class="follow-hero" id="follow"><div class="fh-copy"><p class="fh-title">Get the next AI attack first.</p><p class="fh-sub">Live, sourced reports on X. Every claim links its source; unconfirmed claims are labeled.</p></div><!--@followLg--></div>
@@ -128,11 +130,12 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <p><strong>AI Attack News</strong> · Independent reporting on AI-enabled cyberattacks.</p>
-    <p class="foot-links"><a href="/feed.xml">RSS</a><a href="https://x.com/AIAttackNews" rel="noopener">@AIAttackNews on X</a><a href="/data/incidents.json">Incidents JSON</a><a href="/data/news.json">News JSON</a><a href="/data/cases.json">Cases JSON</a><a href="/cases.html">Confirmed cases</a><a href="/sitemap.xml">Sitemap</a><!--@trustLinks--><a href="mailto:contact@aiattacknews.com">Contact</a></p>
+    <p class="foot-links"><a href="/map.html">AI Attack Map</a><a href="/feed.xml">RSS</a><a href="https://x.com/AIAttackNews" rel="noopener">@AIAttackNews on X</a><a href="/data/incidents.json">Incidents JSON</a><a href="/data/news.json">News JSON</a><a href="/data/map.json">Map JSON</a><a href="/data/cases.json">Cases JSON</a><a href="/cases.html">Confirmed cases</a><a href="/sitemap.xml">Sitemap</a><!--@trustLinks--><a href="mailto:contact@aiattacknews.com">Contact</a></p>
     <p class="fine">Headlines and summaries are written by AI Attack News; every item links to its original source.</p>
   </div>
 </footer>
 <script type="module" src="/assets/ticker.js?v=<!--@assetVersion-->"></script>
 <script type="module" src="/assets/app.js?v=<!--@assetVersion-->"></script>
+<script type="module" src="/assets/map.js?v=<!--@assetVersion-->"></script>
 </body>
 </html>

@@ -24,6 +24,7 @@ Auto-publish workflow         .github/workflows/autopublish.yml  -> rules check 
   "incident": { "id": "<slug>-2026", "date": "YYYY-MM-DD", "type": "assisted|agent|malware|supply-chain|advisory|experimental|unverified|disruption",
                 "aiRole": "...", "aiLink": "<same as news>", "title": "...", "summary": "...", "notes": ["Unconfirmed: ..."],
                 "status": "...", "severity": "low|medium|high|null", "target": "...", "location": {"label":"Canada","lon":-75.7,"lat":45.4},
+                "containment": "contained|ongoing|unknown", "location_precision": "exact|city|country|region",
                 "sources": [ { "label": "...", "url": "https://..." }, { "label": "...", "url": "https://..." } ] },
   "page": { "sections": [ { "h2": "What happened", "paragraphs": ["..."], "bullets": ["..."] }, ... ],
             "related": [ { "url": "/news/existing-page.html", "label": "..." } ] }
@@ -31,6 +32,17 @@ Auto-publish workflow         .github/workflows/autopublish.yml  -> rules check 
 ```
 
 `page` may be `null` for a short feed item that links to the primary source.
+
+### Optional map fields
+
+`containment` and `location_precision` are optional on `news` and on `incident`. Leave them out unless a source states the fact. The build and the auto-publish check reject any other value. Existing stories without the fields stay valid. The AI Attack Map copies a field onto a point only when it is already set; it never infers one.
+
+| Field | Allowed values | Meaning |
+| --- | --- | --- |
+| `containment` | `contained`, `ongoing`, `unknown` | What a source says about whether the incident is still active |
+| `location_precision` | `exact`, `city`, `country`, `region` | How precise the coordinates in `location` are |
+
+Put `location_precision` next to `incident.location` when the coordinates are only a country, a city or a region. Do not invent a city from a country name, and do not mark an incident contained unless a source says so. Coordinates themselves stay `{ "label", "lon", "lat" }` on `incident.location` (or, if a story names its own place, on `news.location`).
 
 Optional "What to do" box: add `"whatToDo": ["..."]` (1 to 5 plain-text items, 25 to 400 characters each) and `"whatToDoFrom": ["<cited source url>"]` inside `page`. Every item must restate defensive guidance that a cited source gives; the check requires `whatToDoFrom` to be URLs already in `news.sources`, and the page links those sources under the box. Leave both out when the sources give no guidance. Without them, the build derives a box from sentences already in the story that give guidance (quoted unchanged, `scripts/growth.mjs`) or shows no box.
 

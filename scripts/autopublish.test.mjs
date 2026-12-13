@@ -40,6 +40,26 @@ test("page needs a what-is-not-known section", async () => {
   const html = renderPage({ ...p, news: { ...p.news, updated: p.news.date } }); assert.match(html, /Prepared by our AI editorial assistant/); assert.ok(!html.includes("<script>alert"));
 });
 test("domain helpers", () => { assert.equal(regDomain("https://www.bbc.co.uk/news/x"), "bbc.co.uk"); assert.ok(isTrusted("https://www.ncsc.gov.uk/x")); assert.ok(isTrusted("https://www.canada.ca/x")); assert.ok(!isTrusted("https://evil.example/x")); });
+test("optional map fields pass only at the allowed values and stories without them stay valid", async () => {
+  const bare = good();
+  assert.equal(bare.news.containment, undefined);
+  assert.equal(bare.incident.location_precision, undefined);
+  const okBare = await run(bare);
+  assert.ok(okBare.ok, okBare.reasons.join(";"));
+  const p = good();
+  p.news.containment = "ongoing";
+  p.incident.location = { label: "Canada", lon: -75.7, lat: 45.4 };
+  p.incident.location_precision = "country";
+  const r = await run(p);
+  assert.ok(r.ok, r.reasons.join(";"));
+  p.news.containment = "maybe";
+  const badContain = await run(p);
+  assert.ok(has(badContain, /containment/));
+  const p2 = good();
+  p2.incident.location_precision = "street";
+  const badPrec = await run(p2);
+  assert.ok(has(badPrec, /location_precision/));
+});
 
 // ---- confirmed-cases list (optional `case` in a proposal) ----
 const goodCase = () => {

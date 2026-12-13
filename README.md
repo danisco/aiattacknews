@@ -6,7 +6,8 @@ Static site for [aiattacknews.com](https://aiattacknews.com): a sourced, live-up
 
 - `data/threat.json`: current threat level (low, medium, high, critical), headline, rationale with sources, and the scale definitions. `reviewedAt` is bumped by the automatic review (`scripts/review.mjs`, rule in `scripts/REVIEW.md`); `updated` is when the level or text last changed.
 - `data/status.json`: last check and last review stamp baked into the page. The live copy is `status.json` on the `inbox` branch, written every collector run and read by the page without a redeploy.
-- `data/news.json`: the feed. Each item links to its original source; `internal: true` items also have a page under `/news/`.
+- `data/news.json`: the feed. Each item links to its original source; `internal: true` items also have a page under `/news/`. Optional `containment` (`contained`, `ongoing`, `unknown`) and `location_precision` (`exact`, `city`, `country`, `region`) are recorded only when a source states them.
+- `map.html` and `data/map.json`: the AI Attack Map. The build plots stories that have coordinates (on the story or its incident) onto a globe, and keeps the flat SVG map as the fallback. It is our reporting, not live telemetry.
 - `data/incidents.json`: the incident database. Every record needs at least one source URL and an `aiLink` label:
   `confirmed`, `claimed`, `reported`, `suspected`, `unverified`, `contested`, `experimental` or `none` (context only).
 - `assets/render.js`: the renderers, shared by the browser and the build.
@@ -16,7 +17,7 @@ Static site for [aiattacknews.com](https://aiattacknews.com): a sourced, live-up
 ## Updating
 
 1. Edit the JSON in `data/` (never add an item without a real source URL; label unconfirmed claims).
-2. Run `node scripts/build.mjs`. It validates the data and regenerates `index.html`, `feed.xml` and `sitemap.xml`.
+2. Run `node scripts/build.mjs`. It validates the data and regenerates `index.html`, `map.html`, `data/map.json`, `feed.xml` and `sitemap.xml`.
 3. If the threat level or headline changed, run `python3 scripts/og.py` (Pillow) to redraw `og/home.png` and the icons.
 4. For a new report page, run `python3 scripts/og.py stories` to draw its share images (`og/news/<slug>-16x9|4x3|1x1.jpg`). The build fails if they are missing.
 5. Commit and push to `main`. New reports normally go through the automatic path (see `scripts/AUTOPUBLISH.md`). The threat level follows the automatic rule (`scripts/REVIEW.md`); Critical and corrections are made by hand.

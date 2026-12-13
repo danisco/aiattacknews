@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-12T20:06:22-05:00",
- "count": 77,
+ "updated": "2026-12-12T20:35:44-05:00",
+ "count": 78,
  "incidents": [
+  {
+   "id": "australia-albanese-ai-major-factor-cyberattack-wave-2026",
+   "date": "2026-12-11",
+   "type": "advisory",
+   "aiRole": "Australia's prime minister and cyber security minister say AI is speeding up attackers and contributing to the incidents, without saying what AI did in any single attack.",
+   "aiLink": "claimed",
+   "title": "Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government",
+   "summary": "Australian Prime Minister Anthony Albanese said on Dec 11, 2026 that fast-moving AI is a major factor behind a wave of cyberattacks hitting Woolworths, Bunnings, Australia Post, NAB and a government department. He says he will raise it with AI company leaders on a US trip. The government has not published technical evidence of AI use in specific attacks.",
+   "notes": [
+    "The AI link is the Australian government's own assessment; Albanese said AI is not the cause of every incident.",
+    "No attacker has been publicly named for the individual breaches in the cited reporting."
+   ],
+   "status": "Government crisis response under way; Woolworths online services suspended for several days as of Dec 11, 2026",
+   "severity": "high",
+   "target": "Australian retailers, banks, health firms, Australia Post and federal government departments",
+   "location": {
+    "label": "Australia",
+    "lon": 149.1,
+    "lat": -35.3
+   },
+   "sources": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/litigation/australia-says-cyberattacks-threaten-deepen-economic-woes-2026-12-10/"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+    }
+   ],
+   "dateLabel": "Dec 11, 2026",
+   "story": "/news/australia-albanese-ai-major-factor-cyberattack-wave.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "maryland-state-of-emergency-ai-driven-cyber-incidents-2026",
    "date": "2026-12-11",

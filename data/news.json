@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T20:06:22-05:00",
+ "updated": "2026-12-12T20:35:44-05:00",
  "items": [
+  {
+   "id": "australia-albanese-ai-major-factor-cyberattack-wave",
+   "date": "2026-12-11",
+   "title": "Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government",
+   "summary": "Australian Prime Minister Anthony Albanese said on Dec 11, 2026 that fast-moving AI is a major factor behind a wave of cyberattacks hitting Woolworths, Bunnings, Australia Post, NAB and a government department. He says he will raise it with AI company leaders on a US trip. The government has not published technical evidence of AI use in specific attacks.",
+   "section": "Warnings and policy",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/litigation/australia-says-cyberattacks-threaten-deepen-economic-woes-2026-12-10/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+    }
+   ],
+   "updated": "2026-12-11",
+   "internal": true,
+   "url": "/news/australia-albanese-ai-major-factor-cyberattack-wave.html",
+   "incident": "australia-albanese-ai-major-factor-cyberattack-wave-2026",
+   "auto": true,
+   "publishedAt": "2026-12-12T20:35:44-05:00"
+  },
   {
    "id": "maryland-state-of-emergency-ai-driven-cyber-incidents",
    "date": "2026-12-11",

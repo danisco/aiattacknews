@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 01:06:22 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 01:35:44 GMT</lastBuildDate>
+  <item>
+    <title>Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government</title>
+    <link>https://aiattacknews.com/news/australia-albanese-ai-major-factor-cyberattack-wave.html</link>
+    <guid isPermaLink="false">aiattacknews:australia-albanese-ai-major-factor-cyberattack-wave:2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Warnings and policy</category>
+    <description>Australian Prime Minister Anthony Albanese said on Dec 11, 2026 that fast-moving AI is a major factor behind a wave of cyberattacks hitting Woolworths, Bunnings, Australia Post, NAB and a government department. He says he will raise it with AI company leaders on a US trip. The government has not published technical evidence of AI use in specific attacks. [Victim says AI was used] Sources: Reuters, The Guardian.</description>
+  </item>
   <item>
     <title>Maryland declares a state of emergency over what Governor Moore calls AI-driven cyber incidents</title>
     <link>https://aiattacknews.com/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>The Department for Work and Pensions says people can access Universal Credit online again. Access may be intermittent as other services recover. Regular benefit and pension payments continue. [AI role confirmed] Sources: Department for Work and Pensions, December 2, The Guardian.</description>
-  </item>
-  <item>
-    <title>SAP investigates security incident after reports of source code access</title>
-    <link>https://aiattacknews.com/news/sap-development-systems-security-incident.html</link>
-    <guid isPermaLink="false">aiattacknews:sap-development-systems-security-incident:2026-11-27</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI role unverified</category>
-    <description>SAP said it had found no evidence that anyone accessed customers’ business data. Reports about copied code and possible AI assistance remain unconfirmed by the company. [AI role unverified] Sources: Reuters, SecurityWeek, spiegel.de.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/australia-albanese-ai-major-factor-cyberattack-wave.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

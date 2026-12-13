@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T21:28:15-05:00",
+ "updated": "2026-12-13T08:11:12-05:00",
  "items": [
+  {
+   "id": "trump-memo-orders-agencies-use-ai-cyber-defense",
+   "date": "2026-12-11",
+   "title": "Trump signs memo ordering federal agencies to use AI to find and fix security gaps",
+   "summary": "President Trump signed a national security memorandum on Dec 11, 2026 that directs civilian agencies to use frontier AI models to hunt for vulnerabilities and cut unneeded internet exposure, Axios and Politico report. Agencies get 30 days to inventory internet-facing systems and 90 days to assess their risks. It follows reports of AI-assisted breaches at several US agencies.",
+   "section": "Warnings and policy",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080"
+    }
+   ],
+   "updated": "2026-12-11",
+   "internal": false,
+   "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+   "incident": "trump-memo-orders-agencies-use-ai-cyber-defense-2026",
+   "auto": true,
+   "publishedAt": "2026-12-13T08:11:12-05:00"
+  },
   {
    "id": "posthog-attack-329-ai-provider-keys-mcp-server",
    "date": "2026-12-11",

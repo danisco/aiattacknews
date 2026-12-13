@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "trump-memo-orders-agencies-use-ai-cyber-defense",
+   "at": "2026-12-13T08:11:12-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+    "https://www.politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080"
+   ]
+  },
+  {
    "id": "posthog-attack-329-ai-provider-keys-mcp-server",
    "at": "2026-12-12T21:28:15-05:00",
    "aiLink": "none",

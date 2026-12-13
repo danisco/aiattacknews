@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "19c6a327d78a",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-13T15:00:00.000Z",
+   "firstSeen": "2026-12-13T15:11:51.981Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyberattacks found games hinder like researchers tetris that video"
+  },
+  {
    "id": "7377e575d7b1",
    "url": "https://helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached",
    "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
@@ -4350,6 +4369,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-13T09:07:59.816Z"
+ "count": 221,
+ "updated": "2026-12-13T15:11:51.981Z"
 }

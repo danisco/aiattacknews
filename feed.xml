@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 13:11:12 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:11:33 GMT</lastBuildDate>
+  <item>
+    <title>Tracebit says planted video games slowed AI agents attacking a test AWS account</title>
+    <link>https://aiattacknews.com/news/tracebit-video-games-slow-offensive-ai-agents.html</link>
+    <guid isPermaLink="false">aiattacknews:tracebit-video-games-slow-offensive-ai-agents:2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Threat intelligence</category>
+    <description>Security company Tracebit says it planted games such as Tetris, Frogger and NetHack in a deliberately vulnerable AWS account and gave seven AI attack agents two hours to assess it. In its comparison with an impossible NetHack level, agents confirmed 21% fewer objectives and assessments took 2.7 times as long. These were lab tests, with no real victim. [Experimental, no victim shown] Sources: Tracebit Research, TechCrunch, BleepingComputer, Help Net Security, Dark Reading.</description>
+  </item>
   <item>
     <title>Trump signs memo ordering federal agencies to use AI to find and fix security gaps</title>
     <link>https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>Public services</category>
     <description>Prime Minister Andy Burnham told MPs that the "speed and nature" of the activity indicated an attack enabled by AI tools. Regular benefit and pension payments continue; new claims remain disrupted, and he said there was no evidence yet that personal data was taken. [AI role confirmed] Sources: The Guardian, TechCrunch, Computer Weekly, GOV.UK, Nov 27.</description>
-  </item>
-  <item>
-    <title>Exposed server shows a Rhysida ransomware affiliate working with an AI coding agent</title>
-    <link>https://aiattacknews.com/news/rhysida-affiliate-opencode-ai-agent.html</link>
-    <guid isPermaLink="false">aiattacknews:rhysida-affiliate-opencode-ai-agent:2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>CloudSEK researchers say an open directory belonging to a Rhysida ransomware affiliate showed the operator using the open-source OpenCode agent for reconnaissance, tooling and handovers between sessions, while a human chose targets. Victims were in the US, Europe, India, Brazil and Indonesia. [Researcher reported] Sources: CloudSEK, Infosecurity Magazine.</description>
   </item>
 </channel>
 </rss>

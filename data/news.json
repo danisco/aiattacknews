@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-13T08:11:12-05:00",
+ "updated": "2026-12-13T13:11:33-05:00",
  "items": [
+  {
+   "id": "tracebit-video-games-slow-offensive-ai-agents",
+   "date": "2026-12-13",
+   "title": "Tracebit says planted video games slowed AI agents attacking a test AWS account",
+   "summary": "Security company Tracebit says it planted games such as Tetris, Frogger and NetHack in a deliberately vulnerable AWS account and gave seven AI attack agents two hours to assess it. In its comparison with an impossible NetHack level, agents confirmed 21% fewer objectives and assessments took 2.7 times as long. These were lab tests, with no real victim.",
+   "section": "Threat intelligence",
+   "aiLink": "experimental",
+   "sources": [
+    {
+     "name": "Tracebit Research",
+     "url": "https://agentic.tracebit.com/agents-play-games/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    }
+   ],
+   "updated": "2026-12-13",
+   "internal": true,
+   "url": "/news/tracebit-video-games-slow-offensive-ai-agents.html",
+   "incident": "tracebit-video-games-slow-offensive-ai-agents-2026",
+   "auto": true,
+   "publishedAt": "2026-12-13T13:11:33-05:00"
+  },
   {
    "id": "trump-memo-orders-agencies-use-ai-cyber-defense",
    "date": "2026-12-11",

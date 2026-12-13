@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "id": "tracebit-video-games-slow-offensive-ai-agents",
+   "at": "2026-12-13T13:11:33-05:00",
+   "aiLink": "experimental",
+   "sources": [
+    "https://agentic.tracebit.com/agents-play-games/",
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+    "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+    "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions",
+    "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+   ]
+  },
+  {
    "id": "trump-memo-orders-agencies-use-ai-cyber-defense",
    "at": "2026-12-13T08:11:12-05:00",
    "aiLink": "suspected",

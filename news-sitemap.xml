@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/tracebit-video-games-slow-offensive-ai-agents.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>Tracebit says planted video games slowed AI agents attacking a test AWS account</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/posthog-attack-329-ai-provider-keys-mcp-server.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

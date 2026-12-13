@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-13T08:11:12-05:00",
- "count": 80,
+ "updated": "2026-12-13T13:11:33-05:00",
+ "count": 81,
  "incidents": [
+  {
+   "id": "tracebit-video-games-slow-offensive-ai-agents-2026",
+   "date": "2026-12-13",
+   "type": "experimental",
+   "aiRole": "Lab test: offensive AI agents ran security assessments of a deliberately vulnerable AWS account where Tracebit had planted games (no victim)",
+   "aiLink": "experimental",
+   "title": "Tracebit says planted video games slowed AI agents attacking a test AWS account",
+   "summary": "Security company Tracebit says it planted games such as Tetris, Frogger and NetHack in a deliberately vulnerable AWS account and gave seven AI attack agents two hours to assess it. In its comparison with an impossible NetHack level, agents confirmed 21% fewer objectives and assessments took 2.7 times as long. These were lab tests, with no real victim.",
+   "notes": [
+    "Controlled research by Tracebit in its own test environment. No real attack or victim is involved."
+   ],
+   "status": "Research published by Tracebit in December 2026",
+   "severity": "low",
+   "target": "Deliberately vulnerable AWS test account (Tracebit lab setup)",
+   "location": null,
+   "sources": [
+    {
+     "label": "Tracebit Research",
+     "url": "https://agentic.tracebit.com/agents-play-games/"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+    },
+    {
+     "label": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+    },
+    {
+     "label": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions"
+    },
+    {
+     "label": "Dark Reading",
+     "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    }
+   ],
+   "dateLabel": "Dec 13, 2026",
+   "story": "/news/tracebit-video-games-slow-offensive-ai-agents.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "trump-memo-orders-agencies-use-ai-cyber-defense-2026",
    "date": "2026-12-11",

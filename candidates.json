@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "b6dbe822216d",
+   "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280",
+   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+   "source": "Securelist (Kaspersky)",
+   "sourceId": "securelist",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-14T10:00:49.000Z",
+   "firstSeen": "2026-12-14T10:49:58.952Z",
+   "aiTerms": [
+    "ai",
+    "llm"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "boundary cloud cross external first layer pentesters trust"
+  },
+  {
    "id": "8f54756b67cb",
    "url": "https://securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
@@ -106,6 +126,27 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "bank lessons offers operations security tailoring"
+  },
+  {
+   "id": "87f6da49e23c",
+   "url": "https://computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience",
+   "title": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T05:34:00.000Z",
+   "firstSeen": "2026-12-14T10:49:58.952Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cohesity cyber frontier next poonen powered resilience sanjay security"
   },
   {
    "id": "19c6a327d78a",
@@ -4398,6 +4439,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-14T10:07:51.967Z"
+ "count": 224,
+ "updated": "2026-12-14T10:49:58.952Z"
 }

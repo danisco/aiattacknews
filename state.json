@@ -21,18 +21,18 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "49a02890a53717cc453cc378d4dbbea8",
-   "lastModified": "Mon, 14 Dec 2026 10:06:44 GMT"
+   "etag": "f5ac8a0a067492d3e9e02403f68f5524",
+   "lastModified": "Mon, 14 Dec 2026 10:40:07 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 08:38:00 GMT"
+   "lastModified": "Mon, 14 Dec 2026 10:45:11 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"34e30dca219e8a18db39296534ad6760\"",
    "lastModified": "Mon, 14 Dec 2026 09:26:30 GMT"
   },
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 10:07:55 GMT"
+   "lastModified": "Mon, 14 Dec 2026 10:50:00 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -80,25 +80,25 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"2365b311c009480105bb1d2b8007ed52\"",
    "lastModified": "Mon, 14 Dec 2026 09:55:16 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 10:07:56 GMT"
+   "lastModified": "Mon, 14 Dec 2026 10:50:01 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Mon, 14 Dec 2026 10:06:49 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 304,
-   "etag": "W/\"8c6e971459f06d11003f8a3666a25139\"",
-   "lastModified": "Mon, 14 Dec 2026 08:43:24 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"797c54a5e55a967322855eb8625f653d\"",
+   "lastModified": "Mon, 14 Dec 2026 10:00:49 GMT"
   },
   "checkpoint-research": {
    "lastStatus": 304,
@@ -116,8 +116,8 @@
   },
   "jfrog": {
    "lastStatus": 200,
-   "etag": "W/\"cf9d7e4d2c194c4f3d23055e9e447175d627ea39\"",
-   "lastModified": "Mon, 07 Dec 2026 10:23:10 GMT"
+   "etag": "W/\"a590f2f85648106e2b9055c5019fb405bba17159\"",
+   "lastModified": "Mon, 07 Dec 2026 10:36:04 GMT"
   }
  }
 }

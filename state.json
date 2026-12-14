@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "26be3ce10b44d07dbccb9cf6467d7792",
-   "lastModified": "Mon, 14 Dec 2026 15:09:07 GMT"
+   "etag": "a11d62e572f52e4fbb43bd1478290470",
+   "lastModified": "Mon, 14 Dec 2026 15:39:08 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,7 +32,7 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"23ff7527e8d3b0a1d7283ae42088d974\"",
    "lastModified": "Mon, 14 Dec 2026 14:27:15 GMT"
   },
@@ -41,18 +41,18 @@
    "lastModified": "Mon, 14 Dec 2026 14:18:03 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 304,
-   "etag": "W/\"1417fd4a7c98d6a262bd7715240b5fc8\"",
-   "lastModified": "Mon, 14 Dec 2026 14:16:03 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"8dba58ed484fa4a97e3162dd24079a27\"",
+   "lastModified": "Mon, 14 Dec 2026 15:35:48 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 15:13:29 GMT"
+   "lastModified": "Mon, 14 Dec 2026 15:47:23 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 304,
-   "etag": "W/\"758458de9cad6ec826930d29af9d1ebc\"",
-   "lastModified": "Sun, 13 Dec 2026 23:15:51 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"4a81e72c708ab3366e56bfdbf70c7aa9\"",
+   "lastModified": "Mon, 14 Dec 2026 15:30:23 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -74,8 +74,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"a553d49543fd4a6dc6005b13abb06d35\"",
-   "lastModified": "Mon, 14 Dec 2026 14:59:03 GMT"
+   "etag": "\"1773f43ef8c1939e8d6430db7bf145f9\"",
+   "lastModified": "Mon, 14 Dec 2026 15:38:29 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -87,10 +87,10 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 15:12:35 GMT"
+   "lastModified": "Mon, 14 Dec 2026 15:44:42 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Mon, 14 Dec 2026 14:52:00 GMT"
   },
   "infosecurity-magazine": {

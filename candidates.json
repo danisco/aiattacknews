@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "c1ffe4cbcdf0",
+   "url": "https://csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
+   "title": "ING Bank offers lessons in tailoring AI to security operations",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T06:15:36.000Z",
+   "firstSeen": "2026-12-14T06:21:28.384Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "bank lessons offers operations security tailoring"
+  },
+  {
    "id": "19c6a327d78a",
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
@@ -4330,6 +4350,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-13T18:48:57.104Z"
+ "count": 220,
+ "updated": "2026-12-14T06:21:28.384Z"
 }

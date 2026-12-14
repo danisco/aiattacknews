@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "9bead72e626d3defd31cb562e9d63310",
-   "lastModified": "Mon, 14 Dec 2026 22:46:55 GMT"
+   "etag": "a995b2a1c3e9e3e71db248b9f4153201",
+   "lastModified": "Mon, 14 Dec 2026 23:26:55 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,32 +37,32 @@
    "lastModified": "Mon, 14 Dec 2026 19:57:35 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 14 Dec 2026 20:15:03 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 14 Dec 2026 23:31:34 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 304,
-   "etag": "W/\"3667cfc83ea8d749f9d3985664559ee3\"",
-   "lastModified": "Mon, 14 Dec 2026 22:07:54 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"e297f025f0df67a8bd1b7fa83fbd2c65\"",
+   "lastModified": "Mon, 14 Dec 2026 23:19:28 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 22:56:57 GMT"
+   "lastModified": "Mon, 14 Dec 2026 23:35:24 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"9ea1129243583b174335325f3790e70f\"",
-   "lastModified": "Mon, 14 Dec 2026 22:25:21 GMT"
+   "etag": "W/\"880510e075decfb7bbfbaafc6a167c23\"",
+   "lastModified": "Mon, 14 Dec 2026 23:21:23 GMT"
   },
   "microsoft-security": {
    "lastStatus": 200,
-   "etag": "\"406b7501c68769d07d0da034ac64c8e5-gzip\"",
-   "lastModified": "Mon, 14 Dec 2026 21:29:01 GMT"
+   "etag": "\"d28fe8e3b24acc1dfb189f6b47df7f03-gzip\"",
+   "lastModified": "Mon, 14 Dec 2026 22:56:05 GMT"
   },
   "unit42": {
-   "lastStatus": 304,
-   "etag": "\"61dbf06e265c69a818ba58ed3fa99c50-gzip\"",
-   "lastModified": "Mon, 14 Dec 2026 22:01:46 GMT"
+   "lastStatus": 200,
+   "etag": "\"62ceeefefd5ed657139fd2770b18cb33-gzip\"",
+   "lastModified": "Mon, 14 Dec 2026 23:03:46 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 22:52:42 GMT"
+   "lastModified": "Mon, 14 Dec 2026 23:33:46 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

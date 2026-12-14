@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "d1b375ecb46a",
+   "url": "https://csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html",
+   "title": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T09:03:19.000Z",
+   "firstSeen": "2026-12-14T09:26:19.849Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "autonomous agents",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "blaming failures rogue security wrong"
+  },
+  {
    "id": "3e56e12bb5cf",
    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
@@ -4356,6 +4378,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-14T08:52:10.266Z"
+ "count": 221,
+ "updated": "2026-12-14T09:26:19.849Z"
 }

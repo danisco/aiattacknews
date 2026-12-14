@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-14T07:40:27-05:00",
- "count": 82,
+ "updated": "2026-12-14T07:44:18-05:00",
+ "count": 83,
  "incidents": [
+  {
+   "id": "nemesiis-us-government-servers-artex-ransomware-2026",
+   "date": "2026-12-14",
+   "type": "agent",
+   "aiRole": "Infrawatch says a Chinese-speaking actor likely used the ARTEX agentic offensive framework to run the intrusions in parallel; Microsoft says it saw ARTEX in many NemesIIS attacks",
+   "aiLink": "reported",
+   "title": "Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS",
+   "summary": "Infrawatch says a Chinese-speaking actor probably ran the ARTEX agentic framework to plant web shells on 81 US government servers within about 13 hours, using the NemesIIS flaw (CVE-2026-142748). Sophos and Huntress say ransomware crews now exploit the same bug. The government link rests on Infrawatch's analysis, and the actor is unnamed.",
+   "notes": [
+    "Infrawatch's attribution to ARTEX is hedged: SecurityWeek says \"likely\" and Help Net Security says \"almost certainly ARTEX or a fork\". Hudson Rock cautions that the host lists it found are the operators' own records, not proof of breaches."
+   ],
+   "status": "Exploitation ongoing as of Dec 14, 2026; CISA has flagged the flaw as used in ransomware attacks",
+   "severity": "high",
+   "target": "US federal, state and municipal government web servers, plus many other organizations running unpatched ASP.NET servers",
+   "location": {
+    "label": "United States",
+    "lon": -98.6,
+    "lat": 39.8
+   },
+   "sources": [
+    {
+     "label": "SecurityWeek",
+     "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks"
+    },
+    {
+     "label": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware"
+    }
+   ],
+   "dateLabel": "Dec 14, 2026",
+   "story": "/news/nemesiis-us-government-servers-artex-ransomware.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "vite-flaw-backdoor-steals-claude-code-codex-credentials-2026",
    "date": "2026-12-14",

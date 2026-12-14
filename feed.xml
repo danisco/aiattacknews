@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:40:27 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:44:18 GMT</lastBuildDate>
+  <item>
+    <title>Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS</title>
+    <link>https://aiattacknews.com/news/nemesiis-us-government-servers-artex-ransomware.html</link>
+    <guid isPermaLink="false">aiattacknews:nemesiis-us-government-servers-artex-ransomware:2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Infrawatch says a Chinese-speaking actor probably ran the ARTEX agentic framework to plant web shells on 81 US government servers within about 13 hours, using the NemesIIS flaw (CVE-2026-142748). Sophos and Huntress say ransomware crews now exploit the same bug. The government link rests on Infrawatch's analysis, and the actor is unnamed. [Researcher reported] Sources: SecurityWeek, Help Net Security.</description>
+  </item>
   <item>
     <title>Lupovis: Vite flaw exploited to plant a backdoor stealing Claude Code and Codex logins</title>
     <link>https://aiattacknews.com/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Officials say about 4,600 people and organizations were affected. Canada suspects AI-enabled tools were used in wider activity on government networks. [Suspected, unconfirmed] Sources: Global Affairs Canada, Canadian Press, Global News, CBC / Reuters.</description>
-  </item>
-  <item>
-    <title>College Board says hackers used "sophisticated AI tools" to reach student accounts</title>
-    <link>https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3</link>
-    <guid isPermaLink="false">aiattacknews:college-board-2026:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>The nonprofit behind the SAT said its initial assessment is that "sophisticated AI tools" were used to reach systems for creating accounts and submitting CSS Profile financial-aid applications. Names and email addresses for a subset of users were exposed and some passwords were reset. The CSS Profile was taken offline. [Victim says AI was used] Sources: AP, NPR, Axios.</description>
   </item>
 </channel>
 </rss>

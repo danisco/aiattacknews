@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T07:40:27-05:00",
+ "updated": "2026-12-14T07:44:18-05:00",
  "items": [
+  {
+   "id": "nemesiis-us-government-servers-artex-ransomware",
+   "date": "2026-12-14",
+   "title": "Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS",
+   "summary": "Infrawatch says a Chinese-speaking actor probably ran the ARTEX agentic framework to plant web shells on 81 US government servers within about 13 hours, using the NemesIIS flaw (CVE-2026-142748). Sophos and Huntress say ransomware crews now exploit the same bug. The government link rests on Infrawatch's analysis, and the actor is unnamed.",
+   "section": "AI-assisted attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware"
+    }
+   ],
+   "updated": "2026-12-14",
+   "internal": true,
+   "url": "/news/nemesiis-us-government-servers-artex-ransomware.html",
+   "incident": "nemesiis-us-government-servers-artex-ransomware-2026",
+   "auto": true,
+   "publishedAt": "2026-12-14T07:44:18-05:00"
+  },
   {
    "id": "vite-flaw-backdoor-steals-claude-code-codex-credentials",
    "date": "2026-12-14",

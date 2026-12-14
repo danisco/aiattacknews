@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aiattacknews.com/</loc><lastmod>2026-12-14T07:40:27-05:00</lastmod></url>
+  <url><loc>https://aiattacknews.com/</loc><lastmod>2026-12-14T07:44:18-05:00</lastmod></url>
   <url><loc>https://aiattacknews.com/cases.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aiattacknews.com/news/nemesiis-us-government-servers-artex-ransomware.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://aiattacknews.com/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://aiattacknews.com/news/tracebit-video-games-slow-offensive-ai-agents.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://aiattacknews.com/news/posthog-attack-329-ai-provider-keys-mcp-server.html</loc><lastmod>2026-12-11</lastmod></url>
@@ -68,6 +69,6 @@
   <url><loc>https://aiattacknews.com/news/mexico-government-ai-campaign.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://aiattacknews.com/about.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aiattacknews.com/methodology.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://aiattacknews.com/corrections.html</loc><lastmod>2026-12-14T07:40:27-05:00</lastmod></url>
+  <url><loc>https://aiattacknews.com/corrections.html</loc><lastmod>2026-12-14T07:44:18-05:00</lastmod></url>
   <url><loc>https://aiattacknews.com/privacy.html</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>

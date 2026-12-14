@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "nemesiis-us-government-servers-artex-ransomware",
+   "at": "2026-12-14T07:44:18-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+    "https://helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware"
+   ]
+  },
+  {
    "id": "vite-flaw-backdoor-steals-claude-code-codex-credentials",
    "at": "2026-12-14T07:40:27-05:00",
    "aiLink": "none",

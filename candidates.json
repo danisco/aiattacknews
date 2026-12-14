@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "8f54756b67cb",
+   "url": "https://securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T09:26:25.000Z",
+   "firstSeen": "2026-12-14T10:07:51.967Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks cybersecurity federal fueled orders review states trump"
+  },
+  {
    "id": "d1b375ecb46a",
    "url": "https://csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html",
    "title": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
@@ -4378,6 +4398,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-14T09:26:19.849Z"
+ "count": 222,
+ "updated": "2026-12-14T10:07:51.967Z"
 }

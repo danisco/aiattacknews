@@ -8,36 +8,4 @@
       <news:title>Tracebit says planted video games slowed AI agents attacking a test AWS account</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/posthog-attack-329-ai-provider-keys-mcp-server.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>PostHog says an attacker chained bugs, starting with its MCP server, to steal 329 AI provider keys</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/australia-albanese-ai-major-factor-cyberattack-wave.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Maryland declares a state of emergency over what Governor Moore calls AI-driven cyber incidents</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/microsoft-artex-agents-nemesiis-aspnet-key-hunting.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch</news:title>
-    </news:news>
-  </url>
 </urlset>

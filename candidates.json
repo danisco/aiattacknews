@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "4ce20c9642e7",
+   "url": "https://helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware",
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T12:18:45.000Z",
+   "firstSeen": "2026-12-14T12:36:55.127Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks driven escalate government intrusions nemesiis ransomware servers"
+  },
+  {
    "id": "5f3a49ff964e",
    "url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
    "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
@@ -4417,29 +4437,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "distribution from hacking open pulled second source tool"
-  },
-  {
-   "id": "f4a18e057393",
-   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-30T12:04:14.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "artificial intelligence",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after attacks automate cyberstrikeai hackers kills open source threatbook version"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 224,
- "updated": "2026-12-14T12:02:36.217Z"
+ "updated": "2026-12-14T12:36:55.127Z"
 }

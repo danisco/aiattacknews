@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "5f3a49ff964e",
+   "url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+   "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T11:56:10.000Z",
+   "firstSeen": "2026-12-14T12:02:36.217Z",
+   "aiTerms": [
+    "claude",
+    "ai",
+    "anthropic",
+    "openai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "antigravity claude code codex credentials exploit flaw hackers steal vite"
+  },
+  {
    "id": "44bca9b37b65",
    "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
    "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
@@ -4414,51 +4437,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after attacks automate cyberstrikeai hackers kills open source threatbook version"
-  },
-  {
-   "id": "ef8daa93848c",
-   "url": "https://cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "source": "CISA advisories",
-   "sourceId": "cisa-advisories",
-   "official": true,
-   "vendor": false,
-   "published": "2026-11-30T12:00:00.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "agentic",
-    "ai",
-    "large language model",
-    "llm"
-   ],
-   "priority": "high",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "against agentic defending frameworks malicious offensive"
-  },
-  {
-   "id": "80e1492161a7",
-   "url": "https://csoonline.com/article/4254459/as-artex-fuels-machine-speed-attacks-microsoft-unveils-ai-agents-for-defense.html",
-   "title": "As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-30T11:44:34.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents artex attacks defense fuels machine microsoft speed unveils"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-14T11:25:57.611Z"
+ "count": 224,
+ "updated": "2026-12-14T12:02:36.217Z"
 }

@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 18:11:33 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:40:27 GMT</lastBuildDate>
+  <item>
+    <title>Lupovis: Vite flaw exploited to plant a backdoor stealing Claude Code and Codex logins</title>
+    <link>https://aiattacknews.com/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html</link>
+    <guid isPermaLink="false">aiattacknews:vite-flaw-backdoor-steals-claude-code-codex-credentials:2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI provider security</category>
+    <description>Threat intelligence firm Lupovis says attackers are exploiting the Vite flaw CVE-2026-140097 to implant a backdoor on exposed developer servers. It goes after login tokens for AI coding tools such as Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI. Reporters do not say AI was used by the attackers; the AI tools are the target. [No AI link established] Sources: The Hacker News, CSO Online.</description>
+  </item>
   <item>
     <title>Tracebit says planted video games slowed AI agents attacking a test AWS account</title>
     <link>https://aiattacknews.com/news/tracebit-video-games-slow-offensive-ai-agents.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>The nonprofit behind the SAT said its initial assessment is that "sophisticated AI tools" were used to reach systems for creating accounts and submitting CSS Profile financial-aid applications. Names and email addresses for a subset of users were exposed and some passwords were reset. The CSS Profile was taken offline. [Victim says AI was used] Sources: AP, NPR, Axios.</description>
-  </item>
-  <item>
-    <title>UK government says DWP cyberattack was enabled by AI tools</title>
-    <link>https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham</link>
-    <guid isPermaLink="false">aiattacknews:dwp-ai-enabled-confirmed:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Public services</category>
-    <description>Prime Minister Andy Burnham told MPs that the "speed and nature" of the activity indicated an attack enabled by AI tools. Regular benefit and pension payments continue; new claims remain disrupted, and he said there was no evidence yet that personal data was taken. [AI role confirmed] Sources: The Guardian, TechCrunch, Computer Weekly, GOV.UK, Nov 27.</description>
   </item>
 </channel>
 </rss>

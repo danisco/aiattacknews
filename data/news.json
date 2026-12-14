@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T13:11:33-05:00",
+ "updated": "2026-12-14T07:40:27-05:00",
  "items": [
+  {
+   "id": "vite-flaw-backdoor-steals-claude-code-codex-credentials",
+   "date": "2026-12-14",
+   "title": "Lupovis: Vite flaw exploited to plant a backdoor stealing Claude Code and Codex logins",
+   "summary": "Threat intelligence firm Lupovis says attackers are exploiting the Vite flaw CVE-2026-140097 to implant a backdoor on exposed developer servers. It goes after login tokens for AI coding tools such as Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI. Reporters do not say AI was used by the attackers; the AI tools are the target.",
+   "section": "AI provider security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    },
+    {
+     "name": "CSO Online",
+     "url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
+    }
+   ],
+   "updated": "2026-12-14",
+   "internal": true,
+   "url": "/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html",
+   "incident": "vite-flaw-backdoor-steals-claude-code-codex-credentials-2026",
+   "auto": true,
+   "publishedAt": "2026-12-14T07:40:27-05:00"
+  },
   {
    "id": "tracebit-video-games-slow-offensive-ai-agents",
    "date": "2026-12-13",

@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-13T13:11:33-05:00",
- "count": 81,
+ "updated": "2026-12-14T07:40:27-05:00",
+ "count": 82,
  "incidents": [
+  {
+   "id": "vite-flaw-backdoor-steals-claude-code-codex-credentials-2026",
+   "date": "2026-12-14",
+   "type": "malware",
+   "aiRole": "AI was the target rather than the tool: the implant hunts for login tokens of AI coding tools. The reports do not say the attackers used AI.",
+   "aiLink": "none",
+   "title": "Lupovis: Vite flaw exploited to plant a backdoor stealing Claude Code and Codex logins",
+   "summary": "Threat intelligence firm Lupovis says attackers are exploiting the Vite flaw CVE-2026-140097 to implant a backdoor on exposed developer servers. It goes after login tokens for AI coding tools such as Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI. Reporters do not say AI was used by the attackers; the AI tools are the target.",
+   "notes": [
+    "Attribution and counts come from Lupovis as relayed by The Hacker News and CSO Online; no attacker has been named."
+   ],
+   "status": "Active exploitation reported Dec 12-14, 2026; CISA listed the flaw as exploited on Dec 11",
+   "severity": "high",
+   "target": "Developers running network-reachable Vite development servers",
+   "location": null,
+   "sources": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    },
+    {
+     "label": "CSO Online",
+     "url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
+    }
+   ],
+   "dateLabel": "Dec 14, 2026",
+   "story": "/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "tracebit-video-games-slow-offensive-ai-agents-2026",
    "date": "2026-12-13",

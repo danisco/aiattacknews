@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "029aba9406bdaeafd49233c3a7325efe",
-   "lastModified": "Mon, 14 Dec 2026 16:23:32 GMT"
+   "etag": "5c3308840c6a6c3e98306f3d65f5693c",
+   "lastModified": "Mon, 14 Dec 2026 16:56:19 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,7 +32,7 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"6f4fc56317f0a3d7c290defa377c88c6\"",
    "lastModified": "Mon, 14 Dec 2026 16:04:33 GMT"
   },
@@ -41,18 +41,18 @@
    "lastModified": "Mon, 14 Dec 2026 14:18:03 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"766d092f650f0603fd61505c02fd9832\"",
    "lastModified": "Mon, 14 Dec 2026 16:21:11 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 16:26:48 GMT"
+   "lastModified": "Mon, 14 Dec 2026 17:04:17 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 304,
-   "etag": "W/\"4a81e72c708ab3366e56bfdbf70c7aa9\"",
-   "lastModified": "Mon, 14 Dec 2026 15:30:23 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"0bb53580cf3e456e6ff4818c0d79e154\"",
+   "lastModified": "Mon, 14 Dec 2026 16:38:59 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -66,28 +66,28 @@
    "lastModified": "Sun, 13 Dec 2026 22:22:28 GMT"
   },
   "talos": {
-   "lastStatus": 304,
-   "etag": "W/\"92584-OCJy82SsD4ddLctXB3zcbIU/pz0\""
+   "lastStatus": 200,
+   "etag": "W/\"92584-F/eenXYkM/g1Uukz1PE6iRVF+F8\""
   },
   "eset": {
    "lastStatus": 200
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"1773f43ef8c1939e8d6430db7bf145f9\"",
-   "lastModified": "Mon, 14 Dec 2026 15:38:29 GMT"
+   "etag": "\"17ee3a86cccb2acbd4f6a0346dd78148\"",
+   "lastModified": "Mon, 14 Dec 2026 17:00:04 GMT"
   },
   "wired-security": {
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 304,
-   "etag": "W/\"679cb223200286875c70da6f58362274\"",
-   "lastModified": "Mon, 14 Dec 2026 14:14:05 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"d8c53bde8bee38b3aae14f4aed6bb921\"",
+   "lastModified": "Mon, 14 Dec 2026 17:03:19 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 14 Dec 2026 16:26:49 GMT"
+   "lastModified": "Mon, 14 Dec 2026 16:59:48 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -102,13 +102,13 @@
    "lastModified": "Mon, 14 Dec 2026 11:08:22 GMT"
   },
   "checkpoint-research": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"d57a6dc06078ce2f227ab6112e5a196a\"",
    "lastModified": "Mon, 14 Dec 2026 15:52:09 GMT"
   },
   "sentinelone-labs": {
-   "lastStatus": 304,
-   "etag": "W/\"9b59f85a627b5ba6ffbffc5818f090d2\""
+   "lastStatus": 200,
+   "etag": "W/\"59e736955de19e811b3ed3b4a0f9acfb\""
   },
   "crowdstrike": {
    "lastStatus": 304,

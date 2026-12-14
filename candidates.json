@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "b5a81f03b74f",
+   "url": "https://securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T14:20:20.000Z",
+   "firstSeen": "2026-12-14T14:27:51.157Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cybersecurity discloses giant imaging incidents medical multiple radnet"
+  },
+  {
+   "id": "59e126cf5f0f",
+   "url": "https://helpnetsecurity.com/2026/12/14/pre-security-forenseek",
+   "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T14:12:50.000Z",
+   "firstSeen": "2026-12-14T14:27:51.157Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents breaches data forenseek reconstruct security uses"
+  },
+  {
    "id": "44d4ce5377d1",
    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
@@ -4420,28 +4458,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "affiliate attacks cyber exposed reveals rhysida server"
-  },
-  {
-   "id": "0e090f56162d",
-   "url": "https://computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP",
-   "title": "Government warns UK may face more disruption as it confirms AI attack on DWP",
-   "source": "Computer Weekly Security",
-   "sourceId": "computerweekly-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-11-30T14:00:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": true,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack confirms disruption face government more warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-14T13:57:10.361Z"
+ "count": 225,
+ "updated": "2026-12-14T14:27:51.157Z"
 }

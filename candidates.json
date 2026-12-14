@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "5cc0cb72716e",
+   "url": "https://helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc",
+   "title": "AiSOC: Open-source AI security operations center",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-14T07:00:23.000Z",
+   "firstSeen": "2026-12-14T07:36:19.900Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "aisoc center open operations security source"
+  },
+  {
    "id": "c1ffe4cbcdf0",
    "url": "https://csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
    "title": "ING Bank offers lessons in tailoring AI to security operations",
@@ -4350,6 +4371,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-14T06:21:28.384Z"
+ "count": 221,
+ "updated": "2026-12-14T07:36:19.900Z"
 }

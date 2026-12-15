@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "9dd23986e10e",
+   "url": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T22:06:45.000Z",
+   "firstSeen": "2026-12-15T22:55:19.744Z",
+   "aiTerms": [
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic attack chain diagnostics engine german infects rapidly supply"
+  },
+  {
    "id": "ef66d8a51fbc",
    "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
@@ -4236,28 +4255,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted attack compromised details microsoft minutes peer servers that three"
-  },
-  {
-   "id": "0058c345cca8",
-   "url": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "source": "Microsoft Security Blog",
-   "sourceId": "microsoft-security",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-01T22:34:57.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "actors assisted framework linux systems target threat"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 215,
- "updated": "2026-12-15T22:11:29.890Z"
+ "updated": "2026-12-15T22:55:19.744Z"
 }

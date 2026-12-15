@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "1ac973e1f6fc",
+   "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T12:54:33.000Z",
+   "firstSeen": "2026-12-15T12:56:58.118Z",
+   "aiTerms": [
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack chain engine hundreds impacts manufacturer organizations supply"
+  },
+  {
    "id": "e49f74f0a3f7",
    "url": "https://helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature",
    "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
@@ -42,6 +61,25 @@
    "titleKey": "attack keeps missing paths team your"
   },
   {
+   "id": "62a49de440a9",
+   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T11:00:00.000Z",
+   "firstSeen": "2026-12-15T12:56:58.118Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "citizen credential developer developer every expands guardrails layer needs security"
+  },
+  {
    "id": "52e2fa9f8d3c",
    "url": "https://helpnetsecurity.com/2026/12/15/apple-27-3-software-updates",
    "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
@@ -80,6 +118,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "against agents defend plan rogue"
+  },
+  {
+   "id": "0497d62f7493",
+   "url": "https://computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection",
+   "title": "BT announces UK’s first intercity quantum-secure connection",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T07:34:00.000Z",
+   "firstSeen": "2026-12-15T12:56:58.118Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "announces connection first intercity quantum secure"
   },
   {
    "id": "51666483d5be",
@@ -4342,48 +4399,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "amid anthropic attack encryption found reveals rumors"
-  },
-  {
-   "id": "fea3b3e13cf9",
-   "url": "https://csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
-   "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T12:38:10.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "expensive exposure forgotten makes mistake react2keys react2shell"
-  },
-  {
-   "id": "31d74a7dcc44",
-   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T12:36:27.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "hugging face",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cheat face fake flood game github hackers hugging lures malware with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-15T12:09:38.472Z"
+ "count": 222,
+ "updated": "2026-12-15T12:56:58.118Z"
 }

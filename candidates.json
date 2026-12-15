@@ -4336,29 +4336,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cyberattack department pensions powered probes suspected"
-  },
-  {
-   "id": "8f2ed04c5a8e",
-   "url": "https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T18:07:57.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack breached canada driven export permit says system"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-15T17:41:41.744Z"
+ "count": 219,
+ "updated": "2026-12-15T18:24:25.746Z"
 }

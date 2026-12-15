@@ -4333,31 +4333,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "canada government networks spots threats"
-  },
-  {
-   "id": "c9f200b418c4",
-   "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks",
-   "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T21:13:17.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "agentic",
-    "artificial intelligence",
-    "deepseek"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "corner cyberattacks every frameworks hacking speeding world"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-15T20:10:39.681Z"
+ "count": 219,
+ "updated": "2026-12-15T21:22:30.939Z"
 }

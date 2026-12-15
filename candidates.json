@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "bfb3d42a30de",
+   "url": "https://helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing",
+   "title": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T06:30:23.000Z",
+   "firstSeen": "2026-12-15T06:48:09.218Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents apps cert find open pentest prove source they vigilo what your"
+  },
+  {
    "id": "5e0f54b245f8",
    "url": "https://helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report",
    "title": "AI’s benefits in cybersecurity depend on your rank",
@@ -4416,28 +4436,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2026 exploits vulnerabilities"
-  },
-  {
-   "id": "2319b562f8e8",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T06:26:48.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted attack breach canada export hackers military permit suspected system"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 224,
- "updated": "2026-12-15T06:08:26.107Z"
+ "updated": "2026-12-15T06:48:09.218Z"
 }

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "16dcfae38f7e",
+   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T16:11:00.000Z",
+   "firstSeen": "2026-12-15T16:26:38.377Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "backed cyber giant healthcare imaging intrusions multiple radnet reports"
+  },
+  {
    "id": "16cdedc1bf5d",
    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
@@ -4337,28 +4356,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "anthropic boot bypass flaw found google secure that uefi year"
-  },
-  {
-   "id": "63550aa6dd17",
-   "url": "https://infosecurity-magazine.com/news/fbi-countershift-combat-ai",
-   "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T16:15:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "artex attacks combat countershift cyber launches like tools using"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 220,
- "updated": "2026-12-15T15:50:53.473Z"
+ "updated": "2026-12-15T16:26:38.377Z"
 }

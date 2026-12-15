@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "16cdedc1bf5d",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T14:27:17.000Z",
+   "firstSeen": "2026-12-15T14:42:08.017Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "addresses apple back brings exposing icloud private real relay"
+  },
+  {
+   "id": "170308b97a45",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T14:05:00.000Z",
+   "firstSeen": "2026-12-15T14:42:08.017Z",
+   "aiTerms": [
+    "deepfakes"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "busts call center dating deepfakes money networks scams steal that ukraine used"
+  },
+  {
    "id": "b6fc770fd430",
    "url": "https://helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited",
    "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
@@ -4420,6 +4458,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-15T13:39:54.426Z"
+ "count": 225,
+ "updated": "2026-12-15T14:42:08.017Z"
 }

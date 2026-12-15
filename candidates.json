@@ -4336,29 +4336,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack breached canada driven export permit says system"
-  },
-  {
-   "id": "c91957f1152d",
-   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T16:31:45.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "anthropic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic boot bypass flaw found google secure that uefi year"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-15T16:26:38.377Z"
+ "count": 219,
+ "updated": "2026-12-15T17:05:19.907Z"
 }

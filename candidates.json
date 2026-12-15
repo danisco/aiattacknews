@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "faad95f2b047",
+   "url": "https://securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T17:26:33.000Z",
+   "firstSeen": "2026-12-15T17:41:41.744Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "billion doppel hits million round series valuation with"
+  },
+  {
    "id": "16dcfae38f7e",
    "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
    "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
@@ -4339,6 +4359,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-15T17:05:19.907Z"
+ "count": 220,
+ "updated": "2026-12-15T17:41:41.744Z"
 }

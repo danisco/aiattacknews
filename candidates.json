@@ -4415,30 +4415,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "coding credentials malware propagate skills steal trojanized"
-  },
-  {
-   "id": "2f015bd83c61",
-   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T02:29:47.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "claude",
-    "ai",
-    "anthropic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack claude finds from math practical quantum"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-15T02:05:11.154Z"
+ "count": 223,
+ "updated": "2026-12-15T02:38:02.023Z"
 }

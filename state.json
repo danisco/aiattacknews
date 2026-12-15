@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "33061cb8135240de8914bf0448e992e9",
-   "lastModified": "Tue, 15 Dec 2026 10:35:31 GMT"
+   "etag": "6371e53958d51d12c3974098b77e7ac2",
+   "lastModified": "Tue, 15 Dec 2026 11:14:19 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,8 +37,8 @@
    "lastModified": "Tue, 15 Dec 2026 07:56:44 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Tue, 15 Dec 2026 09:07:44 GMT"
+   "lastStatus": 200,
+   "lastModified": "Tue, 15 Dec 2026 11:14:17 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 15 Dec 2026 10:39:49 GMT"
+   "lastModified": "Tue, 15 Dec 2026 11:22:51 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 304,
-   "etag": "W/\"d5ba670a5a832fb0be2c75f0ea200c5f\"",
-   "lastModified": "Tue, 15 Dec 2026 08:00:23 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"d2ec0a21b12e1c1ec68b1bff418144ef\"",
+   "lastModified": "Tue, 15 Dec 2026 11:00:07 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -81,24 +81,24 @@
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"c8ff05915d53162139dc1ff5e937d2a1\"",
-   "lastModified": "Tue, 15 Dec 2026 10:02:25 GMT"
+   "etag": "W/\"9fbc480da2a23ded85af941d61b54795\"",
+   "lastModified": "Tue, 15 Dec 2026 11:02:46 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 15 Dec 2026 10:39:51 GMT"
+   "lastModified": "Tue, 15 Dec 2026 11:20:59 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Tue, 15 Dec 2026 10:38:47 GMT"
+   "lastModified": "Tue, 15 Dec 2026 10:55:47 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 304,
-   "etag": "W/\"a99f7380df7c349d3b8df642ebf383f8\"",
-   "lastModified": "Tue, 15 Dec 2026 08:48:07 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"abbcdf746f7f170ebce6318ca1cd9e57\"",
+   "lastModified": "Tue, 15 Dec 2026 10:54:41 GMT"
   },
   "checkpoint-research": {
    "lastStatus": 304,
@@ -110,7 +110,7 @@
    "etag": "W/\"2e02cec35c782dabdbe35318d71b1c29\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"154d-662a955094071-gzip\"",
    "lastModified": "Tue, 15 Dec 2026 10:07:55 GMT"
   },

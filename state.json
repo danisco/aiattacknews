@@ -20,7 +20,7 @@
    "lastStatus": 200
   },
   "bleepingcomputer": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "019a758def36cc3caa589a7cbfd54fb0",
    "lastModified": "Tue, 15 Dec 2026 07:53:09 GMT"
   },
@@ -37,8 +37,8 @@
    "lastModified": "Tue, 15 Dec 2026 06:14:36 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Tue, 15 Dec 2026 04:50:57 GMT"
+   "lastStatus": 200,
+   "lastModified": "Tue, 15 Dec 2026 07:46:25 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 15 Dec 2026 07:54:08 GMT"
+   "lastModified": "Tue, 15 Dec 2026 07:56:31 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -80,16 +80,16 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"c10a34696a203d860d4e94b85d4bb43a\"",
    "lastModified": "Tue, 15 Dec 2026 07:49:05 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 15 Dec 2026 07:53:39 GMT"
+   "lastModified": "Tue, 15 Dec 2026 07:56:03 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Tue, 15 Dec 2026 07:47:02 GMT"
   },
   "infosecurity-magazine": {
@@ -110,9 +110,9 @@
    "etag": "W/\"2e02cec35c782dabdbe35318d71b1c29\""
   },
   "crowdstrike": {
-   "lastStatus": 304,
-   "etag": "\"154d-662a36512d2bf-gzip\"",
-   "lastModified": "Tue, 15 Dec 2026 03:02:55 GMT"
+   "lastStatus": 200,
+   "etag": "\"154d-662a72b3e880c-gzip\"",
+   "lastModified": "Tue, 15 Dec 2026 07:33:04 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-14T07:44:18-05:00",
- "count": 83,
+ "updated": "2026-12-15T02:56:11-05:00",
+ "count": 84,
  "incidents": [
+  {
+   "id": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework-2026",
+   "date": "2026-12-14",
+   "type": "supply-chain",
+   "aiRole": "Microsoft says the operators probably used an agentic offensive framework, possibly derived from ARTEX, to write and redeliver collection scripts. It also says that script naming and revision patterns alone do not prove AI direction.",
+   "aiLink": "reported",
+   "title": "Microsoft: agentic framework assessed in DEUTZ SerDia updater supply chain attack",
+   "summary": "Microsoft Threat Intelligence investigated credential-stealing malware delivered through the updater of DEUTZ AG's SerDia engine-diagnostic software, affecting over a thousand devices across hundreds of enterprises. It assesses an agentic offensive framework, potentially ARTEX-derived, was used, with lower confidence in naming the framework.",
+   "notes": [
+    "Microsoft says the AI link is an assessment based on naming patterns and a rapid revision loop, and that such patterns alone do not prove an agentic framework directed the operation."
+   ],
+   "status": "Reported by Microsoft on Dec 14, 2026; recovery guidance from the vendor not yet confirmed",
+   "severity": "high",
+   "target": "Organizations running DEUTZ SerDia diagnostic software with its updater",
+   "location": null,
+   "sources": [
+    {
+     "label": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds"
+    }
+   ],
+   "developing": true,
+   "dateLabel": "Dec 14, 2026",
+   "story": "/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "nemesiis-us-government-servers-artex-ransomware-2026",
    "date": "2026-12-14",

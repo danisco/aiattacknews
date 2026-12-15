@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T07:44:18-05:00",
+ "updated": "2026-12-15T02:56:11-05:00",
  "items": [
+  {
+   "id": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework",
+   "date": "2026-12-14",
+   "title": "Microsoft: an agentic attack framework likely drove the DEUTZ SerDia updater supply chain attack",
+   "summary": "Microsoft says attackers who compromised the DEUTZ SerDia updater pushed credential-stealing scripts to over a thousand devices, and assesses an agentic framework, possibly ARTEX-derived, was used. Only Microsoft reports this so far, and it calls the AI link an assessment.",
+   "section": "AI-assisted attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+     "firstHand": "vendor-research"
+    }
+   ],
+   "developing": true,
+   "updated": "2026-12-14",
+   "internal": true,
+   "url": "/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html",
+   "incident": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework-2026",
+   "auto": true,
+   "publishedAt": "2026-12-15T02:56:11-05:00"
+  },
   {
    "id": "nemesiis-us-government-servers-artex-ransomware",
    "date": "2026-12-14",

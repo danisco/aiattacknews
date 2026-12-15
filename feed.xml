@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:44:18 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 07:56:11 GMT</lastBuildDate>
+  <item>
+    <title>Microsoft: an agentic attack framework likely drove the DEUTZ SerDia updater supply chain attack</title>
+    <link>https://aiattacknews.com/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html</link>
+    <guid isPermaLink="false">aiattacknews:microsoft-deutz-serdia-updater-supply-chain-agentic-framework:2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Microsoft says attackers who compromised the DEUTZ SerDia updater pushed credential-stealing scripts to over a thousand devices, and assesses an agentic framework, possibly ARTEX-derived, was used. Only Microsoft reports this so far, and it calls the AI link an assessment. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: Microsoft Security Blog.</description>
+  </item>
   <item>
     <title>Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS</title>
     <link>https://aiattacknews.com/news/nemesiis-us-government-servers-artex-ransomware.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>Advisories</category>
     <description>CISA says it has responded to numerous incidents involving agentic offensive frameworks such as ARTEX and Cyber Strike AI at federal agencies, state and local governments and critical infrastructure. The alert says the techniques are unchanged; the speed and scale are not. The FBI opened a 90-day defense campaign, Countershift, the same day. [AI role confirmed] Sources: CISA alert, BleepingComputer, SecurityWeek, CyberScoop (FBI Countershift).</description>
-  </item>
-  <item>
-    <title>Canada says export permit breach affected about 125,000 documents</title>
-    <link>https://aiattacknews.com/news/canada-nexcol-ai-enabled-breach.html</link>
-    <guid isPermaLink="false">aiattacknews:canada-nexcol-ai-enabled-breach:2026-12-02</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>Officials say about 4,600 people and organizations were affected. Canada suspects AI-enabled tools were used in wider activity on government networks. [Suspected, unconfirmed] Sources: Global Affairs Canada, Canadian Press, Global News, CBC / Reuters.</description>
   </item>
 </channel>
 </rss>

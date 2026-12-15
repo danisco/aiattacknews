@@ -1,6 +1,14 @@
 {
  "entries": [
   {
+   "id": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework",
+   "at": "2026-12-15T02:56:11-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds"
+   ]
+  },
+  {
    "id": "nemesiis-us-government-servers-artex-ransomware",
    "at": "2026-12-14T07:44:18-05:00",
    "aiLink": "reported",

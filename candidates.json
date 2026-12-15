@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "51666483d5be",
+   "url": "https://helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities",
+   "title": "The critical need to update open-source security defenses",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T07:00:42.000Z",
+   "firstSeen": "2026-12-15T07:20:22.178Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "critical defenses need open security source update"
+  },
+  {
    "id": "bfb3d42a30de",
    "url": "https://helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing",
    "title": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
@@ -4439,6 +4458,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-15T06:48:09.218Z"
+ "count": 225,
+ "updated": "2026-12-15T07:20:22.178Z"
 }

@@ -4356,49 +4356,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "artex attacks combat countershift cyber launches like tools using"
-  },
-  {
-   "id": "7533c27b713d",
-   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T15:40:23.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "anthropic",
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent developers docker flaw keys lets malicious sandboxes steal updates"
-  },
-  {
-   "id": "7fc027ef5c97",
-   "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments",
-   "title": "Canada may take some public services offline following AI-powered hacks on government departments",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T15:18:24.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "canada departments following government hacks offline powered public services some take"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-15T15:13:32.329Z"
+ "count": 220,
+ "updated": "2026-12-15T15:50:53.473Z"
 }

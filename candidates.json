@@ -4255,87 +4255,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "actors assisted framework linux systems target threat"
-  },
-  {
-   "id": "004ef28bb125",
-   "url": "https://bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates",
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T21:59:05.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "could docker keys leak malicious sandboxes updates"
-  },
-  {
-   "id": "7f05ae17f80e",
-   "url": "https://unit42.paloaltonetworks.com/black-october",
-   "title": "Black October and This Moment in Cybersecurity",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "sourceId": "unit42",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-01T21:45:59.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "black cybersecurity moment october this"
-  },
-  {
-   "id": "f63df77f51ba",
-   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point",
-   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "sourceId": "unit42",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-01T21:45:59.000Z",
-   "firstSeen": "2026-12-03T18:21:13.943Z",
-   "aiTerms": [
-    "agentic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agentic attacks decisions demand faster incident point response tipping"
-  },
-  {
-   "id": "ee4a8dc06953",
-   "url": "https://darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "title": "Canada Spots AI Threats to Government Networks",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T21:33:10.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "canada government networks spots threats"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-15T21:22:30.939Z"
+ "count": 215,
+ "updated": "2026-12-15T22:11:29.890Z"
 }

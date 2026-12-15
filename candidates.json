@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "52e2fa9f8d3c",
+   "url": "https://helpnetsecurity.com/2026/12/15/apple-27-3-software-updates",
+   "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T10:06:47.000Z",
+   "firstSeen": "2026-12-15T10:39:47.953Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apple data expand into personal reach siri updates"
+  },
+  {
+   "id": "22f6d890e04b",
+   "url": "https://csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html",
+   "title": "HP’s plan to defend PCs against rogue AI agents",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T10:02:24.000Z",
+   "firstSeen": "2026-12-15T10:39:47.953Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against agents defend plan rogue"
+  },
+  {
    "id": "51666483d5be",
    "url": "https://helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities",
    "title": "The critical need to update open-source security defenses",
@@ -4397,67 +4437,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agencies cisa federal hackers target tools using warns"
-  },
-  {
-   "id": "bbe4d0575888",
-   "url": "https://infosecurity-magazine.com/news/experts-continue-pqc-transition",
-   "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T10:30:00.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "anthropic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "amid anthropic continue experts firms rumors transition urge"
-  },
-  {
-   "id": "2f2c25cf8928",
-   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T10:23:27.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "artex cybercriminals hacked hacking targets tool used"
-  },
-  {
-   "id": "729d1a57375d",
-   "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124",
-   "title": "Exploits and vulnerabilities in Q3 2026",
-   "source": "Securelist (Kaspersky)",
-   "sourceId": "securelist",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-01T10:00:35.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2026 exploits vulnerabilities"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-15T07:20:22.178Z"
+ "count": 224,
+ "updated": "2026-12-15T10:39:47.953Z"
 }

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "ef66d8a51fbc",
+   "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T20:00:03.000Z",
+   "firstSeen": "2026-12-15T20:10:39.681Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack deutz hijacked infostealer powered push serdia updates"
+  },
+  {
    "id": "2daa48050f31",
    "url": "https://csoonline.com/article/4261224/key-takeaways-from-black-hat-europe-2026.html",
    "title": "Key takeaways from Black Hat Europe 2026",
@@ -4335,29 +4355,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "corner cyberattacks every frameworks hacking speeding world"
-  },
-  {
-   "id": "909046698fe0",
-   "url": "https://bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department",
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T19:59:41.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cyberattack department pensions powered probes suspected"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 220,
- "updated": "2026-12-15T19:05:32.153Z"
+ "updated": "2026-12-15T20:10:39.681Z"
 }

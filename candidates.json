@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "b678219604d4",
+   "url": "https://csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html",
+   "title": "GitLab backs off from hidden messages to AI agents after online pushback",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T01:40:13.000Z",
+   "firstSeen": "2026-12-15T02:05:11.154Z",
+   "aiTerms": [
+    "ai",
+    "autonomous agents",
+    "prompt injection",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after agents backs from gitlab hidden messages online pushback"
+  },
+  {
    "id": "32fd9cf0e3f9",
    "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization",
    "title": "House Rules tees up full vote on NDAA, FISA renewal",
@@ -4414,30 +4436,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack claude finds from math practical quantum"
-  },
-  {
-   "id": "35abf9b34382",
-   "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research",
-   "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T01:29:32.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "anthropic",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic attention quantum reason reason research worry"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 224,
- "updated": "2026-12-14T23:35:23.029Z"
+ "updated": "2026-12-15T02:05:11.154Z"
 }

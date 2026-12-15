@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "2daa48050f31",
+   "url": "https://csoonline.com/article/4261224/key-takeaways-from-black-hat-europe-2026.html",
+   "title": "Key takeaways from Black Hat Europe 2026",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T18:50:56.000Z",
+   "firstSeen": "2026-12-15T19:05:32.153Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 black europe from takeaways"
+  },
+  {
    "id": "faad95f2b047",
    "url": "https://securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round",
    "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
@@ -4339,6 +4358,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-15T18:24:25.746Z"
+ "count": 220,
+ "updated": "2026-12-15T19:05:32.153Z"
 }

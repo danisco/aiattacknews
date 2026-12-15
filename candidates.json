@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "e49f74f0a3f7",
+   "url": "https://helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature",
+   "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T11:41:15.000Z",
+   "firstSeen": "2026-12-15T12:09:38.472Z",
+   "aiTerms": [
+    "openai",
+    "chatgpt"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "brings chatgpt computer control driven openai skydive voice"
+  },
+  {
    "id": "ccdd5bbf9151",
    "url": "https://csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html",
    "title": "The 5 attack paths your AI red team keeps missing",
@@ -4361,48 +4381,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cheat face fake flood game github hackers hugging lures malware with"
-  },
-  {
-   "id": "0a11decbf449",
-   "url": "https://ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-   "title": "A major step change in AI's offensive cyber capability demands a response",
-   "source": "NCSC (UK)",
-   "sourceId": "ncsc-uk",
-   "official": true,
-   "vendor": false,
-   "published": "2026-12-01T12:00:00.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "high",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "capability change cyber demands major offensive response step"
-  },
-  {
-   "id": "a573db3546e8",
-   "url": "https://csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
-   "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T11:38:08.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "anthropic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agility anthropic breakthrough crypto cryptography driven enterprise puts test"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-15T11:22:49.626Z"
+ "count": 221,
+ "updated": "2026-12-15T12:09:38.472Z"
 }

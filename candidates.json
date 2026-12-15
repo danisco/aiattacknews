@@ -4395,29 +4395,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted attack breach canada export hackers military permit suspected system"
-  },
-  {
-   "id": "c38fcb8cbe4d",
-   "url": "https://csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html",
-   "title": "Trojanized AI coding skills steal credentials and propagate malware",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-01T02:52:02.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": true,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "coding credentials malware propagate skills steal trojanized"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-15T02:38:02.023Z"
+ "count": 222,
+ "updated": "2026-12-15T03:10:51.686Z"
 }

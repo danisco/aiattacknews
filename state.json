@@ -12,17 +12,17 @@
    "lastModified": "Tue, 15 Dec 2026 17:48:53 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 304,
-   "etag": "W/\"1797343352\"",
-   "lastModified": "Tue, 15 Dec 2026 14:02:32 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"1797407674\"",
+   "lastModified": "Wed, 16 Dec 2026 07:54:34 GMT"
   },
   "fbi-ic3": {
    "lastStatus": 200
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "1fb83742cd5a77e4666b19ea17df18ed",
-   "lastModified": "Wed, 16 Dec 2026 07:39:18 GMT"
+   "etag": "97d0af3fd64a0a84e21b5776d00baf16",
+   "lastModified": "Wed, 16 Dec 2026 08:19:18 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,9 +32,9 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "\"a69638192fd2d7799402dc00cba9b68b\"",
-   "lastModified": "Wed, 16 Dec 2026 05:20:12 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"9c37ba4437fbbde341530907a3322681\"",
+   "lastModified": "Wed, 16 Dec 2026 08:18:49 GMT"
   },
   "krebs": {
    "lastStatus": 304,
@@ -47,10 +47,10 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 07:40:50 GMT"
+   "lastModified": "Wed, 16 Dec 2026 08:23:48 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"d4ab6aa4c89863a7d41bc866d5d31dc3\"",
    "lastModified": "Wed, 16 Dec 2026 06:50:23 GMT"
   },
@@ -86,20 +86,19 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 07:39:08 GMT"
+   "lastModified": "Wed, 16 Dec 2026 08:22:27 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 07:30:42 GMT"
+   "lastModified": "Wed, 16 Dec 2026 08:11:43 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 304,
-   "etag": "W/\"90975484cea068b0bc20ce58bcb8abec\"",
-   "lastModified": "Tue, 15 Dec 2026 15:43:50 GMT",
-   "lastError": "fetch failed"
+   "lastStatus": 200,
+   "etag": "W/\"71fce85402a2a6047e7383cc71995d70\"",
+   "lastModified": "Wed, 16 Dec 2026 08:00:30 GMT"
   },
   "checkpoint-research": {
    "lastStatus": 304,
@@ -112,8 +111,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"1501-662bb459cb725-gzip\"",
-   "lastModified": "Wed, 16 Dec 2026 07:32:06 GMT"
+   "etag": "\"1501-662bb630c87dc-gzip\"",
+   "lastModified": "Wed, 16 Dec 2026 07:40:20 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

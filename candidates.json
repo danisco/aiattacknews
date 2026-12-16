@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "id": "5a58a38de7cf",
+   "url": "https://securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T08:18:44.000Z",
+   "firstSeen": "2026-12-16T08:23:46.831Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attack critical exploited flaw vcenter vmware"
+  },
+  {
+   "id": "2d996c4b554c",
+   "url": "https://helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails",
+   "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T08:11:43.000Z",
+   "firstSeen": "2026-12-16T08:23:46.831Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents ahead cybersecurity endor guardrails labs racing warns"
+  },
+  {
+   "id": "a99c43ba3508",
+   "url": "https://securelist.com/python-pickle-exploitation/122317",
+   "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+   "source": "Securelist (Kaspersky)",
+   "sourceId": "securelist",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-16T08:00:30.000Z",
+   "firstSeen": "2026-12-16T08:23:46.831Z",
+   "aiTerms": [
+    "ai",
+    "hugging face",
+    "llm",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actors attacks code execution models pickle pyinstaller stealthy threat"
+  },
+  {
    "id": "f14c2f42d32d",
    "url": "https://helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs",
    "title": "Three things a CISO should do when an AI agent goes live in 30 days",
@@ -4397,6 +4458,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-16T07:40:48.061Z"
+ "count": 225,
+ "updated": "2026-12-16T08:23:46.831Z"
 }

@@ -4375,28 +4375,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "breach customer data linux pentest servers steal tool used"
-  },
-  {
-   "id": "2551ca6d0cd6",
-   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T17:55:00.000Z",
-   "firstSeen": "2026-12-02T18:14:56.985Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cryptography disclosed discoveries feds firms quantum quicker recent resistance switch wants"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-16T17:50:09.113Z"
+ "count": 221,
+ "updated": "2026-12-16T18:20:42.778Z"
 }

@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "id": "8ee1643bda99",
+   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards",
+   "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T16:47:08.000Z",
+   "firstSeen": "2026-12-16T17:07:53.069Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "anthropic",
+    "chatgpt",
+    "deepseek",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic citing companies four hacking reckless spree states sued"
+  },
+  {
+   "id": "cedf93b3a83a",
+   "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework",
+   "title": "Com-linked extortion group shows signs of using ARTEX",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T16:43:53.000Z",
+   "firstSeen": "2026-12-16T17:07:53.069Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "artex extortion group linked shows signs using"
+  },
+  {
    "id": "bdd894d511ce",
    "url": "https://csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
    "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
@@ -4331,6 +4376,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-16T15:09:54.205Z"
+ "count": 221,
+ "updated": "2026-12-16T17:07:53.069Z"
 }

@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "d1c49fa7dccf",
+   "url": "https://csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+   "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T17:32:44.000Z",
+   "firstSeen": "2026-12-16T17:50:09.113Z",
+   "aiTerms": [
+    "openai",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adapts demonstrates during execution exploits openai technique that"
+  },
+  {
    "id": "8ee1643bda99",
    "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards",
    "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
@@ -4376,6 +4397,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-16T17:07:53.069Z"
+ "count": 222,
+ "updated": "2026-12-16T17:50:09.113Z"
 }

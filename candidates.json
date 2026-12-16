@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "834e53c071e8",
+   "url": "https://helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video",
+   "title": "How to secure employee-built AI apps without banning them",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T06:00:47.000Z",
+   "firstSeen": "2026-12-16T06:08:59.202Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apps banning built employee secure them without"
+  },
+  {
    "id": "a61b6de7c69f",
    "url": "https://helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report",
    "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
@@ -4337,6 +4356,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-16T05:07:46.956Z"
+ "count": 220,
+ "updated": "2026-12-16T06:08:59.202Z"
 }

@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "c3424dd3bc60",
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon",
+   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T19:52:28.000Z",
+   "firstSeen": "2026-12-16T20:17:57.925Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence",
+    "gemini",
+    "large language models"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "access cyber debuts defense google model restricted titanium"
+  },
+  {
    "id": "d1c49fa7dccf",
    "url": "https://csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
    "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
@@ -4358,6 +4380,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-16T19:40:20.399Z"
+ "count": 221,
+ "updated": "2026-12-16T20:17:57.925Z"
 }

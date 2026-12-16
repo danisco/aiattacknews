@@ -4413,70 +4413,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "aisi assessments crack cyber hardened models ncsc orgs range revisit risk urges"
-  },
-  {
-   "id": "7d217fd6d02d",
-   "url": "https://helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation",
-   "title": "Anaconda Vulnerability Remediation tests Python security fixes in customer environments",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T12:17:37.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anaconda customer environments fixes python remediation security tests vulnerability"
-  },
-  {
-   "id": "1ef90eaf306a",
-   "url": "https://csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
-   "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T11:51:46.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "anthropic",
-    "openai",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic docker flaw github keys lets openai past sandboxes slip"
-  },
-  {
-   "id": "efbd68a19d98",
-   "url": "https://helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service",
-   "title": "AWS Greenlight uses math to stop AI agents from breaking company rules",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T11:40:30.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents breaking company from greenlight math rules stop uses"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 226,
- "updated": "2026-12-16T11:40:13.838Z"
+ "count": 223,
+ "updated": "2026-12-16T12:23:09.449Z"
 }

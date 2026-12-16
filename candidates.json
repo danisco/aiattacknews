@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "fb6a571d65e1",
+   "url": "https://helpnetsecurity.com/2026/12/16/google-ai-use-at-work",
+   "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T06:30:10.000Z",
+   "firstSeen": "2026-12-16T06:53:11.062Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "about chats google know security team with work your"
+  },
+  {
    "id": "834e53c071e8",
    "url": "https://helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video",
    "title": "How to secure employee-built AI apps without banning them",
@@ -4333,29 +4352,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "chief crisis cyber financial ready sector warns"
-  },
-  {
-   "id": "3a51881186ac",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T06:22:12.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted attack compromised details microsoft minutes peer servers that three"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 220,
- "updated": "2026-12-16T06:08:59.202Z"
+ "updated": "2026-12-16T06:53:11.062Z"
 }

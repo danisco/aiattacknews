@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "0f75b6a2a4d4",
+   "url": "https://helpnetsecurity.com/2026/12/16/harbormind-private-console",
+   "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T11:36:03.000Z",
+   "firstSeen": "2026-12-16T11:40:13.838Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack data harbormind hosted launches paths platform self sensitive trace"
+  },
+  {
+   "id": "f496f25738dc",
+   "url": "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
+   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T11:31:30.000Z",
+   "firstSeen": "2026-12-16T11:40:13.838Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "allstate athene cyberattack disclose hits incidents insurers metlife wave"
+  },
+  {
    "id": "ed983e2ad315",
    "url": "https://helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage",
    "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
@@ -4436,28 +4474,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents breaking company from greenlight math rules stop uses"
-  },
-  {
-   "id": "256ae86ef369",
-   "url": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
-   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T11:33:56.000Z",
-   "firstSeen": "2026-12-02T12:42:13.784Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "canada carney confirms cyberattack data government stolen threat warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-16T11:04:49.569Z"
+ "count": 226,
+ "updated": "2026-12-16T11:40:13.838Z"
 }

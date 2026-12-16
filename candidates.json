@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "d098d7cef8ce",
+   "url": "https://darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T22:23:17.000Z",
+   "firstSeen": "2026-12-16T22:50:58.435Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "amid attacks challenges cybersecurity insurance sector spate spiral"
+  },
+  {
    "id": "341b9d0a6d95",
    "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
    "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
@@ -4300,6 +4319,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 217,
- "updated": "2026-12-16T22:17:38.129Z"
+ "count": 218,
+ "updated": "2026-12-16T22:50:58.435Z"
 }

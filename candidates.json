@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "f14c2f42d32d",
+   "url": "https://helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs",
+   "title": "Three things a CISO should do when an AI agent goes live in 30 days",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T07:30:24.000Z",
+   "firstSeen": "2026-12-16T07:40:48.061Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent ciso days goes live should things three when"
+  },
+  {
+   "id": "389b76894a18",
+   "url": "https://helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents",
+   "title": "0security: Open-source AI security agents",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T07:00:57.000Z",
+   "firstSeen": "2026-12-16T07:40:48.061Z",
+   "aiTerms": [
+    "ai",
+    "large language model",
+    "agentic",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "0security agents open security source"
+  },
+  {
    "id": "fb6a571d65e1",
    "url": "https://helpnetsecurity.com/2026/12/16/google-ai-use-at-work",
    "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
@@ -4355,6 +4397,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-16T06:53:11.062Z"
+ "count": 222,
+ "updated": "2026-12-16T07:40:48.061Z"
 }

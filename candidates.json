@@ -4328,67 +4328,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cryptography disclosed discoveries feds firms quantum quicker recent resistance switch wants"
-  },
-  {
-   "id": "94ff71af64ed",
-   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat",
-   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "sourceId": "unit42",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-02T15:00:42.000Z",
-   "firstSeen": "2026-12-02T18:14:56.985Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks evolution neural override plan python scada systems target that uses"
-  },
-  {
-   "id": "d9a88c646450",
-   "url": "https://darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T14:46:10.000Z",
-   "firstSeen": "2026-12-02T18:14:56.985Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "artex attacker commands flaw into platforms turns websites"
-  },
-  {
-   "id": "71e62c236557",
-   "url": "https://securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model",
-   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T14:40:38.000Z",
-   "firstSeen": "2026-12-02T18:14:56.985Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "launches million model pricing results rival security with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-16T14:26:38.694Z"
+ "count": 219,
+ "updated": "2026-12-16T15:09:54.205Z"
 }

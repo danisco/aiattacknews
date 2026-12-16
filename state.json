@@ -13,16 +13,16 @@
   },
   "ncsc-uk": {
    "lastStatus": 200,
-   "etag": "W/\"1797424675\"",
-   "lastModified": "Wed, 16 Dec 2026 12:37:55 GMT"
+   "etag": "W/\"1797427705\"",
+   "lastModified": "Wed, 16 Dec 2026 13:28:25 GMT"
   },
   "fbi-ic3": {
    "lastStatus": 200
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "ecd242394c72ff57eedd4c0e025814d4",
-   "lastModified": "Wed, 16 Dec 2026 13:04:43 GMT"
+   "etag": "53c1f7442c2b6f409897374a32a27e54",
+   "lastModified": "Wed, 16 Dec 2026 13:34:43 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,13 +32,13 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"93ecd1e651fccdad312b6c36c4ee40fa\"",
    "lastModified": "Wed, 16 Dec 2026 13:06:24 GMT"
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 13:01:10 GMT"
+   "lastModified": "Wed, 16 Dec 2026 13:27:49 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 13:10:56 GMT"
+   "lastModified": "Wed, 16 Dec 2026 13:40:38 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -73,24 +73,24 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"bb311ae97c679553a4f6d54bcafd53cf\"",
-   "lastModified": "Wed, 16 Dec 2026 12:26:00 GMT"
+   "etag": "\"8edd03d28b34d521ccdebb0f84598288\"",
+   "lastModified": "Wed, 16 Dec 2026 13:33:15 GMT"
   },
   "wired-security": {
    "lastStatus": 200
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"bd3c9fe49453b978e83b9ba561af0a76\"",
-   "lastModified": "Wed, 16 Dec 2026 13:02:31 GMT"
+   "etag": "W/\"963d11946a8ce82592dc20fac340c799\"",
+   "lastModified": "Wed, 16 Dec 2026 13:39:27 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 13:10:04 GMT"
+   "lastModified": "Wed, 16 Dec 2026 13:37:51 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 12:55:12 GMT"
+   "lastModified": "Wed, 16 Dec 2026 13:16:38 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -102,7 +102,7 @@
    "lastError": "fetch failed"
   },
   "checkpoint-research": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"74550bafada23fe2423563a731f3ae49\"",
    "lastModified": "Wed, 16 Dec 2026 12:21:18 GMT"
   },

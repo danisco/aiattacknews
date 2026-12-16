@@ -4358,28 +4358,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted attack cyberstrikeai fast hits noisy"
-  },
-  {
-   "id": "e0ae9742be56",
-   "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory",
-   "title": "NSA urges faster move to quantum-resistant encryption",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T20:19:03.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "encryption faster move quantum resistant urges"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-16T20:17:57.925Z"
+ "count": 220,
+ "updated": "2026-12-16T20:52:42.222Z"
 }

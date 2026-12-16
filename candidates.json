@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "69aa693c4a92",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "source": "Krebs on Security",
+   "sourceId": "krebs",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T03:00:29.000Z",
+   "firstSeen": "2026-12-16T03:26:16.906Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack calls debt making margin tech tools"
+  },
+  {
    "id": "8d8493d8b9ab",
    "url": "https://csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html",
    "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
@@ -4298,6 +4317,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 217,
- "updated": "2026-12-16T01:09:33.456Z"
+ "count": 218,
+ "updated": "2026-12-16T03:26:16.906Z"
 }

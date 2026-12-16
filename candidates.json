@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "a61b6de7c69f",
+   "url": "https://helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report",
+   "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T05:00:17.000Z",
+   "firstSeen": "2026-12-16T05:07:46.956Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code commands databases directories drop overwrite shared unapproved wipe"
+  },
+  {
    "id": "69aa693c4a92",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -4317,6 +4337,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 218,
- "updated": "2026-12-16T03:26:16.906Z"
+ "count": 219,
+ "updated": "2026-12-16T05:07:46.956Z"
 }

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T08:40:15-05:00",
+ "updated": "2026-12-16T08:44:10-05:00",
  "items": [
+  {
+   "id": "hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack",
+   "date": "2026-12-16",
+   "title": "Hive Pro: an AI-assisted attacker exploited a critical VMware vCenter flaw to steal SSO secrets in Japan",
+   "summary": "Security firm Hive Pro says an unattributed, AI-assisted attacker exploited CVE-2026-123903, a critical authentication bypass in VMware vCenter, against an internet-facing appliance in Japan on November 29, five days after Broadcom patched it. The attacker added a rogue administrator account and took SSO directory data and signing keys. CISA added the flaw to its exploited-vulnerabilities list on December 15.",
+   "section": "AI-assisted attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+    }
+   ],
+   "updated": "2026-12-16",
+   "internal": true,
+   "url": "/news/hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack.html",
+   "incident": "hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack-2026",
+   "auto": true,
+   "publishedAt": "2026-12-16T08:44:10-05:00"
+  },
   {
    "id": "allstate-ai-driven-cyberattacks-november-outages",
    "date": "2026-12-16",

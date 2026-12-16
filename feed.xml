@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:40:15 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:44:10 GMT</lastBuildDate>
+  <item>
+    <title>Hive Pro: an AI-assisted attacker exploited a critical VMware vCenter flaw to steal SSO secrets in Japan</title>
+    <link>https://aiattacknews.com/news/hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack.html</link>
+    <guid isPermaLink="false">aiattacknews:hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack:2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Security firm Hive Pro says an unattributed, AI-assisted attacker exploited CVE-2026-123903, a critical authentication bypass in VMware vCenter, against an internet-facing appliance in Japan on November 29, five days after Broadcom patched it. The attacker added a rogue administrator account and took SSO directory data and signing keys. CISA added the flaw to its exploited-vulnerabilities list on December 15. [Researcher reported] Sources: SecurityWeek, The Register.</description>
+  </item>
   <item>
     <title>Allstate says AI-driven cyberattacks were behind the November outages that hit customers and agents</title>
     <link>https://aiattacknews.com/news/allstate-ai-driven-cyberattacks-november-outages.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI supply chain</category>
     <description>Researchers at AIR Security say a campaign they call TrojanPony published working but booby-trapped copies of popular AI coding-agent skills, infecting developers with the MopsStealer trojan. They count 487 affected public repositories, with hundreds of copies still online. [Researcher reported] Sources: Dark Reading, CSO Online.</description>
-  </item>
-  <item>
-    <title>CloudSEK says an AI-assisted crew stole 50,000+ keys from unpatched Next.js servers</title>
-    <link>https://aiattacknews.com/news/react2keys-ai-credential-theft-campaign.html</link>
-    <guid isPermaLink="false">aiattacknews:react2keys-ai-credential-theft-campaign:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>CloudSEK says one attacker used the React2Shell flaw to pull secrets from more than 19,000 Next.js hosts tied to 400+ organizations, then tested stolen AI keys and ran a victim's Claude Code login on the victim's bill. The firm says the operation was automated with help from AI. [Researcher reported] Sources: CloudSEK, Dark Reading.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack",
+   "at": "2026-12-16T08:44:10-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack",
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+   ]
+  },
+  {
    "id": "allstate-ai-driven-cyberattacks-november-outages",
    "at": "2026-12-16T08:40:15-05:00",
    "aiLink": "claimed",

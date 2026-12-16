@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "id": "allstate-ai-driven-cyberattacks-november-outages",
+   "at": "2026-12-16T08:40:15-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+    "https://helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage",
+    "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+   ]
+  },
+  {
    "id": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework",
    "at": "2026-12-15T02:56:11-05:00",
    "aiLink": "reported",

@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 07:56:11 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:40:15 GMT</lastBuildDate>
+  <item>
+    <title>Allstate says AI-driven cyberattacks were behind the November outages that hit customers and agents</title>
+    <link>https://aiattacknews.com/news/allstate-ai-driven-cyberattacks-november-outages.html</link>
+    <guid isPermaLink="false">aiattacknews:allstate-ai-driven-cyberattacks-november-outages:2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI role under investigation</category>
+    <description>In an SEC filing, Allstate says it detected suspicious activity on its technology systems from November 18, 2026, which it now believes were AI-driven cyberattacks. The insurer took applications offline, disrupting customer service, agent support and new sales. It has not explained what role AI played or said whether any data was exposed. [Victim says AI was used] Sources: BleepingComputer, Help Net Security, SecurityWeek, TechCrunch.</description>
+  </item>
   <item>
     <title>Microsoft: an agentic attack framework likely drove the DEUTZ SerDia updater supply chain attack</title>
     <link>https://aiattacknews.com/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>CloudSEK says one attacker used the React2Shell flaw to pull secrets from more than 19,000 Next.js hosts tied to 400+ organizations, then tested stolen AI keys and ran a victim's Claude Code login on the victim's bill. The firm says the operation was automated with help from AI. [Researcher reported] Sources: CloudSEK, Dark Reading.</description>
-  </item>
-  <item>
-    <title>CISA says attackers are using AI frameworks to hit more US targets, faster</title>
-    <link>https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</link>
-    <guid isPermaLink="false">aiattacknews:cisa-aof-alert-2026:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Advisories</category>
-    <description>CISA says it has responded to numerous incidents involving agentic offensive frameworks such as ARTEX and Cyber Strike AI at federal agencies, state and local governments and critical infrastructure. The alert says the techniques are unchanged; the speed and scale are not. The FBI opened a 90-day defense campaign, Countershift, the same day. [AI role confirmed] Sources: CISA alert, BleepingComputer, SecurityWeek, CyberScoop (FBI Countershift).</description>
   </item>
 </channel>
 </rss>

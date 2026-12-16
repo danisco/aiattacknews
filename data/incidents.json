@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-15T02:56:11-05:00",
- "count": 84,
+ "updated": "2026-12-16T08:40:15-05:00",
+ "count": 85,
  "incidents": [
+  {
+   "id": "allstate-ai-driven-cyberattacks-november-outages-2026",
+   "date": "2026-12-16",
+   "type": "disruption",
+   "aiRole": "Allstate, the victim, says in its SEC filing that it believes the suspicious activity came from AI-driven cyberattacks. It has not described what the AI did.",
+   "aiLink": "claimed",
+   "title": "Allstate says AI-driven cyberattacks were behind the November outages that hit customers and agents",
+   "summary": "In an SEC filing, Allstate says it detected suspicious activity on its technology systems from November 18, 2026, which it now believes were AI-driven cyberattacks. The insurer took applications offline, disrupting customer service, agent support and new sales. It has not explained what role AI played or said whether any data was exposed.",
+   "notes": [
+    "Claimed: the AI-driven description comes from Allstate itself in its SEC filing. SecurityWeek notes the company has not explained AI's role in the attack."
+   ],
+   "status": "Disclosed in an SEC filing on Dec 15, 2026; Allstate says its investigation is ongoing",
+   "severity": "medium",
+   "target": "Allstate, a US property and casualty insurer, and its customers and agents",
+   "location": {
+    "label": "United States",
+    "lon": -98.6,
+    "lat": 39.8
+   },
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks"
+    },
+    {
+     "label": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage"
+    },
+    {
+     "label": "SecurityWeek",
+     "url": "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+    }
+   ],
+   "dateLabel": "Dec 16, 2026",
+   "story": "/news/allstate-ai-driven-cyberattacks-november-outages.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework-2026",
    "date": "2026-12-14",

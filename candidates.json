@@ -4355,29 +4355,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "encryption faster move quantum resistant urges"
-  },
-  {
-   "id": "f2292918243f",
-   "url": "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data",
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T19:30:57.000Z",
-   "firstSeen": "2026-12-02T20:15:12.593Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "breach customer data linux pentest servers steal tool used"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-16T18:20:42.778Z"
+ "count": 220,
+ "updated": "2026-12-16T19:40:20.399Z"
 }

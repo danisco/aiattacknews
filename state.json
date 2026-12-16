@@ -13,32 +13,32 @@
   },
   "ncsc-uk": {
    "lastStatus": 200,
-   "etag": "W/\"1797412202\"",
-   "lastModified": "Wed, 16 Dec 2026 09:10:02 GMT"
+   "etag": "W/\"1797412782\"",
+   "lastModified": "Wed, 16 Dec 2026 09:19:42 GMT"
   },
   "fbi-ic3": {
    "lastStatus": 200
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "b36c68e2b31dd3a2eaab4947d6fbac55",
-   "lastModified": "Wed, 16 Dec 2026 09:09:18 GMT"
+   "etag": "6c03a4933d4e6367c4aa723ccf2ad45c",
+   "lastModified": "Wed, 16 Dec 2026 09:49:18 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 08:28:54 GMT"
+   "lastModified": "Wed, 16 Dec 2026 09:44:55 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "W/\"9c37ba4437fbbde341530907a3322681\"",
-   "lastModified": "Wed, 16 Dec 2026 08:18:49 GMT"
+   "lastStatus": 200,
+   "etag": "\"b6a2e2f69ecddca95fddaf6bd254fe09\"",
+   "lastModified": "Wed, 16 Dec 2026 09:30:48 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Wed, 16 Dec 2026 06:46:56 GMT"
+   "lastStatus": 200,
+   "lastModified": "Wed, 16 Dec 2026 09:49:48 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 09:11:04 GMT"
+   "lastModified": "Wed, 16 Dec 2026 09:53:53 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -80,17 +80,17 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"7a7eefd024e4b4f274949a84d4b2ae13\"",
    "lastModified": "Wed, 16 Dec 2026 09:04:47 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 09:09:18 GMT"
+   "lastModified": "Wed, 16 Dec 2026 09:53:54 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Wed, 16 Dec 2026 09:08:17 GMT"
+   "lastModified": "Wed, 16 Dec 2026 09:48:06 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -98,7 +98,8 @@
   "securelist": {
    "lastStatus": 200,
    "etag": "W/\"60ceff8dd89f9d1554fad52b54d23a13\"",
-   "lastModified": "Wed, 16 Dec 2026 09:10:09 GMT"
+   "lastModified": "Wed, 16 Dec 2026 09:10:09 GMT",
+   "lastError": "fetch failed"
   },
   "checkpoint-research": {
    "lastStatus": 304,

@@ -4297,28 +4297,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "change credential leads still years"
-  },
-  {
-   "id": "c8708c9573cc",
-   "url": "https://darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T21:57:23.000Z",
-   "firstSeen": "2026-12-02T23:13:34.008Z",
-   "aiTerms": [
-    "hugging face"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cheats face fake game hugging kills pages pushing"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 218,
- "updated": "2026-12-16T21:38:24.988Z"
+ "count": 217,
+ "updated": "2026-12-16T22:17:38.129Z"
 }

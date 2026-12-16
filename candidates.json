@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "b6fa6f5d6f26",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats",
+   "title": "The Future of OAuth Threats",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-16T23:00:45.000Z",
+   "firstSeen": "2026-12-16T23:37:03.833Z",
+   "aiTerms": [
+    "ai",
+    "prompt injection",
+    "agentic",
+    "llm"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "future oauth threats"
+  },
+  {
    "id": "d098d7cef8ce",
    "url": "https://darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -4319,6 +4341,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 218,
- "updated": "2026-12-16T22:50:58.435Z"
+ "count": 219,
+ "updated": "2026-12-16T23:37:03.833Z"
 }

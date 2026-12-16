@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "38580246d645",
+   "url": "https://securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T13:00:23.000Z",
+   "firstSeen": "2026-12-16T13:10:53.807Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "billion billion cyera funding lifts round valuation"
+  },
+  {
    "id": "0f75b6a2a4d4",
    "url": "https://helpnetsecurity.com/2026/12/16/harbormind-private-console",
    "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
@@ -4370,52 +4389,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "capable cyberattacks getting institute more security warns"
-  },
-  {
-   "id": "e75122c1fc22",
-   "url": "https://helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting",
-   "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T13:00:23.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacker crown infrastructure jewels maps novee pentesting reach whether your"
-  },
-  {
-   "id": "db1f5fc198e3",
-   "url": "https://helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range",
-   "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T12:31:17.000Z",
-   "firstSeen": "2026-12-02T20:41:30.111Z",
-   "aiTerms": [
-    "ai",
-    "openai",
-    "gpt-6",
-    "large language models",
-    "gpt-5",
-    "llms"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "aisi assessments crack cyber hardened models ncsc orgs range revisit risk urges"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-16T12:23:09.449Z"
+ "count": 222,
+ "updated": "2026-12-16T13:10:53.807Z"
 }

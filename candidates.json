@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "bdd894d511ce",
+   "url": "https://csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
+   "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-16T14:14:48.000Z",
+   "firstSeen": "2026-12-16T14:26:38.694Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "abuse actions attackers cloud github logs secrets steal"
+  },
+  {
+   "id": "f623cf38b673",
+   "url": "https://sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai",
+   "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+   "source": "SentinelOne Labs",
+   "sourceId": "sentinelone-labs",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-16T14:00:00.000Z",
+   "firstSeen": "2026-12-16T14:26:38.694Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cybermaxxing defend flexing labscon26 models muscles offensive replay teaches"
+  },
+  {
    "id": "38580246d645",
    "url": "https://securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
@@ -4348,50 +4386,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "launches million model pricing results rival security with"
-  },
-  {
-   "id": "38ff887a4931",
-   "url": "https://securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding",
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T14:24:38.000Z",
-   "firstSeen": "2026-12-02T18:14:56.985Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "emerges from funding million mint security stealth with"
-  },
-  {
-   "id": "afe5aa87064c",
-   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-   "title": "AI cyberattacks are getting more capable, warns UK security institute",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-02T14:02:00.000Z",
-   "firstSeen": "2026-12-02T18:14:56.985Z",
-   "aiTerms": [
-    "ai",
-    "openai",
-    "gpt-6"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "capable cyberattacks getting institute more security warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 222,
- "updated": "2026-12-16T13:10:53.807Z"
+ "updated": "2026-12-16T14:26:38.694Z"
 }

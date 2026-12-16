@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "6e041aacb596",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-15T23:48:41.000Z",
+   "firstSeen": "2026-12-16T00:20:08.450Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "admits allstate caused cyberattacks driven finally massive outage tech"
+  },
+  {
    "id": "9dd23986e10e",
    "url": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
@@ -4258,6 +4277,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 215,
- "updated": "2026-12-15T22:55:19.744Z"
+ "count": 216,
+ "updated": "2026-12-16T00:20:08.450Z"
 }

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "dc804eb1f524",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T18:55:47.000Z",
+   "firstSeen": "2026-12-17T19:12:49.640Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "account bank critical flaws hacks hijack more powered second stories threatsday"
+  },
+  {
    "id": "55462ebc72e7",
    "url": "https://jfrog.com/blog/the-new-security-imperative",
    "title": "Control at Speed and Scale Is the New Security Imperative",
@@ -4380,28 +4399,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "american association battles cyberattack powered"
-  },
-  {
-   "id": "d255b65f8b58",
-   "url": "https://wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings",
-   "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T19:07:46.000Z",
-   "firstSeen": "2026-12-03T19:15:29.152Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "encryption tech understand warnings"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 222,
- "updated": "2026-12-17T17:56:49.015Z"
+ "updated": "2026-12-17T19:12:49.640Z"
 }

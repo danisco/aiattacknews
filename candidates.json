@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "1e67adb558c0",
+   "url": "https://helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model",
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T09:12:42.000Z",
+   "firstSeen": "2026-12-17T09:39:23.135Z",
+   "aiTerms": [
+    "ai",
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "defenders google hunting only opens vetted zero"
+  },
+  {
    "id": "13cb8a387c28",
    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
@@ -4359,6 +4379,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-17T09:07:22.501Z"
+ "count": 221,
+ "updated": "2026-12-17T09:39:23.135Z"
 }

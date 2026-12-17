@@ -16,28 +16,4 @@
       <news:title>Allstate says AI-driven cyberattacks were behind the November outages that hit customers and agents</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Microsoft: an agentic attack framework likely drove the DEUTZ SerDia updater supply chain attack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/nemesiis-us-government-servers-artex-ransomware.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Lupovis: Vite flaw exploited to plant a backdoor stealing Claude Code and Codex logins</news:title>
-    </news:news>
-  </url>
 </urlset>

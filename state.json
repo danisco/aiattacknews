@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "882d069b652f62a429b0e884a8c4e5f3",
-   "lastModified": "Thu, 17 Dec 2026 07:33:26 GMT"
+   "etag": "7defc0df8f544bb422338c5aaf11ace2",
+   "lastModified": "Thu, 17 Dec 2026 08:23:26 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 07:15:24 GMT"
+   "lastModified": "Thu, 17 Dec 2026 08:04:08 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 07:36:29 GMT"
+   "lastModified": "Thu, 17 Dec 2026 08:23:35 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -86,11 +86,11 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 07:33:47 GMT"
+   "lastModified": "Thu, 17 Dec 2026 08:24:02 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 07:35:57 GMT"
+   "lastModified": "Thu, 17 Dec 2026 08:03:54 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -102,9 +102,9 @@
    "lastError": "fetch failed"
   },
   "checkpoint-research": {
-   "lastStatus": 304,
-   "etag": "W/\"dd2921a720ce07149b3961638e39bea4\"",
-   "lastModified": "Wed, 16 Dec 2026 17:23:35 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"04c9781e4e1b5cea145ce671f030ae1e\"",
+   "lastModified": "Thu, 17 Dec 2026 08:14:37 GMT"
   },
   "sentinelone-labs": {
    "lastStatus": 304,
@@ -112,13 +112,13 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"1501-662cf3165a076-gzip\"",
-   "lastModified": "Thu, 17 Dec 2026 07:18:06 GMT"
+   "etag": "\"1501-662cf8684d2df-gzip\"",
+   "lastModified": "Thu, 17 Dec 2026 07:41:54 GMT"
   },
   "jfrog": {
-   "lastStatus": 304,
-   "etag": "W/\"3bf7862c7a064a443474851b57acb6e580c097d7\"",
-   "lastModified": "Mon, 07 Dec 2026 10:36:04 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"517fec641bb87a58da38e6841073d66c732ee5ca\"",
+   "lastModified": "Wed, 16 Dec 2026 22:31:03 GMT"
   }
  }
 }

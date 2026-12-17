@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "f50c4531d896",
+   "url": "https://helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks",
+   "title": "You may be paying for a small business’s last hack",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T05:00:26.000Z",
+   "firstSeen": "2026-12-17T05:07:58.873Z",
+   "aiTerms": [
+    "deepfakes"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "business hack last paying small"
+  },
+  {
    "id": "7f2defb0adf2",
    "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -4360,6 +4379,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-17T01:41:55.725Z"
+ "count": 221,
+ "updated": "2026-12-17T05:07:58.873Z"
 }

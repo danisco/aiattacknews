@@ -138,6 +138,25 @@
    "titleKey": "amid confirms cyberattack department hacking justice wave"
   },
   {
+   "id": "36f091734c97",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T00:00:00.000Z",
+   "firstSeen": "2026-12-17T10:55:42.512Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "critical cyberattacks infrastructure surge switzerland warns"
+  },
+  {
    "id": "b6fa6f5d6f26",
    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats",
    "title": "The Future of OAuth Threats",
@@ -4317,48 +4336,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "10147 attack chain countering observed operational reconstructing with"
-  },
-  {
-   "id": "8c3211a3e402",
-   "url": "https://infosecurity-magazine.com/news/attacker-bombards-perplexity-ai",
-   "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T10:45:00.000Z",
-   "firstSeen": "2026-12-03T12:14:47.365Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacker bombards just minutes perplexity powered requests with"
-  },
-  {
-   "id": "b1332180b3a7",
-   "url": "https://helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack",
-   "title": "AI agent that failed to breach Perplexity compromised two other companies",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T10:42:54.000Z",
-   "firstSeen": "2026-12-03T12:14:47.365Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent breach companies compromised failed other perplexity that"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-17T10:09:42.624Z"
+ "count": 219,
+ "updated": "2026-12-17T10:55:42.512Z"
 }

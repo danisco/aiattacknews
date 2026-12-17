@@ -20,6 +20,25 @@
    "titleKey": "chinese code force found missed platform what"
   },
   {
+   "id": "f7c12bcf26f8",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-17T21:07:16.000Z",
+   "firstSeen": "2026-12-17T22:36:06.763Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "found hyenas ksmbd missing project reference"
+  },
+  {
    "id": "dc804eb1f524",
    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
@@ -4402,6 +4421,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-17T21:56:57.248Z"
+ "count": 223,
+ "updated": "2026-12-17T22:36:06.763Z"
 }

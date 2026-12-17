@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "63cf83781d364c996fde40eac6950809",
-   "lastModified": "Thu, 17 Dec 2026 21:49:58 GMT"
+   "etag": "4794e0b05bff028b62018884024623c4",
+   "lastModified": "Thu, 17 Dec 2026 22:29:59 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,7 +37,7 @@
    "lastModified": "Thu, 17 Dec 2026 18:38:12 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Thu, 17 Dec 2026 21:46:44 GMT"
   },
   "cyberscoop": {
@@ -47,17 +47,17 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 21:56:59 GMT"
+   "lastModified": "Thu, 17 Dec 2026 22:36:08 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"84d9c6f4ea8133bfd8c485384a48b814\"",
-   "lastModified": "Thu, 17 Dec 2026 21:03:58 GMT"
+   "etag": "W/\"c49f1d4c121e6b996a8a31281d3b7a81\"",
+   "lastModified": "Thu, 17 Dec 2026 22:23:28 GMT"
   },
   "microsoft-security": {
-   "lastStatus": 304,
-   "etag": "\"90964e618daaf952124ba88650f27bc8-gzip\"",
-   "lastModified": "Thu, 17 Dec 2026 18:31:07 GMT"
+   "lastStatus": 200,
+   "etag": "\"decbde5f611de3808129c1c4e70a2161-gzip\"",
+   "lastModified": "Thu, 17 Dec 2026 21:43:54 GMT"
   },
   "unit42": {
    "lastStatus": 304,
@@ -65,7 +65,7 @@
    "lastModified": "Thu, 17 Dec 2026 21:15:39 GMT"
   },
   "talos": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"9035b-yI5plDm0jQC2Z3h4gy8HaLJs4BQ\""
   },
   "eset": {
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 21:54:05 GMT"
+   "lastModified": "Thu, 17 Dec 2026 22:32:48 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -110,9 +110,9 @@
    "etag": "W/\"e1818da33cc6255df46fca6750fa2849\""
   },
   "crowdstrike": {
-   "lastStatus": 304,
-   "etag": "\"1501-662dab802c9a8-gzip\"",
-   "lastModified": "Thu, 17 Dec 2026 21:03:09 GMT"
+   "lastStatus": 200,
+   "etag": "\"1501-662dba827adeb-gzip\"",
+   "lastModified": "Thu, 17 Dec 2026 22:10:18 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

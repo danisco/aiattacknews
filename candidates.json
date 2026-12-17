@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "55462ebc72e7",
+   "url": "https://jfrog.com/blog/the-new-security-imperative",
+   "title": "Control at Speed and Scale Is the New Security Imperative",
+   "source": "JFrog Security Research",
+   "sourceId": "jfrog",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-17T15:28:07.000Z",
+   "firstSeen": "2026-12-17T15:36:42.096Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "control imperative scale security speed"
+  },
+  {
    "id": "a640809fef83",
    "url": "https://infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud",
    "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
@@ -18,6 +39,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "darkapex draft emails fraud from hijacked inboxes lets"
+  },
+  {
+   "id": "d5942b39bff0",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T14:49:19.000Z",
+   "firstSeen": "2026-12-17T15:36:42.096Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents chain download experiment firms fortune packages planted researcher supply"
   },
   {
    "id": "0e301cdf6e37",
@@ -41,6 +82,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agentic carrying emails injection ironscales prompt quarantines shield"
+  },
+  {
+   "id": "f585c5791cb6",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T14:24:20.000Z",
+   "firstSeen": "2026-12-17T15:36:42.096Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack bitcoin cryptography ethereum generated goes impractical public stays"
   },
   {
    "id": "a75d6a647a26",
@@ -4398,28 +4458,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "aikido becoming cybersecurity europe most quadruples startup valuable valuation"
-  },
-  {
-   "id": "dbeb687fabb4",
-   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T15:15:00.000Z",
-   "firstSeen": "2026-12-03T16:22:02.974Z",
-   "aiTerms": [
-    "anthropic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agency anthropic confirms cyber encryption from research separate threat"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-17T15:07:17.335Z"
+ "count": 225,
+ "updated": "2026-12-17T15:36:42.096Z"
 }

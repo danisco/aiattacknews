@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "4c8de886dfdf",
+   "url": "https://darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T21:30:07.000Z",
+   "firstSeen": "2026-12-17T21:56:57.248Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "chinese code force found missed platform what"
+  },
+  {
    "id": "dc804eb1f524",
    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
@@ -4380,28 +4399,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "breach caused cyberattack data discloses doordash powered"
-  },
-  {
-   "id": "7348cc25e25b",
-   "url": "https://bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack",
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T21:39:06.000Z",
-   "firstSeen": "2026-12-03T22:21:02.398Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "american association battles cyberattack powered"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 222,
- "updated": "2026-12-17T19:12:49.640Z"
+ "updated": "2026-12-17T21:56:57.248Z"
 }

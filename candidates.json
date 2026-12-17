@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "a75d6a647a26",
+   "url": "https://csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
+   "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T13:49:19.000Z",
+   "firstSeen": "2026-12-17T14:04:11.330Z",
+   "aiTerms": [
+    "gemini",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "enterprise gemini google launches more patching pressure putting titanium under"
+  },
+  {
+   "id": "d049358ad746",
+   "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright",
+   "title": "Cybersecurity leaders are not alright",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T13:45:00.000Z",
+   "firstSeen": "2026-12-17T14:04:11.330Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alright cybersecurity leaders"
+  },
+  {
    "id": "967e4f0d3015",
    "url": "https://csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
    "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
@@ -19,6 +59,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "depend devices exploitable overlooked security software threat"
+  },
+  {
+   "id": "09daa46bdf04",
+   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T12:40:00.000Z",
+   "firstSeen": "2026-12-17T14:04:11.330Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 attackers cybersecurity machine move predictions speed when"
   },
   {
    "id": "5febc0da2e18",
@@ -4316,30 +4375,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agency anthropic confirms cyber encryption from research separate threat"
-  },
-  {
-   "id": "b0a67223f62e",
-   "url": "https://bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T13:30:00.000Z",
-   "firstSeen": "2026-12-03T14:22:36.954Z",
-   "aiTerms": [
-    "copilot",
-    "prompt injection",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks click copilot data enabled microsoft theft zero"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-17T12:52:51.933Z"
+ "count": 221,
+ "updated": "2026-12-17T14:04:11.330Z"
 }

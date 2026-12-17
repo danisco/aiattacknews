@@ -4356,29 +4356,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent breach companies compromised failed other perplexity that"
-  },
-  {
-   "id": "b1b814731a72",
-   "url": "https://csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
-   "title": "Perplexity caught an AI attacker casing its cloud",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T09:48:38.000Z",
-   "firstSeen": "2026-12-03T12:14:47.365Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacker casing caught cloud perplexity"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-17T09:39:23.135Z"
+ "count": 220,
+ "updated": "2026-12-17T10:09:42.624Z"
 }

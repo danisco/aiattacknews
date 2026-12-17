@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:44:10 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 15:36:21 GMT</lastBuildDate>
+  <item>
+    <title>Citizen Lab: spyware firm Candiru's WeChat zero-click exploit came with a panel that looks vibe-coded</title>
+    <link>https://aiattacknews.com/news/citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit.html</link>
+    <guid isPermaLink="false">aiattacknews:citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit:2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>Citizen Lab says spyware firm Candiru appears to have built a zero-click exploit for WeChat's Android app, and that the exploit's exposed control panel looked vibe-coded, suggesting possible AI help. It calls this the first public sign that well-known spyware firms use LLMs, but says it cannot be sure how much AI helped. WeChat blocked the chain after an Oct 1 disclosure. [Suspected, unconfirmed] Sources: The Citizen Lab, CyberScoop.</description>
+  </item>
   <item>
     <title>Hive Pro: an AI-assisted attacker exploited a critical VMware vCenter flaw to steal SSO secrets in Japan</title>
     <link>https://aiattacknews.com/news/hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Subscriber records were queried about seven minutes after the first recovered command, and web shells reached three peer servers within 13 minutes. Microsoft says the evidence does not show the attack was fully autonomous. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
-  </item>
-  <item>
-    <title>Fake AI coding-agent skills spread a Windows stealer to nearly 500 GitHub repositories</title>
-    <link>https://aiattacknews.com/news/trojanpony-poisoned-ai-coding-skills.html</link>
-    <guid isPermaLink="false">aiattacknews:trojanpony-poisoned-ai-coding-skills:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI supply chain</category>
-    <description>Researchers at AIR Security say a campaign they call TrojanPony published working but booby-trapped copies of popular AI coding-agent skills, infecting developers with the MopsStealer trojan. They count 487 affected public repositories, with hundreds of copies still online. [Researcher reported] Sources: Dark Reading, CSO Online.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit",
+   "at": "2026-12-17T10:36:21-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+    "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit"
+   ]
+  },
+  {
    "id": "hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack",
    "at": "2026-12-16T08:44:10-05:00",
    "aiLink": "reported",

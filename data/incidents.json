@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-16T08:44:10-05:00",
- "count": 86,
+ "updated": "2026-12-17T10:36:21-05:00",
+ "count": 87,
  "incidents": [
+  {
+   "id": "citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit-2026",
+   "date": "2026-12-17",
+   "type": "assisted",
+   "aiRole": "Citizen Lab says the exploit's web control panel appeared vibe-coded and its logging unusually verbose, which raises the possibility that this implementation of the exploit chain was AI-assisted. It says it cannot be certain how far AI helped find or chain the bugs.",
+   "aiLink": "suspected",
+   "title": "Candiru WeChat zero-click exploit with an apparently vibe-coded panel",
+   "summary": "Citizen Lab says spyware firm Candiru appears to have built a zero-click exploit for WeChat's Android app, and that the exploit's exposed control panel looked vibe-coded, suggesting possible AI help. It calls this the first public sign that well-known spyware firms use LLMs, but says it cannot be sure how much AI helped. WeChat blocked the chain after an Oct 1 disclosure.",
+   "notes": [
+    "Unconfirmed: the AI link is Citizen Lab's assessment from the panel's design and logging. Citizen Lab says it cannot be certain to what extent AI assisted Candiru, and Candiru has not commented in the cited sources."
+   ],
+   "status": "Disclosed to WeChat on Oct 1, 2026; mitigated server-side by at least Oct 10, with app fixes in WeChat's 8.0.80 releases; report published Dec 17, 2026",
+   "severity": "high",
+   "target": "Android WeChat users; logs on the server showed the exploit fired at numbers in Israel, Finland, China and Yemen",
+   "location": {
+    "label": "Israel (server)",
+    "lon": 34.8,
+    "lat": 31.5
+   },
+   "sources": [
+    {
+     "label": "The Citizen Lab",
+     "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+    },
+    {
+     "label": "CyberScoop",
+     "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit"
+    }
+   ],
+   "dateLabel": "Dec 17, 2026",
+   "story": "/news/citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack-2026",
    "date": "2026-12-16",

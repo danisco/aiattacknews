@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Citizen Lab: spyware firm Candiru's WeChat zero-click exploit came with a panel that looks vibe-coded</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

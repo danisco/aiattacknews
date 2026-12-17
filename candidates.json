@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "9acf71d2bf8f",
+   "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit",
+   "title": "Vibecoding comes to the mercenary spyware business",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T12:00:00.000Z",
+   "firstSeen": "2026-12-17T12:21:15.373Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence",
+    "vibe coding"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "business comes mercenary spyware vibecoding"
+  },
+  {
    "id": "1ca227248046",
    "url": "https://infosecurity-magazine.com/news/n0n-ransomware-attacks-november",
    "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
@@ -4295,30 +4316,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attacks exploit from hackers lessons real reveals webinar world"
-  },
-  {
-   "id": "7a50dec380a2",
-   "url": "https://wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security",
-   "title": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T12:00:00.000Z",
-   "firstSeen": "2026-12-03T12:14:47.365Z",
-   "aiTerms": [
-    "openai",
-    "anthropic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "alarm among anthropic cyber global openai over security sound those"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 218,
- "updated": "2026-12-17T11:35:32.976Z"
+ "updated": "2026-12-17T12:21:15.373Z"
 }

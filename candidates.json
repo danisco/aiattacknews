@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "7f2defb0adf2",
+   "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T01:34:34.000Z",
+   "firstSeen": "2026-12-17T01:41:55.725Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "amid confirms cyberattack department hacking justice wave"
+  },
+  {
    "id": "b6fa6f5d6f26",
    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats",
    "title": "The Future of OAuth Threats",
@@ -4341,6 +4360,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-16T23:37:03.833Z"
+ "count": 220,
+ "updated": "2026-12-17T01:41:55.725Z"
 }

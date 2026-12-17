@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "71840723b0a9db9e6285dd7c819096f5",
-   "lastModified": "Thu, 17 Dec 2026 05:03:26 GMT"
+   "etag": "89b3d19f0db3408d8c4f9d1a0f312ca2",
+   "lastModified": "Thu, 17 Dec 2026 05:33:26 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,9 +32,9 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "\"ec9d1c813246da24a60a2ef0cfd086e4\"",
-   "lastModified": "Wed, 16 Dec 2026 19:58:12 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"e1d0f6da20cb2aaf609d6d8865591d9e\"",
+   "lastModified": "Thu, 17 Dec 2026 05:33:41 GMT"
   },
   "krebs": {
    "lastStatus": 304,
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 05:08:00 GMT"
+   "lastModified": "Thu, 17 Dec 2026 05:39:13 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 304,
-   "etag": "W/\"330ce1c132050eab6f04f1a26bbf5001\"",
-   "lastModified": "Thu, 17 Dec 2026 04:08:55 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"185a126bf8ed3a1fba169c29dc67161f\"",
+   "lastModified": "Thu, 17 Dec 2026 05:02:47 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -80,17 +80,17 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"a260ad8022f68ceb31f403a6aaa9617d\"",
    "lastModified": "Thu, 17 Dec 2026 04:35:35 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 05:03:31 GMT"
+   "lastModified": "Thu, 17 Dec 2026 05:38:07 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 05:00:26 GMT"
+   "lastModified": "Thu, 17 Dec 2026 05:30:41 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -111,9 +111,9 @@
    "etag": "W/\"e1818da33cc6255df46fca6750fa2849\""
   },
   "crowdstrike": {
-   "lastStatus": 304,
-   "etag": "\"1501-662caf6b5dfbb-gzip\"",
-   "lastModified": "Thu, 17 Dec 2026 02:15:22 GMT"
+   "lastStatus": 200,
+   "etag": "\"1501-662cd9cebffdc-gzip\"",
+   "lastModified": "Thu, 17 Dec 2026 05:25:00 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

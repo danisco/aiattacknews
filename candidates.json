@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "72c87a4f7259",
+   "url": "https://securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T05:31:30.000Z",
+   "firstSeen": "2026-12-17T05:39:11.696Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "bags billion irregular million valuation"
+  },
+  {
+   "id": "640e746f101f",
+   "url": "https://helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report",
+   "title": "Security advisories aren’t always the starting gun for exploitation",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T05:30:41.000Z",
+   "firstSeen": "2026-12-17T05:39:11.696Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "advisories always aren exploitation security starting"
+  },
+  {
    "id": "f50c4531d896",
    "url": "https://helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks",
    "title": "You may be paying for a small business’s last hack",
@@ -4379,6 +4419,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-17T05:07:58.873Z"
+ "count": 223,
+ "updated": "2026-12-17T05:39:11.696Z"
 }

@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "a640809fef83",
+   "url": "https://infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud",
+   "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T15:00:00.000Z",
+   "firstSeen": "2026-12-17T15:07:17.335Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "darkapex draft emails fraud from hijacked inboxes lets"
+  },
+  {
+   "id": "0e301cdf6e37",
+   "url": "https://helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email",
+   "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T14:39:18.000Z",
+   "firstSeen": "2026-12-17T15:07:17.335Z",
+   "aiTerms": [
+    "agentic",
+    "prompt injection",
+    "ai",
+    "copilot",
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic carrying emails injection ironscales prompt quarantines shield"
+  },
+  {
    "id": "a75d6a647a26",
    "url": "https://csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
    "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
@@ -4378,6 +4420,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-17T14:04:11.330Z"
+ "count": 223,
+ "updated": "2026-12-17T15:07:17.335Z"
 }

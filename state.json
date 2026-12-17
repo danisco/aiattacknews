@@ -21,24 +21,24 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "1769719e063589ec1a21de560f0e39b3",
-   "lastModified": "Thu, 17 Dec 2026 10:51:51 GMT"
+   "etag": "4fd752b61f05c7a12f5e70c545efcaa3",
+   "lastModified": "Thu, 17 Dec 2026 11:29:46 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 09:22:42 GMT"
+   "lastModified": "Thu, 17 Dec 2026 11:25:00 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
    "lastStatus": 200,
-   "etag": "\"5129fa193ec4bde7dd925062cc210bfb\"",
-   "lastModified": "Thu, 17 Dec 2026 10:38:18 GMT"
+   "etag": "\"856e415b8ef4dcafc1e43f6493c23655\"",
+   "lastModified": "Thu, 17 Dec 2026 10:54:37 GMT"
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 10:46:23 GMT"
+   "lastModified": "Thu, 17 Dec 2026 11:24:29 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 10:55:44 GMT"
+   "lastModified": "Thu, 17 Dec 2026 11:35:34 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -80,17 +80,17 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"83476039b2d5b96edd3cc1c92e49a7ce\"",
    "lastModified": "Thu, 17 Dec 2026 10:34:12 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 10:55:45 GMT"
+   "lastModified": "Thu, 17 Dec 2026 11:34:46 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Thu, 17 Dec 2026 10:31:27 GMT"
+   "lastModified": "Thu, 17 Dec 2026 11:10:26 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -111,8 +111,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"1501-662d163745109-gzip\"",
-   "lastModified": "Thu, 17 Dec 2026 09:55:16 GMT"
+   "etag": "\"1501-662d2711ee0b0-gzip\"",
+   "lastModified": "Thu, 17 Dec 2026 11:10:40 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "1ca227248046",
+   "url": "https://infosecurity-magazine.com/news/n0n-ransomware-attacks-november",
+   "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-17T11:20:00.000Z",
+   "firstSeen": "2026-12-17T11:35:32.976Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks group makes november quarter ransomware"
+  },
+  {
    "id": "1e67adb558c0",
    "url": "https://helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model",
    "title": "Google opens its new zero-day hunting AI to vetted defenders only",
@@ -4297,48 +4316,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "alarm among anthropic cyber global openai over security sound those"
-  },
-  {
-   "id": "3a601c8a08e9",
-   "url": "https://helpnetsecurity.com/2026/12/03/github-pull-request-security-checks",
-   "title": "GitHub scans the code your pull request never touched",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-03T11:03:16.000Z",
-   "firstSeen": "2026-12-03T12:14:47.365Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "code github never pull request scans touched your"
-  },
-  {
-   "id": "d0d7e8ac2388",
-   "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain",
-   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-   "source": "Cisco Talos",
-   "sourceId": "talos",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-03T11:00:00.000Z",
-   "firstSeen": "2026-12-03T12:14:47.365Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "10147 attack chain countering observed operational reconstructing with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-17T10:55:42.512Z"
+ "count": 218,
+ "updated": "2026-12-17T11:35:32.976Z"
 }

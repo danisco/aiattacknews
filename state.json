@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "84034671430552d5e138f58cb8ca10e7",
-   "lastModified": "Fri, 18 Dec 2026 22:41:28 GMT"
+   "etag": "4536c66692733954c4c932b60679ed2d",
+   "lastModified": "Fri, 18 Dec 2026 23:16:57 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 21:57:20 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:03:17 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -38,7 +38,7 @@
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 22:31:42 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:12:25 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,10 +47,10 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 22:42:04 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:26:40 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"d3885301684f346c59f9f39b49e07f00\"",
    "lastModified": "Fri, 18 Dec 2026 22:30:20 GMT"
   },
@@ -65,7 +65,7 @@
    "lastModified": "Fri, 18 Dec 2026 19:40:08 GMT"
   },
   "talos": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"9035b-RmRgaITLSJlK/CPy6L5mq5F03Ds\""
   },
   "eset": {
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"2c512cbaaf95d21455331abdb2bf8b32\"",
-   "lastModified": "Fri, 18 Dec 2026 21:59:31 GMT"
+   "etag": "\"c5388611464eec58faf857c5490b9966\"",
+   "lastModified": "Fri, 18 Dec 2026 22:57:20 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 22:40:29 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:22:55 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -106,8 +106,8 @@
    "lastModified": "Thu, 17 Dec 2026 08:14:37 GMT"
   },
   "sentinelone-labs": {
-   "lastStatus": 304,
-   "etag": "W/\"c9bcbb1c0bd5f32fc43cb189e2ba0eac\""
+   "lastStatus": 200,
+   "etag": "W/\"f79e27a4a9581e1e5bad9d22d8308419\""
   },
   "crowdstrike": {
    "lastStatus": 304,

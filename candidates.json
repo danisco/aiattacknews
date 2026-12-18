@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e22442ab843c",
+   "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T11:04:15.000Z",
+   "firstSeen": "2026-12-18T11:15:50.704Z",
+   "aiTerms": [
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic attack comes drupal flaw found second under"
+  },
+  {
    "id": "f81de25fd18d",
    "url": "https://helpnetsecurity.com/2026/12/18/fiorano-ai-shield",
    "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
@@ -4366,6 +4385,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-18T10:57:19.261Z"
+ "count": 221,
+ "updated": "2026-12-18T11:15:50.704Z"
 }

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "bcdfdb363144",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation",
+   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T17:00:00.000Z",
+   "firstSeen": "2026-12-18T17:33:54.440Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adoption encryption faster industry joins microsoft post push quantum tech"
+  },
+  {
    "id": "dff509656c25",
    "url": "https://securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
@@ -4272,6 +4292,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 215,
- "updated": "2026-12-18T16:51:29.105Z"
+ "count": 216,
+ "updated": "2026-12-18T17:33:54.440Z"
 }

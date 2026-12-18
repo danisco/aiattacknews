@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "0ababcd0dd47",
+   "url": "https://darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T21:36:22.000Z",
+   "firstSeen": "2026-12-18T22:09:51.745Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cause companies disruption energy hackers polish"
+  },
+  {
    "id": "bcdfdb363144",
    "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation",
    "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
@@ -4211,28 +4230,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cybersecurity state"
-  },
-  {
-   "id": "7c960bcaf5fc",
-   "url": "https://csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
-   "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T21:38:13.000Z",
-   "firstSeen": "2026-12-04T22:14:01.516Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "credentials exploited flaw jetbrains steal teamcity wild"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 213,
- "updated": "2026-12-18T19:08:44.225Z"
+ "updated": "2026-12-18T22:09:51.745Z"
 }

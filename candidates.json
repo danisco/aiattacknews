@@ -4326,67 +4326,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack breached customer data doordash"
-  },
-  {
-   "id": "66f5083adf4d",
-   "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security",
-   "title": "F5 to buy AI agent security firm Zenity for about $700 million",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T14:22:21.000Z",
-   "firstSeen": "2026-12-04T14:25:28.174Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "about agent firm million security zenity"
-  },
-  {
-   "id": "27e3209c884d",
-   "url": "https://darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T14:14:58.000Z",
-   "firstSeen": "2026-12-04T16:23:10.568Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "armor cracks cryptographic finds migration mounts pressure"
-  },
-  {
-   "id": "93c434883adf",
-   "url": "https://infosecurity-magazine.com/news/releak-vulnerabilities-microsoft",
-   "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T14:10:00.000Z",
-   "firstSeen": "2026-12-04T14:23:13.777Z",
-   "aiTerms": [
-    "copilot"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "click copilot discovered microsoft three vulnerabilities zero"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-18T13:08:52.559Z"
+ "count": 218,
+ "updated": "2026-12-18T14:26:27.950Z"
 }

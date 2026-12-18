@@ -4269,28 +4269,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "aggressive encryption forms google migration more mulls nist older phases timeline"
-  },
-  {
-   "id": "8c7df99845ca",
-   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "title": "DoorDash says AI tools used to steal user data",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T16:47:00.000Z",
-   "firstSeen": "2026-12-04T17:18:37.874Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "data doordash says steal tools used user"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 216,
- "updated": "2026-12-18T15:51:21.257Z"
+ "count": 215,
+ "updated": "2026-12-18T16:51:29.105Z"
 }

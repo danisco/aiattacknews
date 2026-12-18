@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "8277a9e30fbd",
+   "url": "https://csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
+   "title": "Attackers will know more about your software’s flaws than you do in 2027",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T09:01:58.000Z",
+   "firstSeen": "2026-12-18T09:23:10.310Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 about attackers flaws know more software than will your"
+  },
+  {
    "id": "e20f692d93d6",
    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -4339,50 +4359,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "accessed attackers breached data doordash user using"
-  },
-  {
-   "id": "dcfb95d4ca1e",
-   "url": "https://helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection",
-   "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T09:17:04.000Z",
-   "firstSeen": "2026-12-04T10:14:26.526Z",
-   "aiTerms": [
-    "anthropic",
-    "ai",
-    "llms",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic flaws linux macos previously rust tests uncover undisclosed"
-  },
-  {
-   "id": "e2999f1a702b",
-   "url": "https://csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
-   "title": "What one political campaign’s inbox says about email security",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T09:00:00.000Z",
-   "firstSeen": "2026-12-04T09:20:59.247Z",
-   "aiTerms": [
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "about campaign email inbox political says security what"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-18T06:42:16.513Z"
+ "count": 220,
+ "updated": "2026-12-18T09:23:10.310Z"
 }

@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "f81de25fd18d",
+   "url": "https://helpnetsecurity.com/2026/12/18/fiorano-ai-shield",
+   "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T10:49:58.000Z",
+   "firstSeen": "2026-12-18T10:57:19.261Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "prompt injection",
+    "jailbreaks"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "before business critical detects fiorano malicious reach requests shield systems they"
+  },
+  {
    "id": "ba0a02dfca82",
    "url": "https://helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework",
    "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
@@ -4341,28 +4363,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted attack compromised doordash information user"
-  },
-  {
-   "id": "37dbaabe0bca",
-   "url": "https://helpnetsecurity.com/2026/12/04/method-140-million-funding",
-   "title": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T10:24:12.000Z",
-   "firstSeen": "2026-12-04T12:21:35.857Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cyber defense deploy environments method million raises restricted security"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 220,
- "updated": "2026-12-18T10:05:35.412Z"
+ "updated": "2026-12-18T10:57:19.261Z"
 }

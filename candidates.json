@@ -4363,28 +4363,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "click copilot discovered microsoft three vulnerabilities zero"
-  },
-  {
-   "id": "c2afb23ff2c4",
-   "url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T11:50:11.000Z",
-   "firstSeen": "2026-12-04T12:21:35.857Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted attack compromised doordash information user"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-18T11:15:50.704Z"
+ "count": 220,
+ "updated": "2026-12-18T11:52:23.555Z"
 }

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e20f692d93d6",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T05:21:43.000Z",
+   "firstSeen": "2026-12-18T05:51:36.195Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "allows attacks code critical execution exploited platform servicenow unauthenticated"
+  },
+  {
    "id": "4c8de886dfdf",
    "url": "https://darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -4380,28 +4399,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "checks flags iphone phone product scam security settings showcase signs"
-  },
-  {
-   "id": "3b45ef547ef4",
-   "url": "https://helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report",
-   "title": "AI has ended the assumption that an obscure OT device is a safe one",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T05:30:57.000Z",
-   "firstSeen": "2026-12-04T06:19:05.640Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assumption device ended obscure safe that"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 222,
- "updated": "2026-12-18T01:50:42.972Z"
+ "updated": "2026-12-18T05:51:36.195Z"
 }

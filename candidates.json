@@ -4288,29 +4288,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "data doordash says steal tools used user"
-  },
-  {
-   "id": "dc00b031b3a2",
-   "url": "https://securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
-   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T15:13:53.000Z",
-   "firstSeen": "2026-12-04T16:23:10.568Z",
-   "aiTerms": [
-    "ai",
-    "gemini"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted bugs exploited hacking linux news other plc2shell veeam vulnerabilities"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 217,
- "updated": "2026-12-18T15:07:29.961Z"
+ "count": 216,
+ "updated": "2026-12-18T15:51:21.257Z"
 }

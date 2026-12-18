@@ -4380,28 +4380,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "about campaign email inbox political says security what"
-  },
-  {
-   "id": "2b53294bfda9",
-   "url": "https://helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security",
-   "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T06:00:15.000Z",
-   "firstSeen": "2026-12-04T06:19:05.640Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "checks flags iphone phone product scam security settings showcase signs"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-18T05:51:36.195Z"
+ "count": 221,
+ "updated": "2026-12-18T06:42:16.513Z"
 }

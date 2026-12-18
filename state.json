@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "fba335b4835cd64f616d0e3307581889",
-   "lastModified": "Fri, 18 Dec 2026 19:03:22 GMT"
+   "etag": "b24e39a76aeec10ee650a2d6850e70b9",
+   "lastModified": "Fri, 18 Dec 2026 19:33:23 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -38,21 +38,21 @@
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 19:00:35 GMT"
+   "lastModified": "Fri, 18 Dec 2026 19:36:55 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 304,
-   "etag": "W/\"7b430a9228bcb8d8d6ba0d79f1744416\"",
-   "lastModified": "Fri, 18 Dec 2026 18:18:55 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"132fcb4e7bcbdc14a21f4a24ab341a57\"",
+   "lastModified": "Fri, 18 Dec 2026 19:06:55 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 19:08:46 GMT"
+   "lastModified": "Fri, 18 Dec 2026 19:41:30 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"5ff668ef6910bca83cb82b2897dcd3b2\"",
-   "lastModified": "Fri, 18 Dec 2026 19:07:46 GMT"
+   "etag": "W/\"54c195db9cba1d1f5bdf604cf5ba50d8\"",
+   "lastModified": "Fri, 18 Dec 2026 19:21:15 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -61,8 +61,8 @@
   },
   "unit42": {
    "lastStatus": 200,
-   "etag": "\"b7f89f67fd64e7a9e36dd0dc888f02a7-gzip\"",
-   "lastModified": "Fri, 18 Dec 2026 18:47:27 GMT"
+   "etag": "\"cb089478bc6496ede4245944f98bb94b-gzip\"",
+   "lastModified": "Fri, 18 Dec 2026 19:16:26 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Fri, 18 Dec 2026 19:07:54 GMT"
+   "lastModified": "Fri, 18 Dec 2026 19:40:22 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -110,7 +110,7 @@
    "etag": "W/\"c9bcbb1c0bd5f32fc43cb189e2ba0eac\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"1501-662ecbeee72da-gzip\"",
    "lastModified": "Fri, 18 Dec 2026 18:33:35 GMT"
   },

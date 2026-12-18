@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "ba0a02dfca82",
+   "url": "https://helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework",
+   "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T10:01:21.000Z",
+   "firstSeen": "2026-12-18T10:05:35.412Z",
+   "aiTerms": [
+    "deepfake",
+    "ai",
+    "deepfakes"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "court deepfake findings forensic labs nist stand wants"
+  },
+  {
+   "id": "6bf9313be96e",
+   "url": "https://infosecurity-magazine.com/news/employee-readiness-ai-threats",
+   "title": "Employee Readiness for AI Cyber Threats Falls Short",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-18T09:45:00.000Z",
+   "firstSeen": "2026-12-18T10:05:35.412Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyber employee falls readiness short threats"
+  },
+  {
    "id": "8277a9e30fbd",
    "url": "https://csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
    "title": "Attackers will know more about your software’s flaws than you do in 2027",
@@ -4320,48 +4360,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cyber defense deploy environments method million raises restricted security"
-  },
-  {
-   "id": "92fb559cd08d",
-   "url": "https://csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
-   "title": "How CSOs can outrun the vulnerability tsunami",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T10:03:03.000Z",
-   "firstSeen": "2026-12-04T10:14:26.526Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "csos outrun tsunami vulnerability"
-  },
-  {
-   "id": "f6de395a067f",
-   "url": "https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools",
-   "title": "DoorDash breached by attackers using AI, user data accessed",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-04T09:35:54.000Z",
-   "firstSeen": "2026-12-04T10:14:26.526Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "accessed attackers breached data doordash user using"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 220,
- "updated": "2026-12-18T09:23:10.310Z"
+ "updated": "2026-12-18T10:05:35.412Z"
 }

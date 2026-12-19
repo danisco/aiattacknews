@@ -4252,29 +4252,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "ahead british catastrophic chief cyber disruption risks warns"
-  },
-  {
-   "id": "adfec11ac3ac",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-05T17:28:53.000Z",
-   "firstSeen": "2026-12-05T18:17:32.089Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack autonomous critical government hackers infrastructure using warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 215,
- "updated": "2026-12-19T17:06:20.880Z"
+ "count": 214,
+ "updated": "2026-12-19T17:41:03.468Z"
 }

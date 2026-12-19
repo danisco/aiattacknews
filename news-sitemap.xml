@@ -8,20 +8,4 @@
       <news:title>Citizen Lab: spyware firm Candiru's WeChat zero-click exploit came with a panel that looks vibe-coded</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Hive Pro: an AI-assisted attacker exploited a critical VMware vCenter flaw to steal SSO secrets in Japan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/allstate-ai-driven-cyberattacks-november-outages.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Allstate says AI-driven cyberattacks were behind the November outages that hit customers and agents</news:title>
-    </news:news>
-  </url>
 </urlset>

@@ -1,52 +1,11 @@
 {
-  "updated": "2026-12-01T12:20:00-05:00",
-  "reviewedAt": "2026-12-19T22:19:55-05:00",
-  "level": "high",
-  "headline": "AI-enabled attacks are disrupting public services",
-  "summary": "Governments in the UK and Switzerland have confirmed successful attacks carried out with AI tools or agents, and the FBI says one open-source framework is speeding intrusions worldwide. We are not at Critical: no confirmed AI-driven attack has caused sustained loss of essential services in several countries at once, and Ghana's AI link is still a preliminary assessment.",
-  "lead": "dwp-ai-enabled-confirmed",
-  "reasons": [
-    {
-      "text": "The UK government says the attack that took DWP benefit services offline was enabled by AI tools.",
-      "label": "Confirmed",
-      "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
-      }
-    },
-    {
-      "text": "Switzerland confirmed five attacks using AI agents, including on critical-infrastructure operators; attackers got into systems in four.",
-      "label": "Confirmed",
-      "source": {
-        "name": "The Next Web",
-        "url": "https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure"
-      }
-    },
-    {
-      "text": "The FBI says ARTEX intrusions can reach privileged access in under three hours.",
-      "label": "Confirmed",
-      "source": {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
-      }
-    },
-    {
-      "text": "The UK prime minister said more AI-assisted attacks were reported to the NCSC in November than in the previous six months combined.",
-      "label": "Confirmed",
-      "source": {
-        "name": "Computer Weekly",
-        "url": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
-      }
-    },
-    {
-      "text": "Ghana capped bank withdrawals after attacks that authorities believe were run by an \"agent swarm\".",
-      "label": "Unconfirmed",
-      "source": {
-        "name": "BBC News",
-        "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
-      }
-    }
-  ],
+  "updated": "2026-12-20T00:12:04-05:00",
+  "reviewedAt": "2026-12-20T00:12:04-05:00",
+  "level": "medium",
+  "headline": "Confirmed AI-assisted attacks with limited impact",
+  "summary": "0 confirmed cases in the past 7 days, the newest being “”. None is rated high severity in our database. This level was set automatically from our incident data and an editor may revise it.",
+  "lead": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",
+  "reasons": [],
   "scale": [
     {
       "level": "low",

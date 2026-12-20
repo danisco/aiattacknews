@@ -4150,29 +4150,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "artex artexpot attackers back exploits flaws hack honeypot"
-  },
-  {
-   "id": "b2ea951bbf45",
-   "url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-06T17:23:14.000Z",
-   "firstSeen": "2026-12-06T17:30:23.352Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "against automated cyberattacks defenses powered urges"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 210,
- "updated": "2026-12-20T15:50:37.663Z"
+ "count": 209,
+ "updated": "2026-12-20T17:34:30.871Z"
 }

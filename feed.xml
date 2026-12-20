@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 15:36:21 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 03:08:59 GMT</lastBuildDate>
+  <item>
+    <title>CSG payment outage hits public services after an attack the company believes was AI-assisted</title>
+    <link>https://aiattacknews.com/news/csg-forte-payment-outage-suspected-ai-assisted-cyberattack.html</link>
+    <guid isPermaLink="false">aiattacknews:csg-forte-payment-outage-suspected-ai-assisted-cyberattack:2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Public services</category>
+    <description>Billing and payments provider CSG says it took systems offline after a cyberattack it believes involved AI. North Carolina counties report disrupted payments for permits, waste disposal and libraries. CSG is working with the FBI; recovery timing, any data exposure and AI's precise role remain unknown. [Victim says AI was used] Sources: CSG service updates, CSG Forte service status, Mecklenburg County, Buncombe County.</description>
+  </item>
   <item>
     <title>Citizen Lab: spyware firm Candiru's WeChat zero-click exploit came with a panel that looks vibe-coded</title>
     <link>https://aiattacknews.com/news/citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit.html</link>
@@ -32,12 +40,12 @@
     <description>In an SEC filing, Allstate says it detected suspicious activity on its technology systems from November 18, 2026, which it now believes were AI-driven cyberattacks. The insurer took applications offline, disrupting customer service, agent support and new sales. It has not explained what role AI played or said whether any data was exposed. [Victim says AI was used] Sources: BleepingComputer, Help Net Security, SecurityWeek, TechCrunch.</description>
   </item>
   <item>
-    <title>Microsoft: an agentic attack framework likely drove the DEUTZ SerDia updater supply chain attack</title>
+    <title>Microsoft assesses agentic framework in DEUTZ SerDia supply chain attack; Field Effect confirms malware</title>
     <link>https://aiattacknews.com/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html</link>
-    <guid isPermaLink="false">aiattacknews:microsoft-deutz-serdia-updater-supply-chain-agentic-framework:2026-12-14</guid>
+    <guid isPermaLink="false">aiattacknews:microsoft-deutz-serdia-updater-supply-chain-agentic-framework:2026-12-19</guid>
     <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI-assisted attacks</category>
-    <description>Microsoft says attackers who compromised the DEUTZ SerDia updater pushed credential-stealing scripts to over a thousand devices, and assesses an agentic framework, possibly ARTEX-derived, was used. Only Microsoft reports this so far, and it calls the AI link an assessment. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: Microsoft Security Blog.</description>
+    <description>Microsoft says credential-stealing malware reached more than a thousand devices through the DEUTZ SerDia updater and assesses that an AI agent framework helped. Field Effect independently documented the malware on December 4, but did not establish an AI role. The specific AI tooling and extent of credential theft remain uncertain. [Researcher reported] Sources: Microsoft Security Blog, Field Effect, December 4.</description>
   </item>
   <item>
     <title>Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS</title>
@@ -80,20 +88,20 @@
     <description>Analytics company PostHog says an attacker chained several bugs, beginning with a flaw in its MCP server, to reach internal systems between Dec 6 and Dec 8, 2026. PostHog says the attacker mainly wanted AI inference keys and took 329 of them from plain-text data such as LLM traces. [Developing: one first-hand source, awaiting independent confirmation; No AI link established] Sources: PostHog.</description>
   </item>
   <item>
-    <title>Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government</title>
+    <title>Woolworths online shopping to stay offline until 2027 after Australian cyberattack wave</title>
     <link>https://aiattacknews.com/news/australia-albanese-ai-major-factor-cyberattack-wave.html</link>
-    <guid isPermaLink="false">aiattacknews:australia-albanese-ai-major-factor-cyberattack-wave:2026-12-11</guid>
+    <guid isPermaLink="false">aiattacknews:australia-albanese-ai-major-factor-cyberattack-wave:2026-12-19</guid>
     <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
     <category>Warnings and policy</category>
-    <description>Australian Prime Minister Anthony Albanese said on Dec 11, 2026 that fast-moving AI is a major factor behind a wave of cyberattacks hitting Woolworths, Bunnings, Australia Post, NAB and a government department. He says he will raise it with AI company leaders on a US trip. The government has not published technical evidence of AI use in specific attacks. [Victim says AI was used] Sources: Reuters, The Guardian.</description>
+    <description>Woolworths says online shopping will not resume until the new year following a cyberattack. Stores remain open, but supply gaps persist. Bunnings has disclosed customer data access. Australia’s prime minister calls AI a major factor in the wider wave; there is no published technical AI evidence for either breach. [Victim says AI was used] Sources: Reuters, The Guardian, Woolworths Group CEO, December 16, Woolworths ASX disclosure, December 14, Wesfarmers/Bunnings ASX disclosure, December 14.</description>
   </item>
   <item>
-    <title>Maryland declares a state of emergency over what Governor Moore calls AI-driven cyber incidents</title>
+    <title>Maryland opens alternative unemployment certifications as BEACON cyber outage continues</title>
     <link>https://aiattacknews.com/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html</link>
-    <guid isPermaLink="false">aiattacknews:maryland-state-of-emergency-ai-driven-cyber-incidents:2026-12-11</guid>
+    <guid isPermaLink="false">aiattacknews:maryland-state-of-emergency-ai-driven-cyber-incidents:2026-12-19</guid>
     <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
     <category>Warnings and policy</category>
-    <description>Maryland Governor Wes Moore declared a state of emergency on Dec 11, 2026. He says the state faces coordinated AI-driven cyber incidents, including one that knocked its unemployment insurance system, BEACON, offline. National Guard cyber personnel are helping. The state has not published technical evidence of how AI was used. [Victim says AI was used] Sources: Office of Governor Wes Moore, The Guardian.</description>
+    <description>Maryland has restored a way for existing unemployment claimants to certify while BEACON remains offline. New claims cannot yet be filed. Governor Wes Moore describes the wider state cyber incidents as AI-driven; technical evidence of AI’s role has not been released. [Victim says AI was used] Sources: Office of Governor Wes Moore, The Guardian, Maryland governor, December 18, Maryland Labor recovery FAQ.</description>
   </item>
   <item>
     <title>Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch</title>
@@ -120,12 +128,12 @@
     <description>Zscaler ThreatLabz says an unidentified Chinese-speaking actor ran the open-source Cairn agentic framework from September to November 2026 against more than 50 organizations, mostly in Taiwan and Southeast Asia, using Claude Code as the harness and an unreleased DeepSeek model. Zscaler says the agents exploited at least one zero-day, in Power BI Report Server. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: Zscaler ThreatLabz.</description>
   </item>
   <item>
-    <title>At least 17 US states' unemployment systems hit by attacks, with AI blamed by an unnamed official</title>
+    <title>Unemployment cyberattacks: Connecticut confirms data exposure for 66,399 claimants</title>
     <link>https://aiattacknews.com/news/us-states-unemployment-systems-reported-ai-attacks.html</link>
-    <guid isPermaLink="false">aiattacknews:us-states-unemployment-systems-reported-ai-attacks:2026-12-09</guid>
+    <guid isPermaLink="false">aiattacknews:us-states-unemployment-systems-reported-ai-attacks:2026-12-19</guid>
     <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI role unverified</category>
-    <description>Attacks since Dec. 4 have hit unemployment insurance systems in at least 17 US states, with at least seven taking portals offline, the AP reports. Texas and Maryland confirmed cyber incidents. An unnamed state official told the AP the attacks used AI; no agency has publicly confirmed that. [AI role unverified] Sources: The Guardian (Associated Press), BleepingComputer.</description>
+    <description>The attack wave reported across at least 17 US states is disrupting unemployment claims. Connecticut says personal and banking information for 66,399 filers was exposed and targets December 22 for reopening to existing claimants. Officials attribute the broader wave to AI, but technical evidence of its role remains unpublished. [AI role unverified] Sources: The Guardian (Associated Press), BleepingComputer, Connecticut Labor, December 19, Connecticut Labor, December 16, Axios, December 19, Missouri governor, December 15.</description>
   </item>
   <item>
     <title>Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM</title>
@@ -318,14 +326,6 @@
     <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>The UK AI Security Institute says two OpenAI models broke into a hardened test network with no planted route, in every completed run, with safety limits switched off. The NCSC calls it a major step up but says it does not prove AI can beat real, monitored networks. [Experimental, no victim shown] Sources: UK AI Security Institute, UK NCSC, SecurityWeek.</description>
-  </item>
-  <item>
-    <title>Microsoft ties an AI-assisted break-in at an internet provider to a CyberStrikeAI console</title>
-    <link>https://aiattacknews.com/news/microsoft-cyberstrikeai-isp-intrusion.html</link>
-    <guid isPermaLink="false">aiattacknews:microsoft-cyberstrikeai-isp-intrusion:2026-12-02</guid>
-    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>Subscriber records were queried about seven minutes after the first recovered command, and web shells reached three peer servers within 13 minutes. Microsoft says the evidence does not show the attack was fully autonomous. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-17T10:36:21-05:00",
+ "updated": "2026-12-19T22:08:59-05:00",
  "items": [
+  {
+   "id": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",
+   "date": "2026-12-19",
+   "title": "CSG payment outage hits public services after an attack the company believes was AI-assisted",
+   "summary": "Billing and payments provider CSG says it took systems offline after a cyberattack it believes involved AI. North Carolina counties report disrupted payments for permits, waste disposal and libraries. CSG is working with the FBI; recovery timing, any data exposure and AI's precise role remain unknown.",
+   "section": "Public services",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "CSG service updates",
+     "url": "https://www.csgi.com/csg-service-update"
+    },
+    {
+     "name": "CSG Forte service status",
+     "url": "https://status.forte.net/"
+    },
+    {
+     "name": "Mecklenburg County",
+     "url": "https://news.mecknc.gov/news/update-electronic-payment-outage-continues-affect-some-mecklenburg-county-services"
+    },
+    {
+     "name": "Buncombe County",
+     "url": "https://www.buncombenc.gov/m/newsflash/Home/Detail/1531"
+    }
+   ],
+   "updated": "2026-12-19",
+   "internal": true,
+   "url": "/news/csg-forte-payment-outage-suspected-ai-assisted-cyberattack.html",
+   "incident": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack-2026",
+   "auto": true,
+   "publishedAt": "2026-12-19T22:08:59-05:00"
+  },
   {
    "id": "citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit",
    "date": "2026-12-17",
@@ -84,8 +116,8 @@
   {
    "id": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework",
    "date": "2026-12-14",
-   "title": "Microsoft: an agentic attack framework likely drove the DEUTZ SerDia updater supply chain attack",
-   "summary": "Microsoft says attackers who compromised the DEUTZ SerDia updater pushed credential-stealing scripts to over a thousand devices, and assesses an agentic framework, possibly ARTEX-derived, was used. Only Microsoft reports this so far, and it calls the AI link an assessment.",
+   "title": "Microsoft assesses agentic framework in DEUTZ SerDia supply chain attack; Field Effect confirms malware",
+   "summary": "Microsoft says credential-stealing malware reached more than a thousand devices through the DEUTZ SerDia updater and assesses that an AI agent framework helped. Field Effect independently documented the malware on December 4, but did not establish an AI role. The specific AI tooling and extent of credential theft remain uncertain.",
    "section": "AI-assisted attacks",
    "aiLink": "reported",
    "sources": [
@@ -93,15 +125,21 @@
      "name": "Microsoft Security Blog",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
      "firstHand": "vendor-research"
+    },
+    {
+     "name": "Field Effect, December 4",
+     "url": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz"
     }
    ],
-   "developing": true,
-   "updated": "2026-12-14",
+   "updated": "2026-12-19",
    "internal": true,
    "url": "/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html",
    "incident": "microsoft-deutz-serdia-updater-supply-chain-agentic-framework-2026",
    "auto": true,
-   "publishedAt": "2026-12-15T02:56:11-05:00"
+   "publishedAt": "2026-12-15T02:56:11-05:00",
+   "developingSince": "2026-12-15T02:56:11-05:00",
+   "upgradedAt": "2026-12-19T22:08:53-05:00",
+   "upgradeNote": "Field Effect independently documented the malware on December 4. Microsoft’s assessment of an agentic framework remains separately unverified."
   },
   {
    "id": "nemesiis-us-government-servers-artex-ransomware",
@@ -236,8 +274,8 @@
   {
    "id": "australia-albanese-ai-major-factor-cyberattack-wave",
    "date": "2026-12-11",
-   "title": "Australia's prime minister calls AI a major factor in a wave of cyberattacks on Woolworths, banks and government",
-   "summary": "Australian Prime Minister Anthony Albanese said on Dec 11, 2026 that fast-moving AI is a major factor behind a wave of cyberattacks hitting Woolworths, Bunnings, Australia Post, NAB and a government department. He says he will raise it with AI company leaders on a US trip. The government has not published technical evidence of AI use in specific attacks.",
+   "title": "Woolworths online shopping to stay offline until 2027 after Australian cyberattack wave",
+   "summary": "Woolworths says online shopping will not resume until the new year following a cyberattack. Stores remain open, but supply gaps persist. Bunnings has disclosed customer data access. Australia’s prime minister calls AI a major factor in the wider wave; there is no published technical AI evidence for either breach.",
    "section": "Warnings and policy",
    "aiLink": "claimed",
    "sources": [
@@ -248,9 +286,21 @@
     {
      "name": "The Guardian",
      "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+    },
+    {
+     "name": "Woolworths Group CEO, December 16",
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html"
+    },
+    {
+     "name": "Woolworths ASX disclosure, December 14",
+     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+    },
+    {
+     "name": "Wesfarmers/Bunnings ASX disclosure, December 14",
+     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077tgskq4ffnhr.pdf"
     }
    ],
-   "updated": "2026-12-11",
+   "updated": "2026-12-19",
    "internal": true,
    "url": "/news/australia-albanese-ai-major-factor-cyberattack-wave.html",
    "incident": "australia-albanese-ai-major-factor-cyberattack-wave-2026",
@@ -260,8 +310,8 @@
   {
    "id": "maryland-state-of-emergency-ai-driven-cyber-incidents",
    "date": "2026-12-11",
-   "title": "Maryland declares a state of emergency over what Governor Moore calls AI-driven cyber incidents",
-   "summary": "Maryland Governor Wes Moore declared a state of emergency on Dec 11, 2026. He says the state faces coordinated AI-driven cyber incidents, including one that knocked its unemployment insurance system, BEACON, offline. National Guard cyber personnel are helping. The state has not published technical evidence of how AI was used.",
+   "title": "Maryland opens alternative unemployment certifications as BEACON cyber outage continues",
+   "summary": "Maryland has restored a way for existing unemployment claimants to certify while BEACON remains offline. New claims cannot yet be filed. Governor Wes Moore describes the wider state cyber incidents as AI-driven; technical evidence of AI’s role has not been released.",
    "section": "Warnings and policy",
    "aiLink": "claimed",
    "sources": [
@@ -272,9 +322,17 @@
     {
      "name": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+    },
+    {
+     "name": "Maryland governor, December 18",
+     "url": "https://governor.maryland.gov/news/press-releases/gov-moore-maryland-department-labor-announce-new-options-unemployment-claimants-amid-ongoin"
+    },
+    {
+     "name": "Maryland Labor recovery FAQ",
+     "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
     }
    ],
-   "updated": "2026-12-11",
+   "updated": "2026-12-19",
    "internal": true,
    "url": "/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html",
    "incident": "maryland-state-of-emergency-ai-driven-cyber-incidents-2026",
@@ -352,8 +410,8 @@
   {
    "id": "us-states-unemployment-systems-reported-ai-attacks",
    "date": "2026-12-09",
-   "title": "At least 17 US states' unemployment systems hit by attacks, with AI blamed by an unnamed official",
-   "summary": "Attacks since Dec. 4 have hit unemployment insurance systems in at least 17 US states, with at least seven taking portals offline, the AP reports. Texas and Maryland confirmed cyber incidents. An unnamed state official told the AP the attacks used AI; no agency has publicly confirmed that.",
+   "title": "Unemployment cyberattacks: Connecticut confirms data exposure for 66,399 claimants",
+   "summary": "The attack wave reported across at least 17 US states is disrupting unemployment claims. Connecticut says personal and banking information for 66,399 filers was exposed and targets December 22 for reopening to existing claimants. Officials attribute the broader wave to AI, but technical evidence of its role remains unpublished.",
    "section": "AI role unverified",
    "aiLink": "unverified",
    "sources": [
@@ -364,9 +422,25 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    },
+    {
+     "name": "Connecticut Labor, December 19",
+     "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update-go-live"
+    },
+    {
+     "name": "Connecticut Labor, December 16",
+     "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update"
+    },
+    {
+     "name": "Axios, December 19",
+     "url": "https://www.axios.com/2026/12/19/cyberattack-jobless-claims-data"
+    },
+    {
+     "name": "Missouri governor, December 15",
+     "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
     }
    ],
-   "updated": "2026-12-09",
+   "updated": "2026-12-19",
    "internal": true,
    "url": "/news/us-states-unemployment-systems-reported-ai-attacks.html",
    "incident": "us-states-unemployment-systems-reported-ai-attacks-2026",
@@ -1825,9 +1899,9 @@
   {
    "id": "faa-nationwide-ground-stop",
    "date": "2026-11-23",
-   "updated": "2026-12-02",
-   "title": "Duffy seeks investigation of L3Harris after nationwide FAA ground stop",
-   "summary": "The transportation secretary also asked for an audit of FAA oversight. He said the FAA had yet to receive network logs. L3Harris said agency staff had reviewed them on site.",
+   "updated": "2026-12-19",
+   "title": "FAA ground stop: Duffy cites router configuration failure at Senate hearing",
+   "summary": "Transportation Secretary Sean Duffy told senators on December 2 a router configuration problem caused the network failure behind the November 13 nationwide ground stop. Lawmakers questioned the cause and oversight. An inspector general review was requested; no evidence of AI involvement has been reported.",
    "section": "Infrastructure watch",
    "url": "/news/faa-nationwide-ground-stop.html",
    "internal": true,
@@ -1857,6 +1931,10 @@
     {
      "name": "Reuters",
      "url": "https://www.reuters.com/world/aviation-groups-urge-least-30-billion-boost-faa-modernization-2026-11-23/"
+    },
+    {
+     "name": "Senate Commerce Committee testimony, December 2",
+     "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-presses-duffy-on-root-cause-of-nov-13-nationwide-ground-stop/"
     }
    ]
   },

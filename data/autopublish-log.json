@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "id": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",
+   "at": "2026-12-19T22:08:59-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://www.csgi.com/csg-service-update",
+    "https://status.forte.net/",
+    "https://news.mecknc.gov/news/update-electronic-payment-outage-continues-affect-some-mecklenburg-county-services",
+    "https://www.buncombenc.gov/m/newsflash/Home/Detail/1531"
+   ]
+  },
+  {
    "id": "citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit",
    "at": "2026-12-17T10:36:21-05:00",
    "aiLink": "suspected",

@@ -4170,31 +4170,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "against automated cyberattacks defenses powered urges"
-  },
-  {
-   "id": "8c063fafacdd",
-   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration",
-   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-06T15:27:03.000Z",
-   "firstSeen": "2026-12-06T16:13:29.777Z",
-   "aiTerms": [
-    "openai",
-    "anthropic",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic cryptography immediate nonpublic openai presents public research their threat"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 211,
- "updated": "2026-12-20T09:11:11.135Z"
+ "count": 210,
+ "updated": "2026-12-20T15:50:37.663Z"
 }

@@ -4131,28 +4131,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent plan refused request something want"
-  },
-  {
-   "id": "e5d7161e0e1d",
-   "url": "https://bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-06T21:27:55.000Z",
-   "firstSeen": "2026-12-06T22:23:04.599Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "artex artexpot attackers back exploits flaws hack honeypot"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 209,
- "updated": "2026-12-20T17:34:30.871Z"
+ "count": 208,
+ "updated": "2026-12-20T21:40:51.132Z"
 }

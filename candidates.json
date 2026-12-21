@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b3426cdc98da",
+   "url": "https://helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud",
+   "title": "Why fake a customer when you can hijack a real one?",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T05:30:52.000Z",
+   "firstSeen": "2026-12-21T05:51:11.174Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "customer fake hijack real when"
+  },
+  {
    "id": "c8d7b5db443f",
    "url": "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
@@ -4090,50 +4109,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent changes exposure increase security workflow"
-  },
-  {
-   "id": "a8d91b3007ea",
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T05:42:14.000Z",
-   "firstSeen": "2026-12-07T09:20:58.873Z",
-   "aiTerms": [
-    "machine learning"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "apache critical patch planned rated submarine vulnerability warns with"
-  },
-  {
-   "id": "347e1eccf040",
-   "url": "https://helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection",
-   "title": "Want an AI agent to do something it refused? Put the request in its plan",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T05:30:09.000Z",
-   "firstSeen": "2026-12-07T06:15:26.824Z",
-   "aiTerms": [
-    "ai",
-    "chatbot",
-    "openai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent plan refused request something want"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 208,
- "updated": "2026-12-20T21:40:51.132Z"
+ "count": 207,
+ "updated": "2026-12-21T05:51:11.174Z"
 }

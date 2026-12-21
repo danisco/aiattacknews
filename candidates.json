@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "46150f97ea00",
+   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-21T22:15:05.000Z",
+   "firstSeen": "2026-12-21T22:27:12.684Z",
+   "aiTerms": [
+    "agentic",
+    "ai",
+    "llm"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against agentic agentic attack breaking defense frameworks lifecycle offensive tactical"
+  },
+  {
    "id": "bd1773861a44",
    "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene",
    "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
@@ -4206,6 +4227,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 212,
- "updated": "2026-12-21T21:12:19.189Z"
+ "count": 213,
+ "updated": "2026-12-21T22:27:12.684Z"
 }

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "e6a018775eab",
+   "url": "https://helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring",
+   "title": "Your compromised AI agent may look like a productive one",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T07:00:30.000Z",
+   "firstSeen": "2026-12-21T07:21:17.259Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent compromised like look productive your"
+  },
+  {
    "id": "6c6ca477c9f1",
    "url": "https://helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing",
    "title": "RedAmon: Open-source AI penetration testing",
@@ -4110,29 +4130,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cisos close skills"
-  },
-  {
-   "id": "f6acf93e7fb6",
-   "url": "https://helpnetsecurity.com/2026/12/07/ai-agent-workflow-security",
-   "title": "How workflow changes increase agent security exposure",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T07:00:40.000Z",
-   "firstSeen": "2026-12-07T09:20:58.873Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent changes exposure increase security workflow"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 208,
- "updated": "2026-12-21T06:36:39.326Z"
+ "updated": "2026-12-21T07:21:17.259Z"
 }

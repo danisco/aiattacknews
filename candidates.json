@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "bd1773861a44",
+   "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene",
+   "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T19:59:49.000Z",
+   "firstSeen": "2026-12-21T20:23:08.423Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack built mistakes powered real wave"
+  },
+  {
    "id": "e43d861a90e2",
    "url": "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
    "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
@@ -4205,6 +4226,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 212,
- "updated": "2026-12-21T19:10:56.278Z"
+ "count": 213,
+ "updated": "2026-12-21T20:23:08.423Z"
 }

@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "b6c94a5b4688945dd235016f23c034c1",
-   "lastModified": "Mon, 21 Dec 2026 21:02:56 GMT"
+   "etag": "0f897ab0aeb2f58c154a3ffecf571ce2",
+   "lastModified": "Mon, 21 Dec 2026 21:42:58 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,22 +37,22 @@
    "lastModified": "Mon, 21 Dec 2026 16:59:53 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 21 Dec 2026 19:25:12 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 21 Dec 2026 21:39:20 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"c6be81bc60dfa591dca09f241738bbd6\"",
    "lastModified": "Mon, 21 Dec 2026 20:37:13 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 21:12:21 GMT"
+   "lastModified": "Mon, 21 Dec 2026 21:51:00 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"7a1f3d0ce42b87a461f8921939a59d77\"",
-   "lastModified": "Mon, 21 Dec 2026 20:54:25 GMT"
+   "etag": "W/\"2d2984899f563dbe2330f65bd89dcc59\"",
+   "lastModified": "Mon, 21 Dec 2026 21:14:50 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"2940b4ebbd74037d6d77ea12c9d9599e\"",
-   "lastModified": "Mon, 21 Dec 2026 21:06:05 GMT"
+   "etag": "\"f6041934af340e4fa4c1a15039a3407c\"",
+   "lastModified": "Mon, 21 Dec 2026 21:44:38 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 21:07:46 GMT"
+   "lastModified": "Mon, 21 Dec 2026 21:47:09 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -111,8 +111,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"14dd-6632b02a08e56-gzip\"",
-   "lastModified": "Mon, 21 Dec 2026 20:50:39 GMT"
+   "etag": "\"14dd-6632b8b20bc4e-gzip\"",
+   "lastModified": "Mon, 21 Dec 2026 21:28:49 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

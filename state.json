@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "27574aa99d6e65a28d4d2773f59e8448",
-   "lastModified": "Mon, 21 Dec 2026 07:54:02 GMT"
+   "etag": "5ead646b8359f3edc3345660c29486b4",
+   "lastModified": "Mon, 21 Dec 2026 08:24:03 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,13 +32,13 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "W/\"222d3cf9bdb51d611b0461525cbf517d\"",
-   "lastModified": "Sun, 20 Dec 2026 11:00:00 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"e860e2813851d71468f8cc2f249528fc\"",
+   "lastModified": "Mon, 21 Dec 2026 08:26:39 GMT"
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 07:47:03 GMT"
+   "lastModified": "Mon, 21 Dec 2026 08:22:31 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 07:55:34 GMT"
+   "lastModified": "Mon, 21 Dec 2026 08:33:05 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -80,17 +80,17 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 304,
-   "etag": "W/\"c81a30dc106a6608242947bfd1bdc22a\"",
-   "lastModified": "Mon, 21 Dec 2026 06:49:45 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"348fed7c668944adbdd95c0f841b19ad\"",
+   "lastModified": "Mon, 21 Dec 2026 08:26:47 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 07:51:26 GMT"
+   "lastModified": "Mon, 21 Dec 2026 08:33:06 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 07:21:11 GMT"
+   "lastModified": "Mon, 21 Dec 2026 08:29:39 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -111,8 +111,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"14dd-6631fa835bad7-gzip\"",
-   "lastModified": "Mon, 21 Dec 2026 07:17:57 GMT"
+   "etag": "\"14dd-66320331e3f34-gzip\"",
+   "lastModified": "Mon, 21 Dec 2026 07:56:47 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

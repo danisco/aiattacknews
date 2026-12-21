@@ -4110,29 +4110,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "ahead boss complex cyber disruption warns"
-  },
-  {
-   "id": "c98abe70fa3c",
-   "url": "https://csoonline.com/article/4257009/how-cisos-can-close-the-ai-skills-gap.html",
-   "title": "How CISOs can close the AI skills gap",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T08:27:58.000Z",
-   "firstSeen": "2026-12-07T09:20:58.873Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cisos close skills"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 208,
- "updated": "2026-12-21T07:21:17.259Z"
+ "count": 207,
+ "updated": "2026-12-21T08:33:03.631Z"
 }

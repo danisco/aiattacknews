@@ -21,6 +21,26 @@
    "titleKey": "could cyber defense impose nadella permanent warns"
   },
   {
+   "id": "5d21b2cf1a70",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T11:30:00.000Z",
+   "firstSeen": "2026-12-21T12:36:26.770Z",
+   "aiTerms": [
+    "ai",
+    "anthropic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "deadlines five migration needs post quantum your"
+  },
+  {
    "id": "8ba4d2415cf9",
    "url": "https://csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
    "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
@@ -4110,51 +4130,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assistants bills catch google previews running tool your"
-  },
-  {
-   "id": "2f1f12f8b6d5",
-   "url": "https://csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html",
-   "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T12:08:05.000Z",
-   "firstSeen": "2026-12-07T12:20:53.684Z",
-   "aiTerms": [
-    "ai",
-    "openai",
-    "anthropic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "accelerate clock cryptography labs post quantum shift starts ticking"
-  },
-  {
-   "id": "2cf095239ef8",
-   "url": "https://helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing",
-   "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T11:55:53.000Z",
-   "firstSeen": "2026-12-07T12:20:53.684Z",
-   "aiTerms": [
-    "anthropic",
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents anthropic digital escaping sandboxes tests their tripwires"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 209,
- "updated": "2026-12-21T11:51:37.512Z"
+ "count": 208,
+ "updated": "2026-12-21T12:36:26.770Z"
 }

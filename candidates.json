@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "7d1442c8af32",
+   "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report",
+   "title": "21st December– Threat Intelligence Report",
+   "source": "Check Point Research",
+   "sourceId": "checkpoint-research",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-21T17:23:50.000Z",
+   "firstSeen": "2026-12-21T17:50:09.327Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "21st december intelligence report threat"
+  },
+  {
    "id": "fd12e89d690d",
    "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax",
    "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
@@ -4144,31 +4163,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "actions attacks automate first later response review"
-  },
-  {
-   "id": "d045c31613bf",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T17:50:04.000Z",
-   "firstSeen": "2026-12-07T19:50:36.892Z",
-   "aiTerms": [
-    "ai",
-    "large language model",
-    "llm",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "about apereo assisted breaches hacker secrets servers steals"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 210,
- "updated": "2026-12-21T16:42:04.531Z"
+ "updated": "2026-12-21T17:50:09.327Z"
 }

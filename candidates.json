@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "6c6ca477c9f1",
+   "url": "https://helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing",
+   "title": "RedAmon: Open-source AI penetration testing",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T06:30:56.000Z",
+   "firstSeen": "2026-12-21T06:36:39.326Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "claude"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "open penetration redamon source testing"
+  },
+  {
    "id": "b3426cdc98da",
    "url": "https://helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud",
    "title": "Why fake a customer when you can hijack a real one?",
@@ -4112,6 +4133,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 207,
- "updated": "2026-12-21T05:51:11.174Z"
+ "count": 208,
+ "updated": "2026-12-21T06:36:39.326Z"
 }

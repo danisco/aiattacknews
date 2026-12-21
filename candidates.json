@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "fd12e89d690d",
+   "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax",
+   "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T15:53:57.000Z",
+   "firstSeen": "2026-12-21T16:03:29.830Z",
+   "aiTerms": [
+    "agentic",
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "becoming cyber defense microsoft nadella permanent says world"
+  },
+  {
+   "id": "2bfa370fefb6",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T15:10:41.000Z",
+   "firstSeen": "2026-12-21T16:03:29.830Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "click guessing hack microsoft more passcode recap redis spoofing wechat"
+  },
+  {
    "id": "372b5330e654",
    "url": "https://helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks",
    "title": "China-linked attackers used AI agents to target nearly 300 organizations",
@@ -2976,6 +3016,25 @@
    "titleKey": "adds agentic conversational incident investigation itrs"
   },
   {
+   "id": "fdca1ea5502c",
+   "url": "https://eset.com/blog/en/research/predictions-2027",
+   "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
+   "source": "ESET WeLiveSecurity",
+   "sourceId": "eset",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-10T13:37:53.000Z",
+   "firstSeen": "2026-12-21T16:03:29.830Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 ball crystal cybersecurity glimpse into predictions"
+  },
+  {
    "id": "dfa978de5d08",
    "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
    "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
@@ -3075,6 +3134,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent attack captchas coding fake hackers into opencode tool turn using"
+  },
+  {
+   "id": "047a7421f2ff",
+   "url": "https://eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses",
+   "title": "Shadow AI: When employees become the IT department",
+   "source": "ESET WeLiveSecurity",
+   "sourceId": "eset",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-10T10:00:00.000Z",
+   "firstSeen": "2026-12-21T16:03:29.830Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "become department employees shadow when"
   },
   {
    "id": "c747251cabd2",
@@ -4111,6 +4189,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 207,
- "updated": "2026-12-21T14:57:45.142Z"
+ "count": 211,
+ "updated": "2026-12-21T16:03:29.830Z"
 }

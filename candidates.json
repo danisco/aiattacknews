@@ -4166,29 +4166,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "about apereo assisted breaches hacker secrets servers steals"
-  },
-  {
-   "id": "2859342fb0ce",
-   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T16:12:42.000Z",
-   "firstSeen": "2026-12-07T17:14:43.562Z",
-   "aiTerms": [
-    "ai",
-    "mcp servers"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks exchange exploit fake iphone kits more powered recap servers"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 211,
- "updated": "2026-12-21T16:03:29.830Z"
+ "count": 210,
+ "updated": "2026-12-21T16:42:04.531Z"
 }

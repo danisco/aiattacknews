@@ -4128,28 +4128,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "apereo experienced hacker hacks hard open show source tools with"
-  },
-  {
-   "id": "138887a2efe2",
-   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T13:44:30.000Z",
-   "firstSeen": "2026-12-07T15:23:40.808Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attackers close detection driven exploiting"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 209,
- "updated": "2026-12-21T13:13:10.505Z"
+ "count": 208,
+ "updated": "2026-12-21T13:49:01.370Z"
 }

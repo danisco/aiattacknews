@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "507de65f377d9ff22b29e3891d3153ac",
-   "lastModified": "Mon, 21 Dec 2026 14:56:28 GMT"
+   "etag": "104125880fe280cfe043e874daf12ba1",
+   "lastModified": "Mon, 21 Dec 2026 15:28:25 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,8 +37,8 @@
    "lastModified": "Mon, 21 Dec 2026 14:15:39 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 21 Dec 2026 13:39:03 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 21 Dec 2026 15:27:05 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 14:57:47 GMT"
+   "lastModified": "Mon, 21 Dec 2026 15:29:02 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"99680ae14517622455ca836548236f3f\"",
-   "lastModified": "Mon, 21 Dec 2026 14:56:46 GMT"
+   "etag": "W/\"ecec98a4dc3e35824405c075afe52570\"",
+   "lastModified": "Mon, 21 Dec 2026 15:19:04 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -65,31 +65,31 @@
    "lastModified": "Fri, 18 Dec 2026 19:40:08 GMT"
   },
   "talos": {
-   "lastStatus": 304,
-   "etag": "W/\"9035b-RmRgaITLSJlK/CPy6L5mq5F03Ds\""
+   "lastStatus": 200,
+   "etag": "W/\"9035b-Ei9hBitdHMiaPq2qUpIqfWNPtwI\""
   },
   "eset": {
    "lastStatus": 200
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"667b1f0ba5f2b7651629e10c61d0e594\"",
-   "lastModified": "Mon, 21 Dec 2026 14:41:07 GMT"
+   "etag": "\"3a8cb32dafb7b54d0e952f4aee051be1\"",
+   "lastModified": "Mon, 21 Dec 2026 15:19:24 GMT"
   },
   "wired-security": {
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 304,
-   "etag": "W/\"84fcae13d822ce1735110acf0b1a7e63\"",
-   "lastModified": "Mon, 21 Dec 2026 12:16:05 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"22ca0427b080e4ef544f66b1cf0cd706\"",
+   "lastModified": "Mon, 21 Dec 2026 15:09:30 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 14:54:03 GMT"
+   "lastModified": "Mon, 21 Dec 2026 15:29:03 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Mon, 21 Dec 2026 14:34:58 GMT"
   },
   "infosecurity-magazine": {

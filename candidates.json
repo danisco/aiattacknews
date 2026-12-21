@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b88e6503bb2d",
+   "url": "https://darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T11:05:15.000Z",
+   "firstSeen": "2026-12-21T11:11:48.654Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 cybersecurity double edged impact risks turner"
+  },
+  {
    "id": "e6a018775eab",
    "url": "https://helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring",
    "title": "Your compromised AI agent may look like a productive one",
@@ -4071,29 +4090,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents anthropic digital escaping sandboxes tests their tripwires"
-  },
-  {
-   "id": "188447178aba",
-   "url": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift",
-   "title": "The FBI wants machine-speed defense. Can you trust the machine?",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T11:00:00.000Z",
-   "firstSeen": "2026-12-07T12:20:53.684Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "defense machine machine speed trust wants"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 206,
- "updated": "2026-12-21T10:39:04.639Z"
+ "updated": "2026-12-21T11:11:48.654Z"
 }

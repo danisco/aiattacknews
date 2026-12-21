@@ -12,17 +12,17 @@
    "lastModified": "Fri, 18 Dec 2026 19:46:52 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 304,
-   "etag": "W/\"1797612144\"",
-   "lastModified": "Fri, 18 Dec 2026 16:42:24 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"1797848047\"",
+   "lastModified": "Mon, 21 Dec 2026 10:14:07 GMT"
   },
   "fbi-ic3": {
    "lastStatus": 200
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "6cb3b0995e679661ebd779bcee8f49bb",
-   "lastModified": "Mon, 21 Dec 2026 09:54:24 GMT"
+   "etag": "57655b10e2948c2dbaa8ca0806337888",
+   "lastModified": "Mon, 21 Dec 2026 10:34:25 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -33,12 +33,12 @@
   },
   "securityweek": {
    "lastStatus": 200,
-   "etag": "W/\"de34abdae0676f3206c2a1365a37d958\"",
-   "lastModified": "Mon, 21 Dec 2026 09:50:35 GMT"
+   "etag": "W/\"6e8e37c9a81980e95bae62c79f0da6d5\"",
+   "lastModified": "Mon, 21 Dec 2026 10:26:22 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 21 Dec 2026 08:22:31 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 21 Dec 2026 10:32:09 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 09:57:27 GMT"
+   "lastModified": "Mon, 21 Dec 2026 10:39:06 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -80,28 +80,28 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"34a6d1b3cd7032c379b00527f858311a\"",
    "lastModified": "Mon, 21 Dec 2026 09:37:44 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 09:53:34 GMT"
+   "lastModified": "Mon, 21 Dec 2026 10:36:07 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 21 Dec 2026 08:38:01 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 21 Dec 2026 10:39:02 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 304,
-   "etag": "W/\"8948e770720f5ba2a9248006070be766\"",
-   "lastModified": "Fri, 18 Dec 2026 14:53:30 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"0c574bfd8c78b42b2f1b041523df9605\"",
+   "lastModified": "Mon, 21 Dec 2026 10:00:34 GMT"
   },
   "checkpoint-research": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"12ca22c8508ee9c6ab4f7c21d62ffe25\"",
    "lastModified": "Mon, 21 Dec 2026 09:07:28 GMT"
   },
@@ -110,9 +110,9 @@
    "etag": "W/\"f79e27a4a9581e1e5bad9d22d8308419\""
   },
   "crowdstrike": {
-   "lastStatus": 304,
-   "etag": "\"14dd-66320331e3f34-gzip\"",
-   "lastModified": "Mon, 21 Dec 2026 07:56:47 GMT"
+   "lastStatus": 200,
+   "etag": "\"14dd-663222c478a97-gzip\"",
+   "lastModified": "Mon, 21 Dec 2026 10:18:03 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

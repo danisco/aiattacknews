@@ -4091,28 +4091,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "defense machine machine speed trust wants"
-  },
-  {
-   "id": "32930b5e3002",
-   "url": "https://infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber",
-   "title": "MI6 Boss Warns of “Complex Cyber Disruption Ahead”",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-07T10:00:00.000Z",
-   "firstSeen": "2026-12-07T12:20:53.684Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "ahead boss complex cyber disruption warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 207,
- "updated": "2026-12-21T08:33:03.631Z"
+ "count": 206,
+ "updated": "2026-12-21T10:39:04.639Z"
 }

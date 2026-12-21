@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "372b5330e654",
+   "url": "https://helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks",
+   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T14:34:12.000Z",
+   "firstSeen": "2026-12-21T14:57:45.142Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents attackers china linked nearly organizations target used"
+  },
+  {
    "id": "b72223bc0a61",
    "url": "https://securityweek.com/2026-the-year-cybersecurity-changed-speed",
    "title": "2026: The Year Cybersecurity Changed Speed",
@@ -4091,6 +4111,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 206,
- "updated": "2026-12-21T14:29:51.705Z"
+ "count": 207,
+ "updated": "2026-12-21T14:57:45.142Z"
 }

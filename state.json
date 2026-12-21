@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "06fdf0c081f222b7630600fc918de7d3",
-   "lastModified": "Mon, 21 Dec 2026 14:26:28 GMT"
+   "etag": "507de65f377d9ff22b29e3891d3153ac",
+   "lastModified": "Mon, 21 Dec 2026 14:56:28 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,7 +32,7 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"0c7d76d575918ba2fd7c2a540817deba\"",
    "lastModified": "Mon, 21 Dec 2026 14:15:39 GMT"
   },
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 14:29:53 GMT"
+   "lastModified": "Mon, 21 Dec 2026 14:57:47 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 304,
-   "etag": "W/\"c31b65db41e979524fbcbdcd8b78818b\"",
-   "lastModified": "Mon, 21 Dec 2026 01:00:08 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"99680ae14517622455ca836548236f3f\"",
+   "lastModified": "Mon, 21 Dec 2026 14:56:46 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"986885073ce8d1ff8962f654dc784b61\"",
-   "lastModified": "Mon, 21 Dec 2026 13:27:25 GMT"
+   "etag": "\"667b1f0ba5f2b7651629e10c61d0e594\"",
+   "lastModified": "Mon, 21 Dec 2026 14:41:07 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,11 +86,11 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Mon, 21 Dec 2026 14:28:53 GMT"
+   "lastModified": "Mon, 21 Dec 2026 14:54:03 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 304,
-   "lastModified": "Mon, 21 Dec 2026 13:05:07 GMT"
+   "lastStatus": 200,
+   "lastModified": "Mon, 21 Dec 2026 14:34:58 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -110,7 +110,7 @@
    "etag": "W/\"f79e27a4a9581e1e5bad9d22d8308419\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"14dd-6632577677860-gzip\"",
    "lastModified": "Mon, 21 Dec 2026 14:13:48 GMT"
   },

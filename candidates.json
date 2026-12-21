@@ -1,6 +1,68 @@
 {
  "items": [
   {
+   "id": "e95632808502",
+   "url": "https://csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html",
+   "title": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T11:50:49.000Z",
+   "firstSeen": "2026-12-21T11:51:37.512Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "could cyber defense impose nadella permanent warns"
+  },
+  {
+   "id": "8ba4d2415cf9",
+   "url": "https://csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
+   "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T11:25:33.000Z",
+   "firstSeen": "2026-12-21T11:51:37.512Z",
+   "aiTerms": [
+    "ai",
+    "openai",
+    "anthropic",
+    "claude",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "bing developers fake installers official outrank putting risk sites tool"
+  },
+  {
+   "id": "70218235729c",
+   "url": "https://darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-21T11:14:11.000Z",
+   "firstSeen": "2026-12-21T11:51:37.512Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyber driven lanowitz offensive resilience security theresa"
+  },
+  {
    "id": "b88e6503bb2d",
    "url": "https://darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
    "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
@@ -4093,6 +4155,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 206,
- "updated": "2026-12-21T11:11:48.654Z"
+ "count": 209,
+ "updated": "2026-12-21T11:51:37.512Z"
 }

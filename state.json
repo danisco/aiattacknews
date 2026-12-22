@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "f2917cc6be3021c070f345c0fc4ab000",
-   "lastModified": "Tue, 22 Dec 2026 14:02:26 GMT"
+   "etag": "98f4da28ba0ded2c85c01c9bc796e047",
+   "lastModified": "Tue, 22 Dec 2026 14:32:27 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -33,11 +33,11 @@
   },
   "securityweek": {
    "lastStatus": 200,
-   "etag": "\"68c7d741f85684a597b88dbb223019c0\"",
-   "lastModified": "Tue, 22 Dec 2026 13:47:32 GMT"
+   "etag": "W/\"9a384552e3db5e0cbd897d45a45dad0e\"",
+   "lastModified": "Tue, 22 Dec 2026 14:30:00 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Tue, 22 Dec 2026 14:01:55 GMT"
   },
   "cyberscoop": {
@@ -47,10 +47,10 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 14:06:35 GMT"
+   "lastModified": "Tue, 22 Dec 2026 14:37:21 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"4537882f61e79088f6c7ff4ebda3ca56\"",
    "lastModified": "Tue, 22 Dec 2026 13:33:24 GMT"
   },
@@ -73,24 +73,24 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"2b5354a1968e0ff17a60fed2a3b6af9b\"",
-   "lastModified": "Tue, 22 Dec 2026 13:11:03 GMT"
+   "etag": "\"437796731736359a8b6cf8cf32e246b9\"",
+   "lastModified": "Tue, 22 Dec 2026 14:12:21 GMT"
   },
   "wired-security": {
    "lastStatus": 200
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"d4fa8cec08844d9f5c4a8a59f7dedbb1\"",
-   "lastModified": "Tue, 22 Dec 2026 14:06:16 GMT"
+   "etag": "W/\"cdb6915efcb7399d21b1c80610cad2e8\"",
+   "lastModified": "Tue, 22 Dec 2026 14:27:41 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 14:06:03 GMT"
+   "lastModified": "Tue, 22 Dec 2026 14:34:18 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 13:49:45 GMT"
+   "lastModified": "Tue, 22 Dec 2026 14:34:10 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200

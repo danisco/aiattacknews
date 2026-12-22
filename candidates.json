@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "be17c5aced01",
+   "url": "https://helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response",
+   "title": "Abstract introduces real-time detection and response for AI-driven threats",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T14:34:10.000Z",
+   "firstSeen": "2026-12-22T14:37:19.602Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "abstract detection driven introduces real response threats time"
+  },
+  {
    "id": "a38c8cc31581",
    "url": "https://infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills",
    "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
@@ -4481,6 +4501,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-22T14:06:33.290Z"
+ "count": 226,
+ "updated": "2026-12-22T14:37:19.602Z"
 }

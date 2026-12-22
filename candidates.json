@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "abccb1d5f0ad",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T02:28:11.000Z",
+   "firstSeen": "2026-12-22T03:29:51.145Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "3429 abuse assisted campaign credential ivanti links microsoft storm suspected"
+  },
+  {
    "id": "b8f2e7b99065",
    "url": "https://csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
    "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
@@ -4250,6 +4270,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 214,
- "updated": "2026-12-22T00:42:13.774Z"
+ "count": 215,
+ "updated": "2026-12-22T03:29:51.145Z"
 }

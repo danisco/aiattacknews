@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "a38c8cc31581",
+   "url": "https://infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills",
+   "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T14:00:00.000Z",
+   "firstSeen": "2026-12-22T14:06:33.290Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent fake infostealer push skills thousands windows"
+  },
+  {
+   "id": "0a4ea2ff4014",
+   "url": "https://securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T13:47:29.000Z",
+   "firstSeen": "2026-12-22T14:06:33.290Z",
+   "aiTerms": [
+    "openai",
+    "gpt-6",
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code cyber finds flaws openai patches source without"
+  },
+  {
    "id": "603d3ea923a1",
    "url": "https://helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs",
    "title": "Microsoft CEO warns AI could drive up the price of staying safe",
@@ -4437,28 +4478,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agricultural cyberattacks cybersecurity food hacks refrigeration supply"
-  },
-  {
-   "id": "1271f3280534",
-   "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
-   "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T13:58:00.000Z",
-   "firstSeen": "2026-12-08T14:20:16.812Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after cobalt driven fortra incident licenses revokes security strike"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-22T13:32:47.078Z"
+ "count": 225,
+ "updated": "2026-12-22T14:06:33.290Z"
 }

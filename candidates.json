@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "f9a013bff0d6",
+   "url": "https://helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026",
+   "title": "Cybersecurity jobs available right now: December 22, 2026",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T05:00:03.000Z",
+   "firstSeen": "2026-12-22T05:10:32.961Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 available cybersecurity december jobs right"
+  },
+  {
    "id": "abccb1d5f0ad",
    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
@@ -4268,28 +4287,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "advance autonomous crowdstrike cyber cylab defense partners science with"
-  },
-  {
-   "id": "795e55418cf2",
-   "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning",
-   "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T05:00:00.000Z",
-   "firstSeen": "2026-12-08T05:13:28.663Z",
-   "aiTerms": [
-    "machine learning"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "alerts debuts learning machine meta powered scam whatsapp"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 216,
- "updated": "2026-12-22T04:03:35.865Z"
+ "updated": "2026-12-22T05:10:32.961Z"
 }

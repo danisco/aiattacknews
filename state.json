@@ -21,33 +21,33 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "fff5ad574bdef01525df1aac3a9fa8e7",
-   "lastModified": "Tue, 22 Dec 2026 10:37:00 GMT"
+   "etag": "ebb1e242929050ae328d8082142f4a55",
+   "lastModified": "Tue, 22 Dec 2026 11:11:32 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 09:48:42 GMT"
+   "lastModified": "Tue, 22 Dec 2026 10:54:15 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "\"605e789c38ae46d0f0a7adcc71ee88f7\"",
-   "lastModified": "Tue, 22 Dec 2026 09:44:49 GMT"
+   "lastStatus": 200,
+   "etag": "\"da0b5380c0586f8298a18638c91e4026\"",
+   "lastModified": "Tue, 22 Dec 2026 10:50:30 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Tue, 22 Dec 2026 10:40:28 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 304,
-   "etag": "W/\"a1386529cfa84b81e87c21d46d733c60\"",
-   "lastModified": "Mon, 21 Dec 2026 22:03:56 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"1ac49e56632cd640f394a05fc02e448e\"",
+   "lastModified": "Tue, 22 Dec 2026 11:00:09 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 10:44:13 GMT"
+   "lastModified": "Tue, 22 Dec 2026 11:19:22 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -81,22 +81,22 @@
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"b851b0978438989fa7777761026761a5\"",
-   "lastModified": "Tue, 22 Dec 2026 10:36:32 GMT"
+   "etag": "W/\"9a39ca664a4b7f440685eb04507c1243\"",
+   "lastModified": "Tue, 22 Dec 2026 11:15:43 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 10:41:32 GMT"
+   "lastModified": "Tue, 22 Dec 2026 11:17:00 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 304,
-   "lastModified": "Tue, 22 Dec 2026 09:38:58 GMT"
+   "lastStatus": 200,
+   "lastModified": "Tue, 22 Dec 2026 10:56:05 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"a6b7059b184aa61a882673b2ac25cf3f\"",
    "lastModified": "Tue, 22 Dec 2026 10:36:02 GMT"
   },

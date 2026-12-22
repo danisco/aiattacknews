@@ -1,6 +1,65 @@
 {
  "items": [
   {
+   "id": "c1fdfe0d7aed",
+   "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T11:11:31.000Z",
+   "firstSeen": "2026-12-22T11:19:20.028Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after cloud cyberattack down driven itsm ivanti services shuts"
+  },
+  {
+   "id": "ab5f10484db7",
+   "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed",
+   "title": "Beijing is recruiting the engineers behind American AI",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T11:00:00.000Z",
+   "firstSeen": "2026-12-22T11:19:20.028Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "american behind beijing engineers recruiting"
+  },
+  {
+   "id": "ea414bfd9c94",
+   "url": "https://securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T10:50:26.000Z",
+   "firstSeen": "2026-12-22T11:19:20.028Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyber defense labs microsoft nadella pricing satya takes"
+  },
+  {
    "id": "7f18dc0b5d93",
    "url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
    "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
@@ -4351,6 +4410,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-22T10:12:34.987Z"
+ "count": 222,
+ "updated": "2026-12-22T11:19:20.028Z"
 }

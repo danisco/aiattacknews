@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "603d3ea923a1",
+   "url": "https://helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs",
+   "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T12:27:55.000Z",
+   "firstSeen": "2026-12-22T12:56:15.229Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "could drive microsoft price safe staying warns"
+  },
+  {
    "id": "c13c539a8623",
    "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
    "title": "AI agents used in hacking campaign targeting US, European defense industries",
@@ -4456,28 +4476,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after cobalt current cyberattack driven fortra keys license reported revokes strike"
-  },
-  {
-   "id": "790414631327",
-   "url": "https://helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident",
-   "title": "Cobalt Strike licenses revoked by Fortra after security incident",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T12:29:35.000Z",
-   "firstSeen": "2026-12-08T13:21:03.535Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after cobalt fortra incident licenses revoked security strike"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 225,
- "updated": "2026-12-22T12:24:31.563Z"
+ "updated": "2026-12-22T12:56:15.229Z"
 }

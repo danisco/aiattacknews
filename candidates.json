@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "b2b810f735bc",
+   "url": "https://helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities",
+   "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T07:17:13.000Z",
+   "firstSeen": "2026-12-22T07:55:03.222Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "behind best closed hacking just models months ones open weight"
+  },
+  {
+   "id": "3ba3970125b9",
+   "url": "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T07:06:58.000Z",
+   "firstSeen": "2026-12-22T07:55:03.222Z",
+   "aiTerms": [
+    "openai",
+    "gpt-6"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "apple attack highly linked resolves targeted zero"
+  },
+  {
    "id": "92b51123c084",
    "url": "https://helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security",
    "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
@@ -4248,47 +4288,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2026 attacks test website what your"
-  },
-  {
-   "id": "ce2dbcb0d7c8",
-   "url": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack",
-   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T07:36:09.000Z",
-   "firstSeen": "2026-12-08T09:17:31.358Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after cobalt cyberattack fortra keys license revokes strike"
-  },
-  {
-   "id": "ac3925415c02",
-   "url": "https://helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities",
-   "title": "AI vulnerability discovery runs inside the Windows build pipeline",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T07:30:59.000Z",
-   "firstSeen": "2026-12-08T09:17:31.358Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "build discovery inside pipeline runs vulnerability windows"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 216,
- "updated": "2026-12-22T07:09:47.468Z"
+ "updated": "2026-12-22T07:55:03.222Z"
 }

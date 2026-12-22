@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "9d1d6f01e358732ced69d3d1fab8531d",
-   "lastModified": "Tue, 22 Dec 2026 23:02:08 GMT"
+   "etag": "202f1313a55e8acac690215e1411fac6",
+   "lastModified": "Tue, 22 Dec 2026 23:52:10 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,8 +37,8 @@
    "lastModified": "Tue, 22 Dec 2026 16:33:55 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Tue, 22 Dec 2026 22:27:30 GMT"
+   "lastStatus": 200,
+   "lastModified": "Tue, 22 Dec 2026 23:39:54 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 23:09:16 GMT"
+   "lastModified": "Tue, 22 Dec 2026 23:57:09 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -60,7 +60,7 @@
    "lastModified": "Tue, 22 Dec 2026 17:38:35 GMT"
   },
   "unit42": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"9cafbed39b4fba866cd8feeaefcfbffe-gzip\"",
    "lastModified": "Tue, 22 Dec 2026 23:00:48 GMT"
   },
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"c8594c04f75667bf631d56953986b148\"",
-   "lastModified": "Tue, 22 Dec 2026 22:30:19 GMT"
+   "etag": "\"a1bdb908a33253ce5d993ce4577e3ada\"",
+   "lastModified": "Tue, 22 Dec 2026 23:14:44 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 23:05:16 GMT"
+   "lastModified": "Tue, 22 Dec 2026 23:55:25 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -110,13 +110,13 @@
    "etag": "W/\"19f04a58a139c4b3337366d40e9c1aaa\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"14dd-66340b70842e0-gzip\"",
    "lastModified": "Tue, 22 Dec 2026 22:44:20 GMT"
   },
   "jfrog": {
    "lastStatus": 200,
-   "etag": "W/\"d5126fa74976d2c2a1986e25c79937482687ce5c\"",
+   "etag": "W/\"356c02375ed471d9f3d15c250dc9f3f559ab1066\"",
    "lastModified": "Wed, 16 Dec 2026 22:31:03 GMT"
   }
  }

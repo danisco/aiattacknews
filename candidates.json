@@ -326,6 +326,25 @@
    "titleKey": "deepseek exploitgym lifts mopmonk score security tophant"
   },
   {
+   "id": "ff1cb09d6c1a",
+   "url": "https://cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "source": "CISA advisories",
+   "sourceId": "cisa-advisories",
+   "official": true,
+   "vendor": false,
+   "published": "2026-12-22T12:00:00.000Z",
+   "firstSeen": "2026-12-22T20:52:31.302Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "high",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adds catalog cisa exploited known vulnerabilities"
+  },
+  {
    "id": "aabaa319d6fe",
    "url": "https://helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6",
    "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
@@ -4583,6 +4602,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 230,
- "updated": "2026-12-22T20:21:43.207Z"
+ "count": 231,
+ "updated": "2026-12-22T20:52:31.302Z"
 }

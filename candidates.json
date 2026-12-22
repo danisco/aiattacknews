@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "1992767b8a8c",
+   "url": "https://csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+   "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T17:01:17.000Z",
+   "firstSeen": "2026-12-22T17:21:17.148Z",
+   "aiTerms": [
+    "ai",
+    "claude",
+    "gemini",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents github hulud like shai targeting worm"
+  },
+  {
    "id": "d397d73a6353",
    "url": "https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -4501,48 +4523,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "ahead behind chiefs cisos confirmation cyber davies former kirsten rally vote"
-  },
-  {
-   "id": "2da8441cf1ff",
-   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T16:41:03.000Z",
-   "firstSeen": "2026-12-08T19:19:43.197Z",
-   "aiTerms": [
-    "ai",
-    "prompt injection"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents coding entire handing into over repositories trick websites"
-  },
-  {
-   "id": "968112973c61",
-   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
-   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T16:41:00.000Z",
-   "firstSeen": "2026-12-08T16:55:56.857Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "a16z crypto cybersecurity from fundamental problem raised solve thrive wunderkind"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-22T16:39:42.192Z"
+ "count": 227,
+ "updated": "2026-12-22T17:21:17.148Z"
 }

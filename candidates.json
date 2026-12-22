@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "c13c539a8623",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T12:19:00.000Z",
+   "firstSeen": "2026-12-22T12:24:31.563Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents campaign defense european hacking industries targeting used"
+  },
+  {
+   "id": "abbd6aa30986",
+   "url": "https://csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html",
+   "title": "Malicious GitHub pull requests expose secrets without a single code merge",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T12:13:17.000Z",
+   "firstSeen": "2026-12-22T12:24:31.563Z",
+   "aiTerms": [
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code expose github malicious merge pull requests secrets single without"
+  },
+  {
+   "id": "8823f98bd34d",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T12:01:04.000Z",
+   "firstSeen": "2026-12-22T12:24:31.563Z",
+   "aiTerms": [
+    "anthropic",
+    "openai",
+    "ai",
+    "artificial intelligence",
+    "gemini",
+    "claude"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic capabilities cyber launch models offensive openai stronger with"
+  },
+  {
+   "id": "1d74cd32766a",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T12:00:00.000Z",
+   "firstSeen": "2026-12-22T12:24:31.563Z",
+   "aiTerms": [
+    "llm",
+    "deepseek",
+    "ai",
+    "large language model"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "deepseek exploitgym lifts mopmonk score security tophant"
+  },
+  {
    "id": "aabaa319d6fe",
    "url": "https://helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6",
    "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
@@ -4391,29 +4475,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after cobalt fortra incident licenses revoked security strike"
-  },
-  {
-   "id": "d410b84f7ecc",
-   "url": "https://infosecurity-magazine.com/news/attacker-ai-target-companies-via",
-   "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T12:15:00.000Z",
-   "firstSeen": "2026-12-08T12:15:58.897Z",
-   "aiTerms": [
-    "ai",
-    "large language models"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacker companies open sign single source target three tool uses"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-22T11:50:27.550Z"
+ "count": 225,
+ "updated": "2026-12-22T12:24:31.563Z"
 }

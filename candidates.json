@@ -21,6 +21,26 @@
    "titleKey": "3429 abuse assisted campaign credential ivanti links microsoft storm suspected"
   },
   {
+   "id": "938c3aa3838a",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex",
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-22T02:00:00.000Z",
+   "firstSeen": "2026-12-22T04:03:35.865Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against agentic artex attacks defenses meeting pace powered"
+  },
+  {
    "id": "b8f2e7b99065",
    "url": "https://csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
    "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
@@ -4270,6 +4290,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 215,
- "updated": "2026-12-22T03:29:51.145Z"
+ "count": 216,
+ "updated": "2026-12-22T04:03:35.865Z"
 }

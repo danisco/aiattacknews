@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "aabaa319d6fe",
+   "url": "https://helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6",
+   "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T11:20:48.000Z",
+   "firstSeen": "2026-12-22T11:50:27.550Z",
+   "aiTerms": [
+    "anthropic",
+    "claude",
+    "agentic",
+    "ai",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic claude hacking limits opus puts skills"
+  },
+  {
    "id": "c1fdfe0d7aed",
    "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -4388,28 +4411,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attacker companies open sign single source target three tool uses"
-  },
-  {
-   "id": "6e42c3d280e3",
-   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T11:39:46.000Z",
-   "firstSeen": "2026-12-08T13:21:03.535Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2026 attacks test website what your"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 222,
- "updated": "2026-12-22T11:19:20.028Z"
+ "updated": "2026-12-22T11:50:27.550Z"
 }

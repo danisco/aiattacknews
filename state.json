@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "5e71ff50cde0a437ccc9d4bfcc4ac84c",
-   "lastModified": "Tue, 22 Dec 2026 06:16:22 GMT"
+   "etag": "a5760cd38fdbb3e98a60afb5bdc014a5",
+   "lastModified": "Tue, 22 Dec 2026 07:06:23 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,7 +32,7 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"dbdfa75f6b9f128678ced00cca08fdac\"",
    "lastModified": "Tue, 22 Dec 2026 05:51:37 GMT"
   },
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 06:19:58 GMT"
+   "lastModified": "Tue, 22 Dec 2026 07:09:50 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -60,9 +60,9 @@
    "lastModified": "Tue, 22 Dec 2026 03:29:49 GMT"
   },
   "unit42": {
-   "lastStatus": 304,
-   "etag": "\"7b6a8dde2ec960d43b70b9e249b79afc-gzip\"",
-   "lastModified": "Mon, 21 Dec 2026 22:15:05 GMT"
+   "lastStatus": 200,
+   "etag": "\"a75a8186c6102293545c99677b3e3510-gzip\"",
+   "lastModified": "Tue, 22 Dec 2026 06:58:13 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"27b0e834fbadf7cb4bf34b47025e52d3\"",
-   "lastModified": "Tue, 22 Dec 2026 05:49:20 GMT"
+   "etag": "\"857c24b03472cd4e8fdbf1616c55e24d\"",
+   "lastModified": "Tue, 22 Dec 2026 06:47:24 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,11 +86,11 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 06:18:26 GMT"
+   "lastModified": "Tue, 22 Dec 2026 07:09:06 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 06:01:45 GMT"
+   "lastModified": "Tue, 22 Dec 2026 07:06:40 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -116,7 +116,7 @@
    "lastModified": "Tue, 22 Dec 2026 02:12:12 GMT"
   },
   "jfrog": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"d5126fa74976d2c2a1986e25c79937482687ce5c\"",
    "lastModified": "Wed, 16 Dec 2026 22:31:03 GMT"
   }

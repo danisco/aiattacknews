@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "94fc6e433711",
+   "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441",
+   "title": "How I taught a fly to detect vishing emails",
+   "source": "Securelist (Kaspersky)",
+   "sourceId": "securelist",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-22T08:00:17.000Z",
+   "firstSeen": "2026-12-22T08:37:54.812Z",
+   "aiTerms": [
+    "machine learning"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "detect emails taught vishing"
+  },
+  {
    "id": "b2b810f735bc",
    "url": "https://helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities",
    "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
@@ -4291,6 +4310,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 216,
- "updated": "2026-12-22T07:55:03.222Z"
+ "count": 217,
+ "updated": "2026-12-22T08:37:54.812Z"
 }

@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "d397d73a6353",
+   "url": "https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T16:32:08.000Z",
+   "firstSeen": "2026-12-22T16:39:42.192Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "credentials malicious removes skills stealing vercel windows"
+  },
+  {
+   "id": "dfc21351ab94",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T16:20:00.000Z",
+   "firstSeen": "2026-12-22T16:39:42.192Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accelerates cyber defense faster ministers move risk tells"
+  },
+  {
    "id": "6b2677cf90fd",
    "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
    "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
@@ -20,6 +60,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after attack automated cloud itsm ivanti offline takes tools using"
+  },
+  {
+   "id": "7633dadf49bd",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T14:53:38.000Z",
+   "firstSeen": "2026-12-22T16:39:42.192Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "abuse cloud credentials developer hackers pipeline pymilvus release target"
   },
   {
    "id": "be17c5aced01",
@@ -4481,47 +4540,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "a16z crypto cybersecurity from fundamental problem raised solve thrive wunderkind"
-  },
-  {
-   "id": "0489adc05096",
-   "url": "https://securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding",
-   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T16:29:40.000Z",
-   "firstSeen": "2026-12-08T16:55:56.857Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "emerges from funding kora million mode security stealth with"
-  },
-  {
-   "id": "50aef5ea3af6",
-   "url": "https://securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity",
-   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T16:00:00.000Z",
-   "firstSeen": "2026-12-08T16:21:12.615Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agricultural cyberattacks cybersecurity food hacks refrigeration supply"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-22T15:50:47.376Z"
+ "count": 228,
+ "updated": "2026-12-22T16:39:42.192Z"
 }

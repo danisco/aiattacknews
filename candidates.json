@@ -631,6 +631,25 @@
    "titleKey": "concerns cyber mount openai powerful releases safety"
   },
   {
+   "id": "03da5e1a82be",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "title": "CISA adds CVE-2026-138442 (ServiceNow ServiceNow AI Platform) to Known Exploited Vulnerabilities",
+   "source": "CISA Known Exploited Vulnerabilities",
+   "sourceId": "cisa-kev",
+   "official": true,
+   "vendor": false,
+   "published": "2026-12-22T00:00:00.000Z",
+   "firstSeen": "2026-12-22T19:05:37.011Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "high",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "138442 2026 adds cisa exploited known platform servicenow servicenow vulnerabilities"
+  },
+  {
    "id": "46150f97ea00",
    "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks",
    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
@@ -4545,6 +4564,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-22T18:21:33.966Z"
+ "count": 229,
+ "updated": "2026-12-22T19:05:37.011Z"
 }

@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "2bc99e71dc5047b477af900eb4845ec7",
-   "lastModified": "Tue, 22 Dec 2026 10:06:15 GMT"
+   "etag": "fff5ad574bdef01525df1aac3a9fa8e7",
+   "lastModified": "Tue, 22 Dec 2026 10:37:00 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,13 +32,13 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"605e789c38ae46d0f0a7adcc71ee88f7\"",
    "lastModified": "Tue, 22 Dec 2026 09:44:49 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Tue, 22 Dec 2026 09:10:49 GMT"
+   "lastStatus": 200,
+   "lastModified": "Tue, 22 Dec 2026 10:40:28 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 10:12:37 GMT"
+   "lastModified": "Tue, 22 Dec 2026 10:44:13 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -81,27 +81,27 @@
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"357f8d67f61a89376f0ded49d26dee91\"",
-   "lastModified": "Tue, 22 Dec 2026 09:47:56 GMT"
+   "etag": "W/\"b851b0978438989fa7777761026761a5\"",
+   "lastModified": "Tue, 22 Dec 2026 10:36:32 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 22 Dec 2026 10:12:38 GMT"
+   "lastModified": "Tue, 22 Dec 2026 10:41:32 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Tue, 22 Dec 2026 09:38:58 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 304,
-   "etag": "W/\"89b635888a17251200fece2b1ee38e5d\"",
-   "lastModified": "Tue, 22 Dec 2026 08:00:17 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"a6b7059b184aa61a882673b2ac25cf3f\"",
+   "lastModified": "Tue, 22 Dec 2026 10:36:02 GMT"
   },
   "checkpoint-research": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"11c3c0eb4f4089477599a800aed85d88\"",
    "lastModified": "Tue, 22 Dec 2026 09:44:51 GMT"
   },

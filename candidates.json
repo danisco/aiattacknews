@@ -4456,29 +4456,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after cobalt driven fortra incident licenses revokes security strike"
-  },
-  {
-   "id": "7553aa309634",
-   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T13:31:48.000Z",
-   "firstSeen": "2026-12-08T19:19:43.197Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after cobalt current cyberattack driven fortra keys license reported revokes strike"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-22T12:56:15.229Z"
+ "count": 224,
+ "updated": "2026-12-22T13:32:47.078Z"
 }

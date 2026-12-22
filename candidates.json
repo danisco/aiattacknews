@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "1547b92833b3",
+   "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up",
+   "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T19:43:22.000Z",
+   "firstSeen": "2026-12-22T20:21:43.207Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accelerating against agents cyberattacks keep states they"
+  },
+  {
    "id": "45c337c07293",
    "url": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -4564,6 +4583,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 229,
- "updated": "2026-12-22T19:05:37.011Z"
+ "count": 230,
+ "updated": "2026-12-22T20:21:43.207Z"
 }

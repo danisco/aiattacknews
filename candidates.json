@@ -4558,30 +4558,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "144435 2026 adds cisa exploited guardrails known team vulnerabilities"
-  },
-  {
-   "id": "b8c9c88f32c8",
-   "url": "https://bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-08T22:26:09.000Z",
-   "firstSeen": "2026-12-08T23:16:05.549Z",
-   "aiTerms": [
-    "ai",
-    "llm",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "apereo assisted attacks auth hackers secrets stole"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 230,
- "updated": "2026-12-22T22:04:09.531Z"
+ "count": 229,
+ "updated": "2026-12-22T22:32:08.345Z"
 }

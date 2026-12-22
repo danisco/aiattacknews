@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "7f18dc0b5d93",
+   "url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T09:44:41.000Z",
+   "firstSeen": "2026-12-22T10:12:34.987Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted cloud cyberattack halts itsm ivanti response"
+  },
+  {
+   "id": "b6fcba10cf5f",
+   "url": "https://helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber",
+   "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-22T09:30:18.000Z",
+   "firstSeen": "2026-12-22T10:12:34.987Z",
+   "aiTerms": [
+    "openai",
+    "gpt-6",
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code cyber finds fixes openai source vulnerabilities without"
+  },
+  {
    "id": "94fc6e433711",
    "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441",
    "title": "How I taught a fly to detect vishing emails",
@@ -4310,6 +4351,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 217,
- "updated": "2026-12-22T08:37:54.812Z"
+ "count": 219,
+ "updated": "2026-12-22T10:12:34.987Z"
 }

@@ -4492,30 +4492,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "again alto bets networks palo platformization risks tame this time"
-  },
-  {
-   "id": "58cfd1a42b53",
-   "url": "https://helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting",
-   "title": "Microsoft’s AI safety framework treats AI agents as insider risks",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T07:30:53.000Z",
-   "firstSeen": "2026-12-09T09:22:21.472Z",
-   "aiTerms": [
-    "ai",
-    "agentic",
-    "llms"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents framework insider microsoft risks safety treats"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-23T07:26:38.845Z"
+ "count": 226,
+ "updated": "2026-12-23T08:10:10.162Z"
 }

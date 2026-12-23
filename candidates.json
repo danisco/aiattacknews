@@ -4539,28 +4539,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "almost annual closes december fixed having holes microsoft patch record report tuesday with year"
-  },
-  {
-   "id": "d79d9076e64a",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-   "title": "CISA adds CVE-2026-144435 (F5 AI Guardrails and Red Team) to Known Exploited Vulnerabilities",
-   "source": "CISA Known Exploited Vulnerabilities",
-   "sourceId": "cisa-kev",
-   "official": true,
-   "vendor": false,
-   "published": "2026-12-09T00:00:00.000Z",
-   "firstSeen": "2026-12-09T18:14:49.527Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "high",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "144435 2026 adds cisa exploited guardrails known team vulnerabilities"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 229,
- "updated": "2026-12-22T22:32:08.345Z"
+ "count": 228,
+ "updated": "2026-12-23T00:40:08.431Z"
 }

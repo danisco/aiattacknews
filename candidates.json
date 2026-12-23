@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "f53af1ab990d",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T15:29:06.000Z",
+   "firstSeen": "2026-12-23T16:11:17.441Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker download five gaming hijack malware sites software spread uses windows"
+  },
+  {
    "id": "ccc1174fc5fd",
    "url": "https://bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -4417,48 +4437,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack dolos hides images inside instructions malicious"
-  },
-  {
-   "id": "c85d3332b7a5",
-   "url": "https://infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets",
-   "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T16:00:00.000Z",
-   "firstSeen": "2026-12-09T16:21:11.503Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attackers coding flaw kong secrets steal tools"
-  },
-  {
-   "id": "db2b3191be36",
-   "url": "https://darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T15:41:45.000Z",
-   "firstSeen": "2026-12-09T16:21:11.503Z",
-   "aiTerms": [
-    "claude",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "claude cowork enables escape linux sandbox"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-23T15:33:30.711Z"
+ "count": 223,
+ "updated": "2026-12-23T16:11:17.441Z"
 }

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "219d2081df29",
+   "url": "https://infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline",
+   "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T10:00:00.000Z",
+   "firstSeen": "2026-12-23T10:09:01.127Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after artex attack itsm ivanti offline service takes"
+  },
+  {
    "id": "2942eddc66c7",
    "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
@@ -4554,28 +4573,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents anthropic claude credentials giving tests their"
-  },
-  {
-   "id": "69b1893e4083",
-   "url": "https://helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update",
-   "title": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T09:36:58.000Z",
-   "firstSeen": "2026-12-09T12:15:53.888Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "details guidance infer never nist privacy sensitive shared updates"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 230,
- "updated": "2026-12-23T09:28:29.676Z"
+ "updated": "2026-12-23T10:09:01.127Z"
 }

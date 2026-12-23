@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "bbe34635832c",
+   "url": "https://helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video",
+   "title": "A 90-day plan for securing enterprise AI",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T06:00:30.000Z",
+   "firstSeen": "2026-12-23T06:40:52.498Z",
+   "aiTerms": [
+    "ai",
+    "prompt injection",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "enterprise plan securing"
+  },
+  {
    "id": "b136b28f819e",
    "url": "https://helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability",
    "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
@@ -4494,52 +4515,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "claude code does open rawtrail records source tool what"
-  },
-  {
-   "id": "454cc33bf63c",
-   "url": "https://helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform",
-   "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T06:30:47.000Z",
-   "firstSeen": "2026-12-09T09:22:21.472Z",
-   "aiTerms": [
-    "ai",
-    "claude",
-    "copilot",
-    "mcp servers",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "accelerates adversa agent aidr coding damage development platform product showcase stops"
-  },
-  {
-   "id": "0db1a43947d8",
-   "url": "https://helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness",
-   "title": "Three questions your board will ask about AI agents in 2027 Standfirst",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T06:00:56.000Z",
-   "firstSeen": "2026-12-09T06:23:15.704Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2027 about agents board questions standfirst three will your"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-23T05:54:32.229Z"
+ "count": 227,
+ "updated": "2026-12-23T06:40:52.498Z"
 }

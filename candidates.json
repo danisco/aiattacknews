@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "40d0ff8c5c7d",
+   "url": "https://csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html",
+   "title": "Your AI coding agent’s next skill could be a malware delivery system",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T02:11:00.000Z",
+   "firstSeen": "2026-12-23T02:53:00.523Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent coding could delivery malware next skill system your"
+  },
+  {
    "id": "d5844d2bf86a",
    "url": "https://csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
    "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
@@ -4539,28 +4559,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "anthropic attacks bans claude cryptography develop used widely"
-  },
-  {
-   "id": "4e4755a29f22",
-   "url": "https://csoonline.com/article/4258156/december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html",
-   "title": "December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T02:39:17.000Z",
-   "firstSeen": "2026-12-09T03:21:38.728Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "almost annual closes december fixed having holes microsoft patch record report tuesday with year"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 229,
- "updated": "2026-12-23T01:22:17.380Z"
+ "updated": "2026-12-23T02:53:00.523Z"
 }

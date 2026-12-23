@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "b136b28f819e",
+   "url": "https://helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability",
+   "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T05:30:12.000Z",
+   "firstSeen": "2026-12-23T05:54:32.229Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent almost blame equally falls misbehavior staff vendors"
+  },
+  {
    "id": "40d0ff8c5c7d",
    "url": "https://csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html",
    "title": "Your AI coding agent’s next skill could be a malware delivery system",
@@ -4520,6 +4540,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-23T05:24:27.104Z"
+ "count": 228,
+ "updated": "2026-12-23T05:54:32.229Z"
 }

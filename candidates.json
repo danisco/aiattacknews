@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "ccc1174fc5fd",
+   "url": "https://bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T15:00:10.000Z",
+   "firstSeen": "2026-12-23T15:33:30.711Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks device exploited flaws infratrust network powered warns"
+  },
+  {
    "id": "52951a35796a",
    "url": "https://securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe",
    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
@@ -4440,6 +4459,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-23T14:50:09.185Z"
+ "count": 224,
+ "updated": "2026-12-23T15:33:30.711Z"
 }

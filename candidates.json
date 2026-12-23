@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "2942eddc66c7",
+   "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T09:18:19.000Z",
+   "firstSeen": "2026-12-23T09:28:29.676Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attack cloud down driven forces itsm ivanti platform shut"
+  },
+  {
+   "id": "cdea64c117e4",
+   "url": "https://infosecurity-magazine.com/news/duke-university-cmu-restrict",
+   "title": "Duke University and CMU Restrict Online Access After AI Attacks",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecurity-magazine",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T09:15:00.000Z",
+   "firstSeen": "2026-12-23T09:28:29.676Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "access after attacks duke online restrict university"
+  },
+  {
+   "id": "f5e2b432ebc5",
+   "url": "https://helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent",
+   "title": "Google DeepMind adds security checks between AI agents and their actions",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T09:06:57.000Z",
+   "firstSeen": "2026-12-23T09:28:29.676Z",
+   "aiTerms": [
+    "ai",
+    "prompt injection",
+    "gemini",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "actions adds agents between checks deepmind google security their"
+  },
+  {
    "id": "c3d67912aa79",
    "url": "https://csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html",
    "title": "AI is compounding security debt and orgs will pay for it in breaches",
@@ -4516,6 +4576,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-23T08:53:44.129Z"
+ "count": 230,
+ "updated": "2026-12-23T09:28:29.676Z"
 }

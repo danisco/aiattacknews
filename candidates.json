@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "d2d7e756ebeb",
+   "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
+   "title": "2026 Wrapped: Unit 42 Insights Edition",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "sourceId": "unit42",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-23T23:00:36.000Z",
+   "firstSeen": "2026-12-23T23:36:59.929Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 edition insights unit wrapped"
+  },
+  {
    "id": "fdc207b442b3",
    "url": "https://darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -4502,6 +4521,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 226,
- "updated": "2026-12-23T21:20:02.030Z"
+ "count": 227,
+ "updated": "2026-12-23T23:36:59.929Z"
 }

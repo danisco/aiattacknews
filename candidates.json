@@ -1,6 +1,65 @@
 {
  "items": [
   {
+   "id": "fbeab1a6dae8",
+   "url": "https://csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+   "title": "How to fight AI with AI",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T18:24:17.000Z",
+   "firstSeen": "2026-12-23T18:42:11.367Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "fight with"
+  },
+  {
+   "id": "22510ca96385",
+   "url": "https://csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
+   "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T18:15:17.000Z",
+   "firstSeen": "2026-12-23T18:42:11.367Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cybersecurity empire entertainment fortifies powered roadshow village with"
+  },
+  {
+   "id": "c5422d67a938",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T18:12:10.000Z",
+   "firstSeen": "2026-12-23T18:42:11.367Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "acquire alto networks palo security security tackle terra threats"
+  },
+  {
    "id": "5d87b73d1ae3",
    "url": "https://csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
    "title": "Transform your traditional SOC into a proactive agentic security force",
@@ -4462,6 +4521,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-23T18:09:51.602Z"
+ "count": 227,
+ "updated": "2026-12-23T18:42:11.367Z"
 }

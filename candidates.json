@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "52951a35796a",
+   "url": "https://securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T13:49:52.000Z",
+   "firstSeen": "2026-12-23T14:14:11.567Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "aerospace assisted campaign defense europe firms targets"
+  },
+  {
    "id": "ca97584fed3b",
    "url": "https://csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html",
    "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
@@ -4458,6 +4478,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-23T13:43:06.726Z"
+ "count": 225,
+ "updated": "2026-12-23T14:14:11.567Z"
 }

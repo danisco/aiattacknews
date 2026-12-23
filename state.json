@@ -20,13 +20,13 @@
    "lastStatus": 200
   },
   "bleepingcomputer": {
-   "lastStatus": 304,
-   "etag": "093fc1b9af0c6ef817b30020596acef4",
-   "lastModified": "Wed, 23 Dec 2026 16:44:45 GMT"
+   "lastStatus": 200,
+   "etag": "d3008949c1f5e0836d5b64905527980b",
+   "lastModified": "Wed, 23 Dec 2026 17:34:46 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 15:43:33 GMT"
+   "lastModified": "Wed, 23 Dec 2026 16:51:36 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -37,17 +37,17 @@
    "lastModified": "Wed, 23 Dec 2026 13:49:57 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Wed, 23 Dec 2026 16:46:02 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 304,
-   "etag": "W/\"548e73268e15f64ebd3efaccec8d2c40\"",
-   "lastModified": "Wed, 23 Dec 2026 15:32:39 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"9056798e1a2f96ddb8e71329a6d9b79c\"",
+   "lastModified": "Wed, 23 Dec 2026 16:55:34 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 16:51:11 GMT"
+   "lastModified": "Wed, 23 Dec 2026 17:34:51 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"7d2baf5f2a519ac9d25e955e62d3a9a6\"",
-   "lastModified": "Wed, 23 Dec 2026 16:20:06 GMT"
+   "etag": "\"b0c3d3ae5ff93ca7f7f2845172e71956\"",
+   "lastModified": "Wed, 23 Dec 2026 17:22:03 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 16:48:47 GMT"
+   "lastModified": "Wed, 23 Dec 2026 17:34:05 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -113,8 +113,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"14dd-6634f9fe02de8-gzip\"",
-   "lastModified": "Wed, 23 Dec 2026 16:31:36 GMT"
+   "etag": "\"14dd-663501879bc3e-gzip\"",
+   "lastModified": "Wed, 23 Dec 2026 17:05:19 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

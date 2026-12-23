@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "893a39c53155",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai",
+   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T16:55:31.000Z",
+   "firstSeen": "2026-12-23T17:34:47.725Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alto networks offensive palo security security startup terra"
+  },
+  {
    "id": "a7524814d28b",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -4437,28 +4458,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agentic changing cyberthreat healthcare landscape"
-  },
-  {
-   "id": "50a27d094eee",
-   "url": "https://darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T16:58:35.000Z",
-   "firstSeen": "2026-12-09T18:14:49.527Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack dolos hides images inside instructions malicious"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 224,
- "updated": "2026-12-23T16:47:49.649Z"
+ "updated": "2026-12-23T17:34:47.725Z"
 }

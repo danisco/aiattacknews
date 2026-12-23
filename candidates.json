@@ -4499,28 +4499,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent attacks clickfix data install opencode steal victim"
-  },
-  {
-   "id": "992bace5885c",
-   "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump",
-   "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T20:00:00.000Z",
-   "firstSeen": "2026-12-09T20:22:01.555Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2015 cisa congress cyber defense extension powers provisions races surveillance"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-23T18:42:11.367Z"
+ "count": 226,
+ "updated": "2026-12-23T20:03:11.218Z"
 }

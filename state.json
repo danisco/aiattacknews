@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "e01496a7db760c0496077fba46ba952b",
-   "lastModified": "Wed, 23 Dec 2026 19:20:32 GMT"
+   "etag": "ef7efbec1b6e55ec55f2160021034801",
+   "lastModified": "Wed, 23 Dec 2026 19:53:17 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 18:00:22 GMT"
+   "lastModified": "Wed, 23 Dec 2026 19:30:22 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -41,18 +41,18 @@
    "lastModified": "Wed, 23 Dec 2026 18:27:07 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"638caf6b1c9c7e841c2f346785d328cc\"",
    "lastModified": "Wed, 23 Dec 2026 18:42:42 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 19:25:44 GMT"
+   "lastModified": "Wed, 23 Dec 2026 20:03:13 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"65c6606efaf0b3439bf39772fa2a3bb0\"",
-   "lastModified": "Wed, 23 Dec 2026 19:03:56 GMT"
+   "etag": "W/\"7d4c18245e03ce4b6eaaa57a703b021f\"",
+   "lastModified": "Wed, 23 Dec 2026 19:27:07 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -81,12 +81,12 @@
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"0a20046f0e256949ffdfe413778d8e69\"",
-   "lastModified": "Wed, 23 Dec 2026 18:59:42 GMT"
+   "etag": "W/\"093a67c7c5a0af24baf75202f4a8d801\"",
+   "lastModified": "Wed, 23 Dec 2026 19:36:58 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 19:24:35 GMT"
+   "lastModified": "Wed, 23 Dec 2026 20:01:30 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -108,7 +108,7 @@
    "lastError": "HTTP 403"
   },
   "sentinelone-labs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"e6603410d0951a34851c19b38bb53755\""
   },
   "crowdstrike": {
@@ -117,10 +117,9 @@
    "lastModified": "Wed, 23 Dec 2026 17:05:19 GMT"
   },
   "jfrog": {
-   "lastStatus": 304,
-   "etag": "W/\"d5126fa74976d2c2a1986e25c79937482687ce5c\"",
-   "lastModified": "Wed, 16 Dec 2026 22:31:03 GMT",
-   "lastError": "HTTP 403"
+   "lastStatus": 200,
+   "etag": "W/\"356c02375ed471d9f3d15c250dc9f3f559ab1066\"",
+   "lastModified": "Wed, 16 Dec 2026 22:31:03 GMT"
   }
  }
 }

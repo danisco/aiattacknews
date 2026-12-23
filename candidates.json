@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "id": "fdc207b442b3",
+   "url": "https://darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T20:00:16.000Z",
+   "firstSeen": "2026-12-23T21:20:02.030Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted carnegie cyberattacks duke face mellon"
+  },
+  {
+   "id": "81ab2af2103d",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T19:36:16.000Z",
+   "firstSeen": "2026-12-23T21:20:02.030Z",
+   "aiTerms": [
+    "anthropic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic flaws found maintainers open patched says scanner source"
+  },
+  {
    "id": "fbeab1a6dae8",
    "url": "https://csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
    "title": "How to fight AI with AI",
@@ -4460,28 +4499,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "appsec aren companies features most ones securing teams"
-  },
-  {
-   "id": "07b732040e52",
-   "url": "https://darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T21:14:07.000Z",
-   "firstSeen": "2026-12-09T22:16:27.154Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cobalt confirms cyberattack disruption fortra strike"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-23T20:35:01.050Z"
+ "count": 226,
+ "updated": "2026-12-23T21:20:02.030Z"
 }

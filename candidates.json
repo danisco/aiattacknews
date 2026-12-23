@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "a7524814d28b",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T16:43:29.000Z",
+   "firstSeen": "2026-12-23T16:47:49.649Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "calls cloudflare cyberattack december hacking jump reports response takes"
+  },
+  {
    "id": "f53af1ab990d",
    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -4440,6 +4459,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-23T16:11:17.441Z"
+ "count": 224,
+ "updated": "2026-12-23T16:47:49.649Z"
 }

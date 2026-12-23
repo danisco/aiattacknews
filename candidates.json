@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "5d87b73d1ae3",
+   "url": "https://csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
+   "title": "Transform your traditional SOC into a proactive agentic security force",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T18:06:55.000Z",
+   "firstSeen": "2026-12-23T18:09:51.602Z",
+   "aiTerms": [
+    "agentic",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic force into proactive security traditional transform your"
+  },
+  {
    "id": "893a39c53155",
    "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai",
    "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
@@ -4438,29 +4459,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2015 cisa congress cyber defense extension powers provisions races surveillance"
-  },
-  {
-   "id": "8cd0f7181b1a",
-   "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape",
-   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "sourceId": "unit42",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-09T17:40:58.000Z",
-   "firstSeen": "2026-12-09T18:14:49.527Z",
-   "aiTerms": [
-    "agentic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agentic changing cyberthreat healthcare landscape"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 224,
- "updated": "2026-12-23T17:34:47.725Z"
+ "updated": "2026-12-23T18:09:51.602Z"
 }

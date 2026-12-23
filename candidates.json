@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "1cc9e85da369",
+   "url": "https://helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools",
+   "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T07:00:10.000Z",
+   "firstSeen": "2026-12-23T07:26:38.845Z",
+   "aiTerms": [
+    "chatbot",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "chatbot confidential data first here into pasted someone what"
+  },
+  {
    "id": "bbe34635832c",
    "url": "https://helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video",
    "title": "A 90-day plan for securing enterprise AI",
@@ -4493,31 +4513,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents framework insider microsoft risks safety treats"
-  },
-  {
-   "id": "fbfb3b770b40",
-   "url": "https://helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security",
-   "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T07:00:50.000Z",
-   "firstSeen": "2026-12-09T09:22:21.472Z",
-   "aiTerms": [
-    "claude",
-    "ai",
-    "agentic",
-    "anthropic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "claude code does open rawtrail records source tool what"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 227,
- "updated": "2026-12-23T06:40:52.498Z"
+ "updated": "2026-12-23T07:26:38.845Z"
 }

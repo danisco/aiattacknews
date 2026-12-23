@@ -4455,49 +4455,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after cobalt cyber driven incident online returns strike"
-  },
-  {
-   "id": "73e090e83b0c",
-   "url": "https://therecord.media/china-anthropic-mythos-kimi",
-   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T13:00:00.000Z",
-   "firstSeen": "2026-12-09T13:16:08.407Z",
-   "aiTerms": [
-    "ai",
-    "anthropic",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic chinese find hacking matches model mythos open tests weight"
-  },
-  {
-   "id": "715daf26af9e",
-   "url": "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
-   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T13:00:00.000Z",
-   "firstSeen": "2026-12-09T13:16:08.407Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "coded disruptive hack iran likely malware simple used utilities water"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 226,
- "updated": "2026-12-23T12:50:47.952Z"
+ "count": 224,
+ "updated": "2026-12-23T13:43:06.726Z"
 }

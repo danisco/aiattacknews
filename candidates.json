@@ -20,6 +20,25 @@
    "titleKey": "after artex attack itsm ivanti offline service takes"
   },
   {
+   "id": "e7dcba7f02f4",
+   "url": "https://bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T09:34:17.000Z",
+   "firstSeen": "2026-12-23T10:52:12.423Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks exploited platform servicenow warns zero"
+  },
+  {
    "id": "2942eddc66c7",
    "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
@@ -4576,6 +4595,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 230,
- "updated": "2026-12-23T10:09:01.127Z"
+ "count": 231,
+ "updated": "2026-12-23T10:52:12.423Z"
 }

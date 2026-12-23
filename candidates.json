@@ -4479,29 +4479,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cobalt confirms cyberattack disruption fortra strike"
-  },
-  {
-   "id": "c160f028c5c1",
-   "url": "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T20:11:08.000Z",
-   "firstSeen": "2026-12-09T20:22:01.555Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent attacks clickfix data install opencode steal victim"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 226,
- "updated": "2026-12-23T20:03:11.218Z"
+ "count": 225,
+ "updated": "2026-12-23T20:35:01.050Z"
 }

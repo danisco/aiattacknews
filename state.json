@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "9f3e1e1ff7818d28a8af2140bae1f76f",
-   "lastModified": "Wed, 23 Dec 2026 02:52:01 GMT"
+   "etag": "73499599807752d9e88747f5b9a55319",
+   "lastModified": "Wed, 23 Dec 2026 03:32:02 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 02:13:34 GMT"
+   "lastModified": "Wed, 23 Dec 2026 03:30:33 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -37,8 +37,8 @@
    "lastModified": "Tue, 22 Dec 2026 16:33:55 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Wed, 23 Dec 2026 01:18:01 GMT"
+   "lastStatus": 200,
+   "lastModified": "Wed, 23 Dec 2026 03:33:06 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,17 +47,17 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 02:53:03 GMT"
+   "lastModified": "Wed, 23 Dec 2026 03:35:38 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"fc06c437ab7d27bb13938f175e3f1a6a\"",
-   "lastModified": "Wed, 23 Dec 2026 01:52:29 GMT"
+   "etag": "W/\"79197ccc703e6a47902c47e4a7ac4896\"",
+   "lastModified": "Wed, 23 Dec 2026 03:04:41 GMT"
   },
   "microsoft-security": {
-   "lastStatus": 304,
-   "etag": "\"44e22d687b768c037dea8adb5e15e701-gzip\"",
-   "lastModified": "Wed, 23 Dec 2026 00:20:17 GMT"
+   "lastStatus": 200,
+   "etag": "\"85f9901185b216ac060c5f5e031c564a-gzip\"",
+   "lastModified": "Wed, 23 Dec 2026 02:43:13 GMT"
   },
   "unit42": {
    "lastStatus": 304,
@@ -81,12 +81,12 @@
   },
   "csoonline": {
    "lastStatus": 200,
-   "etag": "W/\"0192a694dd3f975619f40eb413f4c479\"",
-   "lastModified": "Wed, 23 Dec 2026 02:11:00 GMT"
+   "etag": "W/\"dffb70ee179dbb67c999bc933de4b45f\"",
+   "lastModified": "Wed, 23 Dec 2026 03:25:54 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 23 Dec 2026 02:53:04 GMT"
+   "lastModified": "Wed, 23 Dec 2026 03:34:04 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -101,7 +101,9 @@
    "lastModified": "Tue, 22 Dec 2026 18:05:59 GMT"
   },
   "checkpoint-research": {
-   "lastStatus": 202
+   "lastStatus": 200,
+   "etag": "W/\"90d9b3877a205b26ddbee3600ae028ae\"",
+   "lastModified": "Tue, 22 Dec 2026 11:58:12 GMT"
   },
   "sentinelone-labs": {
    "lastStatus": 304,
@@ -114,7 +116,7 @@
   },
   "jfrog": {
    "lastStatus": 200,
-   "etag": "W/\"356c02375ed471d9f3d15c250dc9f3f559ab1066\"",
+   "etag": "W/\"d5126fa74976d2c2a1986e25c79937482687ce5c\"",
    "lastModified": "Wed, 16 Dec 2026 22:31:03 GMT"
   }
  }

@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ca97584fed3b",
+   "url": "https://csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html",
+   "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T11:01:12.000Z",
+   "firstSeen": "2026-12-23T11:23:18.375Z",
+   "aiTerms": [
+    "ai",
+    "claude",
+    "openai",
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cloud credentials developer hijacked pymilvus release target"
+  },
+  {
    "id": "219d2081df29",
    "url": "https://infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline",
    "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
@@ -4570,31 +4592,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2027 penetration predictions testing"
-  },
-  {
-   "id": "fb9a7c04cef9",
-   "url": "https://helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents",
-   "title": "Anthropic tests giving Claude agents their own credentials",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-09T11:05:17.000Z",
-   "firstSeen": "2026-12-09T12:15:53.888Z",
-   "aiTerms": [
-    "anthropic",
-    "claude",
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents anthropic claude credentials giving tests their"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 231,
- "updated": "2026-12-23T10:52:12.423Z"
+ "updated": "2026-12-23T11:23:18.375Z"
 }

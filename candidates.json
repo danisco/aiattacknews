@@ -4481,28 +4481,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2020 about address chief cyber dodges election escalating nominee questions threats trump vows"
-  },
-  {
-   "id": "2871dee3b193",
-   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T18:07:02.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "antivirus backdoor click driver killing linux more nvidia returns stories threatsday zero"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 226,
- "updated": "2026-12-24T17:56:54.966Z"
+ "count": 225,
+ "updated": "2026-12-24T18:38:01.334Z"
 }

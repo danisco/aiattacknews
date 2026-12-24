@@ -4464,28 +4464,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "accuse asleep being cyber democrats experts feds hacks wheel"
-  },
-  {
-   "id": "72d6dfe47c6a",
-   "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T21:43:49.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents games into offensive playing researchers trick video"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-24T21:15:17.486Z"
+ "count": 224,
+ "updated": "2026-12-24T21:48:04.865Z"
 }

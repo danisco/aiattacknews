@@ -4541,28 +4541,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent attack captchas coding fake hackers into opencode tool turn using"
-  },
-  {
-   "id": "047a7421f2ff",
-   "url": "https://eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses",
-   "title": "Shadow AI: When employees become the IT department",
-   "source": "ESET WeLiveSecurity",
-   "sourceId": "eset",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-10T10:00:00.000Z",
-   "firstSeen": "2026-12-21T16:03:29.830Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "become department employees shadow when"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 229,
- "updated": "2026-12-24T09:52:41.275Z"
+ "count": 228,
+ "updated": "2026-12-24T10:26:27.092Z"
 }

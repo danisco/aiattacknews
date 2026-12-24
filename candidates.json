@@ -4440,49 +4440,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "asset bitgo brings code digital expertise penetration reviews security testing"
-  },
-  {
-   "id": "6bf983719b0a",
-   "url": "https://helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights",
-   "title": "ITRS adds conversational incident investigation to Agentic SRE",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T13:39:08.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "agentic",
-    "mcp server",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "adds agentic conversational incident investigation itrs"
-  },
-  {
-   "id": "fdca1ea5502c",
-   "url": "https://eset.com/blog/en/research/predictions-2027",
-   "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
-   "source": "ESET WeLiveSecurity",
-   "sourceId": "eset",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-10T13:37:53.000Z",
-   "firstSeen": "2026-12-21T16:03:29.830Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2027 ball crystal cybersecurity glimpse into predictions"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-24T13:07:24.590Z"
+ "count": 223,
+ "updated": "2026-12-24T13:49:49.331Z"
 }

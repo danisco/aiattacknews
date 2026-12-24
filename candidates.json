@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "595cd2c0e438",
+   "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T06:29:15.000Z",
+   "firstSeen": "2026-12-24T06:56:03.182Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic issues open projects reported scanner source"
+  },
+  {
    "id": "feec25f089da",
    "url": "https://helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
    "title": "Cybercriminals find new ways to weaponize AI in Android malware",
@@ -4521,28 +4542,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "activationguard cyber detects hirundo injection misuse models open prompt"
-  },
-  {
-   "id": "d9556e38583a",
-   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T06:25:53.000Z",
-   "firstSeen": "2026-12-10T09:22:10.717Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "actively critical exploited flaws including vulnerability warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 228,
- "updated": "2026-12-24T06:04:29.393Z"
+ "updated": "2026-12-24T06:56:03.182Z"
 }

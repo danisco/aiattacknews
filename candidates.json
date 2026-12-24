@@ -4520,31 +4520,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "become department employees shadow when"
-  },
-  {
-   "id": "c747251cabd2",
-   "url": "https://helpnetsecurity.com/2026/12/10/hirundo-activationguard",
-   "title": "Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T08:33:50.000Z",
-   "firstSeen": "2026-12-10T09:22:10.717Z",
-   "aiTerms": [
-    "prompt injection",
-    "ai",
-    "anthropic",
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "activationguard cyber detects hirundo injection misuse models open prompt"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-24T06:56:03.182Z"
+ "count": 227,
+ "updated": "2026-12-24T08:35:21.828Z"
 }

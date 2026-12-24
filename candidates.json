@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "163607e2c682",
+   "url": "https://bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T20:35:45.000Z",
+   "firstSeen": "2026-12-24T21:15:17.486Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breach data healthcare impacts million people singapore"
+  },
+  {
    "id": "2dd039b1ebf0",
    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
    "title": "Exposed servers reveal how AI agents are going after the US government",
@@ -4467,6 +4486,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-24T19:17:34.086Z"
+ "count": 225,
+ "updated": "2026-12-24T21:15:17.486Z"
 }

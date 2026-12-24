@@ -141,6 +141,8 @@ def story_card(item, incident, W, H):
         r = 2.4 * sc * S
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(64, 40, 30) if near else (36, 36, 36))
     label, col = AILINK.get(item.get("aiLink") or "none", AILINK["none"])
+    if item.get("newsOnly"):
+        label = "CONTEXT"
     if item.get("developing"):
         label, col = "DEVELOPING · ONE FIRST-HAND SOURCE", ACC
     if pin:

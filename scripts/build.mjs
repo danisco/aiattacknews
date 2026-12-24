@@ -94,7 +94,7 @@ const jsonld = {
     { "@type": "WebSite", "@id": SITE + "/#site", name: "AI Attack News", url: SITE + "/", inLanguage: "en" },
     { "@type": "NewsMediaOrganization", "@id": SITE + "/#org", name: "AI Attack News", url: SITE + "/", email: "contact@aiattacknews.com", logo: SITE + "/icons/icon-512.png", publishingPrinciples: SITE + "/methodology.html", verificationFactCheckingPolicy: SITE + "/methodology.html", correctionsPolicy: SITE + "/corrections.html", actionableFeedbackPolicy: SITE + "/corrections.html", ethicsPolicy: SITE + "/about.html" },
     { "@type": "ItemList", name: "Latest AI attack reports", itemListElement: R.sortNews(news.items).slice(0, 10).map((n, k) => ({ "@type": "ListItem", position: k + 1, url: absUrl(n.url), name: n.title })) },
-    { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: updated, creator: { "@id": SITE + "/#org" } }
+    { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: inc.updated, creator: { "@id": SITE + "/#org" } }
   ]
 };
 const ogDesc = threat.headline + ". " + s.week + " AI-linked incidents in the last 7 days. Every item sourced.";

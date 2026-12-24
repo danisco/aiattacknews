@@ -4520,28 +4520,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents identify just organizations stop them track using"
-  },
-  {
-   "id": "cbc975862b5b",
-   "url": "https://helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report",
-   "title": "At most companies AppSec teams aren’t the ones securing AI features",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T05:00:33.000Z",
-   "firstSeen": "2026-12-10T05:55:49.536Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "appsec aren companies features most ones securing teams"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-24T00:23:21.683Z"
+ "count": 227,
+ "updated": "2026-12-24T05:26:25.354Z"
 }

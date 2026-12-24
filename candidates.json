@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "67ceeb625410",
+   "url": "https://csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+   "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T10:45:53.000Z",
+   "firstSeen": "2026-12-24T11:08:09.311Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alto attack cortex driven networks palo security terra testing"
+  },
+  {
    "id": "5d6d007f96a1",
    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -4502,48 +4522,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents coding improve post protections quantum security trying undo while"
-  },
-  {
-   "id": "6c5d920ecae5",
-   "url": "https://securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T10:47:11.000Z",
-   "firstSeen": "2026-12-10T11:17:37.527Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "exploited patches security vulnerabilities"
-  },
-  {
-   "id": "9c30a7e47502",
-   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T10:45:54.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent attack captchas coding fake hackers into opencode tool turn using"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-24T10:26:27.092Z"
+ "count": 227,
+ "updated": "2026-12-24T11:08:09.311Z"
 }

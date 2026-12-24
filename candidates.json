@@ -20,6 +20,27 @@
    "titleKey": "2026 edition insights unit wrapped"
   },
   {
+   "id": "c83d86940756",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-23T22:22:29.000Z",
+   "firstSeen": "2026-12-24T00:23:21.683Z",
+   "aiTerms": [
+    "agentic",
+    "ai",
+    "deepseek"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic attackers behind conversations prompts reveal what"
+  },
+  {
    "id": "fdc207b442b3",
    "url": "https://darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -4521,6 +4542,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-23T23:36:59.929Z"
+ "count": 228,
+ "updated": "2026-12-24T00:23:21.683Z"
 }

@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "ivanti-itsm-cloud-outage-ai-assisted-attack",
+   "at": "2026-12-24T06:08:07-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+    "https://uwm.edu/outages/list/ivanti-neurons-global-outage/"
+   ]
+  },
+  {
    "id": "anthropic-oss-scanner-open-source-patch-rates",
    "at": "2026-12-24T02:09:00-05:00",
    "aiLink": "none",

@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-19T22:08:59-05:00",
- "count": 88,
+ "updated": "2026-12-24T06:08:07-05:00",
+ "count": 89,
  "incidents": [
+  {
+   "id": "ivanti-itsm-cloud-outage-ai-assisted-attack-2026",
+   "date": "2026-12-23",
+   "type": "assisted",
+   "aiRole": "Microsoft assesses that an agentic offensive framework automated the credential-abuse campaign; the precise AI contribution remains uncertain.",
+   "aiLink": "reported",
+   "title": "Ivanti cloud help desks face Christmas outage after suspected AI-assisted attack",
+   "summary": "Microsoft assesses that AI-assisted automation was used in attacks involving Ivanti customer credentials. Ivanti shut down its cloud IT service management environments. UW–Milwaukee reported on December 23 that service would not return before Christmas and a recovery timetable was still unavailable.",
+   "notes": [
+    "Microsoft's assessment is based on its investigation of attacks involving customer integrations; this does not establish that AI performed every stage."
+   ],
+   "status": "Cloud service suspended; recovery underway",
+   "severity": "high",
+   "target": "Ivanti cloud IT service management and affected customer organizations",
+   "location": null,
+   "sources": [
+    {
+     "label": "Microsoft Security, December 22",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    },
+    {
+     "label": "SecurityWeek, December 22",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+     "label": "University of Wisconsin–Milwaukee outage notice, December 23",
+     "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/"
+    }
+   ],
+   "dateLabel": "Dec 23, 2026",
+   "story": "/news/ivanti-itsm-cloud-outage-ai-assisted-attack.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack-2026",
    "date": "2026-12-19",

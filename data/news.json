@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:09:00-05:00",
+ "updated": "2026-12-24T06:08:07-05:00",
  "items": [
   {
    "id": "anthropic-oss-scanner-open-source-patch-rates",
@@ -24,6 +24,34 @@
    "auto": true,
    "publishedAt": "2026-12-24T02:09:00-05:00",
    "newsOnly": true
+  },
+  {
+   "id": "ivanti-itsm-cloud-outage-ai-assisted-attack",
+   "date": "2026-12-23",
+   "title": "Ivanti cloud help desks face Christmas outage after suspected AI-assisted attack",
+   "summary": "Microsoft assesses that AI-assisted automation was used in attacks involving Ivanti customer credentials. Ivanti shut down its cloud IT service management environments. UW–Milwaukee reported on December 23 that service would not return before Christmas and a recovery timetable was still unavailable.",
+   "section": "Cloud security",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "Microsoft Security, December 22",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    },
+    {
+     "name": "SecurityWeek, December 22",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+     "name": "University of Wisconsin–Milwaukee outage notice, December 23",
+     "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/"
+    }
+   ],
+   "updated": "2026-12-23",
+   "internal": true,
+   "url": "/news/ivanti-itsm-cloud-outage-ai-assisted-attack.html",
+   "auto": true,
+   "publishedAt": "2026-12-24T06:08:07-05:00",
+   "incident": "ivanti-itsm-cloud-outage-ai-assisted-attack-2026"
   },
   {
    "id": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",

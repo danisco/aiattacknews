@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "c56c5ab286a0",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T16:02:30.000Z",
+   "firstSeen": "2026-12-24T16:38:29.817Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks facing generated internet papercut servers targeting warns"
+  },
+  {
    "id": "34d28f678a94",
    "url": "https://csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
    "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
@@ -298,6 +318,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "anthropic flaws found maintainers open patched says scanner source"
+  },
+  {
+   "id": "d8d7cc1e4fb6",
+   "url": "https://darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "title": "Healthcare Sector Gets New AI-Focused Playbooks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-23T18:49:38.000Z",
+   "firstSeen": "2026-12-24T16:38:29.817Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "focused gets healthcare playbooks sector"
   },
   {
    "id": "fbeab1a6dae8",
@@ -4464,6 +4503,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-24T15:28:24.934Z"
+ "count": 226,
+ "updated": "2026-12-24T16:38:29.817Z"
 }

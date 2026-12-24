@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "b46beda8c05e8d60672c5e8cd8bfea87",
-   "lastModified": "Thu, 24 Dec 2026 15:50:48 GMT"
+   "etag": "7dce0690acaad00db4bbb805b6bbf7b5",
+   "lastModified": "Thu, 24 Dec 2026 16:30:49 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 15:06:03 GMT"
+   "lastModified": "Thu, 24 Dec 2026 16:21:05 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -37,7 +37,7 @@
    "lastModified": "Thu, 24 Dec 2026 12:34:25 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Thu, 24 Dec 2026 15:51:04 GMT"
   },
   "cyberscoop": {
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 15:58:13 GMT"
+   "lastModified": "Thu, 24 Dec 2026 16:38:31 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"0e6cbdbad9a0761ae12430e8cbbacc1b\"",
-   "lastModified": "Thu, 24 Dec 2026 15:40:24 GMT"
+   "etag": "W/\"98b39c67f44dba14f45155e36d492206\"",
+   "lastModified": "Thu, 24 Dec 2026 16:01:36 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -61,8 +61,8 @@
   },
   "unit42": {
    "lastStatus": 200,
-   "etag": "\"112630c567b95634f237a4dd612c6410-gzip\"",
-   "lastModified": "Thu, 24 Dec 2026 15:48:55 GMT"
+   "etag": "\"18b66c93a839034e44be68a5207d8001-gzip\"",
+   "lastModified": "Thu, 24 Dec 2026 16:07:21 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -86,19 +86,19 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 15:54:03 GMT"
+   "lastModified": "Thu, 24 Dec 2026 16:33:57 GMT"
   },
   "helpnetsecurity": {
-   "lastStatus": 304,
-   "lastModified": "Thu, 24 Dec 2026 06:00:09 GMT"
+   "lastStatus": 200,
+   "lastModified": "Thu, 24 Dec 2026 16:09:26 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
   },
   "securelist": {
-   "lastStatus": 304,
-   "etag": "W/\"7aaf277fc766cbc57e5ace2226f37c9f\"",
-   "lastModified": "Thu, 24 Dec 2026 08:00:08 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"d713b9f7a4ac36386ecd6fbdbccc71ee\"",
+   "lastModified": "Thu, 24 Dec 2026 16:30:27 GMT"
   },
   "checkpoint-research": {
    "lastStatus": 304,

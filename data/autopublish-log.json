@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "anthropic-oss-scanner-open-source-patch-rates",
+   "at": "2026-12-24T02:09:00-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+   ]
+  },
+  {
    "id": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",
    "at": "2026-12-19T22:08:59-05:00",
    "aiLink": "claimed",

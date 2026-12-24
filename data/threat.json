@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24T00:26:29-05:00",
-  "reviewedAt": "2026-12-24T00:26:29-05:00",
+  "reviewedAt": "2026-12-24T02:09:00-05:00",
   "level": "low",
   "headline": "No confirmed AI-driven attacks in the past week",
   "summary": "We have not confirmed a new real-world attack that used AI tools or agents in the past 7 days. Research, claims and unconfirmed reports stay in the database and do not move the level. This level was set automatically from our incident data and an editor may revise it.",

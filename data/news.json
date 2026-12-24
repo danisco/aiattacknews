@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T22:08:59-05:00",
+ "updated": "2026-12-24T02:09:00-05:00",
  "items": [
+  {
+   "id": "anthropic-oss-scanner-open-source-patch-rates",
+   "date": "2026-12-24",
+   "title": "Anthropic says open-source teams fixed 21,337 issues flagged by its AI scanner",
+   "summary": "Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks.",
+   "section": "AI defense",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Anthropic research, December 22",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+     "name": "WIRED, Lily Hay Newman",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    }
+   ],
+   "updated": "2026-12-24",
+   "internal": true,
+   "url": "/news/anthropic-oss-scanner-open-source-patch-rates.html",
+   "auto": true,
+   "publishedAt": "2026-12-24T02:09:00-05:00",
+   "newsOnly": true
+  },
   {
    "id": "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",
    "date": "2026-12-19",

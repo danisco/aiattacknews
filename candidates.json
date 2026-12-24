@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b929d781ac10",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T17:36:29.000Z",
+   "firstSeen": "2026-12-24T17:56:54.966Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyber highlights opportunities pentagon strategy that threats unveils"
+  },
+  {
    "id": "c56c5ab286a0",
    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
@@ -4481,28 +4500,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "antivirus backdoor click driver killing linux more nvidia returns stories threatsday zero"
-  },
-  {
-   "id": "5788999d8be2",
-   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T17:43:18.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "code downloads execution flaws library million monthly python unpatched with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 226,
- "updated": "2026-12-24T16:38:29.817Z"
+ "updated": "2026-12-24T17:56:54.966Z"
 }

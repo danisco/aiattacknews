@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "6c4ba12e76eaf2e0ce33108502fea75d",
-   "lastModified": "Thu, 24 Dec 2026 15:20:47 GMT"
+   "etag": "b46beda8c05e8d60672c5e8cd8bfea87",
+   "lastModified": "Thu, 24 Dec 2026 15:50:48 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -37,22 +37,22 @@
    "lastModified": "Thu, 24 Dec 2026 12:34:25 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Thu, 24 Dec 2026 12:22:12 GMT"
+   "lastStatus": 200,
+   "lastModified": "Thu, 24 Dec 2026 15:51:04 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"4219f2d5dd6b44f2bb42597698efea71\"",
    "lastModified": "Thu, 24 Dec 2026 14:57:37 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 15:28:28 GMT"
+   "lastModified": "Thu, 24 Dec 2026 15:58:13 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"bebb465bd95cf5cfd381547b486ced4f\"",
-   "lastModified": "Thu, 24 Dec 2026 15:00:27 GMT"
+   "etag": "W/\"0e6cbdbad9a0761ae12430e8cbbacc1b\"",
+   "lastModified": "Thu, 24 Dec 2026 15:40:24 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -60,9 +60,9 @@
    "lastModified": "Wed, 23 Dec 2026 22:22:33 GMT"
   },
   "unit42": {
-   "lastStatus": 304,
-   "etag": "\"33d134cbf8f2cf7037ef7516d240ef4a-gzip\"",
-   "lastModified": "Wed, 23 Dec 2026 23:00:36 GMT"
+   "lastStatus": 200,
+   "etag": "\"112630c567b95634f237a4dd612c6410-gzip\"",
+   "lastModified": "Thu, 24 Dec 2026 15:48:55 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -80,13 +80,13 @@
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"0210ea12346cb652d32661f589612d92\"",
    "lastModified": "Thu, 24 Dec 2026 15:23:47 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 15:26:03 GMT"
+   "lastModified": "Thu, 24 Dec 2026 15:54:03 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

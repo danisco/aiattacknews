@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "864789fcbc06",
+   "url": "https://darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T14:00:33.000Z",
+   "firstSeen": "2026-12-24T14:03:44.718Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breach debate finds flaws insurers more risk"
+  },
+  {
    "id": "13da42e35f02",
    "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -4421,28 +4441,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "added assisted attacks cisa flaw kernel linux targeted"
-  },
-  {
-   "id": "dfcb86bdf445",
-   "url": "https://helpnetsecurity.com/2026/12/10/bitgo-managed-security",
-   "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T13:56:40.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "asset bitgo brings code digital expertise penetration reviews security testing"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 223,
- "updated": "2026-12-24T13:49:49.331Z"
+ "updated": "2026-12-24T14:03:44.718Z"
 }

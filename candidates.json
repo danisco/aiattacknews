@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "34d28f678a94",
+   "url": "https://csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+   "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T15:23:47.000Z",
+   "firstSeen": "2026-12-24T15:28:24.934Z",
+   "aiTerms": [
+    "ai",
+    "llm",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "artex attackers attacks noisy powered sacrificing speed stealth using"
+  },
+  {
+   "id": "3be9fc9b23bd",
+   "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo",
+   "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T14:56:44.000Z",
+   "firstSeen": "2026-12-24T15:28:24.934Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "address agencies existing force laws risks task tells trump with"
+  },
+  {
    "id": "85146fb91c01",
    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -4421,28 +4461,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "code downloads execution flaws library million monthly python unpatched with"
-  },
-  {
-   "id": "f253b2e6f297",
-   "url": "https://helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed",
-   "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T14:50:46.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "alto attacks confirm fortinet networks palo products their"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-24T14:42:04.651Z"
+ "count": 224,
+ "updated": "2026-12-24T15:28:24.934Z"
 }

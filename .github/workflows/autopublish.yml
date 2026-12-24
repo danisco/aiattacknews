@@ -31,7 +31,9 @@ jobs:
           node-version: 20
       - name: Only proposal files may change
         run: |
+          set -eo pipefail
           git fetch -q origin "$BRANCH"
+          test "$(git rev-parse "origin/$BRANCH")" = "$GITHUB_SHA" || { echo "::error::Proposal changed. Run the latest revision."; exit 1; }
           base=$(git merge-base origin/main "origin/$BRANCH")
           changed=$(git diff --name-status "$base" "origin/$BRANCH")
           echo "$changed"
@@ -39,16 +41,19 @@ jobs:
             echo "::error::Branch changes files other than new proposals/*.json. Refusing."; exit 1
           fi
           test -n "$changed" || { echo "::error::Empty branch"; exit 1; }
+          test "$(echo "$changed" | wc -l)" -eq 1 || { echo "::error::One proposal per branch required."; exit 1; }
           git checkout "origin/$BRANCH" -- proposals/
       - name: Check proposals against the rules
         id: check
         run: |
+          set -eo pipefail
           node --test scripts/*.test.mjs
           node scripts/autopublish.mjs check proposals/*.json | tee check.log
       - name: Install image dependencies
         run: python3 -m pip install --quiet pillow
       - name: Publish
         run: |
+          set -eo pipefail
           node scripts/autopublish.mjs apply proposals/*.json | tee apply.log
           if grep -q '^PAUSED' apply.log; then echo "Paused by kill switch; nothing published."; exit 0; fi
           rm -rf proposals apply.log check.log
@@ -64,9 +69,14 @@ jobs:
           git config user.email "contact@aiattacknews.com"
           git add -A
           git commit -qm "Publish (auto): $BRANCH"
+          # Retry the same validated commit. A changed main requires fresh checks.
           for i in 1 2 3; do
-            git push origin HEAD:main && break
-            git pull -q --rebase origin main
-            node scripts/build.mjs && git add -A && git commit -qm "Rebuild after rebase" || true
+            if git push origin HEAD:main; then
+              git push --force-with-lease="refs/heads/$BRANCH:$GITHUB_SHA" origin --delete "$BRANCH" ||
+                echo "::warning::Published. Proposal branch changed or could not be removed."
+              exit 0
+            fi
+            if [ "$i" -lt 3 ]; then sleep 3; fi
           done
-          git push origin --delete "$BRANCH" || true
+          echo "::error::Publication failed. Retained $BRANCH for review and retry on current main."
+          exit 1

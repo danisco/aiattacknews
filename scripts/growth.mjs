@@ -15,7 +15,7 @@ export const followButton = (cls = "") =>
   `<a class="follow-btn${cls ? " " + cls : ""}" href="${X_FOLLOW}" target="_blank" rel="noopener" aria-label="Follow @${X_HANDLE} on X"><svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14"><path fill="currentColor" d="M18.2 2.25h3.3l-7.2 8.26 8.5 11.24h-6.66l-5.2-6.82-5.97 6.82H1.66l7.7-8.8L1.25 2.25h6.83l4.7 6.23 5.42-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.92 15.64Z"/></svg><span class="fl-long">Follow @${X_HANDLE}</span><span class="fl-short">Follow</span></a>`;
 
 // Header shared by every article, trust page and the cases page.
-export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/#latest">Latest</a></nav>';
+export const NAV = '<nav aria-label="Sections"><a href="/">News</a><a href="/cases.html">Cases</a><a href="/#tracker">Tracker</a><a href="/archive.html">Archive</a></nav>';
 export const headerHtml = () =>
   `<header class="site-head"><a class="brand" href="/" aria-label="AI Attack News, home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24.5" cy="7.5" r="4.5" class="mark-dot"/></svg><strong>AI Attack News</strong></a>${NAV}${followButton()}</header>`;
 

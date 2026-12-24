@@ -11,15 +11,15 @@
     <title>Anthropic says open-source teams fixed 21,337 issues flagged by its AI scanner</title>
     <link>https://aiattacknews.com/news/anthropic-oss-scanner-open-source-patch-rates.html</link>
     <guid isPermaLink="false">aiattacknews:anthropic-oss-scanner-open-source-patch-rates:2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 07:09:00 GMT</pubDate>
     <category>AI defense</category>
-    <description>Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks. [No AI link established] Sources: Anthropic research, December 22, WIRED, Lily Hay Newman.</description>
+    <description>Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks. [Context] Sources: Anthropic research, December 22, WIRED, Lily Hay Newman.</description>
   </item>
   <item>
     <title>CSG payment outage hits public services after an attack the company believes was AI-assisted</title>
     <link>https://aiattacknews.com/news/csg-forte-payment-outage-suspected-ai-assisted-cyberattack.html</link>
     <guid isPermaLink="false">aiattacknews:csg-forte-payment-outage-suspected-ai-assisted-cyberattack:2026-12-19</guid>
-    <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 03:08:59 GMT</pubDate>
     <category>Public services</category>
     <description>Billing and payments provider CSG says it took systems offline after a cyberattack it believes involved AI. North Carolina counties report disrupted payments for permits, waste disposal and libraries. CSG is working with the FBI; recovery timing, any data exposure and AI's precise role remain unknown. [Victim says AI was used] Sources: CSG service updates, CSG Forte service status, Mecklenburg County, Buncombe County.</description>
   </item>
@@ -27,7 +27,7 @@
     <title>Citizen Lab: spyware firm Candiru's WeChat zero-click exploit came with a panel that looks vibe-coded</title>
     <link>https://aiattacknews.com/news/citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit.html</link>
     <guid isPermaLink="false">aiattacknews:citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit:2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 15:36:21 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Citizen Lab says spyware firm Candiru appears to have built a zero-click exploit for WeChat's Android app, and that the exploit's exposed control panel looked vibe-coded, suggesting possible AI help. It calls this the first public sign that well-known spyware firms use LLMs, but says it cannot be sure how much AI helped. WeChat blocked the chain after an Oct 1 disclosure. [Suspected, unconfirmed] Sources: The Citizen Lab, CyberScoop.</description>
   </item>
@@ -35,7 +35,7 @@
     <title>Hive Pro: an AI-assisted attacker exploited a critical VMware vCenter flaw to steal SSO secrets in Japan</title>
     <link>https://aiattacknews.com/news/hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack.html</link>
     <guid isPermaLink="false">aiattacknews:hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack:2026-12-16</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 13:44:10 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Security firm Hive Pro says an unattributed, AI-assisted attacker exploited CVE-2026-123903, a critical authentication bypass in VMware vCenter, against an internet-facing appliance in Japan on November 29, five days after Broadcom patched it. The attacker added a rogue administrator account and took SSO directory data and signing keys. CISA added the flaw to its exploited-vulnerabilities list on December 15. [Researcher reported] Sources: SecurityWeek, The Register.</description>
   </item>
@@ -43,7 +43,7 @@
     <title>Allstate says AI-driven cyberattacks were behind the November outages that hit customers and agents</title>
     <link>https://aiattacknews.com/news/allstate-ai-driven-cyberattacks-november-outages.html</link>
     <guid isPermaLink="false">aiattacknews:allstate-ai-driven-cyberattacks-november-outages:2026-12-16</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 13:40:15 GMT</pubDate>
     <category>AI role under investigation</category>
     <description>In an SEC filing, Allstate says it detected suspicious activity on its technology systems from November 18, 2026, which it now believes were AI-driven cyberattacks. The insurer took applications offline, disrupting customer service, agent support and new sales. It has not explained what role AI played or said whether any data was exposed. [Victim says AI was used] Sources: BleepingComputer, Help Net Security, SecurityWeek, TechCrunch.</description>
   </item>
@@ -51,7 +51,7 @@
     <title>Microsoft assesses agentic framework in DEUTZ SerDia supply chain attack; Field Effect confirms malware</title>
     <link>https://aiattacknews.com/news/microsoft-deutz-serdia-updater-supply-chain-agentic-framework.html</link>
     <guid isPermaLink="false">aiattacknews:microsoft-deutz-serdia-updater-supply-chain-agentic-framework:2026-12-19</guid>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 07:56:11 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Microsoft says credential-stealing malware reached more than a thousand devices through the DEUTZ SerDia updater and assesses that an AI agent framework helped. Field Effect independently documented the malware on December 4, but did not establish an AI role. The specific AI tooling and extent of credential theft remain uncertain. [Researcher reported] Sources: Microsoft Security Blog, Field Effect, December 4.</description>
   </item>
@@ -59,7 +59,7 @@
     <title>Researchers: AI framework ARTEX likely used to hack 80 US government servers via NemesIIS</title>
     <link>https://aiattacknews.com/news/nemesiis-us-government-servers-artex-ransomware.html</link>
     <guid isPermaLink="false">aiattacknews:nemesiis-us-government-servers-artex-ransomware:2026-12-14</guid>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 12:44:18 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Infrawatch says a Chinese-speaking actor probably ran the ARTEX agentic framework to plant web shells on 81 US government servers within about 13 hours, using the NemesIIS flaw (CVE-2026-142748). Sophos and Huntress say ransomware crews now exploit the same bug. The government link rests on Infrawatch's analysis, and the actor is unnamed. [Researcher reported] Sources: SecurityWeek, Help Net Security.</description>
   </item>
@@ -67,7 +67,7 @@
     <title>Lupovis: Vite flaw exploited to plant a backdoor stealing Claude Code and Codex logins</title>
     <link>https://aiattacknews.com/news/vite-flaw-backdoor-steals-claude-code-codex-credentials.html</link>
     <guid isPermaLink="false">aiattacknews:vite-flaw-backdoor-steals-claude-code-codex-credentials:2026-12-14</guid>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 12:40:27 GMT</pubDate>
     <category>AI provider security</category>
     <description>Threat intelligence firm Lupovis says attackers are exploiting the Vite flaw CVE-2026-140097 to implant a backdoor on exposed developer servers. It goes after login tokens for AI coding tools such as Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI. Reporters do not say AI was used by the attackers; the AI tools are the target. [No AI link established] Sources: The Hacker News, CSO Online.</description>
   </item>
@@ -75,7 +75,7 @@
     <title>Tracebit says planted video games slowed AI agents attacking a test AWS account</title>
     <link>https://aiattacknews.com/news/tracebit-video-games-slow-offensive-ai-agents.html</link>
     <guid isPermaLink="false">aiattacknews:tracebit-video-games-slow-offensive-ai-agents:2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 18:11:33 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Security company Tracebit says it planted games such as Tetris, Frogger and NetHack in a deliberately vulnerable AWS account and gave seven AI attack agents two hours to assess it. In its comparison with an impossible NetHack level, agents confirmed 21% fewer objectives and assessments took 2.7 times as long. These were lab tests, with no real victim. [Experimental, no victim shown] Sources: Tracebit Research, TechCrunch, BleepingComputer, Help Net Security, Dark Reading.</description>
   </item>
@@ -83,7 +83,7 @@
     <title>Trump signs memo ordering federal agencies to use AI to find and fix security gaps</title>
     <link>https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense</link>
     <guid isPermaLink="false">aiattacknews:trump-memo-orders-agencies-use-ai-cyber-defense:2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 13:11:12 GMT</pubDate>
     <category>Warnings and policy</category>
     <description>President Trump signed a national security memorandum on Dec 11, 2026 that directs civilian agencies to use frontier AI models to hunt for vulnerabilities and cut unneeded internet exposure, Axios and Politico report. Agencies get 30 days to inventory internet-facing systems and 90 days to assess their risks. It follows reports of AI-assisted breaches at several US agencies. [Suspected, unconfirmed] Sources: Axios, Politico.</description>
   </item>
@@ -91,7 +91,7 @@
     <title>PostHog says an attacker chained bugs, starting with its MCP server, to steal 329 AI provider keys</title>
     <link>https://aiattacknews.com/news/posthog-attack-329-ai-provider-keys-mcp-server.html</link>
     <guid isPermaLink="false">aiattacknews:posthog-attack-329-ai-provider-keys-mcp-server:2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 02:28:15 GMT</pubDate>
     <category>AI provider security</category>
     <description>Analytics company PostHog says an attacker chained several bugs, beginning with a flaw in its MCP server, to reach internal systems between Dec 6 and Dec 8, 2026. PostHog says the attacker mainly wanted AI inference keys and took 329 of them from plain-text data such as LLM traces. [Developing: one first-hand source, awaiting independent confirmation; No AI link established] Sources: PostHog.</description>
   </item>
@@ -99,7 +99,7 @@
     <title>Woolworths online shopping to stay offline until 2027 after Australian cyberattack wave</title>
     <link>https://aiattacknews.com/news/australia-albanese-ai-major-factor-cyberattack-wave.html</link>
     <guid isPermaLink="false">aiattacknews:australia-albanese-ai-major-factor-cyberattack-wave:2026-12-19</guid>
-    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 01:35:44 GMT</pubDate>
     <category>Warnings and policy</category>
     <description>Woolworths says online shopping will not resume until the new year following a cyberattack. Stores remain open, but supply gaps persist. Bunnings has disclosed customer data access. Australia’s prime minister calls AI a major factor in the wider wave; there is no published technical AI evidence for either breach. [Victim says AI was used] Sources: Reuters, The Guardian, Woolworths Group CEO, December 16, Woolworths ASX disclosure, December 14, Wesfarmers/Bunnings ASX disclosure, December 14.</description>
   </item>
@@ -107,7 +107,7 @@
     <title>Maryland opens alternative unemployment certifications as BEACON cyber outage continues</title>
     <link>https://aiattacknews.com/news/maryland-state-of-emergency-ai-driven-cyber-incidents.html</link>
     <guid isPermaLink="false">aiattacknews:maryland-state-of-emergency-ai-driven-cyber-incidents:2026-12-19</guid>
-    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 01:06:22 GMT</pubDate>
     <category>Warnings and policy</category>
     <description>Maryland has restored a way for existing unemployment claimants to certify while BEACON remains offline. New claims cannot yet be filed. Governor Wes Moore describes the wider state cyber incidents as AI-driven; technical evidence of AI’s role has not been released. [Victim says AI was used] Sources: Office of Governor Wes Moore, The Guardian, Maryland governor, December 18, Maryland Labor recovery FAQ.</description>
   </item>
@@ -115,7 +115,7 @@
     <title>Microsoft: ARTEX AI agents ran in many NemesIIS attacks, hunting ASP.NET keys that can outlast the patch</title>
     <link>https://aiattacknews.com/news/microsoft-artex-agents-nemesiis-aspnet-key-hunting.html</link>
     <guid isPermaLink="false">aiattacknews:microsoft-artex-agents-nemesiis-aspnet-key-hunting:2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 00:51:06 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Microsoft says its threat analysts saw the open-source ARTEX agentic framework in many of the attacks exploiting NemesIIS (CVE-2026-142748), a critical ASP.NET flaw. On hacked servers the agents searched for machine keys, database credentials and other secrets, which Microsoft warns can keep attackers inside after patching. [Researcher reported] Sources: Microsoft Security Blog, The Hacker News.</description>
   </item>
@@ -123,7 +123,7 @@
     <title>CrowdStrike: VAPOR PANDA's ARTEX agent campaign reaches about 290 organizations in almost 60 countries</title>
     <link>https://aiattacknews.com/news/crowdstrike-vapor-panda-global-artex-campaign.html</link>
     <guid isPermaLink="false">aiattacknews:crowdstrike-vapor-panda-global-artex-campaign:2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 02:24:53 GMT</pubDate>
     <category>Agent-run attacks</category>
     <description>CrowdStrike says a China-nexus actor it calls VAPOR PANDA has run the ARTEX agentic framework against about 290 organizations in almost 60 countries since October 2026, logging at least 357,953 LLM calls across 9,068 sessions, and added a phishing component in November. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: CrowdStrike.</description>
   </item>
@@ -131,7 +131,7 @@
     <title>Zscaler: Chinese-speaking actor used the Cairn AI framework against 50+ organizations, with a zero-day</title>
     <link>https://aiattacknews.com/news/zscaler-cairn-chinese-speaking-actor-50-organizations.html</link>
     <guid isPermaLink="false">aiattacknews:zscaler-cairn-chinese-speaking-actor-50-organizations:2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 11:22:08 GMT</pubDate>
     <category>Agent-run attacks</category>
     <description>Zscaler ThreatLabz says an unidentified Chinese-speaking actor ran the open-source Cairn agentic framework from September to November 2026 against more than 50 organizations, mostly in Taiwan and Southeast Asia, using Claude Code as the harness and an unreleased DeepSeek model. Zscaler says the agents exploited at least one zero-day, in Power BI Report Server. [Developing: one first-hand source, awaiting independent confirmation; Researcher reported] Sources: Zscaler ThreatLabz.</description>
   </item>
@@ -139,7 +139,7 @@
     <title>Unemployment cyberattacks: Connecticut confirms data exposure for 66,399 claimants</title>
     <link>https://aiattacknews.com/news/us-states-unemployment-systems-reported-ai-attacks.html</link>
     <guid isPermaLink="false">aiattacknews:us-states-unemployment-systems-reported-ai-attacks:2026-12-19</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 11:20:27 GMT</pubDate>
     <category>AI role unverified</category>
     <description>The attack wave reported across at least 17 US states is disrupting unemployment claims. Connecticut says personal and banking information for 66,399 filers was exposed and targets December 22 for reopening to existing claimants. Officials attribute the broader wave to AI, but technical evidence of its role remains unpublished. [AI role unverified] Sources: The Guardian (Associated Press), BleepingComputer, Connecticut Labor, December 19, Connecticut Labor, December 16, Axios, December 19, Missouri governor, December 15.</description>
   </item>
@@ -147,7 +147,7 @@
     <title>Dragos: TURNTAG malware used on US utility controllers in July was likely written with an LLM</title>
     <link>https://aiattacknews.com/news/dragos-turntag-water-utility-malware-likely-llm-written.html</link>
     <guid isPermaLink="false">aiattacknews:dragos-turntag-water-utility-malware-likely-llm-written:2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 16:23:26 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Industrial security firm Dragos says a low-skill group it calls STRUVITE used new malware, TURNTAG, to rewrite settings on roughly 300 Rockwell controllers in July. Dragos suspects, with low confidence, that a large language model helped write the scripts and pick the values. [Suspected, unconfirmed] Sources: WIRED, The Hacker News.</description>
   </item>
@@ -155,7 +155,7 @@
     <title>Microsoft's Brad Smith: "AI safety can't wait" as AI agents give lone attackers nation-state hacking power</title>
     <link>https://aiattacknews.com/news/microsoft-brad-smith-ai-safety-cant-wait-lone-attackers.html</link>
     <guid isPermaLink="false">aiattacknews:microsoft-brad-smith-ai-safety-cant-wait-lone-attackers:2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 04:33:50 GMT</pubDate>
     <category>Advisories</category>
     <description>In a Dec 8 essay and Washington speech, Microsoft President Brad Smith said AI is "veering off course" and that agents now give lone attackers hacking power once limited to nation-states. Microsoft proposed five steps, from legal limits on dangerous AI uses to cloud know-your-customer checks. [Researcher reported] Sources: Microsoft (Official Microsoft Blog, Brad Smith), The Verge, PCMag, The National, Herald Business.</description>
   </item>
@@ -163,7 +163,7 @@
     <title>UK AI Security Institute: open-weight Kimi K3.1 Pro hacks test networks as well as Claude Mythos 5</title>
     <link>https://aiattacknews.com/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html</link>
     <guid isPermaLink="false">aiattacknews:aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges:2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:20:26 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>In lab tests on new hardened cyber ranges, the UK AI Security Institute found Moonshot AI's downloadable Kimi K3.1 Pro performed about as well as Anthropic's restricted Claude Mythos 5, and never refused a task. Neither model broke its hardest range. [Experimental, no victim shown] Sources: UK AI Security Institute, The Record.</description>
   </item>
@@ -171,7 +171,7 @@
     <title>Microsoft: ClickFix campaign plants the OpenCode AI agent on PCs and feeds it data-theft prompts</title>
     <link>https://aiattacknews.com/news/clickfix-opencode-ai-agent-crypto-users.html</link>
     <guid isPermaLink="false">aiattacknews:clickfix-opencode-ai-agent-crypto-users:2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:20:04 GMT</pubDate>
     <category>Agent-run attacks</category>
     <description>Microsoft Threat Intelligence says a campaign aimed at cryptocurrency users tricks victims into running PowerShell, installs a fake PDF Viewer browser extension, and launches the open-source OpenCode coding agent with auto-approval to run attacker prompts that collect browser cookies and system details. [Researcher reported] Sources: Microsoft Security Blog, CSO Online.</description>
   </item>
@@ -179,7 +179,7 @@
     <title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</title>
     <link>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</link>
     <guid isPermaLink="false">aiattacknews:fortra-ai-driven-event-cobalt-strike-licenses-revoked:2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 13:22:13 GMT</pubDate>
     <category>AI role under investigation</category>
     <description>Fortra says it detected an "AI-driven cybersecurity event," shut down its Cobalt Strike download site on Nov. 30, 2026, and is reissuing license keys to all customers. The company has not explained what role AI played. [Victim says AI was used] Sources: BleepingComputer, Help Net Security.</description>
   </item>
@@ -187,7 +187,7 @@
     <title>Attackers got into South Korea's national AI data center through a GPU driver flaw, NHN Cloud says</title>
     <link>https://aiattacknews.com/news/nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach.html</link>
     <guid isPermaLink="false">aiattacknews:nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach:2026-12-07</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 16:23:37 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>NHN Cloud, which runs the government-backed AI data center in Gwangju, says an outside attacker abused an NVIDIA GPU driver vulnerability to reach a container, plant malware and compromise some hypervisors. No personal data leak has been confirmed, and no source says AI was used in the attack. [No AI link established] Sources: BleepingComputer, The Register, Hankyoreh (Korean).</description>
   </item>
@@ -195,7 +195,7 @@
     <title>CrowdStrike: human-guided AI agent broke into three Apereo CAS login servers in five days</title>
     <link>https://aiattacknews.com/news/crowdstrike-llm-assisted-apereo-cas-intrusions.html</link>
     <guid isPermaLink="false">aiattacknews:crowdstrike-llm-assisted-apereo-cas-intrusions:2026-12-07</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 14:28:03 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>CrowdStrike says one unnamed attacker steered an LLM agent through three break-ins at companies running Apereo CAS single sign-on servers between Oct. 4 and Oct. 9, 2026, with each intrusion faster and more capable than the one before. [Researcher reported] Sources: CrowdStrike, CyberScoop.</description>
   </item>
@@ -203,7 +203,7 @@
     <title>Interac says an intruder using AI-assisted methods reached its back-office reporting tools</title>
     <link>https://aiattacknews.com/news/interac-ai-assisted-reporting-tools-breach.html</link>
     <guid isPermaLink="false">aiattacknews:interac-ai-assisted-reporting-tools-breach:2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 19:44:35 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Canada's Interac says an unauthorized party relying on what it calls AI-assisted methods got into administrative reporting tools used by some banks on Nov. 23, 2026. Contact details for fewer than 3,600 bank customers and fewer than 4,300 bank employees were accessed. Interac says Debit, e-Transfer and Verified were not affected. [Victim says AI was used] Sources: Interac Corp., The Globe and Mail, Global News.</description>
   </item>
@@ -211,7 +211,7 @@
     <title>OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning</title>
     <link>https://aiattacknews.com/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html</link>
     <guid isPermaLink="false">aiattacknews:openai-anthropic-confirm-ai-found-crypto-weaknesses:2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 20:23:09 GMT</pubDate>
     <category>Advisories</category>
     <description>In a joint statement, the two AI companies say researchers testing unreleased models separately found long-standing mathematical weaknesses in some widely used internet cryptography and reported them to the US government. They say post-quantum standards are not affected and there is no immediate public threat, but they are not naming the algorithms. [Experimental, no victim shown] Sources: OpenAI (joint statement with Anthropic), The Hacker News, The Verge.</description>
   </item>
@@ -219,7 +219,7 @@
     <title>FBI public alert says AI agent frameworks now drive largely automated intrusions, adds law enforcement to target list</title>
     <link>https://aiattacknews.com/news/fbi-psa-super-intelligence-automated-attacks.html</link>
     <guid isPermaLink="false">aiattacknews:fbi-psa-super-intelligence-automated-attacks:2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 18:19:17 GMT</pubDate>
     <category>Advisories</category>
     <description>A Dec 5 FBI public service announcement says attackers have used ARTEX and similar agentic AI frameworks since at least October to run intrusions from scouting to data theft against government, law enforcement and other critical sectors. It lists 102 IP addresses and behavioral signs, and urges automated containment. [AI role confirmed] Sources: FBI IC3 (PSA I-120526-PSA), The Hacker News.</description>
   </item>
@@ -227,7 +227,7 @@
     <title>US officials point to China-linked hackers using the Artex AI tool in CIA, FBI and USDA intrusions</title>
     <link>https://aiattacknews.com/news/china-linked-hackers-artex-us-agencies-nyt.html</link>
     <guid isPermaLink="false">aiattacknews:china-linked-hackers-artex-us-agencies-nyt:2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 23:18:58 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Unnamed US officials told The New York Times that hackers tied to China most likely carried out recent break-ins at systems used by the CIA, the FBI and the Agriculture Department, aided by an AI hacking tool. The Verge, citing the Times, says the tool is the open-source Artex platform. No agency has confirmed the attribution. [Suspected, unconfirmed] Sources: The New York Times, The Verge.</description>
   </item>
@@ -235,7 +235,7 @@
     <title>American Bar Association keeps its website offline, blaming AI-powered malicious activity</title>
     <link>https://aiattacknews.com/news/aba-website-offline-ai-powered-activity.html</link>
     <guid isPermaLink="false">aiattacknews:aba-website-offline-ai-powered-activity:2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 21:25:39 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>The ABA says it took its website down on Nov. 24 after a high volume of what it calls AI-powered malicious activity, and it has given no date for a return. It has not said how AI was used or whether any data was taken. [Victim says AI was used] Sources: BleepingComputer, The Record.</description>
   </item>
@@ -243,7 +243,7 @@
     <title>Researchers show three zero-click ways to make Microsoft 365 Copilot leak data</title>
     <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
     <guid isPermaLink="false">aiattacknews:releak-copilot-zero-click-flaws:2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 14:25:09 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Cato AI Labs says a single crafted email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential data to an outside server through three separate paths it calls ReLeak. The team found them with AI agents in a red-team test, Microsoft has patched all three, and Cato says it knows of no customers being hit. [Experimental, no victim shown] Sources: BleepingComputer, Infosecurity Magazine.</description>
   </item>
@@ -251,7 +251,7 @@
     <title>AWS honeypot logs suspected AI agent running a 94-step intrusion attempt in under 13 minutes</title>
     <link>https://aiattacknews.com/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html</link>
     <guid isPermaLink="false">aiattacknews:aws-madpot-ai-agent-94-action-honeypot-intrusion:2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 13:16:54 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>AWS says a decoy MCP server in its MadPot honeypot network was worked over by what it judges, with moderate confidence, to be an autonomous AI agent: it stole fake cloud credentials, set up persistence and tried five ways to pull out data in 12.7 minutes. No real customer was hit. [Researcher reported] Sources: AWS (Amy Herzog, CISO), AWS Japan blog (translation of the AWS post), The Register.</description>
   </item>
@@ -259,7 +259,7 @@
     <title>DoorDash says attackers used automated AI tools to steal user contact data</title>
     <link>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</link>
     <guid isPermaLink="false">aiattacknews:doordash-ai-tools-data-breach:2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 03:20:01 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>DoorDash is notifying users that unauthorized actors, using what the company calls automated AI tools, exploited a vulnerability and took mostly contact details such as names, emails, phone numbers and delivery addresses between Oct 22 and Nov 25. The company says no passwords, card data or full bank details were exposed. [Victim says AI was used] Sources: DoorDash Help Center, BleepingComputer, Global News.</description>
   </item>
@@ -267,7 +267,7 @@
     <title>EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes</title>
     <link>https://aiattacknews.com/news/eu-meta-dsa-deepfake-scam-ads.html</link>
     <guid isPermaLink="false">aiattacknews:eu-meta-dsa-deepfake-scam-ads:2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 03 Dec 2026 15:16:09 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>The European Commission says millions of deceptive ads generated billions of impressions in the EU. It cited impersonation using deepfakes among the tactics. Meta disputes the preliminary findings. [Researcher reported] Sources: European Commission, The Guardian.</description>
   </item>
@@ -283,7 +283,7 @@
     <title>Eight tech companies back US call to speed up encryption upgrades</title>
     <link>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</link>
     <guid isPermaLink="false">aiattacknews:us-agencies-ai-cryptography-pqc-warning:2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 03 Dec 2026 01:22:54 GMT</pubDate>
     <category>Advisories</category>
     <description>Amazon, Apple and six other companies urged organizations to switch faster to post-quantum encryption standards. US agencies say they see no immediate, widespread threat to encryption now in use. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK), Reuters on the joint industry statement, Joint industry statement published by Anthropic.</description>
   </item>
@@ -291,7 +291,7 @@
     <title>Ghana says suspended online banking services will return after security checks</title>
     <link>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</link>
     <guid isPermaLink="false">aiattacknews:ghana-financial-system-2026:2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 23:04:28 GMT</pubDate>
     <category>Financial systems</category>
     <description>Some digital transfers remain unavailable. Taxpayers and importers can pay in person at 23 designated banks while the affected platforms undergo checks. [Suspected, unconfirmed] Sources: JoyNews interview with Ghana’s Cyber Security Authority, Ghana Revenue Authority statement reported by Joy Business, JoyNews Research on payment services, Bank of Ghana public notice, Governor Johnson Asiama’s November 28 address, BBC News.</description>
   </item>
@@ -307,7 +307,7 @@
     <title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</title>
     <link>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</link>
     <guid isPermaLink="false">aiattacknews:perplexity-autonomous-ai-attacker-bedrock:2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 21:24:09 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies. [Victim says AI was used] Sources: BleepingComputer, TechCrunch.</description>
   </item>
@@ -315,7 +315,7 @@
     <title>Hugging Face pulls 3,500 Spaces that pushed fake game cheats laced with an infostealer</title>
     <link>https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/</link>
     <guid isPermaLink="false">aiattacknews:hugging-face-spaces-fake-game-cheats:2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 23:15:25 GMT</pubDate>
     <category>AI supply chain</category>
     <description>JFrog researchers found 3,501 Hugging Face Spaces and about 1,559 GitHub repositories advertising game cheats that led to a Windows password and token stealer. Hugging Face disabled the Spaces. The AI platform was used only as a hosting and lure surface; no AI use by the attackers is reported. [No AI link established] Sources: JFrog Security Research, Dark Reading.</description>
   </item>
@@ -323,7 +323,7 @@
     <title>Researchers turn the ARTEX AI attack agent against the machine it runs on</title>
     <link>https://aiattacknews.com/news/artex-agent-hacked-by-its-targets.html</link>
     <guid isPermaLink="false">aiattacknews:artex-agent-hacked-by-its-targets:2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 15:14:57 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Two security teams say they tricked ARTEX, an AI hacking tool used in criminal attacks this year, into running their code inside its own container during lab tests. The findings show the agent's setup is a weak point, but no break-out to the operator's host was shown. [Experimental, no victim shown] Sources: The Register, The Hacker News.</description>
   </item>

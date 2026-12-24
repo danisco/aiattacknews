@@ -99,7 +99,7 @@ function paintAll() {
   const prev = $("#previous");
   if (prev) prev.innerHTML = items.length ? renderPrevious(items, state.leadId) : "";
   if (state.inc && $("#stats")) {
-    $("#stats").innerHTML = renderStats(stats(state.inc.incidents, state.inc.updated));
+    $("#stats").innerHTML = renderStats(stats(state.inc.incidents));
   }
   paintFeed();
   paintDb();
@@ -113,6 +113,7 @@ async function load(initial) {
     const changed = !initial && newest !== state.updated;
     Object.assign(state, { threat, news, inc });
     if (initial || changed) { state.updated = newest; paintAll(); }
+    else if ($("#stats")) $("#stats").innerHTML = renderStats(stats(inc.incidents));
   } catch (e) {
     // The prerendered page stays as is if the data cannot be fetched.
   }

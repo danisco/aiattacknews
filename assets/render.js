@@ -233,10 +233,11 @@ export function aiLinked(i) {
   return i.aiLink && i.aiLink !== "none" && i.aiLink !== "experimental";
 }
 
-export function stats(incidents, updated) {
-  const end = new Date(updated);
-  const start = new Date(end.getTime() - 7 * 864e5).toISOString().slice(0, 10);
-  const week = incidents.filter((i) => i.date >= start && aiLinked(i));
+export function stats(incidents, now = Date.now()) {
+  // Record dates are calendar dates. Count today and the previous six days in New York.
+  const today = new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date(now));
+  const start = new Date(Date.parse(today + "T00:00:00Z") - 6 * 864e5).toISOString().slice(0, 10);
+  const week = incidents.filter((i) => i.date >= start && i.date <= today && aiLinked(i));
   const urls = new Set();
   incidents.forEach((i) => (i.sources || []).forEach((s) => urls.add(s.url)));
   const countries = new Set(incidents.filter((i) => i.location).map((i) => i.location.label));
@@ -251,10 +252,10 @@ export function stats(incidents, updated) {
 
 export function renderStats(s) {
   const cell = (v, l) => '<div class="stat"><span class="stat-v">' + v + '</span><span class="stat-l">' + l + "</span></div>";
-  return cell(s.week, "AI-linked incidents, last 7 days") +
+  return cell(s.week, "reports of possible or confirmed AI use, last 7 days") +
     cell(s.weekConfirmed, "with AI role confirmed") +
     cell(s.total, "records in the database") +
-    cell(s.sources, "primary sources cited");
+    cell(s.sources, "distinct source URLs");
 }
 
 function storyLink(n) {
@@ -268,7 +269,7 @@ function sourceChips(list, max) {
 export function renderLead(n) {
   if (!n) return "";
   const dek = oneLine(n.summary);
-  return '<p class="lead-kicker"><span class="eyebrow">Lead story</span>' + devBadge(n) + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) + storyWhen(n) + "</p>" +
+  return '<p class="lead-kicker"><span class="eyebrow">' + (n.newsOnly ? esc(n.section) : "Lead story") + '</span>' + devBadge(n) + (n.newsOnly ? "" : badge(n.aiLink) + sevPill(n.severity) + whoHit(n)) + storyWhen(n) + "</p>" +
     '<h1 class="lead-title">' + storyLink(n) + "</h1>" +
     (dek ? '<p class="lead-dek">' + esc(dek) + "</p>" : "") + devNote(n);
 }
@@ -276,7 +277,7 @@ export function renderLead(n) {
 export function feedItem(n) {
   const dek = oneLine(n.summary);
   return '<li class="story' + (n.developing ? " is-dev" : "") + '" data-ai="' + esc(n.aiLink || "none") + '">' +
-    '<div class="story-meta">' + storyWhen(n) + devBadge(n) + badge(n.aiLink) + sevPill(n.severity) + whoHit(n) +
+    '<div class="story-meta">' + storyWhen(n) + devBadge(n) + (n.newsOnly ? "" : badge(n.aiLink) + sevPill(n.severity) + whoHit(n)) +
     (n.section ? '<span class="story-sec">' + esc(n.section) + "</span>" : "") + "</div>" +
     '<h3 class="story-title">' + storyLink(n) + "</h3>" +
     (dek ? '<p class="story-sum">' + esc(dek) + "</p>" : "") + devNote(n) +
@@ -298,7 +299,7 @@ export function tickerItems(items, n) {
 export function tickerFresh(items, now) {
   const t = now == null ? Date.now() : now;
   return tickerItems(items, TICKER_COUNT).some((x) => {
-    if (!x.publishedAt) return false;
+    if (!x.publishedAt || x.newsOnly || ["none", "experimental"].includes(x.aiLink)) return false;
     const ms = t - Date.parse(x.publishedAt);
     return isFinite(ms) && ms >= 0 && ms < TICKER_BREAKING_MS;
   });
@@ -314,7 +315,7 @@ export function tickerItemHtml(n, now) {
     ? relTime(n.publishedAt, label)
     : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
   const inner = (n.developing ? '<span class="tick-tag tick-dev" title="' + esc(DEV_LABEL) + '">DEVELOPING</span>' : "") +
-    '<span class="tick-tag">' + esc(tickerTag(n.aiLink)) + "</span>" +
+    '<span class="tick-tag">' + esc(n.newsOnly ? (n.section || "News").toUpperCase() : tickerTag(n.aiLink)) + "</span>" +
     '<span class="tick-when">' + when + "</span>" +
     '<span class="tick-hl">' + esc(n.title) + "</span>";
   const extra = n.internal ? "" : ' rel="noopener" target="_blank"';
@@ -366,7 +367,7 @@ export function renderPrevious(items, leadId) {
   if (!list.length) return "";
   return '<div class="sec-head"><h2 id="prevH">Previous top stories</h2></div><ol class="prev-list">' +
     list.map((n) =>
-      '<li class="prev-item">' + badge(n.aiLink) + '<div><h3 class="prev-title">' + storyLink(n) + "</h3>" +
+      '<li class="prev-item">' + (n.newsOnly ? '<span class="badge b-none">' + esc(n.section) + '</span>' : badge(n.aiLink)) + '<div><h3 class="prev-title">' + storyLink(n) + "</h3>" +
       '<p class="prev-meta">' + (n.publishedAt ? relTime(n.publishedAt) : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>") +
       (n.target ? '<span class="who" title="' + esc(n.target) + '">' + esc(shortTarget(n.target, 48)) + "</span>" : "") + "</p></div></li>"
     ).join("") + "</ol>";

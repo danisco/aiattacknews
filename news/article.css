@@ -77,3 +77,7 @@ thead th{font-size:.8rem;color:var(--tx3)}
 @media (max-width:640px){.follow-btn .fl-long{display:none}.follow-btn .fl-short{display:inline}.follow-lg .fl-long{display:inline}.follow-lg .fl-short{display:none}.follow-hero .follow-lg{width:100%;justify-content:center}.follow-cta .follow-lg{width:100%;justify-content:center}}
 
 .follow-cta{margin-top:40px}
+
+.topic-links{padding:18px 0 0;margin-top:24px;border-top:1px solid var(--line2)}
+.topic-links h2{margin:0 0 12px}.topic-links ul{padding-left:1.1em}.topic-links li{margin:.7em 0}
+.topic-links>a{font-size:.9rem}

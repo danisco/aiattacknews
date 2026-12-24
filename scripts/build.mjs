@@ -81,7 +81,7 @@ const newsCount = P.newsSitemap({ root, SITE, news });
 const levelLabel = threat.level[0].toUpperCase() + threat.level.slice(1);
 const items = R.withIncidentFacts(news.items, inc.incidents);
 const lead = R.selectLead(items) || items[0];
-const s = R.stats(inc.incidents, inc.updated);
+const s = R.stats(inc.incidents);
 const typeCounts = {}, aiCounts = {};
 inc.incidents.forEach((i) => { typeCounts[i.type] = (typeCounts[i.type] || 0) + 1; aiCounts[i.aiLink] = (aiCounts[i.aiLink] || 0) + 1; });
 const opt = (v, l, n) => '<option value="' + v + '">' + R.esc(l) + " (" + n + ")</option>";
@@ -97,7 +97,7 @@ const jsonld = {
     { "@type": "Dataset", name: "AI Attack News incident database", description: "Sourced records of cyberattacks involving AI agents or AI tools, plus major disruptions listed for context.", url: SITE + "/#tracker", distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: SITE + "/data/incidents.json" }, dateModified: inc.updated, creator: { "@id": SITE + "/#org" } }
   ]
 };
-const ogDesc = threat.headline + ". " + s.week + " AI-linked incidents in the last 7 days. Every item sourced.";
+const ogDesc = threat.headline + ". " + s.week + (s.week === 1 ? " report" : " reports") + " of possible or confirmed AI involvement in the last 7 days. Every item sourced.";
 const ogVersion = createHash("sha1").update(threat.level + threat.headline + threat.updated).digest("hex").slice(0, 8);
 const scale = R.renderScale(threat);
 const gsv = (site.googleSiteVerification || "").trim();
@@ -127,13 +127,13 @@ writeFileSync(root + "index.html", html);
 const rfc822 = (iso) => new Date(iso + "T12:00:00Z").toUTCString();
 const x = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const rssItems = news.items.slice(0, 40).map((n) => {
-  const label = (n.developing ? R.DEV_LABEL + "; " : "") + R.AILINK[n.aiLink || "none"].label;
+  const label = n.newsOnly ? "Context" : (n.developing ? R.DEV_LABEL + "; " : "") + R.AILINK[n.aiLink || "none"].label;
   const srcs = n.sources.map((s) => s.name).join(", ");
   return `  <item>
     <title>${x(n.title)}</title>
     <link>${x(absUrl(n.url))}</link>
     <guid isPermaLink="false">aiattacknews:${x(n.id)}:${x(n.updated || n.date)}</guid>
-    <pubDate>${rfc822(n.date)}</pubDate>
+    <pubDate>${n.publishedAt ? new Date(n.publishedAt).toUTCString() : rfc822(n.date)}</pubDate>
     <category>${x(n.section || "")}</category>
     <description>${x(n.summary + " [" + label + "] Sources: " + srcs + ".")}</description>
   </item>`;

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "agents",
+    "label": "AI agents and automation",
+    "stories": [
+      "nemesiis-us-government-servers-artex-ransomware",
+      "microsoft-artex-agents-nemesiis-aspnet-key-hunting",
+      "crowdstrike-vapor-panda-global-artex-campaign",
+      "zscaler-cairn-chinese-speaking-actor-50-organizations",
+      "clickfix-opencode-ai-agent-crypto-users",
+      "crowdstrike-llm-assisted-apereo-cas-intrusions",
+      "fbi-psa-super-intelligence-automated-attacks",
+      "china-linked-hackers-artex-us-agencies-nyt",
+      "aws-madpot-ai-agent-94-action-honeypot-intrusion",
+      "perplexity-autonomous-ai-attacker-bedrock",
+      "artex-agent-hacked-by-its-targets",
+      "microsoft-cyberstrikeai-isp-intrusion",
+      "swiss-ai-agent-intrusions",
+      "wiz-artex-harvester-cloud-intrusions",
+      "anthropic-claude-code-espionage",
+      "google-exploit-agent"
+    ]
+  },
+  {
+    "id": "government",
+    "label": "Government and public services",
+    "stories": [
+      "csg-forte-payment-outage-suspected-ai-assisted-cyberattack",
+      "maryland-state-of-emergency-ai-driven-cyber-incidents",
+      "us-states-unemployment-systems-reported-ai-attacks",
+      "canada-nexcol-ai-enabled-breach",
+      "dwp-online-services-cyber-incident",
+      "colorado-digital-id-outage",
+      "cia-unclassified-intelligence-system",
+      "fincen-unauthorized-access",
+      "usda-farm-office-systems",
+      "european-commission-ai-cyber-campaign",
+      "mexico-government-ai-campaign"
+    ]
+  },
+  {
+    "id": "defense",
+    "label": "Defense, policy and research",
+    "stories": [
+      "anthropic-oss-scanner-open-source-patch-rates",
+      "tracebit-video-games-slow-offensive-ai-agents",
+      "microsoft-brad-smith-ai-safety-cant-wait-lone-attackers",
+      "aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges",
+      "openai-anthropic-confirm-ai-found-crypto-weaknesses",
+      "eu-meta-dsa-deepfake-scam-ads",
+      "us-agencies-ai-cryptography-pqc-warning",
+      "aisi-zero-energy-astra-cyber-range"
+    ]
+  },
+  {
+    "id": "software",
+    "label": "Software and supply chains",
+    "stories": [
+      "citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit",
+      "hive-pro-vmware-vcenter-cve-2026-123903-ai-assisted-attack",
+      "microsoft-deutz-serdia-updater-supply-chain-agentic-framework",
+      "vite-flaw-backdoor-steals-claude-code-codex-credentials",
+      "fortra-ai-driven-event-cobalt-strike-licenses-revoked",
+      "trojanpony-poisoned-ai-coding-skills",
+      "react2keys-ai-credential-theft-campaign",
+      "sap-development-systems-security-incident",
+      "greynoise-check-point-intrusions",
+      "cairn-ai-agents-monai-label",
+      "fortigate-ai-assisted-intrusions"
+    ]
+  },
+  {
+    "id": "providers",
+    "label": "AI services and data exposure",
+    "stories": [
+      "posthog-attack-329-ai-provider-keys-mcp-server",
+      "nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach",
+      "raksul-notion-ai-fireworks-chat-exposure",
+      "openrouter-customer-prompt-exposure"
+    ]
+  },
+  {
+    "id": "breaches",
+    "label": "Business and customer data",
+    "stories": [
+      "allstate-ai-driven-cyberattacks-november-outages",
+      "australia-albanese-ai-major-factor-cyberattack-wave",
+      "interac-ai-assisted-reporting-tools-breach",
+      "aba-website-offline-ai-powered-activity",
+      "doordash-ai-tools-data-breach",
+      "japan-medical-note-hospital-booking-breach",
+      "peach-aviation-karte-customer-records",
+      "flight-centre-hotel-booking-data-incident",
+      "1password-customer-metadata-breach",
+      "bell-canada-customer-data-breach"
+    ]
+  },
+  {
+    "id": "disruptions",
+    "label": "Outages and infrastructure",
+    "stories": [
+      "dragos-turntag-water-utility-malware-likely-llm-written",
+      "ghana-financial-system-2026",
+      "lance-uranium-project-shutdown",
+      "osaki-electric-smart-meter-outage",
+      "rackspace-spot-shutdown",
+      "chicago-ohare-radar-ground-stop",
+      "microsoft-365-outage-code-red",
+      "faa-nationwide-ground-stop"
+    ]
+  },
+  {
+    "id": "malware",
+    "label": "Malware and credential theft",
+    "stories": [
+      "rhysida-affiliate-opencode-ai-agent",
+      "google-ai-credential-theft",
+      "google-promptsteal-ukraine"
+    ]
+  }
+]

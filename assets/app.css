@@ -265,3 +265,8 @@ p{margin:0}
 @media (max-width:640px){.follow-btn .fl-long{display:none}.follow-btn .fl-short{display:inline}.follow-lg .fl-long{display:inline}.follow-lg .fl-short{display:none}.follow-hero .follow-lg{width:100%;justify-content:center}.follow-cta .follow-lg{width:100%;justify-content:center}}
 .top-in .follow-btn{margin-left:4px}
 .live{margin-left:auto}
+
+.story-paths{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;padding:14px 0;border-top:1px solid var(--line2);font-size:14px;font-weight:550}
+.story-paths a{color:var(--acc2,#ff8a5c)}
+.story-paths a:last-child{margin-left:auto}
+@media(max-width:600px){.story-paths a:last-child{margin-left:0}.story-paths{gap:10px 16px}}

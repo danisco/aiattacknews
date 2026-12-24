@@ -47,7 +47,7 @@
       <span>AI Attack News</span>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#latest">Latest</a><a href="#threat">Threat</a><a href="#tracker">Database</a><a href="/cases.html">Cases</a><a href="#contact">Contact</a>
+      <a href="#latest">Latest</a><a href="#threat">Threat</a><a href="#tracker">Database</a><a href="/cases.html">Cases</a><a href="/archive.html">Archive</a>
     </nav>
     <p class="live" aria-live="polite"><span class="live-dot" aria-hidden="true"></span><span id="liveText"><span class="live-word">Checked </span><time id="updatedAt" datetime="<!--@checkedIso-->" title="<!--@checkedTitle-->"><!--@checkedShort--></time></span></p>
     <!--@followBtn-->
@@ -58,8 +58,8 @@
 <main id="main">
   <section class="hero wrap" aria-label="Today">
     <section class="threat" id="threat" aria-labelledby="threatH"><h2 class="sr" id="threatH">AI threat level</h2><div id="threatBody"><!--@threat--></div></section>
-    <div class="follow-hero" id="follow"><div class="fh-copy"><p class="fh-title">Get the next AI attack first.</p><p class="fh-sub">Live, sourced reports on X. Every claim links its source; unconfirmed claims are labeled.</p></div><!--@followLg--></div>
     <article class="lead" id="lead"><!--@lead--></article>
+    <nav class="story-paths" aria-label="Explore coverage"><a href="/cases.html#statistics">AI attack statistics</a><a href="/archive.html#defense">Defense and policy</a><a href="/archive.html">Browse all reports →</a></nav>
   </section>
 
   <div class="wrap cols">
@@ -79,6 +79,7 @@
 
     <aside class="side">
       <section id="previous" aria-labelledby="prevH"><!--@previous--></section>
+    <div class="follow-hero" id="follow"><div class="fh-copy"><p class="fh-title">Follow AI Attack News</p><p class="fh-sub">Find our coverage on X.</p></div><!--@followLg--></div>
       <section class="labels-card" id="labels" aria-labelledby="labelsH">
         <h2 id="labelsH">How we label</h2>
         <ul class="legend">
@@ -86,7 +87,7 @@
           <li><span class="badge b-half"><i aria-hidden="true"></i>Claimed</span> The victim says AI was used; not independently confirmed.</li>
           <li><span class="badge b-half"><i aria-hidden="true"></i>Reported</span> Security researchers report it; we link their findings.</li>
           <li><span class="badge b-open"><i aria-hidden="true"></i>Unconfirmed</span> A suspicion or anonymous-source attribution. Treat as unverified.</li>
-          <li><span class="badge b-none"><i aria-hidden="true"></i>Context</span> A major disruption with no established AI link, listed for context.</li>
+          <li><span class="badge b-none"><i aria-hidden="true"></i>Context</span> Defense, policy or a disruption with no established AI role in an attack.</li>
         </ul>
       </section>
     </aside>

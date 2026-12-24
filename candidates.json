@@ -4480,51 +4480,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attacks least offline portals says source states systems take unemployment"
-  },
-  {
-   "id": "94fa541daff1",
-   "url": "https://csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
-   "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T12:20:07.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "actively bugs exploited products security warns"
-  },
-  {
-   "id": "4165525a57b7",
-   "url": "https://csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
-   "title": "AI coding agents undo post-quantum protections while trying to improve security",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T11:50:40.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai",
-    "claude",
-    "anthropic",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents coding improve post protections quantum security trying undo while"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-24T11:08:09.311Z"
+ "count": 225,
+ "updated": "2026-12-24T12:25:59.983Z"
 }

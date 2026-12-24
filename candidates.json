@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "5d6d007f96a1",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T09:24:19.000Z",
+   "firstSeen": "2026-12-24T09:52:41.275Z",
+   "aiTerms": [
+    "hugging face",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacks face hugging infrastructure repositories researchers test uncover used"
+  },
+  {
    "id": "595cd2c0e438",
    "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -4542,6 +4563,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 228,
- "updated": "2026-12-24T09:19:25.738Z"
+ "count": 229,
+ "updated": "2026-12-24T09:52:41.275Z"
 }

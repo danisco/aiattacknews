@@ -64,3 +64,29 @@ test("a case with basis government needs a government source", async () => { con
 test("case text cannot hold an owner name or html", async () => { const p = goodCase(); p.case.summary += " <b>x</b> Davi"; const r = await run(p); assert.ok(has(r, /HTML|personal name/)); });
 test("an existing case id is refused", async () => { const p = goodCase(); p.slug = p.news.id = p.case.id = "fbi-artex-flash-2026"; const r = await run(p); assert.ok(has(r, /case id already exists/)); });
 test("confirmedOn cannot be stale", async () => { const p = goodCase(); p.case.confirmedOn = "2026-11-20"; const r = await run(p); assert.ok(has(r, /confirmedOn/)); });
+
+function background() {
+  const {slug, news} = good();
+  news.section = "AI defense";
+  news.aiLink = "none";
+  news.title = "Agency introduces an AI defense program for public services";
+  news.summary = "The agency says its new program will support teams reviewing AI security alerts across public services.";
+  const sections = ["What changed", "Public services", "What is unknown"].map(h2 => ({h2, paragraphs:["example ".repeat(65)]}));
+  return {slug, news, newsOnly:true, page:{sections}};
+}
+test("news only accepts four clearly defined sections with attributed sourcing", async () => {
+  for (const section of ["AI defense", "Government and policy", "AI company security", "Security research"]) {
+    const p = background(); p.news.section = section;
+    assert.deepEqual((await run(p)).reasons, []);
+    assert.match(renderPage(p), /adds no attack/);
+  }
+});
+test("background cannot inject a case, incident, severity or attack classification", async () => {
+  for (const patch of [{case:{}}, {incident:good().incident}, {developing:true}, {page:null}, {newsOnly:false}]) {
+    assert.equal((await run({...background(), ...patch})).ok, false);
+  }
+  for (const patch of [{incident:"abc"}, {severity:"high"}, {aiLink:"confirmed"}, {section:"Incident report"}, {sources:good().news.sources.slice(1)}, {sources:[good().news.sources[0], {name:"AP",url:"https://apnews.com/example"}]}]) {
+    const p = background(); Object.assign(p.news, patch);
+    assert.equal((await run(p)).ok, false);
+  }
+});

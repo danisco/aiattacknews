@@ -51,6 +51,7 @@ for (const n of news.items) {
   if (!n.sources?.length) w("no sources");
   for (const s of n.sources || []) if (!/^https:\/\//.test(s.url)) w("bad source url " + s.url);
   if (n.aiLink && !R.AILINK[n.aiLink]) w("unknown aiLink");
+  if (n.newsOnly && (n.incident || n.developing || n.aiLink !== "none" || !n.internal || n.sources?.length < 2)) w("invalid news-only record");
   if (n.incident && !ids.has(n.incident)) w("unknown incident " + n.incident);
   if (n.developing !== undefined && n.developing !== true) w("developing must be true when present");
   if (n.developing && n.sources?.length !== 1) w("a Developing story must cite exactly one source");

@@ -21,6 +21,7 @@ const SAVE = (p, d) => writeFileSync(root + p, JSON.stringify(d, null, 1) + "\n"
 export const AILINK = ["confirmed", "claimed", "reported", "suspected", "unverified", "contested", "experimental", "none"];
 const RUMOR = ["suspected", "unverified", "contested"];
 const TYPES = ["assisted", "agent", "malware", "supply-chain", "advisory", "experimental", "unverified", "disruption"];
+const CONTEXT = ["Government and policy", "AI company security", "AI defense", "Security research"];
 const SECTIONS = ["AI-assisted attacks", "Agent-run attacks", "AI supply chain", "Advisories", "Threat intelligence", "Malware report", "Infrastructure watch", "Public services", "Financial systems", "Cloud security", "AI provider security", "Incident report", "AI role unverified", "AI involvement suspected", "AI role under investigation", "AI use confirmed", "Warnings and policy"];
 const GOV = /(^|\.)(gov|mil|gov\.uk|gc\.ca|canada\.ca|europa\.eu|admin\.ch|gov\.au|go\.jp|gouv\.fr|bund\.de|gov\.sg|govt\.nz)$/;
 const trusted = new Set(J("scripts/autopublish/trusted.json").domains);
@@ -116,7 +117,8 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
   if (p && p.upgrade !== undefined) return checkUpgrade(p, { offline, now, cfg });
   const dv = { ...DEV_DEFAULTS, ...(site.developing || {}), ...((cfg && cfg.developing) || {}) };
 
-  const n = p.news, i = p.incident, slug = p.slug;
+  const context = p.newsOnly === true;
+  const n = p.news, i = context ? {} : p.incident, slug = p.slug;
   const dev = p.developing === true;
   if (!n || !i || !slug) return { ok: false, reasons: ["proposal needs slug, news and incident"], checks };
   if (!/^[a-z0-9]+(-[a-z0-9]+){1,9}$/.test(slug) || slug.length > 80) bad("slug must be lowercase words joined by hyphens");
@@ -125,12 +127,20 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
   for (const k of ["developing", "upgradedAt", "developingSince", "upgradeNote"]) if (n[k] !== undefined || i[k] !== undefined) bad(`news and incident cannot set ${k}; use the top-level "developing" flag`);
 
   // shape
-  if (!SECTIONS.includes(n.section)) bad("unknown section " + n.section);
-  if (!AILINK.includes(n.aiLink) || n.aiLink !== i.aiLink) bad("aiLink missing, unknown, or different between news and incident");
-  if (!TYPES.includes(i.type)) bad("unknown incident type " + i.type);
+  if (context) {
+    if (p.incident !== undefined || p.case !== undefined || dev || !p.page) bad("newsOnly requires a full page without incident, case or developing status");
+    if (Object.keys(n).some(k => !["id", "date", "title", "summary", "section", "aiLink", "sources"].includes(k))) bad("unexpected newsOnly field");
+    if (!CONTEXT.includes(n.section) || n.aiLink !== "none") bad("newsOnly needs a context section and aiLink none");
+    if (!ATTRIB.test(n.summary || "")) bad("newsOnly must attribute the report in the summary");
+    if (!Array.isArray(n.sources) || !n.sources.some(s => {
+      try { return isGov(s.url) || LISTED.has(regDomain(s.url)); } catch { return false; }
+    })) bad("newsOnly requires a government, AI lab or security research source");
+  } else if (!SECTIONS.includes(n.section)) bad("unknown section " + n.section);
+  if (!AILINK.includes(n.aiLink) || (!context && n.aiLink !== i.aiLink)) bad("aiLink missing, unknown, or different between news and incident");
+  if (!context && !TYPES.includes(i.type)) bad("unknown incident type " + i.type);
   if (!n.title || n.title.length < 20 || n.title.length > 120) bad("title must be 20-120 characters");
   if (!n.summary || n.summary.length < 80 || n.summary.length > 420) bad("summary must be 80-420 characters");
-  if (!i.aiRole || !i.status || !i.target) bad("incident needs aiRole, status and target");
+  if (!context && (!i.aiRole || !i.status || !i.target)) bad("incident needs aiRole, status and target");
   if (i.severity === "critical") return { ok: false, hold: true, reasons: ["severity critical needs a human editor"], checks };
   if (i.severity && !["low", "medium", "high"].includes(i.severity)) bad("bad severity");
   if (i.location && (typeof i.location.lon !== "number" || typeof i.location.lat !== "number" || !i.location.label)) bad("bad location");
@@ -157,7 +167,7 @@ export async function checkProposal(p, { offline = false, now = new Date(), cfg 
   if (n.aiLink === "confirmed" && !(i.sources || []).some(isPrimary)) bad("confirmed needs a primary source (government, affected company or the researching vendor)");
 
   // sources
-  for (const [label, list] of [["news", n.sources], ["incident", i.sources]]) {
+  for (const [label, list] of (context ? [["news", n.sources]] : [["news", n.sources], ["incident", i.sources]])) {
     if (dev) {
       if (!Array.isArray(list) || list.length !== 1) bad(`${label}: a Developing story cites exactly 1 source, the first-hand one`);
       else if (!/^https:\/\/[^\s]+$/.test(list[0].url || "")) bad(`${label}: every source must be an https URL`);
@@ -343,7 +353,7 @@ export function renderPage(p) {
 </head>
 <body><!--ticker--><div class="ticker" id="ticker" role="region" aria-label="Latest reports"><div class="tick-in" id="tickerBody"></div></div><!--/ticker-->${G.headerHtml()}<main><article><div class="topic">${esc(n.section)}</div><h1>${esc(n.title)}</h1><p class="deck">${esc(n.summary)}</p><p class="meta">AI Attack News · Published <time datetime="${n.date}">${longDate(n.date)}</time> · Updated <time datetime="${n.updated || n.date}">${longDate(n.updated || n.date)}</time></p>
 ${body}
-${wtd}<p class="meta">Prepared by our AI editorial assistant and published after automated checks for sources, duplicates and wording. The AI-involvement label above is our assessment of what the sources establish. <a href="/methodology.html">How we work</a> · <a href="/corrections.html">Corrections</a></p>
+${wtd}<p class="meta">Prepared by our AI editorial assistant and published after automated checks for sources, duplicates and wording. ${p.newsOnly ? "This is background coverage. It adds no attack to the incident database." : "The AI-involvement label above is our assessment of what the sources establish."} <a href="/methodology.html">How we work</a> · <a href="/corrections.html">Corrections</a></p>
 <aside>Sources · ${aside}</aside></article>${rel}</main><script type="module" src="/assets/ticker.js"></script></body></html>
 `;
 }
@@ -355,13 +365,19 @@ export function applyProposal(p, now = new Date()) {
   if (p.developing === true) { n.developing = true; i.developing = true; }
   n.updated = n.updated || n.date;
   n.internal = !!p.page; n.url = p.page ? `/news/${p.slug}.html` : n.sources[0].url;
-  n.incident = i.id; n.auto = true; n.publishedAt = stamp;
-  i.dateLabel = i.dateLabel || longDate(i.date).replace(/^(\w{3})\w*/, "$1");
-  i.notes = i.notes || []; i.story = p.page ? n.url : null; i.disclosureDelay = i.disclosureDelay ?? null; i.location = i.location ?? null;
-  i.severity = i.severity ?? null; i.activity = i.activity || "Dates not stated";
+  n.auto = true; n.publishedAt = stamp;
+  if (p.newsOnly === true) {
+    n.newsOnly = true;
+  } else {
+    n.incident = i.id;
+    i.dateLabel = i.dateLabel || longDate(i.date).replace(/^(\w{3})\w*/, "$1");
+    i.notes = i.notes || []; i.story = p.page ? n.url : null; i.disclosureDelay = i.disclosureDelay ?? null; i.location = i.location ?? null;
+    i.severity = i.severity ?? null; i.activity = i.activity || "Dates not stated";
+    inc.incidents.unshift(i); inc.incidents.sort((a, b) => b.date.localeCompare(a.date)); inc.count = inc.incidents.length; inc.updated = stamp;
+    SAVE("data/incidents.json", inc);
+  }
   news.items.unshift(n); news.items.sort((a, b) => b.date.localeCompare(a.date)); news.updated = stamp;
-  inc.incidents.unshift(i); inc.incidents.sort((a, b) => b.date.localeCompare(a.date)); inc.count = inc.incidents.length; inc.updated = stamp;
-  SAVE("data/news.json", news); SAVE("data/incidents.json", inc);
+  SAVE("data/news.json", news);
   if (p.case) {
     const cf = J("data/cases.json"), c = { ...p.case, incident: i.id, story: p.page ? n.url : null };
     cf.cases.unshift(c); cf.cases.sort((a, b) => b.date.localeCompare(a.date) || b.confirmedOn.localeCompare(a.confirmedOn)); cf.updated = stamp; SAVE("data/cases.json", cf);

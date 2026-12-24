@@ -36,6 +36,9 @@ Optional "What to do" box: add `"whatToDo": ["..."]` (1 to 5 plain-text items, 2
 
 Every story page also gets, at build time: a Follow @AIAttackNews button in the header and at the end, share buttons (X, copy link, LinkedIn, Reddit, WhatsApp, native share) with `utm_source` and `utm_medium=share`, `twitter:site`, and a check that og:title, og:description, og:url, og:image and twitter:card are present. All of this lives in `scripts/growth.mjs` and `scripts/pages.mjs` (`upkeepArticles`), so new and old stories get it from the build, not from the editor.
 
+### Defense and policy articles
+Use top-level `"newsOnly": true`, a full page, and just the seven news fields shown above. Omit incident, case and developing. Set aiLink to "none" and choose "AI defense", "Government and policy", "AI company security" or "Security research". Attribute the finding in the summary. Read a government, AI lab or security research original plus independent coverage. Explain why it matters to someone affected by AI attacks. Verify dates and distinguish a proposal, an observed result and a forecast. These articles enter news and feeds only. They add no incident, case, severity or threat signal.
+
 ### Developing lane: one first-hand source
 
 For important, fresh news where only one source exists so far. Add `"developing": true` at the top level, cite exactly ONE source in

@@ -78,4 +78,7 @@ export function initTicker() {
   setInterval(() => { if (document.visibilityState === "visible") refresh(root, false); }, REFRESH_MS);
 }
 
+// This shared entry runs on the homepage, articles and reference pages.
+// Keep consent independent of ticker initialization and refreshes.
+import("/assets/analytics.js").catch(() => { /* no tag if settings cannot load */ });
 initTicker();

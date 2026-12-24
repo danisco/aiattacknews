@@ -4443,30 +4443,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent both common firms identity incidents losses million more"
-  },
-  {
-   "id": "078f79e5b7e2",
-   "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure",
-   "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T22:56:15.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai",
-    "anthropic",
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "accuse asleep being cyber democrats experts feds hacks wheel"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 224,
- "updated": "2026-12-24T21:48:04.865Z"
+ "count": 223,
+ "updated": "2026-12-24T23:10:55.900Z"
 }

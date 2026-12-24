@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "2dd039b1ebf0",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T18:55:23.000Z",
+   "firstSeen": "2026-12-24T19:17:34.086Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "after agents exposed going government reveal servers"
+  },
+  {
    "id": "b929d781ac10",
    "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
    "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
@@ -4443,47 +4464,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents games into offensive playing researchers trick video"
-  },
-  {
-   "id": "afbdc823127b",
-   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai",
-   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T18:59:49.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after cyberattacks least leveraged offline remain state systems unemployment"
-  },
-  {
-   "id": "fd233be8ebdc",
-   "url": "https://therecord.media/national-cyber-director-trump",
-   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T18:45:00.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2020 about address chief cyber dodges election escalating nominee questions threats trump vows"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 225,
- "updated": "2026-12-24T18:38:01.334Z"
+ "count": 224,
+ "updated": "2026-12-24T19:17:34.086Z"
 }

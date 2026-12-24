@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "34aec86220a01d1d8334aa110ecd0168",
-   "lastModified": "Thu, 24 Dec 2026 18:30:52 GMT"
+   "etag": "52fb0099694732626c85765856c2dd02",
+   "lastModified": "Thu, 24 Dec 2026 19:12:13 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 17:50:32 GMT"
+   "lastModified": "Thu, 24 Dec 2026 18:38:30 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -41,16 +41,16 @@
    "lastModified": "Thu, 24 Dec 2026 16:56:23 GMT"
   },
   "cyberscoop": {
-   "lastStatus": 304,
-   "etag": "W/\"c46f2a5a3058888954a488adb8ce4de0\"",
-   "lastModified": "Thu, 24 Dec 2026 17:36:31 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"0f75c34601d6a77439adafb84ed10d16\"",
+   "lastModified": "Thu, 24 Dec 2026 18:55:26 GMT"
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 18:38:03 GMT"
+   "lastModified": "Thu, 24 Dec 2026 19:17:34 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"c1391ad5eb1fc54d3ab7c464077c216e\"",
    "lastModified": "Thu, 24 Dec 2026 17:58:00 GMT"
   },
@@ -61,8 +61,8 @@
   },
   "unit42": {
    "lastStatus": 200,
-   "etag": "\"0889f5c7b8c015313bcfbefbb4bee979-gzip\"",
-   "lastModified": "Thu, 24 Dec 2026 18:15:11 GMT"
+   "etag": "\"d3b9b52b6987d7829671d2fc32c62c0a-gzip\"",
+   "lastModified": "Thu, 24 Dec 2026 19:08:17 GMT"
   },
   "talos": {
    "lastStatus": 304,
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"099d7eb610e16e5a578fe46f68b063a3\"",
-   "lastModified": "Thu, 24 Dec 2026 15:00:23 GMT"
+   "etag": "\"374ddc273014432528b8ee9717d1935e\"",
+   "lastModified": "Thu, 24 Dec 2026 18:44:38 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 24 Dec 2026 18:37:01 GMT"
+   "lastModified": "Thu, 24 Dec 2026 19:15:19 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

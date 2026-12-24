@@ -62,6 +62,25 @@
    "titleKey": "healthcare identity record recovery testing worst"
   },
   {
+   "id": "ad7614324682",
+   "url": "https://computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026",
+   "title": "Top 10 cyber security stories of 2026",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T04:15:00.000Z",
+   "firstSeen": "2026-12-24T09:19:25.738Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 cyber security stories"
+  },
+  {
    "id": "d2d7e756ebeb",
    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
    "title": "2026 Wrapped: Unit 42 Insights Edition",
@@ -4523,6 +4542,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 227,
- "updated": "2026-12-24T08:35:21.828Z"
+ "count": 228,
+ "updated": "2026-12-24T09:19:25.738Z"
 }

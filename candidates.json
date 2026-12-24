@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "85146fb91c01",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T14:06:20.000Z",
+   "firstSeen": "2026-12-24T14:42:04.651Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "botnet country hijack line malicious model more repo signal stories threatsday"
+  },
+  {
    "id": "864789fcbc06",
    "url": "https://darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -4421,29 +4440,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "alto attacks confirm fortinet networks palo products their"
-  },
-  {
-   "id": "ab578839fffd",
-   "url": "https://securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
-   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T14:28:05.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "llm",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "added assisted attacks cisa flaw kernel linux targeted"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 223,
- "updated": "2026-12-24T14:03:44.718Z"
+ "updated": "2026-12-24T14:42:04.651Z"
 }

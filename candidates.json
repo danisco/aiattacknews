@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "13da42e35f02",
+   "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-24T13:02:50.000Z",
+   "firstSeen": "2026-12-24T13:07:24.590Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attacks papercut servers targeted zero"
+  },
+  {
    "id": "67ceeb625410",
    "url": "https://csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
    "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
@@ -4460,29 +4480,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2027 ball crystal cybersecurity glimpse into predictions"
-  },
-  {
-   "id": "dfa978de5d08",
-   "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
-   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-10T12:29:25.000Z",
-   "firstSeen": "2026-12-10T22:28:47.446Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks least offline portals says source states systems take unemployment"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 225,
- "updated": "2026-12-24T12:25:59.983Z"
+ "updated": "2026-12-24T13:07:24.590Z"
 }

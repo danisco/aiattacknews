@@ -4346,28 +4346,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attacks days exploited security warns zero"
-  },
-  {
-   "id": "b11d130ae60d",
-   "url": "https://infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2",
-   "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T09:00:00.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "adoption contributes cuts cybersecurity finds isc2"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 219,
- "updated": "2026-12-25T08:03:34.013Z"
+ "count": 218,
+ "updated": "2026-12-25T09:24:59.169Z"
 }

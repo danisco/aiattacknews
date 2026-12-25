@@ -1,59 +1,43 @@
-# X posting, social rules and cost
+# Lean X posting, rules and cost
 
-Status: **built, switched off.** Nothing posts until `X_POSTING_MODE=live` is set in the repo variables and the X credentials exist.
-Code: `scripts/xpost.mjs` (tests: `scripts/xpost.test.mjs`), workflow `.github/workflows/xpost.yml`, config `data/social.json`.
+**Status: OFF until manually enabled and verified.** The approved lean plan is at most one linked report per New York calendar day plus up to four distinct text-only standalone reports. It does not fill an arbitrary quota: if no eligible article is new, it stays quiet. The separate daily content desk may prepare clearly attributed evergreen educational drafts for human review; this workflow does not generate them.
 
-## Why this path (facts checked on docs.x.com, 2026-12-02)
+Code: `scripts/xpost.mjs`, tests: `scripts/xpost.test.mjs`, workflow: `.github/workflows/xpost.yml`, config: `data/social.json`. Uses X's official OAuth 2.0 user-context API and exactly one `POST /2/tweets` per published report. No media uploads, link replies, automatic follows, likes, mentions, unsolicited replies, DMs or reposts.
 
-| Option | Result |
-| --- | --- |
-| X plugin `create_posts` inside the assistant | Publishes immediately as the account owner, no draft mode. The plugin's own rule is one approval per post, so it cannot run unattended. Not used for auto-posting. |
-| X API v2 `POST /2/tweets` from a GitHub Action | Works unattended. **Pay-per-use only for new developers**: no free tier, Basic ($200/mo) and Pro ($5,000/mo) are closed to new sign-ups. |
-| OAuth 1.0a keys (API key + access token) | **Disabled for newly created apps** and retired Jan 31, 2027. Not an option. |
-| OAuth 2.0 user token (Authorization Code + PKCE) | The path. Access token lasts 2 h, refresh token is single-use (about 6 months). The workflow refreshes on every run and stores the new refresh token sealed (AES-256-GCM) on the `social` branch. |
+## Cost and budget
 
-Cost (per request): create post **$0.015**; create post **containing a URL $0.200** (replies too); reading a post $0.005; media upload has no listed price.
-One story = main post with image ($0.015) + reply with the link ($0.200) = **$0.215**.
-5 regular posts a day = about $1.08/day = **$32/month**. Hard maximum (5 regular + 3 breaking) = $1.72/day = **$52/month**.
-New-account credit: $20 free after the first credit purchase with a non-prepaid card, plus a match of the first auto-recharge up to $50; both expire after 3 months and the page says the rollout is partial.
-Backstops: a spending limit per billing cycle in the Developer Console, no auto-recharge until the first month is understood.
-Reading X for leads does **not** use these credits: the editor routine reads X through Grok Bot's own X tools.
+[X's published API pricing](https://docs.x.com/x-api/getting-started/pricing): text post without URL estimated **$0.015**, post with URL **$0.20**. Verify actual prices, credit funding, billing cycle and spend controls in the Developer Console before activation. No purchase or auto-recharge is authorized by this repository.
 
-## Setup (owner does these once)
+- Max planned cost per ET day: 1 × $0.20 + 4 × $0.015 = **$0.26**.
+- Over 30 days: **$7.80**; over 31: **$8.06**, before any external service/app charges. Actual spend depends on eligible articles and current X prices.
+- The operator must verify a hard account/developer-console limit no higher than **$10** per billing cycle and leave auto-recharge off. Set the corresponding repository variable and renew verification each UTC month. If the account has other billable API activity, a different billing-cycle boundary, preexisting spend or changed pricing, use a lower verified cap or keep publishing off.
+- The script reserves the estimated post charge in a UTC-month ledger before the API request. Even an ambiguous failure counts against the budget. Legacy two-post attempts count conservatively as $0.215 each. The local estimate is not a substitute for the console's actual billing cap.
+- Reading the public website is not billed by X; the workflow makes no X read calls. OAuth refresh and post-response IDs are checked, and the first post needs human verification on X. No paid request just to test access.
 
-1. Sign in at https://console.x.com as the account that will post. Create an app (name "AI Attack News", use case: news posting).
-2. App type **Automated App / Bot** (confidential). User authentication settings: OAuth 2.0 on, callback URL `http://127.0.0.1:8080/callback`, permissions Read and write.
-3. Copy the **Client ID** and **Client Secret** (shown once).
-4. Billing: add a regular credit or debit card, buy $25 of credits, set a **monthly spending limit** ($55), leave auto-recharge off.
-5. Run `X_CLIENT_ID=... X_CLIENT_SECRET=... node scripts/social/x-auth.mjs` on a computer where that account is signed in, press Authorize, copy the printed refresh token.
-6. Turn on X's "Automated account" label and say in the bio that the account is automated (required by X's automation rules; proposed line: "Automated news account. Reports are written with AI assistance. contact@aiattacknews.com").
-7. Repo secrets (`gh secret set NAME`): `X_CLIENT_ID`, `X_CLIENT_SECRET`, `X_REFRESH_TOKEN`, `X_TOKEN_KEY` (any 64 hex characters: `openssl rand -hex 32`).
-8. `gh variable set X_POSTING_MODE --body dry`. Read the Actions logs for a day: they print the exact posts it would make.
-9. First live run, supervised: `gh variable set X_POSTING_MODE --body live`, then `gh workflow run xpost.yml`. Check the post, the image and that the link reply attached to the post (see "Known unknowns").
+## Owner setup and guarded activation
 
-**Kill switch:** `gh variable set X_POSTING_MODE --body paused` (instant; also revokes nothing). Hard stop: revoke the app in the account's X settings, or set the spending limit to $0.
+1. At https://console.x.com, verify ownership of **@AIAttackNews** and create/authorize a confidential automated app for this publication. Confirm the current OAuth 2.0 read/write scopes, callback `http://127.0.0.1:8080/callback`, and actual pricing/spending controls; the existing helper is `scripts/social/x-auth.mjs`.
+2. Confirm the actual account cap is no higher than the approved $10, no auto-recharge, and any credits require explicit owner approval. Do not buy credits or enter billing information merely because the workflow exists.
+3. Apply X's current automated-account disclosure and rules. The account should be visibly labeled automated and operated through the official API.
+4. Securely provide the GitHub Actions secrets `X_CLIENT_ID`, `X_CLIENT_SECRET`, `X_REFRESH_TOKEN` (initial authorization only) and `X_TOKEN_KEY` (64 hex characters). Never put secrets or live tokens in source, issues, or chat. Refresh tokens are rotated and sealed using AES-256-GCM before persistence on the social branch.
+5. **Leave live mode off** until all verification is complete. Verify the actual social branch and any past posting reservations before initializing a ledger. For dry rehearsal, use `X_POSTING_MODE=dry node scripts/xpost.mjs` on a checkout or the workflow's dry mode. It prints the strongest currently eligible draft; it never touches X, changes the ledger, or uploads anything.
+6. Once account/cap verification is complete, set repository variables `X_ACCOUNT_VERIFIED_HANDLE=AIAttackNews`, `X_BUDGET_VERIFIED_MONTH_UTC=YYYY-MM` (the verified current UTC month), `X_MONTHLY_CAP_USD` (actual verified positive cap ≤10). These are explicit operator attestations, not independent API checks. Reset or clear them when any verification changes; the script stops at the next UTC month without renewed verification.
+7. Only after the account and cost controls are independently confirmed, the dry rehearsal and state audit are reviewed, and the owner authorizes activation, set `X_POSTING_MODE=live`. Supervise the initial run, verify the actual post at the intended X profile and its website link, track charges and confirm attribution. A successful workflow alone is not proof of public posting. Stop if the account or price is wrong, output is unverified, or the owner pauses.
 
-## Posting rules (enforced in `scripts/xpost.mjs`, tested)
+**Kill switch:** set `X_POSTING_MODE=paused` (or off/unset); for an immediate API hard stop, revoke the app or reduce its console spend limit to $0. Do not automatically re-enable.
 
-- Only our own published reports that carry a `publishedAt` time (auto-published) and are at most 6 h old. The article page must answer HTTP 200 before posting (waits up to 6 min for the deploy).
-- AI-link must be `confirmed`, `reported` or `experimental`. `claimed`, `suspected`, `unverified`, `contested` and `none` are never posted. The post always states the AI-link label.
-- Format: main post = our headline (a fact in our own words) + `AI link: <label>` + at most one hashtag (`#AIsecurity`), image attached (the story's 16:9 card), **no link in the main post**. Reply = `Sources:` (up to 3 outlet names) + one link to our report + "Written with AI assistance. Corrections: contact@aiattacknews.com".
-- Caps per ET day: 5 regular, 3 breaking, 8 total. Regular posts keep a 45-minute gap. Breaking may skip the gap, never the caps.
-- Hard text checks block a post: over 280 characters, more than one hashtag, a link or domain in the main post, an `@` in the main post, any email other than contact@aiattacknews.com, the owner's name or any personal handle.
-- No replies to other people, no mentions, no likes, no follows, no DMs, no reposts. (X's automation rules allow replies only to users who engaged first and forbid automated following and liking.)
-- State is recorded before posting, so a crash can never double-post. A failed link reply is retried on the next run.
+## Editorial and delivery rules
 
-## What counts as hot news
+- Only canonical internal auto-published reports bearing a valid `publishedAt` timestamp within six hours. No future timestamps. The canonical article page must respond successfully to an HTTPS request without redirects before any X post.
+- Eligible labels: `confirmed` or `reported`; the attribution and AI-involvement label appear in the text. Multi-source `newsOnly` context may be eligible only in the **AI company security**, **AI defense**, and **Security research** sections, with `aiLink: none`, and is labeled as context, not an AI attack.
+- No Developing, claimed, suspected, unverified, contested or experimental stories, policy/political persuasion, unconfirmed allegations, or headlines with exploit instructions/operational detail. Conservative automatic checks hold uncertain or unsafe headlines for human review; the upstream source verification remains essential. Two distinct recognized source domains are required, and the post cites source outlet names in its intact headline or source line.
+- Day's **first eligible post** uses the linked slot: strongest currently eligible report based on fresh confirmed breaking priority, confirmed, then reported, then factual context, newest within each tier. No system can know the strongest future article. Later distinct articles use standalone text, never a second link or a repeat of the linked article.
+- The one linked post has exactly one canonical article URL with `utm_source=x&utm_medium=social&utm_campaign=daily_news`. Standalone posts contain no URLs, bare domains, emails, or mentions. A conservative weighted-length check holds text that will not fit X's limits without cutting off qualifications; there is at most one hashtag.
+- All formats, including breaking, keep a 45-minute minimum gap. ET daily caps: 1 linked, 4 standalone, 5 total. Never exceed the UTC ledger amount certified by the account operator. No synthetic filler.
+- The serialized workflow fails closed if an existing social branch's ledger is missing, corrupt, malformed, duplicate, or unreadable, or if there is a state push conflict. Only a positively confirmed absent branch may be initialized. It stores each encrypted refresh-token rotation remotely before the paid post. It persists the article ID, normalized title, format and reservation in the social branch before the paid call. Nothing is posted if the state cannot be pushed. Later runs treat reserved and successful records as already attempted. Reconcile any ambiguous outcome manually against the actual X account and developer-console billing; never blindly retry.
+- Old pending link replies are retained as evidence and excluded from future retries. They may already have been posted or charged, and legacy records conservatively consume both format allowances that day. Never remove a reservation simply to recover quota.
+- Dry mode never calls X or the article origin, never changes token/ledger, and performs no Git push. Tests simulate X responses and remote Git persistence locally and make no real X requests.
 
-A report is **breaking** when all hold: AI-link `confirmed`, published in the last 120 minutes, and (the incident severity is `high`, or one of its sources is a government domain, or it is the site's lead story). Breaking posts go first and post on the workflow that follows the publish. Everything else is a regular post.
-Detection upstream: the hourly editor run already scans the feeds and X; a hot X thread only makes the editor write the report sooner. **Nothing is posted before the report is verified and live on the site.**
+## Human engagement
 
-## Known unknowns (check on the first supervised post)
-
-- Replying to our own post: X's docs restrict API replies for self-serve apps to posts that summoned the account, but the plugin's error text says authors may reply to their own posts. If the reply is rejected, switch to a thread (same endpoint) or put the link in the main post ($0.20 instead of $0.215).
-- Whether a bare domain inside the email address in the reply counts as a second link. It does not change the price (the reply already contains a link).
-- Image alt text is not set (the metadata call costs $0.005 and is unverified); add later.
-
-## Following accounts
-
-`x-watchlist.json` lists 38 verified accounts plus 3 lead-only ones. Follow them by hand, a few a day. Do not automate following. The editor reads them through search queries without needing a follow.
+`x-watchlist.json` lists verified sources and lead-only accounts for editorial review. Human-reviewed suggestions only; no automated follow/unfollow, likes, mentions, replies or DMs. The editor can read sources without following them. See [X Automation Rules](https://help.x.com/en/rules-and-policies/x-automation).

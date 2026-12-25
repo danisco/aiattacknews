@@ -131,7 +131,7 @@ test("a Developing confirmed high-severity incident never moves the threat level
   assert.equal(d2.level, "high");
 });
 test("the X auto-poster never posts a Developing story", () => {
-  const cfg = { postableAiLinks: ["confirmed", "reported", "experimental"], maxRegularPerDay: 2, maxBreakingPerDay: 1, maxTotalPerDay: 3, minGapMinutes: 45, maxAgeHours: 6, breakingWindowMinutes: 120, hashtag: "#AIsecurity", quietHoursET: null, siteUrl: "https://aiattacknews.com" };
+  const cfg = { postableAiLinks: ["confirmed", "reported"], newsOnlySections: ["AI defense"], maxLinkedPerDay: 1, maxStandalonePerDay: 4, minGapMinutes: 45, maxAgeHours: 6, breakingWindowMinutes: 120, hashtag: "#AIsecurity", quietHoursET: null, siteUrl: "https://aiattacknews.com" };
   const r = pickNext({ news: [item], incidents: [], threat: {}, state: { posted: [] }, now: now.getTime(), cfg });
   assert.equal(r.item, null); assert.ok(r.skipped.some((s) => /developing/.test(s.why)));
 });

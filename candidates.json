@@ -4403,29 +4403,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "change cheaper cyberattacks getting security spending"
-  },
-  {
-   "id": "50e628d3460e",
-   "url": "https://helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report",
-   "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T06:00:11.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents controlled human kill maintain organizations required should switch"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 222,
- "updated": "2026-12-25T05:39:51.416Z"
+ "count": 221,
+ "updated": "2026-12-25T06:20:24.705Z"
 }

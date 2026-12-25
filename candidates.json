@@ -4365,28 +4365,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "adoption contributes cuts cybersecurity finds isc2"
-  },
-  {
-   "id": "ca1c5b665adb",
-   "url": "https://helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys",
-   "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T07:30:11.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "aims credentials framework make minutes security stolen verimorph worthless"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 220,
- "updated": "2026-12-25T06:53:02.674Z"
+ "count": 219,
+ "updated": "2026-12-25T08:03:34.013Z"
 }

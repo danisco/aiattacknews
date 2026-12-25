@@ -4307,48 +4307,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "defence hacks infrastructure investigates more"
-  },
-  {
-   "id": "08ea715365fd",
-   "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219",
-   "title": "How we use ML tools to detect lateral movement",
-   "source": "Securelist (Kaspersky)",
-   "sourceId": "securelist",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-11T10:00:07.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai",
-    "machine learning"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "detect lateral movement tools"
-  },
-  {
-   "id": "31c0da9d2a6d",
-   "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T09:34:17.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks days exploited security warns zero"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 218,
- "updated": "2026-12-25T09:24:59.169Z"
+ "count": 216,
+ "updated": "2026-12-25T10:04:14.399Z"
 }

@@ -31,6 +31,7 @@
 <meta name="twitter:image:alt" content="AI Attack News. AI threat level: <!--@levelLabel-->.">
 <link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/app.css?v=<!--@assetVersion-->">
+<link rel="stylesheet" href="/assets/newsletter.css?v=<!--@newsletterVersion-->">
 <link rel="stylesheet" href="/assets/ticker.css?v=<!--@assetVersion-->">
 <link rel="modulepreload" href="/assets/render.js">
 <script type="application/ld+json"><!--@jsonld--></script>
@@ -59,7 +60,7 @@
   <section class="hero wrap" aria-label="Today">
     <section class="threat" id="threat" aria-labelledby="threatH"><h2 class="sr" id="threatH">AI threat level</h2><div id="threatBody"><!--@threat--></div></section>
     <article class="lead" id="lead"><!--@lead--></article>
-    <nav class="story-paths" aria-label="Explore coverage"><a href="/cases.html#statistics">AI attack statistics</a><a href="/archive.html#defense">Defense and policy</a><a href="/archive.html">Browse all reports →</a></nav>
+    <nav class="story-paths" aria-label="Explore coverage"><a href="/cases.html#statistics">AI attack statistics</a><a href="/archive.html#defense">Defense and policy</a><a href="#newsletter">Weekly newsletter</a><a href="/archive.html">Browse all reports →</a></nav>
   </section>
 
   <div class="wrap cols">
@@ -92,6 +93,8 @@
       </section>
     </aside>
   </div>
+
+  <!--@newsletter-->
 
   <section class="wrap stats-row" id="stats" aria-label="Key figures"><!--@stats--></section>
 
@@ -129,7 +132,7 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <p><strong>AI Attack News</strong> · Independent reporting on AI-enabled cyberattacks.</p>
-    <p class="foot-links"><a href="/feed.xml">RSS</a><a href="https://x.com/AIAttackNews" rel="noopener">@AIAttackNews on X</a><a href="/data/incidents.json">Incidents JSON</a><a href="/data/news.json">News JSON</a><a href="/data/cases.json">Cases JSON</a><a href="/cases.html">Confirmed cases</a><a href="/sitemap.xml">Sitemap</a><!--@trustLinks--><a href="mailto:contact@aiattacknews.com">Contact</a></p>
+    <p class="foot-links"><a href="#newsletter">Newsletter</a><a href="/feed.xml">RSS</a><a href="https://x.com/AIAttackNews" rel="noopener">@AIAttackNews on X</a><a href="/data/incidents.json">Incidents JSON</a><a href="/data/news.json">News JSON</a><a href="/data/cases.json">Cases JSON</a><a href="/cases.html">Confirmed cases</a><a href="/sitemap.xml">Sitemap</a><!--@trustLinks--><a href="mailto:contact@aiattacknews.com">Contact</a></p>
     <p class="fine">Headlines and summaries are written by AI Attack News; every item links to its original source.</p>
   </div>
 </footer>

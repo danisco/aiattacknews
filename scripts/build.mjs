@@ -106,6 +106,8 @@ const vals = {
   robots: '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">',
   verification: gsv ? `<meta name="google-site-verification" content="${gsv}">` : "",
   followBtn: G.followButton(), followLg: G.followButton("follow-lg"),
+  newsletter: read("scripts/social/signup-box.html"),
+  newsletterVersion: createHash("sha1").update(read("assets/newsletter.css")).digest("hex").slice(0, 8),
   trustLinks: P.TRUST.map((p) => `<a href="/${p.slug}.html">${p.nav}</a>`).join(""),
   levelLabel, ogDesc: R.esc(ogDesc), headline: R.esc(threat.headline), ogVersion, assetVersion,
   jsonld: JSON.stringify(jsonld).replace(/</g, "\\u003c"),

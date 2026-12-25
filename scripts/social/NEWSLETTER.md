@@ -34,4 +34,6 @@ Rules inherited from the site: two sources per story, an AI-link label on every 
 
 ## Signup box
 
-`signup-box.html` is a drop-in block for the homepage and article footers: an email field, a consent line, a honeypot, and a plain HTML form that posts to the Kit form endpoint (no third-party script on the page). **Not deployed.** It needs: a Kit account, one Kit form (copy its numeric ID into the `action` URL), the sending address and postal address set in Kit, and a short addition to `privacy.html` (the email address is sent to Kit, which sends the newsletter; double opt-in; unsubscribe at any time).
+The Kit form (ID 10383632; public hosted form: https://ai-attack-news.kit.com/1e6138501e) was published December 25, 2026. Kit Free and the branded sender contact@aiattacknews.com were verified; double opt-in is enabled. The homepage build injects `scripts/social/signup-box.html` immediately after Latest, before further site sections. Every generated article and trust-page footer links to the homepage signup. The form submits the address directly to Kit by ordinary HTML POST; the site does not load Kit JavaScript. Kit branding is retained. `src/pages/privacy.html` discloses how the subscription is processed and how to unsubscribe.
+
+Before distributing an issue: verify form submission/confirmation end to end using only an owner-authorized test address; verify the sender, business postal footer and unsubscribe link, and require approval for the first subscriber broadcast. No imports and no automatic sends are enabled by the website integration.

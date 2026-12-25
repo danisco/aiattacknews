@@ -1,0 +1,16 @@
+/* Newsletter signup only; no external assets or scripts. */
+.signup{margin-top:36px}
+.signup-card{display:grid;gap:20px;padding:22px;border:1px solid var(--line2);border-left:3px solid var(--acc);border-radius:var(--r);background:var(--bg2)}
+.signup-eyebrow{color:var(--acc2);margin-bottom:6px}
+.signup h2{font-size:clamp(23px,3vw,29px);margin:0 0 8px;letter-spacing:-.03em}
+.signup-intro{color:var(--tx2);font-size:15px;max-width:52ch}
+.signup-form{min-width:0;display:grid;gap:8px;align-content:start}
+.signup-form label{font-size:14px;font-weight:600;color:var(--tx)}
+.signup-fields{display:flex;flex-wrap:wrap;gap:8px}
+.signup-fields input{flex:1 1 180px;min-width:0;width:100%;padding:11px 12px;min-height:44px;border:1px solid var(--line2);border-radius:8px;color:var(--tx);background:var(--bg);font:inherit}
+.signup-fields button{flex:0 1 auto;min-height:44px;padding:12px 18px;border:1px solid var(--acc);border-radius:8px;background:var(--acc);color:#000;font:600 15px/1.2 var(--sans);cursor:pointer}
+.signup-fields button:hover{background:var(--acc2);border-color:var(--acc2)}
+.signup-form .fine{color:var(--tx2);font-size:12px}
+.signup-form .fine a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:480px){.signup-fields button{flex:1 1 100%}}
+@media(min-width:820px){.signup-card{grid-template-columns:1fr 1fr;align-items:center;gap:32px;padding:28px}}

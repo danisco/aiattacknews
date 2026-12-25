@@ -4250,28 +4250,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agent apps attack inside pentera reasons through"
-  },
-  {
-   "id": "798219c3e8ad",
-   "url": "https://csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html",
-   "title": "The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T11:54:49.000Z",
-   "firstSeen": "2026-12-12T02:24:25.580Z",
-   "aiTerms": [
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cyber deter dilemma disclosure enterprises laws researchers them want"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 214,
- "updated": "2026-12-25T10:41:21.678Z"
+ "count": 213,
+ "updated": "2026-12-25T12:26:39.359Z"
 }

@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "singapore-heightened-cyber-alert-ai-attacks",
+   "at": "2026-12-25T18:01:29-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+    "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416",
+    "https://www.reuters.com/legal/government/singapores-mas-places-financial-sector-heightened-alert-cyberattacks-rise-2026-12-23/"
+   ]
+  },
+  {
    "id": "openai-eim1-research-safeguards",
    "at": "2026-12-25T15:03:46-05:00",
    "aiLink": "none",

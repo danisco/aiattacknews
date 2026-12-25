@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:03:46-05:00",
+ "updated": "2026-12-25T18:01:29-05:00",
  "items": [
   {
    "id": "cloudflare-cyberattack-response-calls-december",
@@ -51,6 +51,34 @@
    "url": "/news/anthropic-oss-scanner-open-source-patch-rates.html",
    "auto": true,
    "publishedAt": "2026-12-24T02:09:00-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "singapore-heightened-cyber-alert-ai-attacks",
+   "date": "2026-12-23",
+   "title": "Singapore raises national cyber alert as officials warn AI can speed up attacks",
+   "summary": "Singapore’s Cyber Security Agency says it raised the national threat alert after a rise in reported incidents. It urged organisations to tighten access controls, fix weaknesses faster and practise how they would respond to a breach.",
+   "section": "Government and policy",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Cyber Security Agency of Singapore",
+     "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/"
+    },
+    {
+     "name": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/singapores-mas-places-financial-sector-heightened-alert-cyberattacks-rise-2026-12-23/"
+    }
+   ],
+   "updated": "2026-12-23",
+   "internal": true,
+   "url": "/news/singapore-heightened-cyber-alert-ai-attacks.html",
+   "auto": true,
+   "publishedAt": "2026-12-25T18:01:29-05:00",
    "newsOnly": true
   },
   {

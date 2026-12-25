@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 20:03:46 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 23:01:29 GMT</lastBuildDate>
   <item>
     <title>Cloudflare reports 3,000% rise in requests for cyberattack help since December 1</title>
     <link>https://aiattacknews.com/news/cloudflare-cyberattack-response-calls-december.html</link>
@@ -22,6 +22,14 @@
     <pubDate>Thu, 24 Dec 2026 07:09:00 GMT</pubDate>
     <category>AI defense</category>
     <description>Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks. [Context] Sources: Anthropic research, December 22, WIRED, Lily Hay Newman.</description>
+  </item>
+  <item>
+    <title>Singapore raises national cyber alert as officials warn AI can speed up attacks</title>
+    <link>https://aiattacknews.com/news/singapore-heightened-cyber-alert-ai-attacks.html</link>
+    <guid isPermaLink="false">aiattacknews:singapore-heightened-cyber-alert-ai-attacks:2026-12-23</guid>
+    <pubDate>Fri, 25 Dec 2026 23:01:29 GMT</pubDate>
+    <category>Government and policy</category>
+    <description>Singapore’s Cyber Security Agency says it raised the national threat alert after a rise in reported incidents. It urged organisations to tighten access controls, fix weaknesses faster and practise how they would respond to a breach. [Context] Sources: Cyber Security Agency of Singapore, CNA, Reuters.</description>
   </item>
   <item>
     <title>OpenAI sets stricter rules for experimental AI agents after internal security review</title>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 02 Dec 2026 23:04:28 GMT</pubDate>
     <category>Financial systems</category>
     <description>Some digital transfers remain unavailable. Taxpayers and importers can pay in person at 23 designated banks while the affected platforms undergo checks. [Suspected, unconfirmed] Sources: JoyNews interview with Ghana’s Cyber Security Authority, Ghana Revenue Authority statement reported by Joy Business, JoyNews Research on payment services, Bank of Ghana public notice, Governor Johnson Asiama’s November 28 address, BBC News.</description>
-  </item>
-  <item>
-    <title>Japanese hospitals suspend online bookings after Medical Note breach</title>
-    <link>https://aiattacknews.com/news/japan-medical-note-hospital-booking-breach.html</link>
-    <guid isPermaLink="false">aiattacknews:japan-medical-note-hospital-booking-breach:2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Infrastructure watch</category>
-    <description>Patient names, contact details and appointment information were among 12,428 booking records that Medical Note says leaked or may have been exposed. [No AI link established] Sources: Medical Note, December 1, Cancer Institute Hospital, December 2, Kuma Hospital, December 2, ITmedia News, December 2.</description>
   </item>
 </channel>
 </rss>

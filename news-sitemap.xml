@@ -17,6 +17,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://aiattacknews.com/news/singapore-heightened-cyber-alert-ai-attacks.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:01:29-05:00</news:publication_date>
+      <news:title>Singapore raises national cyber alert as officials warn AI can speed up attacks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/openai-eim1-research-safeguards.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

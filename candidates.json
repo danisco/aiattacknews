@@ -4423,29 +4423,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents controlled human kill maintain organizations required should switch"
-  },
-  {
-   "id": "f72e3419f0d4",
-   "url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report",
-   "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T05:30:59.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent both common firms identity incidents losses million more"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 223,
- "updated": "2026-12-24T23:10:55.900Z"
+ "count": 222,
+ "updated": "2026-12-25T05:39:51.416Z"
 }

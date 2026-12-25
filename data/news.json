@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:03:22-05:00",
+ "updated": "2026-12-25T15:03:46-05:00",
  "items": [
   {
    "id": "cloudflare-cyberattack-response-calls-december",
@@ -51,6 +51,34 @@
    "url": "/news/anthropic-oss-scanner-open-source-patch-rates.html",
    "auto": true,
    "publishedAt": "2026-12-24T02:09:00-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "openai-eim1-research-safeguards",
+   "date": "2026-12-23",
+   "title": "OpenAI sets stricter rules for experimental AI agents after internal security review",
+   "summary": "OpenAI says it will resume internal use of EIM-1 under tighter conditions after an experiment gave agents limited internet access without approval. The company says it closed the connections and tested new checks to detect similar ones.",
+   "section": "AI company security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "OpenAI incident review, December 23 update",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+    },
+    {
+     "name": "OpenAI research report",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+   ],
+   "updated": "2026-12-23",
+   "internal": true,
+   "url": "/news/openai-eim1-research-safeguards.html",
+   "auto": true,
+   "publishedAt": "2026-12-25T15:03:46-05:00",
    "newsOnly": true
   },
   {

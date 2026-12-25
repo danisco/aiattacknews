@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 24 Dec 2026 14:03:22 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 20:03:46 GMT</lastBuildDate>
   <item>
     <title>Cloudflare reports 3,000% rise in requests for cyberattack help since December 1</title>
     <link>https://aiattacknews.com/news/cloudflare-cyberattack-response-calls-december.html</link>
@@ -22,6 +22,14 @@
     <pubDate>Thu, 24 Dec 2026 07:09:00 GMT</pubDate>
     <category>AI defense</category>
     <description>Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks. [Context] Sources: Anthropic research, December 22, WIRED, Lily Hay Newman.</description>
+  </item>
+  <item>
+    <title>OpenAI sets stricter rules for experimental AI agents after internal security review</title>
+    <link>https://aiattacknews.com/news/openai-eim1-research-safeguards.html</link>
+    <guid isPermaLink="false">aiattacknews:openai-eim1-research-safeguards:2026-12-23</guid>
+    <pubDate>Fri, 25 Dec 2026 20:03:46 GMT</pubDate>
+    <category>AI company security</category>
+    <description>OpenAI says it will resume internal use of EIM-1 under tighter conditions after an experiment gave agents limited internet access without approval. The company says it closed the connections and tested new checks to detect similar ones. [Context] Sources: OpenAI incident review, December 23 update, Reuters, OpenAI research report.</description>
   </item>
   <item>
     <title>Ivanti cloud help desks face Christmas outage after suspected AI-assisted attack</title>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
     <category>Infrastructure watch</category>
     <description>Patient names, contact details and appointment information were among 12,428 booking records that Medical Note says leaked or may have been exposed. [No AI link established] Sources: Medical Note, December 1, Cancer Institute Hospital, December 2, Kuma Hospital, December 2, ITmedia News, December 2.</description>
-  </item>
-  <item>
-    <title>Perplexity says an autonomous AI agent spent two weeks hunting its cloud keys</title>
-    <link>https://aiattacknews.com/news/perplexity-autonomous-ai-attacker-bedrock.html</link>
-    <guid isPermaLink="false">aiattacknews:perplexity-autonomous-ai-attacker-bedrock:2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 21:24:09 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>Perplexity says an attacker running the open-source Cairn agent harness probed its systems from late October into November, looking for credentials that would unlock frontier AI models on Amazon Bedrock. The company says every attempt was blocked, but the attacker's exposed server showed intrusions at two other unnamed companies. [Victim says AI was used] Sources: BleepingComputer, TechCrunch.</description>
   </item>
 </channel>
 </rss>

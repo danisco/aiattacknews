@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aiattacknews.com/</loc><lastmod>2026-12-24T09:03:22-05:00</lastmod></url>
+  <url><loc>https://aiattacknews.com/</loc><lastmod>2026-12-25T15:03:46-05:00</lastmod></url>
   <url><loc>https://aiattacknews.com/cases.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://aiattacknews.com/news/cloudflare-cyberattack-response-calls-december.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://aiattacknews.com/news/anthropic-oss-scanner-open-source-patch-rates.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://aiattacknews.com/news/openai-eim1-research-safeguards.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://aiattacknews.com/news/ivanti-itsm-cloud-outage-ai-assisted-attack.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://aiattacknews.com/news/csg-forte-payment-outage-suspected-ai-assisted-cyberattack.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://aiattacknews.com/news/citizen-lab-candiru-vibe-coded-wechat-zero-click-exploit.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -75,9 +76,9 @@
   <url><loc>https://aiattacknews.com/news/google-exploit-agent.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://aiattacknews.com/news/google-promptsteal-ukraine.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://aiattacknews.com/news/mexico-government-ai-campaign.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://aiattacknews.com/archive.html</loc><lastmod>2026-12-24T09:03:22-05:00</lastmod></url>
+  <url><loc>https://aiattacknews.com/archive.html</loc><lastmod>2026-12-25T15:03:46-05:00</lastmod></url>
   <url><loc>https://aiattacknews.com/about.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aiattacknews.com/methodology.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://aiattacknews.com/corrections.html</loc><lastmod>2026-12-24T09:03:22-05:00</lastmod></url>
+  <url><loc>https://aiattacknews.com/corrections.html</loc><lastmod>2026-12-25T15:03:46-05:00</lastmod></url>
   <url><loc>https://aiattacknews.com/privacy.html</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

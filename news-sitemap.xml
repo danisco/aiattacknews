@@ -17,6 +17,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://aiattacknews.com/news/openai-eim1-research-safeguards.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T15:03:46-05:00</news:publication_date>
+      <news:title>OpenAI sets stricter rules for experimental AI agents after internal security review</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/ivanti-itsm-cloud-outage-ai-assisted-attack.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

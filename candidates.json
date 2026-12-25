@@ -4211,48 +4211,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "billion business encryption eyes modernize mounts pressure quantum"
-  },
-  {
-   "id": "8ed305c34be9",
-   "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions",
-   "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T13:10:05.000Z",
-   "firstSeen": "2026-12-12T02:24:25.580Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents attacks could games into offensive playing slow their time tricking video wasting"
-  },
-  {
-   "id": "890cda0046bc",
-   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T12:40:00.000Z",
-   "firstSeen": "2026-12-12T02:24:25.580Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent apps attack inside pentera reasons through"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 213,
- "updated": "2026-12-25T12:26:39.359Z"
+ "count": 211,
+ "updated": "2026-12-25T13:10:51.249Z"
 }

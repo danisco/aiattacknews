@@ -4192,28 +4192,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agencies directs improve memo possible security trump wherever with"
-  },
-  {
-   "id": "2171de1e7741",
-   "url": "https://securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption",
-   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T14:00:00.000Z",
-   "firstSeen": "2026-12-12T02:24:25.580Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "billion business encryption eyes modernize mounts pressure quantum"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 211,
- "updated": "2026-12-25T13:10:51.249Z"
+ "count": 210,
+ "updated": "2026-12-25T14:25:37.550Z"
 }

@@ -4173,28 +4173,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "against artex attacks beyond business enabled like patching protecting your"
-  },
-  {
-   "id": "98b8304d8e8c",
-   "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si",
-   "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T22:09:35.000Z",
-   "firstSeen": "2026-12-12T02:24:25.580Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agencies directs improve memo possible security trump wherever with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 210,
- "updated": "2026-12-25T14:25:37.550Z"
+ "count": 209,
+ "updated": "2026-12-25T22:49:55.690Z"
 }

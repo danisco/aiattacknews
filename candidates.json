@@ -4384,28 +4384,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "aims credentials framework make minutes security stolen verimorph worthless"
-  },
-  {
-   "id": "c83da5b00963",
-   "url": "https://helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks",
-   "title": "AI cyberattacks are getting cheaper, and security spending has to change",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T06:30:39.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "change cheaper cyberattacks getting security spending"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 221,
- "updated": "2026-12-25T06:20:24.705Z"
+ "count": 220,
+ "updated": "2026-12-25T06:53:02.674Z"
 }

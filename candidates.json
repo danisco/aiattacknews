@@ -4269,47 +4269,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cyber deter dilemma disclosure enterprises laws researchers them want"
-  },
-  {
-   "id": "239c872d02f5",
-   "url": "https://csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
-   "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T10:39:54.000Z",
-   "firstSeen": "2026-12-11T11:45:54.811Z",
-   "aiTerms": [
-    "openai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "apps code execution expose flaws forged orjson python tokens unpatched"
-  },
-  {
-   "id": "30dcefb37e04",
-   "url": "https://computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure",
-   "title": "US investigates more hacks of defence infrastructure",
-   "source": "Computer Weekly Security",
-   "sourceId": "computerweekly-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-11T10:25:00.000Z",
-   "firstSeen": "2026-12-12T02:24:25.580Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "defence hacks infrastructure investigates more"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 216,
- "updated": "2026-12-25T10:04:14.399Z"
+ "count": 214,
+ "updated": "2026-12-25T10:41:21.678Z"
 }

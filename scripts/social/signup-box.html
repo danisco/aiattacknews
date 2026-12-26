@@ -1,21 +1,18 @@
-<!-- Newsletter signup box. NOT DEPLOYED: it needs a Kit account and form. Replace FORM_ID, then paste below the "Latest" section and before the contact section.
-     Privacy: add one paragraph to privacy.html first (the address goes to Kit, which sends the newsletter; double opt-in; unsubscribe any time). -->
+<!-- Build-time signup partial. Uses the published Kit form without loading third-party JavaScript. -->
 <section class="wrap signup" id="newsletter" aria-labelledby="newsletterH">
-  <h2 id="newsletterH">The AI Attack Brief</h2>
-  <p>One email a week: the main confirmed AI-assisted attacks, the news behind them and three ways to protect yourself. Free. Unsubscribe any time.</p>
-  <form class="signup-form" method="post" action="https://app.kit.com/forms/FORM_ID/subscriptions">
-    <label class="sr" for="nlEmail">Email address</label>
-    <input id="nlEmail" name="email_address" type="email" autocomplete="email" required placeholder="you@example.com">
-    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-    <button type="submit">Subscribe</button>
-    <p class="fine">We send one email a week and confirm your address first. Written with AI assistance. Questions: contact@aiattacknews.com</p>
-  </form>
+  <div class="signup-card">
+    <div>
+      <p class="eyebrow signup-eyebrow">Free weekly newsletter</p>
+      <h2 id="newsletterH">The AI Attack Brief</h2>
+      <p class="signup-intro">Verified reporting on AI-assisted attacks, what changed and practical security takeaways. One email each week.</p>
+    </div>
+    <form class="signup-form" method="post" action="https://app.kit.com/forms/10383632/subscriptions" aria-describedby="newsletterConsent">
+      <label for="nlEmail">Email address</label>
+      <div class="signup-fields">
+        <input id="nlEmail" name="email_address" type="email" autocomplete="email" required placeholder="you@example.com">
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="fine" id="newsletterConsent">Confirm your email to subscribe. Unsubscribe any time. Written with AI assistance. <a href="/privacy.html#newsletter">Privacy</a> · <a href="https://ai-attack-news.kit.com/1e6138501e">Hosted signup</a> · <a href="https://kit.com/features/forms?utm_campaign=poweredby&amp;utm_content=form&amp;utm_medium=referral&amp;utm_source=dynamic" rel="nofollow noopener">Built with Kit</a></p>
+    </form>
+  </div>
 </section>
-<style>
-.signup{padding-top:40px;padding-bottom:40px;border-top:1px solid var(--line)}
-.signup p{max-width:60ch;color:var(--tx2);margin:10px 0 18px}
-.signup-form{display:flex;flex-wrap:wrap;gap:10px;max-width:560px}
-.signup-form input[type=email]{flex:1 1 240px;min-width:0;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--tx);font:inherit}
-.signup-form button{padding:12px 20px;border-radius:10px;border:0;background:var(--acc);color:#000;font:600 15px var(--sans);cursor:pointer}
-.signup-form .fine{flex-basis:100%;margin:4px 0 0}
-</style>

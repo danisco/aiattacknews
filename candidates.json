@@ -4095,28 +4095,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "apps cybercrime financial front line mobile"
-  },
-  {
-   "id": "093b2a1bbde4",
-   "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
-   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-12T13:00:00.000Z",
-   "firstSeen": "2026-12-12T20:06:37.410Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "closing created have peril risks security window"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 206,
- "updated": "2026-12-26T10:20:02.404Z"
+ "count": 205,
+ "updated": "2026-12-26T13:25:27.448Z"
 }

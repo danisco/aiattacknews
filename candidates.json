@@ -4056,29 +4056,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack breached flaw microsoft review rushes terraform under week"
-  },
-  {
-   "id": "9b3dc7516fcc",
-   "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-12T15:16:54.000Z",
-   "firstSeen": "2026-12-12T20:06:37.410Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "breakout cyberattacks disrupted powered tetris"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 204,
- "updated": "2026-12-26T14:18:48.423Z"
+ "count": 203,
+ "updated": "2026-12-26T15:39:30.152Z"
 }

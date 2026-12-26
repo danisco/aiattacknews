@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "jfrog-hugging-face-model-hosting-security-research",
+   "at": "2026-12-26T09:06:15-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   ]
+  },
+  {
    "id": "singapore-heightened-cyber-alert-ai-attacks",
    "at": "2026-12-25T18:01:29-05:00",
    "aiLink": "none",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:01:29-05:00",
+ "updated": "2026-12-26T09:06:15-05:00",
  "items": [
   {
    "id": "cloudflare-cyberattack-response-calls-december",
@@ -51,6 +51,30 @@
    "url": "/news/anthropic-oss-scanner-open-source-patch-rates.html",
    "auto": true,
    "publishedAt": "2026-12-24T02:09:00-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "jfrog-hugging-face-model-hosting-security-research",
+   "date": "2026-12-23",
+   "title": "JFrog finds more than 40 Hugging Face repositories probing AI model hosting systems",
+   "summary": "JFrog says it found model repositories containing files designed to collect credentials and test the security of servers that load AI models. Its researchers have not established that any hosting provider was breached or that AI generated the malicious files.",
+   "section": "Security research",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "JFrog Security Research, December 23",
+     "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/"
+    },
+    {
+     "name": "The Hacker News, December 24",
+     "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    }
+   ],
+   "updated": "2026-12-23",
+   "internal": true,
+   "url": "/news/jfrog-hugging-face-model-hosting-security-research.html",
+   "auto": true,
+   "publishedAt": "2026-12-26T09:06:15-05:00",
    "newsOnly": true
   },
   {

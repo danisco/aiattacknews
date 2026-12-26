@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 23:01:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:06:15 GMT</lastBuildDate>
   <item>
     <title>Cloudflare reports 3,000% rise in requests for cyberattack help since December 1</title>
     <link>https://aiattacknews.com/news/cloudflare-cyberattack-response-calls-december.html</link>
@@ -22,6 +22,14 @@
     <pubDate>Thu, 24 Dec 2026 07:09:00 GMT</pubDate>
     <category>AI defense</category>
     <description>Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks. [Context] Sources: Anthropic research, December 22, WIRED, Lily Hay Newman.</description>
+  </item>
+  <item>
+    <title>JFrog finds more than 40 Hugging Face repositories probing AI model hosting systems</title>
+    <link>https://aiattacknews.com/news/jfrog-hugging-face-model-hosting-security-research.html</link>
+    <guid isPermaLink="false">aiattacknews:jfrog-hugging-face-model-hosting-security-research:2026-12-23</guid>
+    <pubDate>Sat, 26 Dec 2026 14:06:15 GMT</pubDate>
+    <category>Security research</category>
+    <description>JFrog says it found model repositories containing files designed to collect credentials and test the security of servers that load AI models. Its researchers have not established that any hosting provider was breached or that AI generated the malicious files. [Context] Sources: JFrog Security Research, December 23, The Hacker News, December 24.</description>
   </item>
   <item>
     <title>Singapore raises national cyber alert as officials warn AI can speed up attacks</title>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 03 Dec 2026 01:22:54 GMT</pubDate>
     <category>Advisories</category>
     <description>Amazon, Apple and six other companies urged organizations to switch faster to post-quantum encryption standards. US agencies say they see no immediate, widespread threat to encryption now in use. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK), Reuters on the joint industry statement, Joint industry statement published by Anthropic.</description>
-  </item>
-  <item>
-    <title>Ghana says suspended online banking services will return after security checks</title>
-    <link>https://aiattacknews.com/news/ghana-bank-payments-disruption.html</link>
-    <guid isPermaLink="false">aiattacknews:ghana-financial-system-2026:2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 23:04:28 GMT</pubDate>
-    <category>Financial systems</category>
-    <description>Some digital transfers remain unavailable. Taxpayers and importers can pay in person at 23 designated banks while the affected platforms undergo checks. [Suspected, unconfirmed] Sources: JoyNews interview with Ghana’s Cyber Security Authority, Ghana Revenue Authority statement reported by Joy Business, JoyNews Research on payment services, Bank of Ghana public notice, Governor Johnson Asiama’s November 28 address, BBC News.</description>
   </item>
 </channel>
 </rss>

@@ -12,6 +12,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateCases, caseText } from "./cases.mjs";
 import * as G from "./growth.mjs";
+import { articleDates, publicationTime } from "./publication-dates.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..") + "/";
 const SITE = "https://aiattacknews.com";
@@ -340,7 +341,8 @@ const longDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return
 
 export function renderPage(p) {
   const n = p.news, url = `${SITE}/news/${p.slug}.html`;
-  const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, description: n.summary, url, mainEntityOfPage: url, datePublished: n.date, dateModified: n.updated || n.date, author: { "@type": "Organization", name: "AI Attack News", url: SITE + "/" }, citation: n.sources.map((s) => s.url), articleSection: n.section };
+  const dates = articleDates(n);
+  const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, description: n.summary, url, mainEntityOfPage: url, datePublished: dates?.published || n.date, dateModified: dates?.modified || n.updated || n.date, author: { "@type": "Organization", name: "AI Attack News", url: SITE + "/" }, citation: n.sources.map((s) => s.url), articleSection: n.section };
   const body = p.page.sections.map((s) => `<h2>${esc(s.h2)}</h2>` + (s.paragraphs || []).map((t) => `<p>${esc(t)}</p>`).join("") + ((s.bullets || []).length ? "<ul>" + s.bullets.map((t) => `<li>${esc(t)}</li>`).join("") + "</ul>" : "")).join("\n");
   const aside = n.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(" · ");
   const bySrc = new Map(n.sources.map((x) => [canon(x.url), x]));
@@ -351,7 +353,7 @@ export function renderPage(p) {
 <title>${esc(n.title)} | AI Attack News</title><meta name="description" content="${esc(n.summary)}"><link rel="canonical" href="${url}">
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(n.title)}"><meta property="og:description" content="${esc(n.summary)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="AI Attack News"><meta name="twitter:card" content="summary_large_image">${G.twitterSite}<meta name="twitter:title" content="${esc(n.title)}"><meta name="twitter:description" content="${esc(n.summary)}"><link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/news/article.css"><link rel="stylesheet" href="/assets/ticker.css"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body><!--ticker--><div class="ticker" id="ticker" role="region" aria-label="Latest reports"><div class="tick-in" id="tickerBody"></div></div><!--/ticker-->${G.headerHtml()}<main><article><div class="topic">${esc(n.section)}</div><h1>${esc(n.title)}</h1><p class="deck">${esc(n.summary)}</p><p class="meta">AI Attack News · Published <time datetime="${n.date}">${longDate(n.date)}</time> · Updated <time datetime="${n.updated || n.date}">${longDate(n.updated || n.date)}</time></p>
+<body><!--ticker--><div class="ticker" id="ticker" role="region" aria-label="Latest reports"><div class="tick-in" id="tickerBody"></div></div><!--/ticker-->${G.headerHtml()}<main><article><div class="topic">${esc(n.section)}</div><h1>${esc(n.title)}</h1><p class="deck">${esc(n.summary)}</p><p class="meta">AI Attack News · Published ${dates ? publicationTime(dates.published) : `<time datetime="${n.date}">${longDate(n.date)}</time>`} · Updated ${dates ? publicationTime(dates.modified) : `<time datetime="${n.updated || n.date}">${longDate(n.updated || n.date)}</time>`}</p>
 ${body}
 ${wtd}<p class="meta">Prepared by our AI editorial assistant and published after automated checks for sources, duplicates and wording. ${p.newsOnly ? "This is background coverage. It adds no attack to the incident database." : "The AI-involvement label above is our assessment of what the sources establish."} <a href="/methodology.html">How we work</a> · <a href="/corrections.html">Corrections</a></p>
 <aside>Sources · ${aside}</aside></article>${rel}</main><script type="module" src="/assets/ticker.js"></script></body></html>

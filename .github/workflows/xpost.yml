@@ -5,6 +5,8 @@ name: Post to X
 #                                  live = posts (needs the secrets below)
 # Kill switch: gh variable set X_POSTING_MODE --body paused
 # Secrets for live mode: X_CLIENT_ID, X_CLIENT_SECRET, X_REFRESH_TOKEN (first run only), X_TOKEN_KEY (64 hex chars).
+# Live also requires operator verification of the authorized @AIAttackNews account and
+# actual <=$10 X Developer Console spending limit for the current UTC month.
 # Rules, caps and cost: scripts/social/README.md and data/social.json.
 on:
   workflow_run:
@@ -29,6 +31,9 @@ jobs:
       X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
       X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
       X_TOKEN_KEY: ${{ secrets.X_TOKEN_KEY }}
+      X_ACCOUNT_VERIFIED_HANDLE: ${{ vars.X_ACCOUNT_VERIFIED_HANDLE }}
+      X_BUDGET_VERIFIED_MONTH_UTC: ${{ vars.X_BUDGET_VERIFIED_MONTH_UTC }}
+      X_MONTHLY_CAP_USD: ${{ vars.X_MONTHLY_CAP_USD }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,20 +46,23 @@ jobs:
         run: |
           git config user.name "aiattacknews-social"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git fetch --depth 1 origin social; then
-            git worktree add social-wt FETCH_HEAD
+          # Do not confuse a network/auth failure with a genuinely absent
+          # social branch, or recreate a missing ledger on an existing branch.
+          if git ls-remote --exit-code --heads origin refs/heads/social >/dev/null; then
+            git fetch --depth 1 origin refs/heads/social
+            git worktree add --detach social-wt FETCH_HEAD
+            test -f social-wt/x-posted.json || { echo "::error::Social ledger missing; manual review required."; exit 1; }
           else
+            rc=$?
+            test "$rc" -eq 2 || { echo "::error::Unable to establish social branch status; stopping."; exit 1; }
             git worktree add --detach social-wt
-            cd social-wt && git checkout --orphan social && git rm -rfq . && cd ..
+            cd social-wt
+            git checkout --orphan social-first-run
+            git rm -rfq .
+            printf '{"posted":[]}\n' > x-posted.json
+            cd ..
           fi
       - name: Post
-        run: node scripts/xpost.mjs --live --max 2 --wait 6 --state social-wt/x-posted.json --token-file social-wt/x-token.enc
-      - name: Save state
-        if: always()
-        working-directory: social-wt
-        run: |
-          printf '{\n  "git": { "deploymentEnabled": false }\n}\n' > vercel.json
-          git add -A
-          if git diff --cached --quiet && git rev-parse -q --verify HEAD >/dev/null; then echo "No state change."; exit 0; fi
-          git commit -qm "social state"
-          for i in 1 2 3; do git push origin HEAD:social && break || { git fetch -q origin social && git rebase -q origin/social; }; done
+        # The script pushes token rotations and pre-request reservations to
+        # social before each paid X create call. Dry run never pushes state.
+        run: node scripts/xpost.mjs --live --persist-git-state --max 2 --wait 6 --state social-wt/x-posted.json --token-file social-wt/x-token.enc

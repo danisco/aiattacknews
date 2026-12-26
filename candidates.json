@@ -4114,48 +4114,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "closing created have peril risks security window"
-  },
-  {
-   "id": "a998381d83f7",
-   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-12T10:10:06.000Z",
-   "firstSeen": "2026-12-12T20:06:37.410Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "access artex could hackers hunt keys nemesiis patch post preserve that"
-  },
-  {
-   "id": "7e096636e473",
-   "url": "https://securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million",
-   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-12T10:06:50.000Z",
-   "firstSeen": "2026-12-12T20:06:37.410Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted bounty github hunting million near payouts pushes"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 208,
- "updated": "2026-12-26T03:57:01.334Z"
+ "count": 206,
+ "updated": "2026-12-26T10:20:02.404Z"
 }

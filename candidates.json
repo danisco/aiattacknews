@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "91b43cc492d4",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-26T21:30:32.000Z",
+   "firstSeen": "2026-12-26T21:55:03.673Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "crypto engineering hacks korean north powered reportedly social"
+  },
+  {
    "id": "a0736b3e1d47",
    "url": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
    "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
@@ -4079,6 +4098,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 204,
- "updated": "2026-12-26T17:07:02.008Z"
+ "count": 205,
+ "updated": "2026-12-26T21:55:03.673Z"
 }

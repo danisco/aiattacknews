@@ -4076,28 +4076,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "breakout cyberattacks disrupted powered tetris"
-  },
-  {
-   "id": "73fe15fa818f",
-   "url": "https://bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-12T14:10:19.000Z",
-   "firstSeen": "2026-12-12T20:06:37.410Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "apps cybercrime financial front line mobile"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 205,
- "updated": "2026-12-26T13:25:27.448Z"
+ "count": 204,
+ "updated": "2026-12-26T14:18:48.423Z"
 }

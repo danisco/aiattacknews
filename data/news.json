@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26T09:06:15-05:00",
+ "updated": "2026-12-26T18:03:49-05:00",
  "items": [
+  {
+   "id": "facestealer-crypto-theft-ai-chatbot-evidence",
+   "date": "2026-12-26",
+   "title": "New investigation traces chatbot use in FaceStealer crypto theft campaign",
+   "summary": "The Wall Street Journal reports that records from servers tied to the FaceStealer operation reveal extensive chatbot use. US authorities had already attributed the scheme to North Korean hackers and linked it to more than $400 million in cryptocurrency theft as of November 12.",
+   "section": "AI-assisted attacks",
+   "aiLink": "reported",
+   "sources": [
+    {
+     "name": "US Department of Justice, November 12",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+    },
+    {
+     "name": "The Wall Street Journal, investigation",
+     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+    },
+    {
+     "name": "The Next Web, December 26",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    }
+   ],
+   "updated": "2026-12-26",
+   "internal": true,
+   "url": "/news/facestealer-crypto-theft-ai-chatbot-evidence.html",
+   "auto": true,
+   "publishedAt": "2026-12-26T18:03:49-05:00",
+   "incident": "facestealer-crypto-theft-ai-chatbot-evidence-2026"
+  },
   {
    "id": "cloudflare-cyberattack-response-calls-december",
    "date": "2026-12-24",

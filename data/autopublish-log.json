@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "facestealer-crypto-theft-ai-chatbot-evidence",
+   "at": "2026-12-26T18:03:49-05:00",
+   "aiLink": "reported",
+   "sources": [
+    "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+    "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+    "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+   ]
+  },
+  {
    "id": "jfrog-hugging-face-model-hosting-security-research",
    "at": "2026-12-26T09:06:15-05:00",
    "aiLink": "none",

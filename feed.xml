@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 14:06:15 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 23:03:49 GMT</lastBuildDate>
+  <item>
+    <title>New investigation traces chatbot use in FaceStealer crypto theft campaign</title>
+    <link>https://aiattacknews.com/news/facestealer-crypto-theft-ai-chatbot-evidence.html</link>
+    <guid isPermaLink="false">aiattacknews:facestealer-crypto-theft-ai-chatbot-evidence:2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 23:03:49 GMT</pubDate>
+    <category>AI-assisted attacks</category>
+    <description>The Wall Street Journal reports that records from servers tied to the FaceStealer operation reveal extensive chatbot use. US authorities had already attributed the scheme to North Korean hackers and linked it to more than $400 million in cryptocurrency theft as of November 12. [Researcher reported] Sources: US Department of Justice, November 12, The Wall Street Journal, investigation, The Next Web, December 26.</description>
+  </item>
   <item>
     <title>Cloudflare reports 3,000% rise in requests for cyberattack help since December 1</title>
     <link>https://aiattacknews.com/news/cloudflare-cyberattack-response-calls-december.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI supply chain</category>
     <description>Customers, job applicants, business contacts and employees were affected after an intruder accessed chat records at Fireworks AI, a Notion supplier. [No AI link established] Sources: Raksul’s December 2 disclosure, Notion’s incident timeline, Fireworks AI security bulletins.</description>
-  </item>
-  <item>
-    <title>Eight tech companies back US call to speed up encryption upgrades</title>
-    <link>https://aiattacknews.com/news/us-agencies-ai-cryptography-pqc-warning.html</link>
-    <guid isPermaLink="false">aiattacknews:us-agencies-ai-cryptography-pqc-warning:2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 01:22:54 GMT</pubDate>
-    <category>Advisories</category>
-    <description>Amazon, Apple and six other companies urged organizations to switch faster to post-quantum encryption standards. US agencies say they see no immediate, widespread threat to encryption now in use. [Experimental, no victim shown] Sources: CISA (joint NSA, CISA, ONCD statement), NSA, Nextgov/FCW, NCSC (UK), Reuters on the joint industry statement, Joint industry statement published by Anthropic.</description>
   </item>
 </channel>
 </rss>

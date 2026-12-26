@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-24T06:08:07-05:00",
- "count": 89,
+ "updated": "2026-12-26T18:03:49-05:00",
+ "count": 90,
  "incidents": [
+  {
+   "id": "facestealer-crypto-theft-ai-chatbot-evidence-2026",
+   "date": "2026-12-26",
+   "type": "assisted",
+   "aiRole": "US authorities describe AI-generated impersonation; the Wall Street Journal reports evidence of broader chatbot use in the operation.",
+   "aiLink": "reported",
+   "title": "New investigation traces chatbot use in FaceStealer crypto theft campaign",
+   "summary": "The Wall Street Journal reports that records from servers tied to the FaceStealer operation reveal extensive chatbot use. US authorities had already attributed the scheme to North Korean hackers and linked it to more than $400 million in cryptocurrency theft as of November 12.",
+   "notes": [
+    "The November 12 loss estimate is for the entire FaceStealer scheme, not a measurement of losses attributable to AI alone.",
+    "No independent verification of the latest server records by AI Attack News; the new findings are attributed to the Journal."
+   ],
+   "status": "Previously disrupted; latest reporting describes additional evidence",
+   "severity": "high",
+   "target": "Cryptocurrency users and software developers globally",
+   "sources": [
+    {
+     "label": "US Department of Justice, November 12",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+    },
+    {
+     "label": "The Wall Street Journal, investigation",
+     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+    },
+    {
+     "label": "The Next Web, December 26",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    }
+   ],
+   "dateLabel": "Dec 26, 2026",
+   "story": "/news/facestealer-crypto-theft-ai-chatbot-evidence.html",
+   "disclosureDelay": null,
+   "location": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "ivanti-itsm-cloud-outage-ai-assisted-attack-2026",
    "date": "2026-12-23",

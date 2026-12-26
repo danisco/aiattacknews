@@ -4153,29 +4153,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted bounty github hunting million near payouts pushes"
-  },
-  {
-   "id": "fded04303c7e",
-   "url": "https://microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex",
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "source": "Microsoft Security Blog",
-   "sourceId": "microsoft-security",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-12T03:20:24.000Z",
-   "firstSeen": "2026-12-12T04:36:35.837Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "against artex attacks beyond business enabled like patching protecting your"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 209,
- "updated": "2026-12-25T22:49:55.690Z"
+ "count": 208,
+ "updated": "2026-12-26T03:57:01.334Z"
 }

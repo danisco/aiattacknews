@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "a0736b3e1d47",
+   "url": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-26T16:49:38.000Z",
+   "firstSeen": "2026-12-26T17:07:02.008Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "artex confirms cyberattack health orlando powered"
+  },
+  {
    "id": "163607e2c682",
    "url": "https://bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -4059,6 +4079,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 203,
- "updated": "2026-12-26T15:39:30.152Z"
+ "count": 204,
+ "updated": "2026-12-26T17:07:02.008Z"
 }

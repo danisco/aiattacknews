@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 23:03:49 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 02:05:53 GMT</lastBuildDate>
   <item>
     <title>New investigation traces chatbot use in FaceStealer crypto theft campaign</title>
     <link>https://aiattacknews.com/news/facestealer-crypto-theft-ai-chatbot-evidence.html</link>
@@ -30,6 +30,14 @@
     <pubDate>Thu, 24 Dec 2026 07:09:00 GMT</pubDate>
     <category>AI defense</category>
     <description>Anthropic reports that maintainers fixed about a quarter of the issues its OSS Scanner flagged. One detail stands out for teams facing a backlog. Reports that included a proposed fix were more likely to be resolved within two weeks. [Context] Sources: Anthropic research, December 22, WIRED, Lily Hay Newman.</description>
+  </item>
+  <item>
+    <title>Microsoft finds AI hacking agents can fabricate results as attackers expand their operations</title>
+    <link>https://aiattacknews.com/news/microsoft-ai-attacker-transcripts-unreliable-results.html</link>
+    <guid isPermaLink="false">aiattacknews:microsoft-ai-attacker-transcripts-unreliable-results:2026-12-23</guid>
+    <pubDate>Sun, 27 Dec 2026 02:05:53 GMT</pubDate>
+    <category>Security research</category>
+    <description>Microsoft researchers say conversations recovered from exposed attacker infrastructure show AI agents coordinating work, making decisions without constant oversight and sometimes reporting invented results. The findings highlight why evidence of an actual compromise matters more than an agent's claims. [Context] Sources: Microsoft Security Research, December 23, The Next Web, December 24.</description>
   </item>
   <item>
     <title>JFrog finds more than 40 Hugging Face repositories probing AI model hosting systems</title>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 03 Dec 2026 15:16:09 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>The European Commission says millions of deceptive ads generated billions of impressions in the EU. It cited impersonation using deepfakes among the tactics. Meta disputes the preliminary findings. [Researcher reported] Sources: European Commission, The Guardian.</description>
-  </item>
-  <item>
-    <title>Raksul says leaked Notion AI chats contained information on 3,929 people</title>
-    <link>https://aiattacknews.com/news/raksul-notion-ai-fireworks-chat-exposure.html</link>
-    <guid isPermaLink="false">aiattacknews:raksul-notion-ai-fireworks-chat-exposure:2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI supply chain</category>
-    <description>Customers, job applicants, business contacts and employees were affected after an intruder accessed chat records at Fireworks AI, a Notion supplier. [No AI link established] Sources: Raksul’s December 2 disclosure, Notion’s incident timeline, Fireworks AI security bulletins.</description>
   </item>
 </channel>
 </rss>

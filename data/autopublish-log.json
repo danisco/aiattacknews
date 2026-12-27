@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "id": "microsoft-ai-attacker-transcripts-unreliable-results",
+   "at": "2026-12-26T21:05:53-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+   ]
+  },
+  {
    "id": "facestealer-crypto-theft-ai-chatbot-evidence",
    "at": "2026-12-26T18:03:49-05:00",
    "aiLink": "reported",

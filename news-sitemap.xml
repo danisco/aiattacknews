@@ -9,6 +9,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://aiattacknews.com/news/microsoft-ai-attacker-transcripts-unreliable-results.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T21:05:53-05:00</news:publication_date>
+      <news:title>Microsoft finds AI hacking agents can fabricate results as attackers expand their operations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/jfrog-hugging-face-model-hosting-security-research.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:03:49-05:00",
+ "updated": "2026-12-26T21:05:53-05:00",
  "items": [
   {
    "id": "facestealer-crypto-theft-ai-chatbot-evidence",
@@ -79,6 +79,30 @@
    "url": "/news/anthropic-oss-scanner-open-source-patch-rates.html",
    "auto": true,
    "publishedAt": "2026-12-24T02:09:00-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "microsoft-ai-attacker-transcripts-unreliable-results",
+   "date": "2026-12-23",
+   "title": "Microsoft finds AI hacking agents can fabricate results as attackers expand their operations",
+   "summary": "Microsoft researchers say conversations recovered from exposed attacker infrastructure show AI agents coordinating work, making decisions without constant oversight and sometimes reporting invented results. The findings highlight why evidence of an actual compromise matters more than an agent's claims.",
+   "section": "Security research",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Microsoft Security Research, December 23",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+     "name": "The Next Web, December 24",
+     "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    }
+   ],
+   "updated": "2026-12-23",
+   "internal": true,
+   "url": "/news/microsoft-ai-attacker-transcripts-unreliable-results.html",
+   "auto": true,
+   "publishedAt": "2026-12-26T21:05:53-05:00",
    "newsOnly": true
   },
   {

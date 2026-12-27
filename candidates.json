@@ -20,6 +20,25 @@
    "titleKey": "2026 alert asia cyber ends high pacific"
   },
   {
+   "id": "e9fc9f0bd5d2",
+   "url": "https://computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none",
+   "title": "AI is brilliant at spotting patterns. That's why I trust the locks that have none",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-27T12:59:00.000Z",
+   "firstSeen": "2026-12-27T18:49:50.249Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "brilliant have locks none patterns spotting that that trust"
+  },
+  {
    "id": "91b43cc492d4",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -4079,6 +4098,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 204,
- "updated": "2026-12-27T17:26:33.802Z"
+ "count": 205,
+ "updated": "2026-12-27T18:49:50.249Z"
 }

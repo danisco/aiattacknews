@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "86d321f38453b1ffd2fa549894937458",
-   "lastModified": "Sun, 27 Dec 2026 15:14:40 GMT"
+   "etag": "8b18f73d86499b3286fa60e5c0bcbf1e",
+   "lastModified": "Sun, 27 Dec 2026 15:37:47 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -48,10 +48,10 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Sun, 27 Dec 2026 15:22:08 GMT"
+   "lastModified": "Sun, 27 Dec 2026 15:44:57 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"fc36aacf7185ef69f41e0459c8f61c7b\"",
    "lastModified": "Sun, 27 Dec 2026 15:00:01 GMT"
   },
@@ -67,7 +67,7 @@
   },
   "talos": {
    "lastStatus": 200,
-   "etag": "W/\"9035b-is/zIKUIqtjy097neOkFf0EtWWw\""
+   "etag": "W/\"9035b-fz3Fh3jiQUnNXthG6gVVh1phDOk\""
   },
   "eset": {
    "lastStatus": 200
@@ -87,7 +87,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Sun, 27 Dec 2026 15:22:09 GMT"
+   "lastModified": "Sun, 27 Dec 2026 15:44:59 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 02:05:53 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 23:02:49 GMT</lastBuildDate>
+  <item>
+    <title>Google starts restricting Gemini requests that could weaken widely used encryption</title>
+    <link>https://aiattacknews.com/news/google-gemini-cryptanalysis-safeguards.html</link>
+    <guid isPermaLink="false">aiattacknews:google-gemini-cryptanalysis-safeguards:2026-12-27</guid>
+    <pubDate>Sun, 27 Dec 2026 23:02:49 GMT</pubDate>
+    <category>AI company security</category>
+    <description>Google DeepMind says it has begun adding safeguards to Gemini Carbon and Neon to limit work that could undermine widely used cryptography. The company plans to clarify its usage policy and says defensive security work and migration to newer encryption standards remain supported. [Context] Sources: Google DeepMind, December 27 announcement, Reuters, December 27, TechCrunch, December 27.</description>
+  </item>
   <item>
     <title>New investigation traces chatbot use in FaceStealer crypto theft campaign</title>
     <link>https://aiattacknews.com/news/facestealer-crypto-theft-ai-chatbot-evidence.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Fri, 04 Dec 2026 03:20:01 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>DoorDash is notifying users that unauthorized actors, using what the company calls automated AI tools, exploited a vulnerability and took mostly contact details such as names, emails, phone numbers and delivery addresses between Oct 22 and Nov 25. The company says no passwords, card data or full bank details were exposed. [Victim says AI was used] Sources: DoorDash Help Center, BleepingComputer, Global News.</description>
-  </item>
-  <item>
-    <title>EU faults Meta over scam ads on Facebook and Instagram, citing deepfakes</title>
-    <link>https://aiattacknews.com/news/eu-meta-dsa-deepfake-scam-ads.html</link>
-    <guid isPermaLink="false">aiattacknews:eu-meta-dsa-deepfake-scam-ads:2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 15:16:09 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>The European Commission says millions of deceptive ads generated billions of impressions in the EU. It cited impersonation using deepfakes among the tactics. Meta disputes the preliminary findings. [Researcher reported] Sources: European Commission, The Guardian.</description>
   </item>
 </channel>
 </rss>

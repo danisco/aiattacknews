@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26T21:05:53-05:00",
+ "updated": "2026-12-27T18:02:49-05:00",
  "items": [
+  {
+   "id": "google-gemini-cryptanalysis-safeguards",
+   "date": "2026-12-27",
+   "title": "Google starts restricting Gemini requests that could weaken widely used encryption",
+   "summary": "Google DeepMind says it has begun adding safeguards to Gemini Carbon and Neon to limit work that could undermine widely used cryptography. The company plans to clarify its usage policy and says defensive security work and migration to newer encryption standards remain supported.",
+   "section": "AI company security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Google DeepMind, December 27 announcement",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "name": "Reuters, December 27",
+     "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+    },
+    {
+     "name": "TechCrunch, December 27",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ],
+   "updated": "2026-12-27",
+   "internal": true,
+   "url": "/news/google-gemini-cryptanalysis-safeguards.html",
+   "auto": true,
+   "publishedAt": "2026-12-27T18:02:49-05:00",
+   "newsOnly": true
+  },
   {
    "id": "facestealer-crypto-theft-ai-chatbot-evidence",
    "date": "2026-12-26",

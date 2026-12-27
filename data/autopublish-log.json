@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "google-gemini-cryptanalysis-safeguards",
+   "at": "2026-12-27T18:02:49-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   ]
+  },
+  {
    "id": "microsoft-ai-attacker-transcripts-unreliable-results",
    "at": "2026-12-26T21:05:53-05:00",
    "aiLink": "none",

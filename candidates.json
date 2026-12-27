@@ -4057,28 +4057,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cohesity cyber frontier next poonen powered resilience sanjay security"
-  },
-  {
-   "id": "19c6a327d78a",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-13T15:00:00.000Z",
-   "firstSeen": "2026-12-13T15:11:51.981Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cyberattacks found games hinder like researchers tetris that video"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 204,
- "updated": "2026-12-27T09:21:53.315Z"
+ "count": 203,
+ "updated": "2026-12-27T15:22:05.590Z"
 }

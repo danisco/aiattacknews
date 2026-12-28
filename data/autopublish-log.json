@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "south-korea-customs-traveler-data-suspected-ai-hack",
+   "at": "2026-12-28T06:04:30-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.korea.kr/briefing/pressReleaseView.do?endDate=2026-12-28&newsId=156795472&pageIndex=1&period=&repCode=B00003&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&srchWord=&startDate=2025-12-28",
+    "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+   ]
+  },
+  {
    "id": "google-gemini-cryptanalysis-safeguards",
    "at": "2026-12-27T18:02:49-05:00",
    "aiLink": "none",

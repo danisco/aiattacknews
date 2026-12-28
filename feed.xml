@@ -6,7 +6,7 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 23:02:49 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 11:04:30 GMT</lastBuildDate>
   <item>
     <title>Google starts restricting Gemini requests that could weaken widely used encryption</title>
     <link>https://aiattacknews.com/news/google-gemini-cryptanalysis-safeguards.html</link>
@@ -22,6 +22,14 @@
     <pubDate>Sat, 26 Dec 2026 23:03:49 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>The Wall Street Journal reports that records from servers tied to the FaceStealer operation reveal extensive chatbot use. US authorities had already attributed the scheme to North Korean hackers and linked it to more than $400 million in cryptocurrency theft as of November 12. [Researcher reported] Sources: US Department of Justice, November 12, The Wall Street Journal, investigation, The Next Web, December 26.</description>
+  </item>
+  <item>
+    <title>South Korea customs says 860,000 travelers may be affected by suspected AI-linked hack</title>
+    <link>https://aiattacknews.com/news/south-korea-customs-traveler-data-suspected-ai-hack.html</link>
+    <guid isPermaLink="false">aiattacknews:south-korea-customs-traveler-data-suspected-ai-hack:2026-12-25</guid>
+    <pubDate>Mon, 28 Dec 2026 11:04:30 GMT</pubDate>
+    <category>AI involvement suspected</category>
+    <description>The Korea Customs Service says it detected and blocked suspicious access to its online traveler declaration system on December 22. The agency estimates information on around 860,000 people may have been exposed and suspects AI was used, but has not disclosed the evidence for that assessment. [Suspected, unconfirmed] Sources: Korea Customs Service, December 25 release posted December 28 on government policy portal, Reuters, December 25, TechCrunch, December 27.</description>
   </item>
   <item>
     <title>Cloudflare reports 3,000% rise in requests for cyberattack help since December 1</title>
@@ -318,14 +326,6 @@
     <pubDate>Sat, 05 Dec 2026 13:16:54 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>AWS says a decoy MCP server in its MadPot honeypot network was worked over by what it judges, with moderate confidence, to be an autonomous AI agent: it stole fake cloud credentials, set up persistence and tried five ways to pull out data in 12.7 minutes. No real customer was hit. [Researcher reported] Sources: AWS (Amy Herzog, CISO), AWS Japan blog (translation of the AWS post), The Register.</description>
-  </item>
-  <item>
-    <title>DoorDash says attackers used automated AI tools to steal user contact data</title>
-    <link>https://aiattacknews.com/news/doordash-ai-tools-data-breach.html</link>
-    <guid isPermaLink="false">aiattacknews:doordash-ai-tools-data-breach:2026-12-03</guid>
-    <pubDate>Fri, 04 Dec 2026 03:20:01 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>DoorDash is notifying users that unauthorized actors, using what the company calls automated AI tools, exploited a vulnerability and took mostly contact details such as names, emails, phone numbers and delivery addresses between Oct 22 and Nov 25. The company says no passwords, card data or full bank details were exposed. [Victim says AI was used] Sources: DoorDash Help Center, BleepingComputer, Global News.</description>
   </item>
 </channel>
 </rss>

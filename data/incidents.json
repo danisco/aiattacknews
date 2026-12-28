@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T18:03:49-05:00",
- "count": 90,
+ "updated": "2026-12-28T06:04:30-05:00",
+ "count": 91,
  "incidents": [
   {
    "id": "facestealer-crypto-theft-ai-chatbot-evidence-2026",
@@ -33,6 +33,40 @@
    ],
    "dateLabel": "Dec 26, 2026",
    "story": "/news/facestealer-crypto-theft-ai-chatbot-evidence.html",
+   "disclosureDelay": null,
+   "location": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "south-korea-customs-traveler-data-suspected-ai-hack-2026",
+   "date": "2026-12-25",
+   "type": "unverified",
+   "aiRole": "The customs agency suspects the intrusion used AI; no technical evidence establishing AI use has been released.",
+   "aiLink": "suspected",
+   "title": "South Korea customs says 860,000 travelers may be affected by suspected AI-linked hack",
+   "summary": "The Korea Customs Service says it detected and blocked suspicious access to its online traveler declaration system on December 22. The agency estimates information on around 860,000 people may have been exposed and suspects AI was used, but has not disclosed the evidence for that assessment.",
+   "notes": [
+    "Unconfirmed: AI involvement is the Korea Customs Service's assessment, not independently established. The estimated exposure is still under investigation."
+   ],
+   "status": "Suspicious access blocked; investigation and notifications planned",
+   "severity": "high",
+   "target": "Korea Customs Service traveler declaration website",
+   "sources": [
+    {
+     "label": "Korea Customs Service, December 25 release posted December 28 on government policy portal",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?endDate=2026-12-28&newsId=156795472&pageIndex=1&period=&repCode=B00003&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&srchWord=&startDate=2025-12-28"
+    },
+    {
+     "label": "Reuters, December 25",
+     "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+    },
+    {
+     "label": "TechCrunch, December 27",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+   ],
+   "dateLabel": "Dec 25, 2026",
+   "story": "/news/south-korea-customs-traveler-data-suspected-ai-hack.html",
    "disclosureDelay": null,
    "location": null,
    "activity": "Dates not stated"

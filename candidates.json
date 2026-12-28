@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "id": "d66de9b5d6d9",
+   "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc",
+   "title": "Google is putting crypto-cracking guardrails on Gemini",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T16:59:13.000Z",
+   "firstSeen": "2026-12-28T17:07:23.149Z",
+   "aiTerms": [
+    "gemini",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cracking crypto gemini google guardrails putting"
+  },
+  {
+   "id": "9a1e48027e23",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T16:27:40.000Z",
+   "firstSeen": "2026-12-28T17:07:23.149Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker budget creates litellm master million react2shell steals virtual with"
+  },
+  {
+   "id": "9b7b9b9f1b1d",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T16:09:24.000Z",
+   "firstSeen": "2026-12-28T17:07:23.149Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adalflow backdoor hackers pypi releases stealer survive that uninstallation with"
+  },
+  {
    "id": "94605790cd07",
    "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
    "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -42,6 +103,25 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2026 attackers bugs critical discovered exploited times"
+  },
+  {
+   "id": "3af678b61d65",
+   "url": "https://darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T14:00:00.000Z",
+   "firstSeen": "2026-12-28T17:07:23.149Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 ball crystal cyber evaluating expectations live"
   },
   {
    "id": "c31255950974",
@@ -3932,28 +4012,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "affecting agentic attack chain framework hundreds offensive software supply used"
-  },
-  {
-   "id": "bf28bff3806a",
-   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
-   "title": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T16:38:52.000Z",
-   "firstSeen": "2026-12-14T17:04:16.049Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "dozens fresh government hacks wave websites"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 198,
- "updated": "2026-12-28T16:15:19.886Z"
+ "count": 201,
+ "updated": "2026-12-28T17:07:23.149Z"
 }

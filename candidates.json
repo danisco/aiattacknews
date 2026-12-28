@@ -3953,28 +3953,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "after agents backs from gitlab hidden messages online pushback"
-  },
-  {
-   "id": "32fd9cf0e3f9",
-   "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization",
-   "title": "House Rules tees up full vote on NDAA, FISA renewal",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T23:19:25.000Z",
-   "firstSeen": "2026-12-14T23:35:23.029Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "fisa full house ndaa renewal rules tees vote"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 199,
- "updated": "2026-12-28T22:54:58.194Z"
+ "count": 198,
+ "updated": "2026-12-28T23:42:00.791Z"
 }

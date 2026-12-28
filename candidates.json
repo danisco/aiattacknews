@@ -3991,29 +3991,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agencies attacks driven government nemesiis"
-  },
-  {
-   "id": "7ebc6c5aee45",
-   "url": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents",
-   "title": "Researchers baited AI agents with retro video games. It worked.",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T19:18:13.000Z",
-   "firstSeen": "2026-12-14T19:37:27.625Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents baited games researchers retro video with worked"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 201,
- "updated": "2026-12-28T19:08:36.929Z"
+ "count": 200,
+ "updated": "2026-12-28T19:54:20.918Z"
 }

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "b8ecf05da1d9",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T04:34:56.000Z",
+   "firstSeen": "2026-12-28T05:09:31.202Z",
+   "aiTerms": [
+    "mistral",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breached code customer exposure intruder mistral sandboxes secrets unresolved vibe"
+  },
+  {
    "id": "1048b4170192",
    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -4098,6 +4118,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 205,
- "updated": "2026-12-27T18:49:50.249Z"
+ "count": 206,
+ "updated": "2026-12-28T05:09:31.202Z"
 }

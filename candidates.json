@@ -4003,30 +4003,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents breaches data forenseek reconstruct security uses"
-  },
-  {
-   "id": "44d4ce5377d1",
-   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T13:16:08.000Z",
-   "firstSeen": "2026-12-14T13:57:10.361Z",
-   "aiTerms": [
-    "mcp server",
-    "artificial intelligence",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "deliver hijacked macos malware official release server windows zotero"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 202,
- "updated": "2026-12-28T13:04:23.039Z"
+ "count": 201,
+ "updated": "2026-12-28T13:42:37.661Z"
 }

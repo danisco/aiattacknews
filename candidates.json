@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "8a9d6d7f2adb",
+   "url": "https://helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions",
+   "title": "Companies give AI agents human-level access, often without a key security control",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T06:00:46.000Z",
+   "firstSeen": "2026-12-28T06:06:44.273Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "access agents companies control give human level often security without"
+  },
+  {
    "id": "eabb93465d84",
    "url": "https://helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews",
    "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
@@ -4117,6 +4137,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 206,
- "updated": "2026-12-28T05:39:43.979Z"
+ "count": 207,
+ "updated": "2026-12-28T06:06:44.273Z"
 }

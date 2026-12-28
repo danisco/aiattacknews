@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "bc4bc3d50776",
+   "url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T07:27:09.000Z",
+   "firstSeen": "2026-12-28T08:08:13.098Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "assisted attacks days exploited papercut zero"
+  },
+  {
    "id": "8a9d6d7f2adb",
    "url": "https://helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions",
    "title": "Companies give AI agents human-level access, often without a key security control",
@@ -4069,33 +4088,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "blaming failures rogue security wrong"
-  },
-  {
-   "id": "3e56e12bb5cf",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T07:57:25.000Z",
-   "firstSeen": "2026-12-14T08:52:10.266Z",
-   "aiTerms": [
-    "claude",
-    "artificial intelligence",
-    "ai",
-    "anthropic",
-    "openai",
-    "gemini"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attackers backdoor claude code codex critical exploit plant targeting vite"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 205,
- "updated": "2026-12-28T07:24:24.208Z"
+ "updated": "2026-12-28T08:08:13.098Z"
 }

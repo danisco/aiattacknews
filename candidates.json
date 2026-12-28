@@ -3972,28 +3972,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "fisa full house ndaa renewal rules tees vote"
-  },
-  {
-   "id": "a7ef193c2c45",
-   "url": "https://darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T22:32:08.000Z",
-   "firstSeen": "2026-12-14T23:35:23.029Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agencies attacks driven government nemesiis"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 200,
- "updated": "2026-12-28T19:54:20.918Z"
+ "count": 199,
+ "updated": "2026-12-28T22:54:58.194Z"
 }

@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "9470f9e5405b",
+   "url": "https://csoonline.com/article/4262234/security-teams-need-ai-tools-but-dont-trust-them-yet.html",
+   "title": "Security teams need AI tools — but don’t trust them yet",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T08:26:53.000Z",
+   "firstSeen": "2026-12-28T08:41:53.130Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "need security teams them tools trust"
+  },
+  {
    "id": "bc4bc3d50776",
    "url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
@@ -4091,6 +4112,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 205,
- "updated": "2026-12-28T08:08:13.098Z"
+ "count": 206,
+ "updated": "2026-12-28T08:41:53.130Z"
 }

@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "c31255950974",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+   "title": "2026 was the year that AI changed security forever",
+   "source": "Ars Technica Security",
+   "sourceId": "arstechnica-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T13:00:38.000Z",
+   "firstSeen": "2026-12-28T13:04:23.039Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 changed forever security that year"
+  },
+  {
    "id": "f2b7182f3c85",
    "url": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
@@ -4008,6 +4027,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 201,
- "updated": "2026-12-28T12:21:01.837Z"
+ "count": 202,
+ "updated": "2026-12-28T13:04:23.039Z"
 }

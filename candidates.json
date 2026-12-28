@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "c9318bf6b831",
+   "url": "https://csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+   "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T14:01:20.000Z",
+   "firstSeen": "2026-12-28T14:18:18.043Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "claude",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 attackers bugs critical discovered exploited times"
+  },
+  {
    "id": "c31255950974",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
    "title": "2026 was the year that AI changed security forever",
@@ -3984,28 +4006,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cybersecurity discloses giant imaging incidents medical multiple radnet"
-  },
-  {
-   "id": "59e126cf5f0f",
-   "url": "https://helpnetsecurity.com/2026/12/14/pre-security-forenseek",
-   "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T14:12:50.000Z",
-   "firstSeen": "2026-12-14T14:27:51.157Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents breaches data forenseek reconstruct security uses"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 201,
- "updated": "2026-12-28T13:42:37.661Z"
+ "updated": "2026-12-28T14:18:18.043Z"
 }

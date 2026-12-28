@@ -4093,30 +4093,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attackers backdoor claude code codex critical exploit plant targeting vite"
-  },
-  {
-   "id": "5cc0cb72716e",
-   "url": "https://helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc",
-   "title": "AiSOC: Open-source AI security operations center",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T07:00:23.000Z",
-   "firstSeen": "2026-12-14T07:36:19.900Z",
-   "aiTerms": [
-    "ai",
-    "agentic",
-    "llms"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "aisoc center open operations security source"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 206,
- "updated": "2026-12-28T06:54:04.187Z"
+ "count": 205,
+ "updated": "2026-12-28T07:24:24.208Z"
 }

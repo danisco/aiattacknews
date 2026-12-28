@@ -4011,29 +4011,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents baited games researchers retro video with worked"
-  },
-  {
-   "id": "5b8cf25acd10",
-   "url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "source": "Microsoft Security Blog",
-   "sourceId": "microsoft-security",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-14T18:45:07.000Z",
-   "firstSeen": "2026-12-14T19:37:27.625Z",
-   "aiTerms": [
-    "agentic",
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "affecting agentic attack chain framework hundreds offensive software supply used"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 202,
- "updated": "2026-12-28T17:48:24.704Z"
+ "count": 201,
+ "updated": "2026-12-28T19:08:36.929Z"
 }

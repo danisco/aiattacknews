@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b201f147c61e",
+   "url": "https://wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
+   "title": "The Most Dangerous People on the Internet in 2026",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T10:00:00.000Z",
+   "firstSeen": "2026-12-28T10:39:00.411Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 dangerous internet most people"
+  },
+  {
    "id": "9470f9e5405b",
    "url": "https://csoonline.com/article/4262234/security-teams-need-ai-tools-but-dont-trust-them-yet.html",
    "title": "Security teams need AI tools — but don’t trust them yet",
@@ -4047,29 +4066,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "must nervous secure system"
-  },
-  {
-   "id": "b6dbe822216d",
-   "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280",
-   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
-   "source": "Securelist (Kaspersky)",
-   "sourceId": "securelist",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-14T10:00:49.000Z",
-   "firstSeen": "2026-12-14T10:49:58.952Z",
-   "aiTerms": [
-    "ai",
-    "llm"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "boundary cloud cross external first layer pentesters trust"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 204,
- "updated": "2026-12-28T09:55:33.564Z"
+ "updated": "2026-12-28T10:39:00.411Z"
 }

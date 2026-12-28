@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "94605790cd07",
+   "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T15:45:22.000Z",
+   "firstSeen": "2026-12-28T16:15:19.886Z",
+   "aiTerms": [
+    "mistral",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "asks breach credentials discloses mistral rotate users"
+  },
+  {
    "id": "c9318bf6b831",
    "url": "https://csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
    "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
@@ -3930,66 +3951,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "dozens fresh government hacks wave websites"
-  },
-  {
-   "id": "7c6585653156",
-   "url": "https://infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins",
-   "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-14T16:26:46.800Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "coding exploited flaw logins steal tool vite"
-  },
-  {
-   "id": "3992292084d6",
-   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T15:37:39.000Z",
-   "firstSeen": "2026-12-14T17:39:11.936Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "crypto fake implants iphone microsoft more recap spyware tools wallet"
-  },
-  {
-   "id": "36c8779a77af",
-   "url": "https://darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T15:33:19.000Z",
-   "firstSeen": "2026-12-14T16:26:46.800Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents hulud returns shai targeting this time"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 200,
- "updated": "2026-12-28T14:52:24.165Z"
+ "count": 198,
+ "updated": "2026-12-28T16:15:19.886Z"
 }

@@ -21,7 +21,7 @@ export const headerHtml = () =>
 
 // End-of-story call to action.
 export const followCta = () =>
-  `<div class="follow-cta"><p class="fc-eyebrow">Stay ahead</p><p class="fc-title">Get the next AI attack first: follow @${X_HANDLE}</p><p class="fc-sub">Every report links its source. Unconfirmed claims are labeled.</p>${followButton("follow-lg")}</div>`;
+  `<div class="follow-cta"><p class="fc-eyebrow">Stay ahead</p><p class="fc-title">Get the next AI attack first: follow @${X_HANDLE}</p><p class="fc-sub">Every report links its source. Unconfirmed claims are labeled.</p><div class="sh-row">${followButton("follow-lg")}<a class="sh-btn follow-lg" href="/#newsletter">Get the free weekly brief</a></div></div>`;
 
 // ---------- Share ----------
 const MAX_X_TITLE = 220;

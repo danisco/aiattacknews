@@ -4027,48 +4027,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "antigravity claude code codex credentials exploit flaw hackers steal vite"
-  },
-  {
-   "id": "44bca9b37b65",
-   "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
-   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T11:03:06.000Z",
-   "firstSeen": "2026-12-14T11:25:57.611Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks driven flaw government hacked nemesiis servers"
-  },
-  {
-   "id": "c13035a00849",
-   "url": "https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-security-op-ed",
-   "title": "The FCC must secure the nervous system of the AI age",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T11:00:00.000Z",
-   "firstSeen": "2026-12-14T11:25:57.611Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "must nervous secure system"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 204,
- "updated": "2026-12-28T10:39:00.411Z"
+ "count": 202,
+ "updated": "2026-12-28T11:04:52.825Z"
 }

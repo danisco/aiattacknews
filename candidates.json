@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "7eaa7eb58abd",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T17:00:39.000Z",
+   "firstSeen": "2026-12-28T17:48:24.704Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breach coinbase hack halo2shell iphone models more recap uncensored"
+  },
+  {
    "id": "d66de9b5d6d9",
    "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc",
    "title": "Google is putting crypto-cracking guardrails on Gemini",
@@ -4015,6 +4034,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 201,
- "updated": "2026-12-28T17:07:23.149Z"
+ "count": 202,
+ "updated": "2026-12-28T17:48:24.704Z"
 }

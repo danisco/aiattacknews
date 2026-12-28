@@ -4114,29 +4114,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "aisoc center open operations security source"
-  },
-  {
-   "id": "c1ffe4cbcdf0",
-   "url": "https://csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
-   "title": "ING Bank offers lessons in tailoring AI to security operations",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T06:15:36.000Z",
-   "firstSeen": "2026-12-14T06:21:28.384Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "bank lessons offers operations security tailoring"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 207,
- "updated": "2026-12-28T06:06:44.273Z"
+ "count": 206,
+ "updated": "2026-12-28T06:54:04.187Z"
 }

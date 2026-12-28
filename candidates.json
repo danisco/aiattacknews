@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "f2b7182f3c85",
+   "url": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-28T12:15:22.000Z",
+   "firstSeen": "2026-12-28T12:21:01.837Z",
+   "aiTerms": [
+    "mistral",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "affecting breach discloses mistral security users vibe"
+  },
+  {
    "id": "b201f147c61e",
    "url": "https://wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
    "title": "The Most Dangerous People on the Internet in 2026",
@@ -3984,52 +4005,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "deliver hijacked macos malware official release server windows zotero"
-  },
-  {
-   "id": "4ce20c9642e7",
-   "url": "https://helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware",
-   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T12:18:45.000Z",
-   "firstSeen": "2026-12-14T12:36:55.127Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks driven escalate government intrusions nemesiis ransomware servers"
-  },
-  {
-   "id": "5f3a49ff964e",
-   "url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
-   "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T11:56:10.000Z",
-   "firstSeen": "2026-12-14T12:02:36.217Z",
-   "aiTerms": [
-    "claude",
-    "ai",
-    "anthropic",
-    "openai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "antigravity claude code codex credentials exploit flaw hackers steal vite"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 202,
- "updated": "2026-12-28T11:04:52.825Z"
+ "count": 201,
+ "updated": "2026-12-28T12:21:01.837Z"
 }

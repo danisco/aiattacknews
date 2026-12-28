@@ -3987,28 +3987,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agents hulud returns shai targeting this time"
-  },
-  {
-   "id": "b5a81f03b74f",
-   "url": "https://securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
-   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-14T14:20:20.000Z",
-   "firstSeen": "2026-12-14T14:27:51.157Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cybersecurity discloses giant imaging incidents medical multiple radnet"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 201,
- "updated": "2026-12-28T14:18:18.043Z"
+ "count": 200,
+ "updated": "2026-12-28T14:52:24.165Z"
 }

@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "mistral-vibe-sandbox-breach-customer-data",
+   "at": "2026-12-28T12:07:03-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://fuitesinfos.fr/article/2026-12-24-mistral-ai",
+    "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+   ]
+  },
+  {
    "id": "south-korea-customs-traveler-data-suspected-ai-hack",
    "at": "2026-12-28T06:04:30-05:00",
    "aiLink": "suspected",

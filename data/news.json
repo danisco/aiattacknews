@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-28T06:04:30-05:00",
+ "updated": "2026-12-28T12:07:03-05:00",
  "items": [
+  {
+   "id": "mistral-vibe-sandbox-breach-customer-data",
+   "date": "2026-12-27",
+   "title": "Mistral confirms Vibe workspace breach and warns customers about possible data exposure",
+   "summary": "Mistral AI says an intruder reached some temporary workspaces used by Vibe Code and Vibe Work in early November. The company began notifying affected users on December 24 and confirmed the incident publicly on December 27. It cannot say exactly what customer material was copied; there is no evidence disclosed that the attacker used AI.",
+   "section": "AI provider security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Mistral customer notice, December 24 (redacted copy published by Fuites Infos, December 27)",
+     "url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+    },
+    {
+     "name": "Reuters, December 27",
+     "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+    },
+    {
+     "name": "BleepingComputer, December 28 (direct company response)",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    }
+   ],
+   "updated": "2026-12-27",
+   "internal": true,
+   "url": "/news/mistral-vibe-sandbox-breach-customer-data.html",
+   "auto": true,
+   "publishedAt": "2026-12-28T12:07:03-05:00",
+   "incident": "mistral-vibe-sandbox-breach-customer-data-2026"
+  },
   {
    "id": "google-gemini-cryptanalysis-safeguards",
    "date": "2026-12-27",

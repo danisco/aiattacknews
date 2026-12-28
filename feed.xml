@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 11:04:30 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 17:07:03 GMT</lastBuildDate>
+  <item>
+    <title>Mistral confirms Vibe workspace breach and warns customers about possible data exposure</title>
+    <link>https://aiattacknews.com/news/mistral-vibe-sandbox-breach-customer-data.html</link>
+    <guid isPermaLink="false">aiattacknews:mistral-vibe-sandbox-breach-customer-data:2026-12-27</guid>
+    <pubDate>Mon, 28 Dec 2026 17:07:03 GMT</pubDate>
+    <category>AI provider security</category>
+    <description>Mistral AI says an intruder reached some temporary workspaces used by Vibe Code and Vibe Work in early November. The company began notifying affected users on December 24 and confirmed the incident publicly on December 27. It cannot say exactly what customer material was copied; there is no evidence disclosed that the attacker used AI. [No AI link established] Sources: Mistral customer notice, December 24 (redacted copy published by Fuites Infos, December 27), Reuters, December 27, BleepingComputer, December 28 (direct company response).</description>
+  </item>
   <item>
     <title>Google starts restricting Gemini requests that could weaken widely used encryption</title>
     <link>https://aiattacknews.com/news/google-gemini-cryptanalysis-safeguards.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Fri, 04 Dec 2026 14:25:09 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>Cato AI Labs says a single crafted email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential data to an outside server through three separate paths it calls ReLeak. The team found them with AI agents in a red-team test, Microsoft has patched all three, and Cato says it knows of no customers being hit. [Experimental, no victim shown] Sources: BleepingComputer, Infosecurity Magazine.</description>
-  </item>
-  <item>
-    <title>AWS honeypot logs suspected AI agent running a 94-step intrusion attempt in under 13 minutes</title>
-    <link>https://aiattacknews.com/news/aws-madpot-ai-agent-94-action-honeypot-intrusion.html</link>
-    <guid isPermaLink="false">aiattacknews:aws-madpot-ai-agent-94-action-honeypot-intrusion:2026-12-03</guid>
-    <pubDate>Sat, 05 Dec 2026 13:16:54 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>AWS says a decoy MCP server in its MadPot honeypot network was worked over by what it judges, with moderate confidence, to be an autonomous AI agent: it stole fake cloud credentials, set up persistence and tried five ways to pull out data in 12.7 minutes. No real customer was hit. [Researcher reported] Sources: AWS (Amy Herzog, CISO), AWS Japan blog (translation of the AWS post), The Register.</description>
   </item>
 </channel>
 </rss>

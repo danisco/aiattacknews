@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-28T06:04:30-05:00",
- "count": 91,
+ "updated": "2026-12-28T12:07:03-05:00",
+ "count": 92,
  "incidents": [
+  {
+   "id": "mistral-vibe-sandbox-breach-customer-data-2026",
+   "date": "2026-12-27",
+   "type": "disruption",
+   "aiRole": "The attack targeted cloud workspaces supporting Mistral's AI assistant. No disclosed evidence establishes that the intruder used AI.",
+   "aiLink": "none",
+   "title": "Mistral confirms Vibe workspace breach and warns customers about possible data exposure",
+   "summary": "Mistral AI says an intruder reached some temporary workspaces used by Vibe Code and Vibe Work in early November. The company began notifying affected users on December 24 and confirmed the incident publicly on December 27. It cannot say exactly what customer material was copied; there is no evidence disclosed that the attacker used AI.",
+   "notes": [
+    "Mistral confirmed unauthorized access and told reporters that stolen credentials had been revoked. The number of customers affected and what customer data was actually copied remain unknown."
+   ],
+   "status": "Unauthorized access contained, affected workspaces removed, customers notified directly",
+   "severity": null,
+   "target": "Mistral AI Vibe Code and Vibe Work cloud sandboxes",
+   "sources": [
+    {
+     "label": "Mistral customer notice, December 24 (redacted copy published by Fuites Infos, December 27)",
+     "url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+    },
+    {
+     "label": "Reuters, December 27",
+     "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+    },
+    {
+     "label": "BleepingComputer, December 28 (direct company response)",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    }
+   ],
+   "dateLabel": "Dec 27, 2026",
+   "story": "/news/mistral-vibe-sandbox-breach-customer-data.html",
+   "disclosureDelay": null,
+   "location": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "facestealer-crypto-theft-ai-chatbot-evidence-2026",
    "date": "2026-12-26",

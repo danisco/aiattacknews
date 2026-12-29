@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "4a75dcc98a1e",
+   "url": "https://helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security",
+   "title": "Automation overtakes humans in responding to high-impact security incidents",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T05:30:17.000Z",
+   "firstSeen": "2026-12-29T05:54:36.787Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "automation high humans impact incidents overtakes responding security"
+  },
+  {
    "id": "fc5254121ab1",
    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
@@ -3930,29 +3949,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "benefits cybersecurity depend rank your"
-  },
-  {
-   "id": "dd22dfbaa66a",
-   "url": "https://helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report",
-   "title": "Half of GitHub’s popular new hacking tools are built to use or break AI",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T05:30:40.000Z",
-   "firstSeen": "2026-12-15T05:35:26.297Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "break built github hacking half popular tools"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 198,
- "updated": "2026-12-29T05:06:35.730Z"
+ "updated": "2026-12-29T05:54:36.787Z"
 }

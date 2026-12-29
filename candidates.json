@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "31c59dfa1513",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T15:45:00.000Z",
+   "firstSeen": "2026-12-29T16:00:28.746Z",
+   "aiTerms": [
+    "ai",
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "attacker environment google models penetrated says testing"
+  },
+  {
    "id": "335c155d8faa",
    "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -3857,6 +3877,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 193,
- "updated": "2026-12-29T15:05:42.461Z"
+ "count": 194,
+ "updated": "2026-12-29T16:00:28.746Z"
 }

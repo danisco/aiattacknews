@@ -3931,31 +3931,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "break built github hacking half popular tools"
-  },
-  {
-   "id": "b678219604d4",
-   "url": "https://csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html",
-   "title": "GitLab backs off from hidden messages to AI agents after online pushback",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T01:40:13.000Z",
-   "firstSeen": "2026-12-15T02:05:11.154Z",
-   "aiTerms": [
-    "ai",
-    "autonomous agents",
-    "prompt injection",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "after agents backs from gitlab hidden messages online pushback"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 198,
- "updated": "2026-12-28T23:42:00.791Z"
+ "count": 197,
+ "updated": "2026-12-29T02:08:59.655Z"
 }

@@ -296,12 +296,19 @@ export function tickerItems(items, n) {
   }).slice(0, n || TICKER_COUNT);
 }
 
+function tickerEligible(n) {
+  return !!n.publishedAt && !n.newsOnly && !["none", "experimental"].includes(n.aiLink);
+}
+
+export function tickerTimestampFresh(iso, now = Date.now()) {
+  const ms = now - Date.parse(iso);
+  return isFinite(ms) && ms >= 0 && ms < TICKER_BREAKING_MS;
+}
+
 export function tickerFresh(items, now) {
   const t = now == null ? Date.now() : now;
   return tickerItems(items, TICKER_COUNT).some((x) => {
-    if (!x.publishedAt || x.newsOnly || ["none", "experimental"].includes(x.aiLink)) return false;
-    const ms = t - Date.parse(x.publishedAt);
-    return isFinite(ms) && ms >= 0 && ms < TICKER_BREAKING_MS;
+    return tickerEligible(x) && tickerTimestampFresh(x.publishedAt, t);
   });
 }
 
@@ -309,8 +316,8 @@ export function tickerTag(link) {
   return (AILINK[link] || AILINK.none).short.toUpperCase();
 }
 
-export function tickerItemHtml(n, now) {
-  const label = n.publishedAt ? (ago(n.publishedAt, now) || fmtShort(n.publishedAt)) : fmtDate(n.date);
+export function tickerItemHtml(n, now, { absolute = false } = {}) {
+  const label = n.publishedAt ? ((!absolute && ago(n.publishedAt, now)) || fmtShort(n.publishedAt)) : fmtDate(n.date);
   const when = n.publishedAt
     ? relTime(n.publishedAt, label)
     : '<time datetime="' + esc(n.date) + '">' + fmtDate(n.date) + "</time>";
@@ -319,7 +326,7 @@ export function tickerItemHtml(n, now) {
     '<span class="tick-when">' + when + "</span>" +
     '<span class="tick-hl">' + esc(n.title) + "</span>";
   const extra = n.internal ? "" : ' rel="noopener" target="_blank"';
-  return '<a class="tick-item" href="' + esc(n.url || "#") + '"' + extra + ">" + inner + "</a>";
+  return '<a class="tick-item" href="' + esc(n.url || "#") + '"' + (tickerEligible(n) ? ' data-breaking-eligible' : "") + extra + ">" + inner + "</a>";
 }
 
 export function tickerLine(n, now) {
@@ -331,15 +338,16 @@ export function countRecent(items, hours, now) {
   return items.filter((x) => x.publishedAt && new Date(x.publishedAt).getTime() >= t).length;
 }
 
-export function renderTicker(items, now) {
+// The static fallback deliberately says Latest and uses publication dates, never the build clock.
+export function renderTicker(items, now, { absolute = false } = {}) {
   const list = tickerItems(items, TICKER_COUNT);
   if (!list.length) return "";
-  const fresh = tickerFresh(list, now);
+  const fresh = !absolute && tickerFresh(list, now);
   const bug = fresh
     ? '<span class="tick-bug is-breaking"><span class="tick-dot-live" aria-hidden="true"></span>Breaking</span>'
     : '<span class="tick-bug"><span class="tick-dot-live" aria-hidden="true"></span>Latest</span>';
   const sep = '<span class="tick-sep" aria-hidden="true">•</span>';
-  const seq = list.map((n) => tickerItemHtml(n, now)).join(sep);
+  const seq = list.map((n) => tickerItemHtml(n, now, { absolute })).join(sep);
   const clone = seq.replace(/<a /g, '<a tabindex="-1" ');
   return bug +
     '<div class="tick-view">' +
@@ -348,6 +356,26 @@ export function renderTicker(items, now) {
         '<div class="tick-seq" aria-hidden="true">' + clone + "</div>" +
       "</div>" +
     "</div>";
+}
+
+export function paintTickerTimes(root, now = Date.now()) {
+  root.querySelectorAll("time[data-rel]").forEach((t) => {
+    const iso = t.getAttribute("datetime");
+    if (!iso) return;
+    const age = now - Date.parse(iso);
+    t.textContent = (age >= 0 && age < 48 * 3600000 && ago(iso, now)) || fmtShort(iso);
+    t.title = fmtStamp(iso) || t.title;
+  });
+  // Also works from baked links if the data fetch fails; clock-only changes
+  // must expire Breaking even when the story IDs have not changed.
+  const fresh = Array.from(root.querySelectorAll(".tick-item[data-breaking-eligible] time[data-rel]"))
+    .some((t) => tickerTimestampFresh(t.getAttribute("datetime"), now));
+  const bug = root.querySelector(".tick-bug");
+  if (bug) {
+    bug.classList.toggle("is-breaking", fresh);
+    bug.lastChild.textContent = fresh ? "Breaking" : "Latest";
+  }
+  root.setAttribute("aria-label", fresh ? "Breaking news" : "Latest reports");
 }
 
 export function filterFeed(items, f) {

@@ -67,7 +67,7 @@ const updated = [threat.updated, news.updated, inc.updated].sort((a, b) => new D
 // Header pill: the last check (collector or publish run), never earlier than the newest story.
 const checked = [status.checkedAt, updated].filter(Boolean).sort((a, b) => new Date(b) - new Date(a))[0];
 const assetVersion = createHash("sha1").update(read("assets/app.css") + read("assets/app.js") + read("assets/render.js") + read("assets/ticker.css") + read("assets/ticker.js")).digest("hex").slice(0, 8);
-const tickerHtml = R.renderTicker(news.items);
+const tickerHtml = R.renderTicker(news.items, undefined, { absolute: true });
 // ---------- articles, trust pages, news sitemap ----------
 const site = existsSync(root + "data/site.json") ? json("data/site.json") : {};
 const pageErrors = [];

@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "83fb2ea73afa",
+   "url": "https://securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T17:58:28.000Z",
+   "firstSeen": "2026-12-29T18:38:30.744Z",
+   "aiTerms": [
+    "gemini",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code gemini google hacker identify stole working"
+  },
+  {
    "id": "1eb05d11f487",
    "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
    "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
@@ -3924,6 +3945,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 196,
- "updated": "2026-12-29T17:53:50.977Z"
+ "count": 197,
+ "updated": "2026-12-29T18:38:30.744Z"
 }

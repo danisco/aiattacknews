@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "bf16a7387f0487b3d542e7fc19268e9f",
-   "lastModified": "Tue, 29 Dec 2026 20:07:35 GMT"
+   "etag": "5faf6236805000a052a9b5e0c9372e75",
+   "lastModified": "Tue, 29 Dec 2026 20:46:47 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Tue, 29 Dec 2026 19:53:15 GMT"
+   "lastModified": "Tue, 29 Dec 2026 20:44:54 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Tue, 29 Dec 2026 20:09:14 GMT"
+   "lastModified": "Tue, 29 Dec 2026 20:54:13 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"054d261792575728addbcaff72c6c146\"",
-   "lastModified": "Tue, 29 Dec 2026 19:51:18 GMT"
+   "etag": "W/\"ab78a58b5ee6659ec031f1819d6cb34f\"",
+   "lastModified": "Tue, 29 Dec 2026 20:15:15 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -60,7 +60,7 @@
    "lastModified": "Mon, 28 Dec 2026 19:36:55 GMT"
   },
   "unit42": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"8142609af1d7a00107af80f459e5ffc5-gzip\"",
    "lastModified": "Tue, 29 Dec 2026 19:31:51 GMT"
   },
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"fb438a488af9f59916fda766205326c2\"",
-   "lastModified": "Tue, 29 Dec 2026 18:10:01 GMT"
+   "etag": "\"51a1e59627f4bdc1544f501995f45388\"",
+   "lastModified": "Tue, 29 Dec 2026 20:41:40 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Tue, 29 Dec 2026 20:06:04 GMT"
+   "lastModified": "Tue, 29 Dec 2026 20:50:00 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -112,8 +112,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"14b4-663caf677f077-gzip\"",
-   "lastModified": "Tue, 29 Dec 2026 19:40:29 GMT"
+   "etag": "\"14b4-663cbbc94afe0-gzip\"",
+   "lastModified": "Tue, 29 Dec 2026 20:35:53 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

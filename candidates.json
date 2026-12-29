@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "1eb05d11f487",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T17:37:06.000Z",
+   "firstSeen": "2026-12-29T17:53:50.977Z",
+   "aiTerms": [
+    "ai",
+    "gemini",
+    "artificial intelligence",
+    "mistral"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "code company disclosure google hackers made says with"
+  },
+  {
+   "id": "69324b5dfff5",
+   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology",
+   "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T17:34:19.000Z",
+   "firstSeen": "2026-12-29T17:53:50.977Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "artificial intelligence",
+    "claude"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "anthropic devices encrypted feature fingerprinting following outcry removes user"
+  },
+  {
    "id": "248e80a20b90",
    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -3877,29 +3921,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2026 black europe from takeaways"
-  },
-  {
-   "id": "faad95f2b047",
-   "url": "https://securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T17:26:33.000Z",
-   "firstSeen": "2026-12-15T17:41:41.744Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "billion doppel hits million round series valuation with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 195,
- "updated": "2026-12-29T17:07:54.547Z"
+ "count": 196,
+ "updated": "2026-12-29T17:53:50.977Z"
 }

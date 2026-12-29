@@ -3922,29 +3922,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "agentic attack chain diagnostics engine german infects rapidly supply"
-  },
-  {
-   "id": "ef66d8a51fbc",
-   "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T20:00:03.000Z",
-   "firstSeen": "2026-12-15T20:10:39.681Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack deutz hijacked infostealer powered push serdia updates"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 197,
- "updated": "2026-12-29T19:26:19.007Z"
+ "count": 196,
+ "updated": "2026-12-29T20:09:11.160Z"
 }

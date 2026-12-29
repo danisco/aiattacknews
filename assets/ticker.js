@@ -1,22 +1,11 @@
 // Hydrates the prerendered ticker, sets scroll speed from content width, and refreshes from news.json.
-import { renderTicker, tickerItems, TICKER_COUNT, ago, fmtStamp } from "/assets/render.js";
+import { renderTicker, tickerItems, TICKER_COUNT, paintTickerTimes } from "/assets/render.js";
 
 const REFRESH_MS = 180000;
 const PX_PER_SEC = 75;
 
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function paintTimes(root) {
-  root.querySelectorAll("time[data-rel]").forEach((t) => {
-    const iso = t.getAttribute("datetime");
-    if (!iso) return;
-    if (Date.now() - new Date(iso).getTime() < 48 * 3600000) {
-      const r = ago(iso);
-      if (r) t.textContent = r;
-    }
-    t.title = fmtStamp(iso) || t.title;
-  });
-}
 
 function setSpeed(root) {
   const track = root.querySelector("#tickTrack");
@@ -34,12 +23,10 @@ function setSpeed(root) {
 function mount(root, html) {
   const body = root.querySelector("#tickerBody") || root;
   body.innerHTML = html;
-  const fresh = !!root.querySelector(".tick-bug.is-breaking");
-  root.setAttribute("aria-label", fresh ? "Breaking news" : "Latest reports");
   if (!html) root.setAttribute("hidden", "");
   else root.removeAttribute("hidden");
+  paintTickerTimes(root);
   setSpeed(root);
-  paintTimes(root);
 }
 
 function idsOf(items) {
@@ -54,15 +41,14 @@ async function refresh(root, initial) {
     const ids = idsOf(news.items);
     if (initial || ids !== root.dataset.ids) {
       root.dataset.ids = ids;
-      mount(root, renderTicker(news.items));
+      mount(root, renderTicker(news.items, undefined, { absolute: true }));
     } else {
-      paintTimes(root);
+      paintTickerTimes(root);
+      setSpeed(root);
     }
   } catch (e) {
-    if (initial) {
-      setSpeed(root);
-      paintTimes(root);
-    }
+    paintTickerTimes(root);
+    setSpeed(root);
   }
 }
 
@@ -70,8 +56,8 @@ export function initTicker() {
   const root = document.getElementById("ticker");
   if (!root) return;
   if (root.querySelector(".tick-bug")) root.removeAttribute("hidden");
+  paintTickerTimes(root);
   setSpeed(root);
-  paintTimes(root);
   window.addEventListener("resize", () => setSpeed(root));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => setSpeed(root));
   refresh(root, true);

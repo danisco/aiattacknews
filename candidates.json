@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "5b9342f7b407",
+   "url": "https://helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks",
+   "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T07:00:55.000Z",
+   "firstSeen": "2026-12-29T07:23:52.000Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent attacks beatable defused noisy predictable says"
+  },
+  {
    "id": "1bb8179f71e7",
    "url": "https://helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports",
    "title": "AI is changing cybersecurity from the codebase to the factory floor",
@@ -3909,28 +3929,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "announces connection first intercity quantum secure"
-  },
-  {
-   "id": "51666483d5be",
-   "url": "https://helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities",
-   "title": "The critical need to update open-source security defenses",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T07:00:42.000Z",
-   "firstSeen": "2026-12-15T07:20:22.178Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "critical defenses need open security source update"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 197,
- "updated": "2026-12-29T06:38:02.283Z"
+ "updated": "2026-12-29T07:23:52.000Z"
 }

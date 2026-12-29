@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "dc37310b5af1",
+   "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T19:17:32.000Z",
+   "firstSeen": "2026-12-29T19:26:19.007Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent bytedance critical exploit flaw hackers"
+  },
+  {
    "id": "83fb2ea73afa",
    "url": "https://securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -3923,28 +3942,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack deutz hijacked infostealer powered push serdia updates"
-  },
-  {
-   "id": "2daa48050f31",
-   "url": "https://csoonline.com/article/4261224/key-takeaways-from-black-hat-europe-2026.html",
-   "title": "Key takeaways from Black Hat Europe 2026",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T18:50:56.000Z",
-   "firstSeen": "2026-12-15T19:05:32.153Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2026 black europe from takeaways"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 197,
- "updated": "2026-12-29T18:38:30.744Z"
+ "updated": "2026-12-29T19:26:19.007Z"
 }

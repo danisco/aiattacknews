@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/google-gemini-model-code-testing-environment-breach.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T12:07:31-05:00</news:publication_date>
+      <news:title>Google says intruder stole code from two Gemini 4 models; services remain operational</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/mistral-vibe-sandbox-breach-customer-data.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

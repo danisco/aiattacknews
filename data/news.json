@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-28T12:07:03-05:00",
+ "updated": "2026-12-29T12:07:31-05:00",
  "items": [
+  {
+   "id": "google-gemini-model-code-testing-environment-breach",
+   "date": "2026-12-29",
+   "title": "Google says intruder stole code from two Gemini 4 models; services remain operational",
+   "summary": "Google disclosed a Christmas holiday intrusion into an isolated test environment for Gemini. The company says code from Hydrogen and Carbon was copied, but its investigation has found no indications of tampering or exposure of user data. Whether the intruder employed AI tools is not established.",
+   "section": "AI provider security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Google security disclosure, December 29",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "name": "Alphabet Form 8-K, December 29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "name": "Reuters, December 29",
+     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    },
+    {
+     "name": "BleepingComputer, December 29",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ],
+   "updated": "2026-12-29",
+   "internal": true,
+   "url": "/news/google-gemini-model-code-testing-environment-breach.html",
+   "auto": true,
+   "publishedAt": "2026-12-29T12:07:31-05:00",
+   "incident": "google-gemini-model-code-testing-environment-breach-2026"
+  },
   {
    "id": "mistral-vibe-sandbox-breach-customer-data",
    "date": "2026-12-27",

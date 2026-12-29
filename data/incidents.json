@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-28T12:07:03-05:00",
- "count": 92,
+ "updated": "2026-12-29T12:07:31-05:00",
+ "count": 93,
  "incidents": [
+  {
+   "id": "google-gemini-model-code-testing-environment-breach-2026",
+   "date": "2026-12-29",
+   "type": "disruption",
+   "aiRole": "AI technology was the target. Google has not reported that AI was used by the attacker.",
+   "aiLink": "none",
+   "title": "Google discloses theft of Gemini model code from a test environment",
+   "summary": "Google says an intruder copied code associated with two Gemini 4 offerings during December 24–25. The company reports its products are operating normally and it has found no indication of unauthorized access to user data.",
+   "notes": [
+    "Confirmed security breach of an AI provider, not a reported service outage. The precise nature of the copied material and the attacker's use of AI remain unknown."
+   ],
+   "status": "Google reports that it has cut off the intruder's access; investigation with law enforcement ongoing",
+   "severity": null,
+   "target": "Google Gemini cloud testing environment",
+   "location": null,
+   "sources": [
+    {
+     "label": "Google security disclosure, December 29",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "label": "Alphabet Form 8-K, December 29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "label": "Reuters, December 29",
+     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    },
+    {
+     "label": "BleepingComputer, December 29",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ],
+   "dateLabel": "Dec 29, 2026",
+   "story": "/news/google-gemini-model-code-testing-environment-breach.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
   {
    "id": "mistral-vibe-sandbox-breach-customer-data-2026",
    "date": "2026-12-27",

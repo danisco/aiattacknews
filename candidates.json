@@ -3903,28 +3903,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "admits allstate caused cyberattacks driven finally massive outage tech"
-  },
-  {
-   "id": "9dd23986e10e",
-   "url": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T22:06:45.000Z",
-   "firstSeen": "2026-12-15T22:55:19.744Z",
-   "aiTerms": [
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agentic attack chain diagnostics engine german infects rapidly supply"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 196,
- "updated": "2026-12-29T20:09:11.160Z"
+ "count": 195,
+ "updated": "2026-12-29T22:11:01.205Z"
 }

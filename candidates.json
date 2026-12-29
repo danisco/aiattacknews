@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "248e80a20b90",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T16:11:48.000Z",
+   "firstSeen": "2026-12-29T17:07:54.547Z",
+   "aiTerms": [
+    "gemini",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "christmas code confirms cyberattack gemini google hackers model stole"
+  },
+  {
+   "id": "c8ea47fc7227",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T16:11:45.000Z",
+   "firstSeen": "2026-12-29T17:07:54.547Z",
+   "aiTerms": [
+    "anthropic",
+    "claude",
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "android anthropic claude code desktop disables fingerprinting hidden module removes similar"
+  },
+  {
    "id": "31c59dfa1513",
    "url": "https://therecord.media/google-gemini-cyberattack-ai",
    "title": "Testing environment for two AI models penetrated by attacker, Google says",
@@ -3858,6 +3900,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 193,
- "updated": "2026-12-29T16:35:47.630Z"
+ "count": 195,
+ "updated": "2026-12-29T17:07:54.547Z"
 }

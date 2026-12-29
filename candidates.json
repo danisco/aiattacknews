@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "335c155d8faa",
+   "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T15:00:16.000Z",
+   "firstSeen": "2026-12-29T15:05:42.461Z",
+   "aiTerms": [
+    "gemini",
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breach code confirms gemini google hackers model stole"
+  },
+  {
+   "id": "ffb900cd3ec2",
+   "url": "https://darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T14:30:00.000Z",
+   "firstSeen": "2026-12-29T15:05:42.461Z",
+   "aiTerms": [
+    "ai",
+    "mcp servers"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adoption corrected risks that"
+  },
+  {
    "id": "4370c708615b",
    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
    "title": "A Defensive Framework to Mitigate Agentic Attacks",
@@ -3813,28 +3854,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "backed cyber giant healthcare imaging intrusions multiple radnet reports"
-  },
-  {
-   "id": "16cdedc1bf5d",
-   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T14:27:17.000Z",
-   "firstSeen": "2026-12-15T14:42:08.017Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "addresses apple back brings exposing icloud private real relay"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 192,
- "updated": "2026-12-29T14:25:39.464Z"
+ "count": 193,
+ "updated": "2026-12-29T15:05:42.461Z"
 }

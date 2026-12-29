@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "fc5254121ab1",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T03:18:00.000Z",
+   "firstSeen": "2026-12-29T05:06:35.730Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "give goal happens instead security task teams what when"
+  },
+  {
    "id": "7eaa7eb58abd",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
@@ -3934,6 +3953,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 197,
- "updated": "2026-12-29T02:08:59.655Z"
+ "count": 198,
+ "updated": "2026-12-29T05:06:35.730Z"
 }

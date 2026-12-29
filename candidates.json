@@ -3910,28 +3910,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "against agents defend plan rogue"
-  },
-  {
-   "id": "0497d62f7493",
-   "url": "https://computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection",
-   "title": "BT announces UK’s first intercity quantum-secure connection",
-   "source": "Computer Weekly Security",
-   "sourceId": "computerweekly-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T07:34:00.000Z",
-   "firstSeen": "2026-12-15T12:56:58.118Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "announces connection first intercity quantum secure"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 197,
- "updated": "2026-12-29T07:23:52.000Z"
+ "count": 196,
+ "updated": "2026-12-29T07:45:30.864Z"
 }

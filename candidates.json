@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "42bf7e7e2d10",
+   "url": "https://wired.com/story/the-worst-hacks-of-2026",
+   "title": "The Worst Hacks of 2026",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T10:00:00.000Z",
+   "firstSeen": "2026-12-29T10:20:55.613Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 hacks worst"
+  },
+  {
    "id": "10b019e7896d",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -77,6 +96,26 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "automation high humans impact incidents overtakes responding security"
+  },
+  {
+   "id": "3f9db6f34beb",
+   "url": "https://computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates",
+   "title": "Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates",
+   "source": "Computer Weekly Security",
+   "sourceId": "computerweekly-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T04:45:00.000Z",
+   "firstSeen": "2026-12-29T10:20:55.613Z",
+   "aiTerms": [
+    "ai",
+    "agentic"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "accelerates adoption agentic cisco infrastructure operations secure targets"
   },
   {
    "id": "fc5254121ab1",
@@ -3890,49 +3929,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "citizen credential developer developer every expands guardrails layer needs security"
-  },
-  {
-   "id": "52e2fa9f8d3c",
-   "url": "https://helpnetsecurity.com/2026/12/15/apple-27-3-software-updates",
-   "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T10:06:47.000Z",
-   "firstSeen": "2026-12-15T10:39:47.953Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "apple data expand into personal reach siri updates"
-  },
-  {
-   "id": "22f6d890e04b",
-   "url": "https://csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html",
-   "title": "HP’s plan to defend PCs against rogue AI agents",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T10:02:24.000Z",
-   "firstSeen": "2026-12-15T10:39:47.953Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "against agents defend plan rogue"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 197,
- "updated": "2026-12-29T08:25:09.142Z"
+ "updated": "2026-12-29T10:20:55.613Z"
 }

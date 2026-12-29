@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "f15f785204fa",
+   "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed",
+   "title": "In 2027, the hardest part of remediation will be the fix itself",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T11:00:00.000Z",
+   "firstSeen": "2026-12-29T11:23:47.706Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 hardest itself part remediation will"
+  },
+  {
    "id": "42bf7e7e2d10",
    "url": "https://wired.com/story/the-worst-hacks-of-2026",
    "title": "The Worst Hacks of 2026",
@@ -3889,49 +3909,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "brings chatgpt computer control driven openai skydive voice"
-  },
-  {
-   "id": "ccdd5bbf9151",
-   "url": "https://csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html",
-   "title": "The 5 attack paths your AI red team keeps missing",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T11:02:46.000Z",
-   "firstSeen": "2026-12-15T11:22:49.626Z",
-   "aiTerms": [
-    "ai",
-    "copilot",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack keeps missing paths team your"
-  },
-  {
-   "id": "62a49de440a9",
-   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T11:00:00.000Z",
-   "firstSeen": "2026-12-15T12:56:58.118Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "citizen credential developer developer every expands guardrails layer needs security"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 197,
- "updated": "2026-12-29T10:20:55.613Z"
+ "count": 196,
+ "updated": "2026-12-29T11:23:47.706Z"
 }

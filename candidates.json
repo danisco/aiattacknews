@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "10b019e7896d",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T07:50:25.000Z",
+   "firstSeen": "2026-12-29T08:25:09.142Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "bytedance cvss exploit flaw hackers packages still tars unpatched"
+  },
+  {
    "id": "5b9342f7b407",
    "url": "https://helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks",
    "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
@@ -3913,6 +3933,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 196,
- "updated": "2026-12-29T07:45:30.864Z"
+ "count": 197,
+ "updated": "2026-12-29T08:25:09.142Z"
 }

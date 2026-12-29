@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "4370c708615b",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-29T12:15:11.000Z",
+   "firstSeen": "2026-12-29T13:08:30.695Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic attacks defensive framework mitigate"
+  },
+  {
    "id": "f15f785204fa",
    "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed",
    "title": "In 2027, the hardest part of remediation will be the fix itself",
@@ -3850,48 +3870,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "140097 2026 backdoors cloud credentials exploited grab plant server used vite vulnerability"
-  },
-  {
-   "id": "1ac973e1f6fc",
-   "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T12:54:33.000Z",
-   "firstSeen": "2026-12-15T12:56:58.118Z",
-   "aiTerms": [
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack chain engine hundreds impacts manufacturer organizations supply"
-  },
-  {
-   "id": "62d3a9ee5217",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-15T12:35:00.000Z",
-   "firstSeen": "2026-12-15T13:39:54.426Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agent attack citrix configs critical exploits flaw hour netscaler steals suspected"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 195,
- "updated": "2026-12-29T12:03:06.611Z"
+ "count": 194,
+ "updated": "2026-12-29T13:08:30.695Z"
 }

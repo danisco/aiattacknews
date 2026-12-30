@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "9c8a4e08911e",
+   "url": "https://csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
+   "title": "2026: The year AI stacked the deck against cyber defenders",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T08:26:42.000Z",
+   "firstSeen": "2026-12-30T08:56:29.960Z",
+   "aiTerms": [
+    "ai",
+    "agentic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 against cyber deck defenders stacked year"
+  },
+  {
+   "id": "cf9a4b1efba0",
+   "url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T08:22:42.000Z",
+   "firstSeen": "2026-12-30T08:56:29.960Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agent attacks bytedance critical exploited vulnerability"
+  },
+  {
    "id": "e6fdd0287099",
    "url": "https://helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports",
    "title": "Companies gave AI agents power they’re struggling to take back",
@@ -3724,50 +3764,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "askeal brings curated osint security starter teams"
-  },
-  {
-   "id": "21754fcddc3c",
-   "url": "https://csoonline.com/article/4258869/ai-swarms-are-here-what-security-teams-should-know.html",
-   "title": "AI swarms are here. What security teams should know.",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T08:26:58.000Z",
-   "firstSeen": "2026-12-16T09:11:01.974Z",
-   "aiTerms": [
-    "ai",
-    "hugging face",
-    "openai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "here know security should swarms teams what"
-  },
-  {
-   "id": "5a58a38de7cf",
-   "url": "https://securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack",
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T08:18:44.000Z",
-   "firstSeen": "2026-12-16T08:23:46.831Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted attack critical exploited flaw vcenter vmware"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 188,
- "updated": "2026-12-30T08:18:28.290Z"
+ "updated": "2026-12-30T08:56:29.960Z"
 }

@@ -72,7 +72,8 @@ const tickerHtml = R.renderTicker(news.items);
 const site = existsSync(root + "data/site.json") ? json("data/site.json") : {};
 const pageErrors = [];
 const devCfg = { expiryHours: 48, ...(site.developing || {}) };
-const touched = P.upkeepArticles({ root, SITE, R, news, inc, errors: pageErrors, tickerHtml, assetVersion, expiryHours: devCfg.expiryHours });
+const articleLastmods = new Map();
+const touched = P.upkeepArticles({ articleLastmods, root, SITE, R, news, inc, errors: pageErrors, tickerHtml, assetVersion, expiryHours: devCfg.expiryHours });
 if (pageErrors.length) { console.error("Page errors:\n- " + pageErrors.join("\n- ")); process.exit(1); }
 const trust = P.buildTrustPages({ root, SITE, R, threat, news, inc, updated, tickerHtml, assetVersion });
 const casesPage = P.buildCasesPage({ root, SITE, cases: casesData.cases, updated: casesData.updated, tickerHtml, assetVersion });
@@ -155,7 +156,7 @@ ${rssItems}
 `);
 
 // ---------- sitemap ----------
-const pages = news.items.filter((n) => n.internal).map((n) => [SITE + n.url, n.updated || n.date]);
+const pages = news.items.filter((n) => n.internal).map((n) => [SITE + n.url, articleLastmods.get(n.url) || n.updated || n.date]);
 const sm = [[SITE + "/", updated], [casesPage.url, casesPage.lastmod], ...pages, ...trust.urls].map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n");
 writeFileSync(root + "sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

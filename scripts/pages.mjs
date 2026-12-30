@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { archiveHtml, readNext } from "./archive.mjs";
 import { BASIS, AIKIND } from "./cases.mjs";
 import * as G from "./growth.mjs";
+import { articleDates, syncPublicationByline } from "./publication-dates.mjs";
 
 export const TRUST = [
   { slug:"archive", title:"AI cyberattack news archive by topic", nav:"Archive", description:"Browse dated reports on AI agents, government responses, cyber defense, software supply chains and data breaches, with evidence labels for each story." },
@@ -66,7 +67,7 @@ export function devBlock(n, { R, now = new Date(), expiryHours = 48 } = {}) {
   return "";
 }
 
-export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = "", assetVersion = "", now = new Date(), expiryHours = 48 }) {
+export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = "", assetVersion = "", now = new Date(), expiryHours = 48, articleLastmods = new Map() }) {
   const incById = Object.fromEntries(inc.incidents.map((i) => [i.id, i]));
   let changed = 0;
   for (const n of news.items.filter((x) => x.internal)) {
@@ -89,20 +90,24 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = 
     const og = `<meta property="og:image" content="${main.url}"><meta property="og:image:width" content="${main.w}"><meta property="og:image:height" content="${main.h}"><meta property="og:image:alt" content="${esc(alt)}">`;
     h = h.replace(/(<meta property="og:site_name"[^>]*>)/, `$1${og}`);
     h = h.replace(/(<meta name="twitter:description"[^>]*>)/, `$1<meta name="twitter:image" content="${main.url}"><meta name="twitter:image:alt" content="${esc(alt)}">`);
-    // JSON-LD
+    // JSON-LD and visible byline use identical real publication times.
+    let dates = null;
+    const visibleModified = [...h.matchAll(/Updated <time datetime="([^"]+)">/g)].map((m) => m[1]);
     h = h.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (m, body) => {
       const d = JSON.parse(body);
       d.image = imgs.map((i) => i.url);
       d.isAccessibleForFree = true;
-      if (n.publishedAt && n.publishedAt.slice(0,10) === n.date && d.datePublished === n.date) {
-        d.datePublished = n.publishedAt;
-        if (d.dateModified === n.date) d.dateModified = n.publishedAt;
+      dates = articleDates(n, [d.dateModified], visibleModified);
+      if (dates) {
+        d.datePublished = dates.published;
+        d.dateModified = dates.modified;
+        articleLastmods.set(n.url, dates.modified);
       }
       d.publisher = { "@type": "NewsMediaOrganization", name: "AI Attack News", url: SITE + "/", logo: { "@type": "ImageObject", url: SITE + "/icons/icon-512.png", width: 512, height: 512 } };
       if (!d.dateModified && n.updated && n.updated !== n.date) d.dateModified = n.updated;
       if (n.developing) d.creativeWorkStatus = "Developing"; else delete d.creativeWorkStatus;
       if (n.developing || n.upgradedAt) d.citation = n.sources.map((s) => s.url);
-      if (n.upgradedAt) d.dateModified = n.upgradedAt;
+      if (!dates && n.upgradedAt) d.dateModified = n.upgradedAt;
       return '<script type="application/ld+json">' + JSON.stringify(d).replace(/</g, "\\u003c") + "</script>";
     });
     // visible story image under the byline (same file as og:image; fixed size, no layout shift)
@@ -116,8 +121,9 @@ export function upkeepArticles({ root, SITE, R, news, inc, errors, tickerHtml = 
     if (dev) h = h.replace("<!--hero-->", dev + "<!--hero-->");
     if (n.developing || n.upgradedAt) {
       h = h.replace(/<aside>Sources · [\s\S]*?<\/aside>/, "<aside>Sources · " + n.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(" · ") + "</aside>");
-      h = h.replace(/Updated <time datetime="[^"]*">[^<]*<\/time>/, `Updated <time datetime="${esc(n.upgradedAt || n.updated || n.date)}">${esc(fmtLong(n.updated || n.date))}</time>`);
+      if (!dates) h = h.replace(/Updated <time datetime="[^"]*">[^<]*<\/time>/, `Updated <time datetime="${esc(n.upgradedAt || n.updated || n.date)}">${esc(fmtLong(n.updated || n.date))}</time>`);
     }
+    h = syncPublicationByline(h, dates);
     // growth: header with Follow, share row, "What to do", end-of-story follow call to action
     const pageUrl = `${SITE}/news/${slug}.html`;
     h = h.replace(/<header[\s\S]*?<\/header>/, G.headerHtml());

@@ -21,12 +21,12 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "1bc11b6f0eb253d9e6ccf0c906d34c1d",
-   "lastModified": "Wed, 30 Dec 2026 20:06:26 GMT"
+   "etag": "aa645fbd870f98ad1aba65c3a3e625c0",
+   "lastModified": "Wed, 30 Dec 2026 20:36:26 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 19:03:04 GMT"
+   "lastModified": "Wed, 30 Dec 2026 20:17:09 GMT"
   },
   "therecord": {
    "lastStatus": 200
@@ -37,7 +37,7 @@
    "lastModified": "Wed, 30 Dec 2026 17:34:37 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Wed, 30 Dec 2026 20:01:15 GMT"
   },
   "cyberscoop": {
@@ -47,10 +47,10 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 20:07:30 GMT"
+   "lastModified": "Wed, 30 Dec 2026 20:41:55 GMT"
   },
   "techcrunch-security": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"cba67bdcaa8a3c3aef089d8a903ad191\"",
    "lastModified": "Wed, 30 Dec 2026 19:35:35 GMT"
   },
@@ -73,20 +73,20 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"a23a74ec5a4c2226a1feee2101fdf178\"",
-   "lastModified": "Wed, 30 Dec 2026 13:23:50 GMT"
+   "etag": "\"2e6884ffe00b9d8acf15374ced7ec415\"",
+   "lastModified": "Wed, 30 Dec 2026 20:12:33 GMT"
   },
   "wired-security": {
    "lastStatus": 200
   },
   "csoonline": {
-   "lastStatus": 304,
-   "etag": "W/\"d44cdb2f170fbfe977cd4f7fd4b48fb6\"",
-   "lastModified": "Wed, 30 Dec 2026 16:11:05 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"70170bd00c71bcfdf36ba04de8382e41\"",
+   "lastModified": "Wed, 30 Dec 2026 20:27:38 GMT"
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 20:06:20 GMT"
+   "lastModified": "Wed, 30 Dec 2026 20:40:53 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -111,7 +111,7 @@
    "etag": "W/\"50dbc894d8572d72a4c21d24059adf23\""
   },
   "crowdstrike": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"14b4-663df63c79466-gzip\"",
    "lastModified": "Wed, 30 Dec 2026 20:02:43 GMT"
   },

@@ -12,17 +12,17 @@
    "lastModified": "Wed, 30 Dec 2026 15:51:05 GMT"
   },
   "ncsc-uk": {
-   "lastStatus": 304,
-   "etag": "W/\"1798647001\"",
-   "lastModified": "Wed, 30 Dec 2026 16:10:01 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"1798653602\"",
+   "lastModified": "Wed, 30 Dec 2026 18:00:02 GMT"
   },
   "fbi-ic3": {
    "lastStatus": 200
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "000879ad6d063805aaa029a4faae6dca",
-   "lastModified": "Wed, 30 Dec 2026 17:36:22 GMT"
+   "etag": "e76791e1094e3fbb9e06beddb5d63257",
+   "lastModified": "Wed, 30 Dec 2026 18:06:23 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,12 +32,12 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"860e204d29a8705a352350f7d1f385bd\"",
    "lastModified": "Wed, 30 Dec 2026 17:34:37 GMT"
   },
   "krebs": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "lastModified": "Wed, 30 Dec 2026 17:33:55 GMT"
   },
   "cyberscoop": {
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 17:38:06 GMT"
+   "lastModified": "Wed, 30 Dec 2026 18:09:02 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"9d9796cfb3b78f4d866cd96cd341b131\"",
-   "lastModified": "Wed, 30 Dec 2026 17:37:54 GMT"
+   "etag": "W/\"c3200209ac6e5336d91345254594ad35\"",
+   "lastModified": "Wed, 30 Dec 2026 17:43:36 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 17:35:32 GMT"
+   "lastModified": "Wed, 30 Dec 2026 18:09:03 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
@@ -98,7 +98,8 @@
   "securelist": {
    "lastStatus": 304,
    "etag": "W/\"4361a93de301730758c9ad81727a3713\"",
-   "lastModified": "Wed, 30 Dec 2026 15:36:28 GMT"
+   "lastModified": "Wed, 30 Dec 2026 15:36:28 GMT",
+   "lastError": "fetch failed"
   },
   "checkpoint-research": {
    "lastStatus": 304,

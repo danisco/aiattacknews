@@ -3621,31 +3621,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "australia blames cyberattacks dozens grapples with"
-  },
-  {
-   "id": "c3424dd3bc60",
-   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon",
-   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-   "source": "CyberScoop",
-   "sourceId": "cyberscoop",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T19:52:28.000Z",
-   "firstSeen": "2026-12-16T20:17:57.925Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence",
-    "gemini",
-    "large language models"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "access cyber debuts defense google model restricted titanium"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 182,
- "updated": "2026-12-30T17:38:04.431Z"
+ "count": 181,
+ "updated": "2026-12-30T20:07:28.172Z"
 }

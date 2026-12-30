@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b61c88e6fc86",
+   "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T09:03:21.000Z",
+   "firstSeen": "2026-12-30T09:38:55.836Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "becomes cyber december declare emergency fourth state wyoming"
+  },
+  {
    "id": "9c8a4e08911e",
    "url": "https://csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
    "title": "2026: The year AI stacked the deck against cyber defenders",
@@ -3724,49 +3743,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "allstate blames cyberattacks driven outages system widespread"
-  },
-  {
-   "id": "1a6282d81d25",
-   "url": "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T09:34:00.000Z",
-   "firstSeen": "2026-12-16T09:53:51.196Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "allstate blames cyberattacks disruptions driven service"
-  },
-  {
-   "id": "e69afc40b682",
-   "url": "https://helpnetsecurity.com/2026/12/16/askeal-starter",
-   "title": "Askeal Starter brings AI and curated OSINT to security teams",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T09:08:17.000Z",
-   "firstSeen": "2026-12-16T09:11:01.974Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "askeal brings curated osint security starter teams"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 188,
- "updated": "2026-12-30T08:56:29.960Z"
+ "count": 187,
+ "updated": "2026-12-30T09:38:55.836Z"
 }

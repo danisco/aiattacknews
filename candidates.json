@@ -3690,47 +3690,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "artex extortion group linked shows signs using"
-  },
-  {
-   "id": "bdd894d511ce",
-   "url": "https://csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
-   "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T14:14:48.000Z",
-   "firstSeen": "2026-12-16T14:26:38.694Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "abuse actions attackers cloud github logs secrets steal"
-  },
-  {
-   "id": "f623cf38b673",
-   "url": "https://sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai",
-   "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
-   "source": "SentinelOne Labs",
-   "sourceId": "sentinelone-labs",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-16T14:00:00.000Z",
-   "firstSeen": "2026-12-16T14:26:38.694Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cybermaxxing defend flexing labscon26 models muscles offensive replay teaches"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 186,
- "updated": "2026-12-30T13:41:10.377Z"
+ "count": 184,
+ "updated": "2026-12-30T14:28:08.160Z"
 }

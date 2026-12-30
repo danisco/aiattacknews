@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "564cbcaafa41",
+   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed",
+   "title": "How AI can help federal cyber defenders outpace adversaries",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T11:00:00.000Z",
+   "firstSeen": "2026-12-30T11:22:33.696Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "adversaries cyber defenders federal help outpace"
+  },
+  {
    "id": "b61c88e6fc86",
    "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december",
    "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
@@ -3727,6 +3747,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 186,
- "updated": "2026-12-30T09:59:30.675Z"
+ "count": 187,
+ "updated": "2026-12-30T11:22:33.696Z"
 }

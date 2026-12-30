@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "6fa5a4bed364",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T17:05:00.000Z",
+   "firstSeen": "2026-12-30T17:38:04.431Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 breaches cyberattacks hacks worst"
+  },
+  {
    "id": "74686739578c",
    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
    "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
@@ -3624,30 +3643,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "access cyber debuts defense google model restricted titanium"
-  },
-  {
-   "id": "d1c49fa7dccf",
-   "url": "https://csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
-   "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T17:32:44.000Z",
-   "firstSeen": "2026-12-16T17:50:09.113Z",
-   "aiTerms": [
-    "openai",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "adapts demonstrates during execution exploits openai technique that"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 182,
- "updated": "2026-12-30T16:56:03.229Z"
+ "updated": "2026-12-30T17:38:04.431Z"
 }

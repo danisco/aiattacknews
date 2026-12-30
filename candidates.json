@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "74686739578c",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T13:00:00.000Z",
+   "firstSeen": "2026-12-30T13:41:10.377Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents breached campaign dozens hacking systems uzbekistan"
+  },
+  {
    "id": "1f9dbd873b93",
    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -3708,28 +3728,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cybermaxxing defend flexing labscon26 models muscles offensive replay teaches"
-  },
-  {
-   "id": "38580246d645",
-   "url": "https://securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T13:00:23.000Z",
-   "firstSeen": "2026-12-16T13:10:53.807Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "billion billion cyera funding lifts round valuation"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 186,
- "updated": "2026-12-30T12:04:00.746Z"
+ "updated": "2026-12-30T13:41:10.377Z"
 }

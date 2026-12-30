@@ -3863,30 +3863,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack calls debt making margin tech tools"
-  },
-  {
-   "id": "8d8493d8b9ab",
-   "url": "https://csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html",
-   "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T00:39:46.000Z",
-   "firstSeen": "2026-12-16T01:09:33.456Z",
-   "aiTerms": [
-    "ai",
-    "agentic",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "assisted attack engine german hundreds orgs poisons software"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 194,
- "updated": "2026-12-29T23:56:22.063Z"
+ "count": 193,
+ "updated": "2026-12-30T00:42:14.307Z"
 }

@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "1f9dbd873b93",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T11:42:48.000Z",
+   "firstSeen": "2026-12-30T12:04:00.746Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai",
+    "claude"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "browser chrome hijack macos passwords poses sessions steal stealer update"
+  },
+  {
    "id": "564cbcaafa41",
    "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed",
    "title": "How AI can help federal cyber defenders outpace adversaries",
@@ -3706,47 +3727,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "billion billion cyera funding lifts round valuation"
-  },
-  {
-   "id": "0f75b6a2a4d4",
-   "url": "https://helpnetsecurity.com/2026/12/16/harbormind-private-console",
-   "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T11:36:03.000Z",
-   "firstSeen": "2026-12-16T11:40:13.838Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack data harbormind hosted launches paths platform self sensitive trace"
-  },
-  {
-   "id": "f496f25738dc",
-   "url": "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T11:31:30.000Z",
-   "firstSeen": "2026-12-16T11:40:13.838Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "allstate athene cyberattack disclose hits incidents insurers metlife wave"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 187,
- "updated": "2026-12-30T11:22:33.696Z"
+ "count": 186,
+ "updated": "2026-12-30T12:04:00.746Z"
 }

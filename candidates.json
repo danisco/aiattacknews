@@ -3765,51 +3765,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "assisted attack critical exploited flaw vcenter vmware"
-  },
-  {
-   "id": "2d996c4b554c",
-   "url": "https://helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails",
-   "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T08:11:43.000Z",
-   "firstSeen": "2026-12-16T08:23:46.831Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents ahead cybersecurity endor guardrails labs racing warns"
-  },
-  {
-   "id": "a99c43ba3508",
-   "url": "https://securelist.com/python-pickle-exploitation/122317",
-   "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-   "source": "Securelist (Kaspersky)",
-   "sourceId": "securelist",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-16T08:00:30.000Z",
-   "firstSeen": "2026-12-16T08:23:46.831Z",
-   "aiTerms": [
-    "ai",
-    "hugging face",
-    "llm",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "actors attacks code execution models pickle pyinstaller stealthy threat"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 190,
- "updated": "2026-12-30T07:37:33.002Z"
+ "count": 188,
+ "updated": "2026-12-30T08:18:28.290Z"
 }

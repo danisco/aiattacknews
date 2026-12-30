@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "us-ai-cryptography-migration-priority-algorithms",
+   "at": "2026-12-30T18:05:47-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+    "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+   ]
+  },
+  {
    "id": "singapore-bank-ai-defense-testing-maybank-recovery",
    "at": "2026-12-30T15:06:48-05:00",
    "aiLink": "none",

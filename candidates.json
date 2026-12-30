@@ -3601,29 +3601,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "amid attacks challenges cybersecurity insurance sector spate spiral"
-  },
-  {
-   "id": "341b9d0a6d95",
-   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T20:43:00.000Z",
-   "firstSeen": "2026-12-16T21:38:24.988Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "australia blames cyberattacks dozens grapples with"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 181,
- "updated": "2026-12-30T20:07:28.172Z"
+ "count": 180,
+ "updated": "2026-12-30T21:26:20.840Z"
 }

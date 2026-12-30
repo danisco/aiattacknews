@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "6ba979c5340a",
+   "url": "https://helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026",
+   "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+   "source": "Help Net Security",
+   "sourceId": "helpnetsecurity",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-30T05:30:31.000Z",
+   "firstSeen": "2026-12-30T05:56:05.705Z",
+   "aiTerms": [
+    "agentic",
+    "ai",
+    "llms"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 cybersecurity december hottest month open source tools"
+  },
+  {
    "id": "108bfb616cfc",
    "url": "https://helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks",
    "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
@@ -3849,6 +3870,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 192,
- "updated": "2026-12-30T05:07:40.796Z"
+ "count": 193,
+ "updated": "2026-12-30T05:56:05.705Z"
 }

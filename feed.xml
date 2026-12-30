@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 17:02:45 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 20:06:48 GMT</lastBuildDate>
+  <item>
+    <title>Singapore regulators outline AI-assisted bank security testing after Maybank breach</title>
+    <link>https://aiattacknews.com/news/singapore-bank-ai-defense-testing-maybank-recovery.html</link>
+    <guid isPermaLink="false">aiattacknews:singapore-bank-ai-defense-testing-maybank-recovery:2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 20:06:48 GMT</pubDate>
+    <category>AI defense</category>
+    <description>Singapore's monetary authority and cybersecurity agency said Maybank had reimbursed customers for unauthorized transfers and was testing its repaired banking systems. The agencies will work with financial institutions on stronger monitoring and AI-assisted security testing. They did not establish that AI was used in the Maybank attack. [Context] Sources: Monetary Authority of Singapore and Cyber Security Agency of Singapore, Reuters, CNA, Singapore Police Force and Cyber Security Agency of Singapore.</description>
+  </item>
   <item>
     <title>US House sets February 9 hearing with AI chiefs as cyberattack concerns grow</title>
     <link>https://aiattacknews.com/news/congress-ai-ceo-hearing-security-february-2027.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Sat, 05 Dec 2026 18:19:17 GMT</pubDate>
     <category>Advisories</category>
     <description>A Dec 5 FBI public service announcement says attackers have used ARTEX and similar agentic AI frameworks since at least October to run intrusions from scouting to data theft against government, law enforcement and other critical sectors. It lists 102 IP addresses and behavioral signs, and urges automated containment. [AI role confirmed] Sources: FBI IC3 (PSA I-120526-PSA), The Hacker News.</description>
-  </item>
-  <item>
-    <title>US officials point to China-linked hackers using the Artex AI tool in CIA, FBI and USDA intrusions</title>
-    <link>https://aiattacknews.com/news/china-linked-hackers-artex-us-agencies-nyt.html</link>
-    <guid isPermaLink="false">aiattacknews:china-linked-hackers-artex-us-agencies-nyt:2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 23:18:58 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>Unnamed US officials told The New York Times that hackers tied to China most likely carried out recent break-ins at systems used by the CIA, the FBI and the Agriculture Department, aided by an AI hacking tool. The Verge, citing the Times, says the tool is the open-source Artex platform. No agency has confirmed the attribution. [Suspected, unconfirmed] Sources: The New York Times, The Verge.</description>
   </item>
 </channel>
 </rss>

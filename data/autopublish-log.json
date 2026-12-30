@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "id": "singapore-bank-ai-defense-testing-maybank-recovery",
+   "at": "2026-12-30T15:06:48-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences",
+    "https://www.reuters.com/legal/transactional/singapore-banks-pledge-compensation-losses-cyberattacks-2026-12-30/",
+    "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+    "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+   ]
+  },
+  {
    "id": "congress-ai-ceo-hearing-security-february-2027",
    "at": "2026-12-30T12:02:45-05:00",
    "aiLink": "none",

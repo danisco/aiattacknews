@@ -3724,28 +3724,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "allstate athene cyberattack disclose hits incidents insurers metlife wave"
-  },
-  {
-   "id": "ed983e2ad315",
-   "url": "https://helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage",
-   "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T09:45:54.000Z",
-   "firstSeen": "2026-12-16T09:53:51.196Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "allstate blames cyberattacks driven outages system widespread"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 187,
- "updated": "2026-12-30T09:38:55.836Z"
+ "count": 186,
+ "updated": "2026-12-30T09:59:30.675Z"
 }

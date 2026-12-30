@@ -21,24 +21,24 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "cdcf2a2bacc537b7899c176444f98c21",
-   "lastModified": "Wed, 30 Dec 2026 05:47:46 GMT"
+   "etag": "8c22708073c629ff3ea7f99277759373",
+   "lastModified": "Wed, 30 Dec 2026 06:17:46 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 05:29:50 GMT"
+   "lastModified": "Wed, 30 Dec 2026 06:21:36 GMT"
   },
   "therecord": {
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "W/\"28d3ee64a310757adac9f0545dd08fb9\"",
    "lastModified": "Wed, 30 Dec 2026 05:40:27 GMT"
   },
   "krebs": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 05:53:45 GMT"
+   "lastModified": "Wed, 30 Dec 2026 06:16:02 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 05:56:07 GMT"
+   "lastModified": "Wed, 30 Dec 2026 06:26:24 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"b7d56e8d66540811107e64fce7aa37e6\"",
-   "lastModified": "Wed, 30 Dec 2026 05:44:11 GMT"
+   "etag": "W/\"5d31abd27aa76ff0d40159c16ec53f78\"",
+   "lastModified": "Wed, 30 Dec 2026 05:53:37 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -86,11 +86,11 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 05:52:57 GMT"
+   "lastModified": "Wed, 30 Dec 2026 06:23:13 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 200,
-   "lastModified": "Wed, 30 Dec 2026 05:38:36 GMT"
+   "lastModified": "Wed, 30 Dec 2026 06:13:59 GMT"
   },
   "infosecurity-magazine": {
    "lastStatus": 200
@@ -112,8 +112,8 @@
   },
   "crowdstrike": {
    "lastStatus": 200,
-   "etag": "\"14b4-663d38698e37a-gzip\"",
-   "lastModified": "Wed, 30 Dec 2026 05:53:27 GMT"
+   "etag": "\"14b4-663d3e08a81cb-gzip\"",
+   "lastModified": "Wed, 30 Dec 2026 06:18:36 GMT"
   },
   "jfrog": {
    "lastStatus": 304,

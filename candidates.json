@@ -3844,28 +3844,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "code commands databases directories drop overwrite shared unapproved wipe"
-  },
-  {
-   "id": "69aa693c4a92",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "source": "Krebs on Security",
-   "sourceId": "krebs",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-16T03:00:29.000Z",
-   "firstSeen": "2026-12-16T03:26:16.906Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack calls debt making margin tech tools"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 193,
- "updated": "2026-12-30T00:42:14.307Z"
+ "count": 192,
+ "updated": "2026-12-30T03:21:21.676Z"
 }

@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "congress-ai-ceo-hearing-security-february-2027",
+   "at": "2026-12-30T12:02:45-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0",
+    "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+   ]
+  },
+  {
    "id": "google-gemini-model-code-testing-environment-breach",
    "at": "2026-12-29T12:07:31-05:00",
    "aiLink": "none",

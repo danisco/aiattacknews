@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-29T12:07:31-05:00",
+ "updated": "2026-12-30T12:02:45-05:00",
  "items": [
+  {
+   "id": "congress-ai-ceo-hearing-security-february-2027",
+   "date": "2026-12-29",
+   "title": "US House sets February 9 hearing with AI chiefs as cyberattack concerns grow",
+   "summary": "Incoming House Energy and Commerce chairman Frank Pallone announced a February 9 hearing with five major AI executives. The Associated Press reports that government system attacks and fears over encryption security are among the pressures facing the industry. The hearing itself creates no new security rules.",
+   "section": "Government and policy",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "House Energy and Commerce Committee (Democratic staff)",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+    }
+   ],
+   "updated": "2026-12-29",
+   "internal": true,
+   "url": "/news/congress-ai-ceo-hearing-security-february-2027.html",
+   "auto": true,
+   "publishedAt": "2026-12-30T12:02:45-05:00",
+   "newsOnly": true
+  },
   {
    "id": "google-gemini-model-code-testing-environment-breach",
    "date": "2026-12-29",

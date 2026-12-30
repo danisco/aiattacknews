@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/congress-ai-ceo-hearing-security-february-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T12:02:45-05:00</news:publication_date>
+      <news:title>US House sets February 9 hearing with AI chiefs as cyberattack concerns grow</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/google-gemini-model-code-testing-environment-breach.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

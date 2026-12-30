@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 17:07:31 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 17:02:45 GMT</lastBuildDate>
+  <item>
+    <title>US House sets February 9 hearing with AI chiefs as cyberattack concerns grow</title>
+    <link>https://aiattacknews.com/news/congress-ai-ceo-hearing-security-february-2027.html</link>
+    <guid isPermaLink="false">aiattacknews:congress-ai-ceo-hearing-security-february-2027:2026-12-29</guid>
+    <pubDate>Wed, 30 Dec 2026 17:02:45 GMT</pubDate>
+    <category>Government and policy</category>
+    <description>Incoming House Energy and Commerce chairman Frank Pallone announced a February 9 hearing with five major AI executives. The Associated Press reports that government system attacks and fears over encryption security are among the pressures facing the industry. The hearing itself creates no new security rules. [Context] Sources: House Energy and Commerce Committee (Democratic staff), Associated Press, Reuters.</description>
+  </item>
   <item>
     <title>Google says intruder stole code from two Gemini 4 models; services remain operational</title>
     <link>https://aiattacknews.com/news/google-gemini-model-code-testing-environment-breach.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Fri, 04 Dec 2026 23:18:58 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Unnamed US officials told The New York Times that hackers tied to China most likely carried out recent break-ins at systems used by the CIA, the FBI and the Agriculture Department, aided by an AI hacking tool. The Verge, citing the Times, says the tool is the open-source Artex platform. No agency has confirmed the attribution. [Suspected, unconfirmed] Sources: The New York Times, The Verge.</description>
-  </item>
-  <item>
-    <title>American Bar Association keeps its website offline, blaming AI-powered malicious activity</title>
-    <link>https://aiattacknews.com/news/aba-website-offline-ai-powered-activity.html</link>
-    <guid isPermaLink="false">aiattacknews:aba-website-offline-ai-powered-activity:2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 21:25:39 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>The ABA says it took its website down on Nov. 24 after a high volume of what it calls AI-powered malicious activity, and it has given no date for a return. It has not said how AI was used or whether any data was taken. [Victim says AI was used] Sources: BleepingComputer, The Record.</description>
   </item>
 </channel>
 </rss>

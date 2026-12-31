@@ -101,6 +101,25 @@
    "titleKey": "abused assisted before disclosure hackers halo2shell halopsa ticket weeks"
   },
   {
+   "id": "419584889c10",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T00:00:00.000Z",
+   "firstSeen": "2026-12-31T10:41:32.547Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "banks cyberattacks european online services shut surge"
+  },
+  {
    "id": "63064ea8e671",
    "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately",
    "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
@@ -3547,6 +3566,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 177,
- "updated": "2026-12-31T09:23:36.931Z"
+ "count": 178,
+ "updated": "2026-12-31T10:41:32.547Z"
 }

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "928245ecb2eb",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T01:14:13.000Z",
+   "firstSeen": "2026-12-31T01:41:27.586Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "abused assisted before disclosure hackers halo2shell halopsa ticket weeks"
+  },
+  {
    "id": "63064ea8e671",
    "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately",
    "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
@@ -3562,28 +3582,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "business hack last paying small"
-  },
-  {
-   "id": "7f2defb0adf2",
-   "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "source": "BleepingComputer",
-   "sourceId": "bleepingcomputer",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T01:34:34.000Z",
-   "firstSeen": "2026-12-17T01:41:55.725Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "amid confirms cyberattack department hacking justice wave"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 179,
- "updated": "2026-12-31T00:20:13.123Z"
+ "updated": "2026-12-31T01:41:27.586Z"
 }

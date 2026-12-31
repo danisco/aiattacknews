@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "97103ea8116c",
+   "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
+   "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T18:34:16.000Z",
+   "firstSeen": "2026-12-31T18:42:19.868Z",
+   "aiTerms": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "against apple chain exploit features first known some unusual"
+  },
+  {
    "id": "2e9aca048868",
    "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -3426,6 +3446,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 171,
- "updated": "2026-12-31T16:51:26.078Z"
+ "count": 172,
+ "updated": "2026-12-31T18:42:19.868Z"
 }

@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:05:47 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 11:11:19 GMT</lastBuildDate>
+  <item>
+    <title>Wyoming restores some state services after cyberattacks; officials suspect AI involvement</title>
+    <link>https://aiattacknews.com/news/wyoming-cyberattack-state-services-recovery.html</link>
+    <guid isPermaLink="false">aiattacknews:wyoming-cyberattack-state-services-recovery:2026-12-30</guid>
+    <pubDate>Thu, 31 Dec 2026 11:11:19 GMT</pubDate>
+    <category>Public services</category>
+    <description>Wyoming's technology department says three transportation and revenue applications returned on December 30 after security reviews. Other state portals remain disrupted following a series of intrusions. The state's technology chief attributes two attacks to AI assistance based on their speed and sophistication, but public technical evidence is lacking. [Suspected, unconfirmed] Sources: Wyoming Enterprise Technology Services, SecurityWeek, The Record, Wyoming Public Media.</description>
+  </item>
   <item>
     <title>US agencies name cryptographic algorithms to prioritize after AI security discoveries</title>
     <link>https://aiattacknews.com/news/us-ai-cryptography-migration-priority-algorithms.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 07 Dec 2026 19:44:35 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>Canada's Interac says an unauthorized party relying on what it calls AI-assisted methods got into administrative reporting tools used by some banks on Nov. 23, 2026. Contact details for fewer than 3,600 bank customers and fewer than 4,300 bank employees were accessed. Interac says Debit, e-Transfer and Verified were not affected. [Victim says AI was used] Sources: Interac Corp., The Globe and Mail, Global News.</description>
-  </item>
-  <item>
-    <title>OpenAI and Anthropic say their unreleased models found the encryption weaknesses behind the US warning</title>
-    <link>https://aiattacknews.com/news/openai-anthropic-confirm-ai-found-crypto-weaknesses.html</link>
-    <guid isPermaLink="false">aiattacknews:openai-anthropic-confirm-ai-found-crypto-weaknesses:2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 20:23:09 GMT</pubDate>
-    <category>Advisories</category>
-    <description>In a joint statement, the two AI companies say researchers testing unreleased models separately found long-standing mathematical weaknesses in some widely used internet cryptography and reported them to the US government. They say post-quantum standards are not affected and there is no immediate public threat, but they are not naming the algorithms. [Experimental, no victim shown] Sources: OpenAI (joint statement with Anthropic), The Hacker News, The Verge.</description>
   </item>
 </channel>
 </rss>

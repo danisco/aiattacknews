@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T12:07:31-05:00",
- "count": 93,
+ "updated": "2026-12-31T06:11:19-05:00",
+ "count": 94,
  "incidents": [
   {
    "id": "google-gemini-model-code-testing-environment-breach-2026",
@@ -107,6 +107,45 @@
    "story": "/news/facestealer-crypto-theft-ai-chatbot-evidence.html",
    "disclosureDelay": null,
    "location": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "wyoming-cyberattack-state-services-recovery-2026",
+   "date": "2026-12-25",
+   "type": "disruption",
+   "aiRole": "State technology chief attributes two December attacks to AI assistance based on observed speed and sophistication; technical proof has not been made public.",
+   "aiLink": "suspected",
+   "title": "Wyoming state government cyberattacks disrupt services; partial restoration begins",
+   "summary": "Three applications serving transportation and revenue agencies were back online on December 30, the state reports. Officials confirmed that some personal information was stolen during the wider series of intrusions.",
+   "notes": [
+    "Unconfirmed: Wyoming's technology chief attributes two of the attacks to AI assistance, but no public technical findings establish which AI tools were used or whether they were autonomous.",
+    "State officials reported that unemployment insurance, payroll and retirement portals were operating as of the December 28 briefing."
+   ],
+   "status": "Containment measures complete; investigation and phased service restoration continue.",
+   "severity": "high",
+   "target": "Wyoming state government websites and applications",
+   "location": null,
+   "sources": [
+    {
+     "label": "Wyoming Enterprise Technology Services",
+     "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+    },
+    {
+     "label": "SecurityWeek",
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    },
+    {
+     "label": "Wyoming Public Media",
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+    }
+   ],
+   "dateLabel": "Dec 25, 2026",
+   "story": "/news/wyoming-cyberattack-state-services-recovery.html",
+   "disclosureDelay": null,
    "activity": "Dates not stated"
   },
   {

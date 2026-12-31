@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "id": "wyoming-cyberattack-state-services-recovery",
+   "at": "2026-12-31T06:11:19-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+    "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+    "https://therecord.media/wyoming-state-government-cyberattacks",
+    "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+   ]
+  },
+  {
    "id": "us-ai-cryptography-migration-priority-algorithms",
    "at": "2026-12-30T18:05:47-05:00",
    "aiLink": "none",

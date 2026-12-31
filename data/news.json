@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-30T18:05:47-05:00",
+ "updated": "2026-12-31T06:11:19-05:00",
  "items": [
+  {
+   "id": "wyoming-cyberattack-state-services-recovery",
+   "date": "2026-12-30",
+   "title": "Wyoming restores some state services after cyberattacks; officials suspect AI involvement",
+   "summary": "Wyoming's technology department says three transportation and revenue applications returned on December 30 after security reviews. Other state portals remain disrupted following a series of intrusions. The state's technology chief attributes two attacks to AI assistance based on their speed and sophistication, but public technical evidence is lacking.",
+   "section": "Public services",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "Wyoming Enterprise Technology Services",
+     "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    },
+    {
+     "name": "Wyoming Public Media",
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+    }
+   ],
+   "updated": "2026-12-30",
+   "internal": true,
+   "url": "/news/wyoming-cyberattack-state-services-recovery.html",
+   "auto": true,
+   "publishedAt": "2026-12-31T06:11:19-05:00",
+   "incident": "wyoming-cyberattack-state-services-recovery-2026"
+  },
   {
    "id": "us-ai-cryptography-migration-priority-algorithms",
    "date": "2026-12-30",

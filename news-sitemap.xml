@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/wyoming-cyberattack-state-services-recovery.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:11:19-05:00</news:publication_date>
+      <news:title>Wyoming restores some state services after cyberattacks; officials suspect AI involvement</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/us-ai-cryptography-migration-priority-algorithms.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

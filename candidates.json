@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "88700ece6f79",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "source": "Microsoft Security Blog",
+   "sourceId": "microsoft-security",
+   "official": false,
+   "vendor": true,
+   "published": "2026-12-31T20:00:00.000Z",
+   "firstSeen": "2026-12-31T20:12:50.575Z",
+   "aiTerms": [
+    "agentic",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agentic changing cyber cybersecurity economics flash with"
+  },
+  {
    "id": "97103ea8116c",
    "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
    "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
@@ -3427,6 +3447,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 171,
- "updated": "2026-12-31T19:07:07.316Z"
+ "count": 172,
+ "updated": "2026-12-31T20:12:50.575Z"
 }

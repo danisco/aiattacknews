@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "e18599940cbb",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T08:51:31.000Z",
+   "firstSeen": "2026-12-31T09:23:36.931Z",
+   "aiTerms": [
+    "anthropic",
+    "gemini",
+    "artificial intelligence",
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "also anthropic code cyberattack faced gemini google similar that theft"
+  },
+  {
    "id": "306c3076618f",
    "url": "https://helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers",
    "title": "Chicane: Open-source deception proxy for AI attackers",
@@ -3522,29 +3544,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attacks group makes november quarter ransomware"
-  },
-  {
-   "id": "1e67adb558c0",
-   "url": "https://helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model",
-   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T09:12:42.000Z",
-   "firstSeen": "2026-12-17T09:39:23.135Z",
-   "aiTerms": [
-    "ai",
-    "gemini"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "defenders google hunting only opens vetted zero"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 177,
- "updated": "2026-12-31T08:03:15.682Z"
+ "updated": "2026-12-31T09:23:36.931Z"
 }

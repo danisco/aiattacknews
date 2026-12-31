@@ -1,6 +1,19 @@
 {
  "entries": [
   {
+   "id": "virginia-cyber-emergency-benefits-delay",
+   "at": "2026-12-31T15:15:15-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+    "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf",
+    "https://www.dss.virginia.gov/security/",
+    "https://dwr.virginia.gov/licensing-system-security-incident/",
+    "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+    "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+   ]
+  },
+  {
    "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks",
    "at": "2026-12-31T15:12:28-05:00",
    "aiLink": "suspected",

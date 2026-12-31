@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T15:12:28-05:00",
- "count": 95,
+ "updated": "2026-12-31T15:15:15-05:00",
+ "count": 96,
  "incidents": [
   {
    "id": "google-gemini-model-code-testing-environment-breach-2026",
@@ -223,6 +223,53 @@
    "story": "/news/south-korea-customs-traveler-data-suspected-ai-hack.html",
    "disclosureDelay": null,
    "location": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "virginia-cyber-emergency-benefits-delay-2026",
+   "date": "2026-12-24",
+   "type": "disruption",
+   "aiRole": "Virginia's governor warned that AI is accelerating attacks broadly. Officials have not provided evidence identifying AI use in the Christmas attacks on state services.",
+   "aiLink": "none",
+   "title": "Virginia social services cyberattack delays cash assistance payments; statewide emergency declared",
+   "summary": "Virginia declared a cyber emergency on December 31 after Christmas-period attacks. The Department of Social Services reported unauthorized access to some residents' data and a one-day delay in January TANF benefits.",
+   "notes": [
+    "The governor's order describes several distinct security incidents; this record tracks the social services disruption and emergency response, not a single proven attack linking them.",
+    "No confirmed AI role in the individual Virginia incidents, nor a count of affected residents."
+   ],
+   "status": "Social services systems temporarily unavailable on December 31; January cash assistance payments delayed by one day; National Guard activated for cyber response.",
+   "severity": "high",
+   "target": "Virginia Department of Social Services benefit management systems",
+   "location": null,
+   "sources": [
+    {
+     "label": "Virginia governor, December 31 declaration",
+     "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+    },
+    {
+     "label": "Virginia Executive Order 27",
+     "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+    },
+    {
+     "label": "Virginia Department of Social Services, December 31 update",
+     "url": "https://www.dss.virginia.gov/security/"
+    },
+    {
+     "label": "Virginia Department of Wildlife Resources, December 31 update",
+     "url": "https://dwr.virginia.gov/licensing-system-security-incident/"
+    },
+    {
+     "label": "Reuters, December 31",
+     "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+    },
+    {
+     "label": "Virginia Mercury, December 31",
+     "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+    }
+   ],
+   "dateLabel": "Dec 24, 2026",
+   "story": "/news/virginia-cyber-emergency-benefits-delay.html",
+   "disclosureDelay": null,
    "activity": "Dates not stated"
   },
   {

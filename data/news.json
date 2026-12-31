@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T15:12:28-05:00",
+ "updated": "2026-12-31T15:15:15-05:00",
  "items": [
+  {
+   "id": "virginia-cyber-emergency-benefits-delay",
+   "date": "2026-12-31",
+   "title": "Virginia declares cyber emergency as January cash assistance payments face delay",
+   "summary": "Governor Abigail Spanberger declared a state of emergency on December 31 following attacks affecting Virginia agencies. Social Services says January TANF payments will be delayed by one day and that some personal information was accessed. The governor warns that AI is accelerating cyber threats; its role in these specific incidents is not established.",
+   "section": "Public services",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Virginia governor, December 31 declaration",
+     "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+    },
+    {
+     "name": "Virginia Executive Order 27",
+     "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+    },
+    {
+     "name": "Virginia Department of Social Services, December 31 update",
+     "url": "https://www.dss.virginia.gov/security/"
+    },
+    {
+     "name": "Virginia Department of Wildlife Resources, December 31 update",
+     "url": "https://dwr.virginia.gov/licensing-system-security-incident/"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+    },
+    {
+     "name": "Virginia Mercury, December 31",
+     "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/virginia-cyber-emergency-benefits-delay.html",
+   "auto": true,
+   "publishedAt": "2026-12-31T15:15:15-05:00",
+   "incident": "virginia-cyber-emergency-benefits-delay-2026"
+  },
   {
    "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks",
    "date": "2026-12-31",

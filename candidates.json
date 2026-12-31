@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "2e9aca048868",
+   "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T16:14:11.000Z",
+   "firstSeen": "2026-12-31T16:51:26.078Z",
+   "aiTerms": [
+    "anthropic",
+    "ai",
+    "gemini"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "amid anthropic breach confirms cyberattacks failed google"
+  },
+  {
    "id": "47994833469a",
    "url": "https://darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
    "title": "The Good News: Cybersecurity's Bright Spots in 2026",
@@ -3109,6 +3130,25 @@
    "titleKey": "claude code codex fake fixes github issues malware openai push"
   },
   {
+   "id": "5a93a4e957c8",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+   "title": "Cybersecurity leaders are not alright",
+   "source": "TechCrunch Security",
+   "sourceId": "techcrunch-security",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-19T02:45:00.000Z",
+   "firstSeen": "2026-12-31T16:51:26.078Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "alright cybersecurity leaders"
+  },
+  {
    "id": "5d21ce2fab08",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -3386,6 +3426,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 169,
- "updated": "2026-12-31T15:30:53.330Z"
+ "count": 171,
+ "updated": "2026-12-31T16:51:26.078Z"
 }

@@ -1,0 +1,116 @@
+{
+  "slug": "bng-bank-dutch-benefit-payment-disruption",
+  "news": {
+    "id": "bng-bank-dutch-benefit-payment-disruption",
+    "date": "2026-12-31",
+    "title": "Dutch bank security incident delays welfare payments as regulators warn of AI-assisted attacks",
+    "summary": "BNG Bank says its online portal is still unavailable on December 31 after a security incident. Some Dutch municipalities have had to arrange other ways to pay benefits. The national cyber agency reports a rise in AI-assisted attempts against financial institutions, but AI involvement in BNG's incident has not been established.",
+    "section": "Financial systems",
+    "aiLink": "none",
+    "sources": [
+      {
+        "name": "BNG Bank, December 31 service update",
+        "url": "https://www.bngbank.nl/en/news/temporary-disruption-to-mybng-access"
+      },
+      {
+        "name": "Municipality of Apeldoorn, December 31 update",
+        "url": "https://www.apeldoorn.nl/actueel/uitbetaling-uitkeringen-vertraagd-door-bankstoring"
+      },
+      {
+        "name": "Dutch National Cyber Security Centre, December 30",
+        "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+      },
+      {
+        "name": "Reuters, December 31",
+        "url": "https://www.reuters.com/legal/litigation/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-2026-12-31/"
+      },
+      {
+        "name": "The Record, December 31",
+        "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+      }
+    ]
+  },
+  "incident": {
+    "id": "bng-bank-dutch-benefit-payment-disruption-2026",
+    "date": "2026-12-28",
+    "type": "disruption",
+    "aiRole": "Dutch authorities report AI-assisted attempts in the financial sector generally. No public evidence establishes that AI was involved in BNG's security incident.",
+    "aiLink": "none",
+    "title": "BNG Bank portal security incident disrupts Dutch municipal payments",
+    "summary": "BNG Bank reported portal problems beginning December 28 and said services remained restricted on December 31. Some municipalities arranged alternative routes for benefit payments.",
+    "notes": [
+      "The central bank has not established a common cause for disruptions at Dutch lenders. BNG has not publicly confirmed that AI was used or that unauthorized access occurred."
+    ],
+    "status": "Portal unavailable December 31; phased restoration testing and alternative payment arrangements underway.",
+    "severity": "medium",
+    "target": "BNG Bank customer portal and municipal payments",
+    "location": null,
+    "sources": [
+      {
+        "label": "BNG Bank, December 31 service update",
+        "url": "https://www.bngbank.nl/en/news/temporary-disruption-to-mybng-access"
+      },
+      {
+        "label": "Municipality of Apeldoorn, December 31 update",
+        "url": "https://www.apeldoorn.nl/actueel/uitbetaling-uitkeringen-vertraagd-door-bankstoring"
+      },
+      {
+        "label": "Dutch National Cyber Security Centre, December 30",
+        "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+      },
+      {
+        "label": "Reuters, December 31",
+        "url": "https://www.reuters.com/legal/litigation/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-2026-12-31/"
+      },
+      {
+        "label": "The Record, December 31",
+        "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+      }
+    ]
+  },
+  "page": {
+    "sections": [
+      {
+        "h2": "A bank outage reaches households",
+        "paragraphs": [
+          "An ongoing security incident at BNG Bank in the Netherlands has interfered with payments that some residents rely on for everyday expenses. BNG provides banking services to public institutions, including local governments. The bank reported problems on December 28 and said in a midday update on December 31 that customers still could not use its Mijn BNG portal.",
+          "The municipality of Apeldoorn said the disruption had affected supplementary social assistance and weekly allowances managed on behalf of residents. Its December 31 update said scheduled payments had been sent using alternative arrangements and were expected to arrive that day or the following morning. Payments to suppliers would follow after BNG restored service."
+        ]
+      },
+      {
+        "h2": "What is still working",
+        "paragraphs": [
+          "BNG said its customers could not submit or approve new transactions through the portal or check their accounts. Transactions approved before December 28 were still being processed, and other banking functions continued operating. The bank was testing a gradual restart with individual customers.",
+          "Local authorities have looked for alternatives rather than waiting for the portal to return. Reuters reported on Thursday that municipalities could open temporary accounts at ING to keep making payments. The Record separately reported that some councils had arranged transfers via other banks or distributed cash."
+        ]
+      },
+      {
+        "h2": "Why authorities are watching AI",
+        "paragraphs": [
+          "On December 30, the country's National Cyber Security Centre said reports from partners showed increased suspicious activity in the financial sector, including attempts aided by artificial intelligence. It described much of the activity as exploratory and said a substantial share of attempted intrusions had failed.",
+          "The Dutch central bank told Reuters on December 31 that AI appeared to be a factor in the wider rise in cyber incidents. Reuters also reported that the lender ASN had stopped accepting new account applications as a precaution, while savings customers at NIBC still could not access their accounts online. Those restrictions do not by themselves establish successful breaches."
+        ]
+      },
+      {
+        "h2": "What is not known",
+        "paragraphs": [
+          "The public statements do not show that BNG's incident involved AI. Regulators have not identified a common explanation for the disruptions at Dutch banks, and the central bank said it had not observed a wider disruption to national payment transactions. BNG has not confirmed unauthorized access to its systems or announced a firm time for the portal to return.",
+          "For households, a delay caused by an outage can matter even when funds have not been lost. The immediate recovery question is whether local authorities can keep essential payments moving while the bank completes its security checks."
+        ]
+      }
+    ],
+    "whatToDo": [
+      "Apeldoorn advises residents who cannot pay a bill because of the delay to explain the situation to the organization owed money and ask for additional time.",
+      "Check your account for missed automatic payments and watch for suspicious messages exploiting the outage. Do not share personal or banking details in response to unexpected messages."
+    ],
+    "whatToDoFrom": [
+      "https://www.apeldoorn.nl/actueel/uitbetaling-uitkeringen-vertraagd-door-bankstoring"
+    ],
+    "related": [
+      {
+        "url": "/news/singapore-bank-ai-defense-testing-maybank-recovery.html",
+        "label": "Singapore regulators outline AI-assisted bank security testing after Maybank breach"
+      }
+    ]
+  }
+}

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "5ba4841b1365",
+   "url": "https://bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "source": "BleepingComputer",
+   "sourceId": "bleepingcomputer",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T20:56:54.000Z",
+   "firstSeen": "2026-12-31T21:24:23.689Z",
+   "aiTerms": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cyberattacks declares emergency escalating over state virginia"
+  },
+  {
    "id": "88700ece6f79",
    "url": "https://microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash",
    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
@@ -3425,28 +3445,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "chinese code force found missed platform what"
-  },
-  {
-   "id": "f7c12bcf26f8",
-   "url": "https://microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "source": "Microsoft Security Blog",
-   "sourceId": "microsoft-security",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-17T21:07:16.000Z",
-   "firstSeen": "2026-12-17T22:36:06.763Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "found hyenas ksmbd missing project reference"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
  "count": 172,
- "updated": "2026-12-31T20:12:50.575Z"
+ "updated": "2026-12-31T21:24:23.689Z"
 }

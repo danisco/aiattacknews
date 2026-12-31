@@ -3586,28 +3586,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "business comes mercenary spyware vibecoding"
-  },
-  {
-   "id": "1ca227248046",
-   "url": "https://infosecurity-magazine.com/news/n0n-ransomware-attacks-november",
-   "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T11:20:00.000Z",
-   "firstSeen": "2026-12-17T11:35:32.976Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks group makes november quarter ransomware"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 180,
- "updated": "2026-12-31T11:11:44.073Z"
+ "count": 179,
+ "updated": "2026-12-31T11:40:34.138Z"
 }

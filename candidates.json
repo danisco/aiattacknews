@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "47994833469a",
+   "url": "https://darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T14:00:00.000Z",
+   "firstSeen": "2026-12-31T14:11:06.330Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2026 bright cybersecurity good news spots"
+  },
+  {
    "id": "9ee7cff377e5",
    "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed",
    "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
@@ -3466,49 +3485,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "attack bitcoin cryptography ethereum generated goes impractical public stays"
-  },
-  {
-   "id": "a75d6a647a26",
-   "url": "https://csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
-   "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T13:49:19.000Z",
-   "firstSeen": "2026-12-17T14:04:11.330Z",
-   "aiTerms": [
-    "gemini",
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "enterprise gemini google launches more patching pressure putting titanium under"
-  },
-  {
-   "id": "d049358ad746",
-   "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright",
-   "title": "Cybersecurity leaders are not alright",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T13:45:00.000Z",
-   "firstSeen": "2026-12-17T14:04:11.330Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "alright cybersecurity leaders"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 175,
- "updated": "2026-12-31T12:55:54.979Z"
+ "count": 174,
+ "updated": "2026-12-31T14:11:06.330Z"
 }

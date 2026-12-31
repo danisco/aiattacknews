@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T06:11:19-05:00",
- "count": 94,
+ "updated": "2026-12-31T15:12:28-05:00",
+ "count": 95,
  "incidents": [
   {
    "id": "google-gemini-model-code-testing-environment-breach-2026",
@@ -37,6 +37,49 @@
    ],
    "dateLabel": "Dec 29, 2026",
    "story": "/news/google-gemini-model-code-testing-environment-breach.html",
+   "disclosureDelay": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks-2026",
+   "date": "2026-12-28",
+   "type": "unverified",
+   "aiRole": "iVerify assesses that AI tools likely accelerated development of the attack kit; direct evidence of a particular AI tool was not disclosed.",
+   "aiLink": "suspected",
+   "title": "Researchers discover d0wnp0ur attacks targeting unpatched iPhones",
+   "summary": "iVerify and Report URI observed an evolving attack kit on a small number of websites beginning December 28. Researchers reproduced some capabilities in testing but have not observed successful theft of private user data.",
+   "notes": [
+    "Unconfirmed: iVerify's assessment of likely AI assistance rests on the pace of activity, not disclosed model logs or other direct proof of AI use.",
+    "The number of actual victims is unknown. The researchers' laboratory results and estimates of potentially vulnerable devices are not counts of successful intrusions."
+   ],
+   "status": "Attack observed in the wild; researchers notified Apple and reported the malicious infrastructure. Relevant security fixes are available.",
+   "severity": "medium",
+   "target": "Visitors to affected websites using unpatched iPhones",
+   "location": null,
+   "sources": [
+    {
+     "label": "iVerify, December 31 research",
+     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+     "label": "Report URI, December 31 investigation",
+     "url": "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/"
+    },
+    {
+     "label": "CyberScoop, December 31 interview",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "label": "Reuters, December 31",
+     "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+    },
+    {
+     "label": "Apple, security content of iOS 27.3",
+     "url": "https://support.apple.com/en-us/150141"
+    }
+   ],
+   "dateLabel": "Dec 28, 2026",
+   "story": "/news/iphone-safari-d0wnp0ur-suspected-ai-attacks.html",
    "disclosureDelay": null,
    "activity": "Dates not stated"
   },

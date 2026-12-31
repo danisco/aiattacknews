@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks",
+   "at": "2026-12-31T15:12:28-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/",
+    "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+    "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
+    "https://support.apple.com/en-us/150141"
+   ]
+  },
+  {
    "id": "wyoming-cyberattack-state-services-recovery",
    "at": "2026-12-31T06:11:19-05:00",
    "aiLink": "suspected",

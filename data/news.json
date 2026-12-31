@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T06:11:19-05:00",
+ "updated": "2026-12-31T15:12:28-05:00",
  "items": [
+  {
+   "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks",
+   "date": "2026-12-31",
+   "title": "iPhone attack campaign prompts update warning; researchers suspect AI assistance",
+   "summary": "iVerify and Report URI say they found a rapidly evolving attack targeting unpatched iPhones through websites on December 28. iVerify assesses that AI likely helped the attackers move faster, but successful theft of private user data has not been observed. Security updates are available.",
+   "section": "AI involvement suspected",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "iVerify, December 31 research",
+     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+     "name": "Report URI, December 31 investigation",
+     "url": "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/"
+    },
+    {
+     "name": "CyberScoop, December 31 interview",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+    },
+    {
+     "name": "Apple, security content of iOS 27.3",
+     "url": "https://support.apple.com/en-us/150141"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/iphone-safari-d0wnp0ur-suspected-ai-attacks.html",
+   "auto": true,
+   "publishedAt": "2026-12-31T15:12:28-05:00",
+   "incident": "iphone-safari-d0wnp0ur-suspected-ai-attacks-2026"
+  },
   {
    "id": "wyoming-cyberattack-state-services-recovery",
    "date": "2026-12-30",

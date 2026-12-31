@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 11:11:19 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 20:12:28 GMT</lastBuildDate>
+  <item>
+    <title>iPhone attack campaign prompts update warning; researchers suspect AI assistance</title>
+    <link>https://aiattacknews.com/news/iphone-safari-d0wnp0ur-suspected-ai-attacks.html</link>
+    <guid isPermaLink="false">aiattacknews:iphone-safari-d0wnp0ur-suspected-ai-attacks:2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 20:12:28 GMT</pubDate>
+    <category>AI involvement suspected</category>
+    <description>iVerify and Report URI say they found a rapidly evolving attack targeting unpatched iPhones through websites on December 28. iVerify assesses that AI likely helped the attackers move faster, but successful theft of private user data has not been observed. Security updates are available. [Suspected, unconfirmed] Sources: iVerify, December 31 research, Report URI, December 31 investigation, CyberScoop, December 31 interview, Reuters, December 31, Apple, security content of iOS 27.3.</description>
+  </item>
   <item>
     <title>Wyoming restores some state services after cyberattacks; officials suspect AI involvement</title>
     <link>https://aiattacknews.com/news/wyoming-cyberattack-state-services-recovery.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Mon, 07 Dec 2026 14:28:03 GMT</pubDate>
     <category>AI-assisted attacks</category>
     <description>CrowdStrike says one unnamed attacker steered an LLM agent through three break-ins at companies running Apereo CAS single sign-on servers between Oct. 4 and Oct. 9, 2026, with each intrusion faster and more capable than the one before. [Researcher reported] Sources: CrowdStrike, CyberScoop.</description>
-  </item>
-  <item>
-    <title>Interac says an intruder using AI-assisted methods reached its back-office reporting tools</title>
-    <link>https://aiattacknews.com/news/interac-ai-assisted-reporting-tools-breach.html</link>
-    <guid isPermaLink="false">aiattacknews:interac-ai-assisted-reporting-tools-breach:2026-12-05</guid>
-    <pubDate>Mon, 07 Dec 2026 19:44:35 GMT</pubDate>
-    <category>AI-assisted attacks</category>
-    <description>Canada's Interac says an unauthorized party relying on what it calls AI-assisted methods got into administrative reporting tools used by some banks on Nov. 23, 2026. Contact details for fewer than 3,600 bank customers and fewer than 4,300 bank employees were accessed. Interac says Debit, e-Transfer and Verified were not affected. [Victim says AI was used] Sources: Interac Corp., The Globe and Mail, Global News.</description>
   </item>
 </channel>
 </rss>

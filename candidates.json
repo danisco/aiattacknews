@@ -3581,28 +3581,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "amid confirms cyberattack department hacking justice wave"
-  },
-  {
-   "id": "36f091734c97",
-   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T00:00:00.000Z",
-   "firstSeen": "2026-12-17T10:55:42.512Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "critical cyberattacks infrastructure surge switzerland warns"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 180,
- "updated": "2026-12-30T23:06:06.428Z"
+ "count": 179,
+ "updated": "2026-12-31T00:20:13.123Z"
 }

@@ -3383,49 +3383,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "account bank critical flaws hacks hijack more powered second stories threatsday"
-  },
-  {
-   "id": "55462ebc72e7",
-   "url": "https://jfrog.com/blog/the-new-security-imperative",
-   "title": "Control at Speed and Scale Is the New Security Imperative",
-   "source": "JFrog Security Research",
-   "sourceId": "jfrog",
-   "official": false,
-   "vendor": true,
-   "published": "2026-12-17T15:28:07.000Z",
-   "firstSeen": "2026-12-17T15:36:42.096Z",
-   "aiTerms": [
-    "ai",
-    "openai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "control imperative scale security speed"
-  },
-  {
-   "id": "a640809fef83",
-   "url": "https://infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud",
-   "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T15:00:00.000Z",
-   "firstSeen": "2026-12-17T15:07:17.335Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "darkapex draft emails fraud from hijacked inboxes lets"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 171,
- "updated": "2026-12-31T14:58:58.784Z"
+ "count": 169,
+ "updated": "2026-12-31T15:30:53.330Z"
 }

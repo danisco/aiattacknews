@@ -7,7 +7,7 @@
    "lastStatus": 200
   },
   "cisa-kev": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "\"1f282f-663f01ea975b8\"",
    "lastModified": "Thu, 31 Dec 2026 16:00:17 GMT"
   },
@@ -21,8 +21,8 @@
   },
   "bleepingcomputer": {
    "lastStatus": 200,
-   "etag": "c2b1a4f14c503ef94af6a37376bdf63b",
-   "lastModified": "Thu, 31 Dec 2026 16:44:13 GMT"
+   "etag": "ae5a8ab5ef5ea981985c5e5a3f9bf35b",
+   "lastModified": "Thu, 31 Dec 2026 17:24:14 GMT"
   },
   "thehackernews": {
    "lastStatus": 200,
@@ -32,13 +32,13 @@
    "lastStatus": 200
   },
   "securityweek": {
-   "lastStatus": 304,
-   "etag": "\"3fe57c081e085186b1fde1996ab23743\"",
-   "lastModified": "Thu, 31 Dec 2026 10:49:00 GMT"
+   "lastStatus": 200,
+   "etag": "W/\"670b5c1186861b955fccc3ad923af681\"",
+   "lastModified": "Thu, 31 Dec 2026 17:20:18 GMT"
   },
   "krebs": {
-   "lastStatus": 304,
-   "lastModified": "Thu, 31 Dec 2026 12:13:03 GMT"
+   "lastStatus": 200,
+   "lastModified": "Thu, 31 Dec 2026 17:21:36 GMT"
   },
   "cyberscoop": {
    "lastStatus": 304,
@@ -47,12 +47,12 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Thu, 31 Dec 2026 16:51:27 GMT"
+   "lastModified": "Thu, 31 Dec 2026 17:26:43 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 200,
-   "etag": "W/\"78e3e933455736940e9ad2dd72bb17df\"",
-   "lastModified": "Thu, 31 Dec 2026 16:36:35 GMT"
+   "etag": "W/\"fcf27eca7d232d96ebf972415f226504\"",
+   "lastModified": "Thu, 31 Dec 2026 17:14:26 GMT"
   },
   "microsoft-security": {
    "lastStatus": 304,
@@ -73,8 +73,8 @@
   },
   "arstechnica-security": {
    "lastStatus": 200,
-   "etag": "\"a1b53e4a0216aabc19c7a89343d27fd1\"",
-   "lastModified": "Thu, 31 Dec 2026 13:00:55 GMT"
+   "etag": "\"f75cd47e9d4d8de939fac1a64158612e\"",
+   "lastModified": "Thu, 31 Dec 2026 17:01:21 GMT"
   },
   "wired-security": {
    "lastStatus": 200
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Thu, 31 Dec 2026 16:51:29 GMT"
+   "lastModified": "Thu, 31 Dec 2026 17:24:08 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,

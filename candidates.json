@@ -3561,29 +3561,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "alert assisted attack breach department emergency hackers justice system tools using"
-  },
-  {
-   "id": "acc51546e827",
-   "url": "https://helpnetsecurity.com/2026/12/17/ai-agent-privacy-device",
-   "title": "What you type can leak when AI agents train on your device",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T06:30:47.000Z",
-   "firstSeen": "2026-12-17T06:56:45.207Z",
-   "aiTerms": [
-    "ai",
-    "agentic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents device leak train type what when your"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 179,
- "updated": "2026-12-31T06:08:57.027Z"
+ "count": 178,
+ "updated": "2026-12-31T06:40:59.157Z"
 }

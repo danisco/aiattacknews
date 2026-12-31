@@ -3426,28 +3426,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "allows attacks code critical execution exploited platform servicenow unauthenticated"
-  },
-  {
-   "id": "4c8de886dfdf",
-   "url": "https://darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T21:30:07.000Z",
-   "firstSeen": "2026-12-17T21:56:57.248Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "chinese code force found missed platform what"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 172,
- "updated": "2026-12-31T21:24:23.689Z"
+ "count": 171,
+ "updated": "2026-12-31T21:54:46.834Z"
 }

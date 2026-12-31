@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "9ee7cff377e5",
+   "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed",
+   "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+   "source": "CyberScoop",
+   "sourceId": "cyberscoop",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T11:00:00.000Z",
+   "firstSeen": "2026-12-31T11:11:44.073Z",
+   "aiTerms": [
+    "ai",
+    "anthropic",
+    "artificial intelligence",
+    "openai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "cybersecurity hiding plain risk sight velocity"
+  },
+  {
+   "id": "a57d61eef96b",
+   "url": "https://securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "official": false,
+   "vendor": false,
+   "published": "2026-12-31T10:47:21.000Z",
+   "firstSeen": "2026-12-31T11:11:44.073Z",
+   "aiTerms": [
+    "anthropic",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "100k anthropic backdoor cyberattacks foils hack linux news other starlink"
+  },
+  {
    "id": "e18599940cbb",
    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -3566,6 +3608,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 178,
- "updated": "2026-12-31T10:41:32.547Z"
+ "count": 180,
+ "updated": "2026-12-31T11:11:44.073Z"
 }

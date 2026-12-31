@@ -3423,71 +3423,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "darkapex draft emails fraud from hijacked inboxes lets"
-  },
-  {
-   "id": "d5942b39bff0",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T14:49:19.000Z",
-   "firstSeen": "2026-12-17T15:36:42.096Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agents chain download experiment firms fortune packages planted researcher supply"
-  },
-  {
-   "id": "0e301cdf6e37",
-   "url": "https://helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email",
-   "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
-   "source": "Help Net Security",
-   "sourceId": "helpnetsecurity",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T14:39:18.000Z",
-   "firstSeen": "2026-12-17T15:07:17.335Z",
-   "aiTerms": [
-    "agentic",
-    "prompt injection",
-    "ai",
-    "copilot",
-    "gemini"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "agentic carrying emails injection ironscales prompt quarantines shield"
-  },
-  {
-   "id": "f585c5791cb6",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-17T14:24:20.000Z",
-   "firstSeen": "2026-12-17T15:36:42.096Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attack bitcoin cryptography ethereum generated goes impractical public stays"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 174,
- "updated": "2026-12-31T14:11:06.330Z"
+ "count": 171,
+ "updated": "2026-12-31T14:58:58.784Z"
 }

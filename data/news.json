@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-31T15:15:15-05:00",
+ "updated": "2027-01-01T06:01:58-05:00",
  "items": [
+  {
+   "id": "anthropic-claude-fraud-safeguards-data-sharing",
+   "date": "2026-12-31",
+   "title": "Anthropic reviews fraud defenses after Claude chat titles were sent to outside vendor",
+   "summary": "Anthropic says its fraud prevention system mistakenly shared Claude conversation titles and other information with Sift. It is changing the system, seeking deletion of the data and reviewing other vendor relationships. The company says entire conversations were not transmitted. The disclosures do not establish a cyberattack.",
+   "section": "AI company security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Anthropic, Claude Help Center disclosure on Sift",
+     "url": "https://support.anthropic.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "name": "Anthropic, separate fraud prevention test disclosure",
+     "url": "https://support.anthropic.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "name": "The Hacker News, January 1",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/anthropic-claude-fraud-safeguards-data-sharing.html",
+   "auto": true,
+   "publishedAt": "2027-01-01T06:01:58-05:00",
+   "newsOnly": true
+  },
   {
    "id": "virginia-cyber-emergency-benefits-delay",
    "date": "2026-12-31",

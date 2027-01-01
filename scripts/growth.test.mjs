@@ -18,6 +18,12 @@ test("header has the follow button and only the public brand", () => {
   const h = G.headerHtml();
   assert.match(h, /<header class="site-head">/); assert.match(h, /follow-btn/); assert.match(h, /<nav aria-label="Sections">/);
 });
+test("story CTA offers the weekly brief alongside the existing X follow button", () => {
+  const h = G.followCta();
+  assert.match(h, /class="sh-row">.*class="follow-btn follow-lg".*href="https:\/\/x\.com\/intent\/follow\?screen_name=AIAttackNews".*class="sh-btn follow-lg" href="\/#newsletter">Get the free weekly brief<\/a>/);
+  assert.equal((h.match(/href="\/#newsletter"/g) || []).length, 1);
+  assert.match(readFileSync(new URL("../index.html", import.meta.url), "utf8"), /id="newsletter"/);
+});
 test("X share link carries title, url, utm and via", () => {
   const u = G.shareUrls(URL_, TITLE);
   assert.ok(u.x.startsWith("https://x.com/intent/post?"));

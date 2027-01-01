@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "888326b900ea",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2027-01-01T02:03:26.000Z",
+   "firstSeen": "2027-01-01T02:23:34.228Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "breach data fixes more openssh ransomware record stories threatsday"
+  },
+  {
    "id": "5ba4841b1365",
    "url": "https://bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -3429,6 +3448,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 171,
- "updated": "2026-12-31T21:54:46.834Z"
+ "count": 172,
+ "updated": "2027-01-01T02:23:34.228Z"
 }

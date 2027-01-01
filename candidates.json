@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "7eb745acd846",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2027-01-01T11:30:00.000Z",
+   "firstSeen": "2027-01-01T12:20:07.015Z",
+   "aiTerms": [
+    "ai"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "2027 autonomous beats count exploit pentesting powered proof vulnerability"
+  },
+  {
+   "id": "90eb99858eda",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "official": false,
+   "vendor": false,
+   "published": "2027-01-01T11:20:28.000Z",
+   "firstSeen": "2027-01-01T12:20:07.015Z",
+   "aiTerms": [
+    "ai",
+    "hugging face",
+    "artificial intelligence"
+   ],
+   "priority": "normal",
+   "alreadyCovered": false,
+   "alsoIn": [],
+   "status": "new",
+   "titleKey": "agents code credential into nuclei projectdiscovery push stealing templates"
+  },
+  {
    "id": "0897eed15c39",
    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -3327,6 +3367,6 @@
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 166,
- "updated": "2027-01-01T11:35:13.806Z"
+ "count": 168,
+ "updated": "2027-01-01T12:20:07.015Z"
 }

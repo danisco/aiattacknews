@@ -1,0 +1,108 @@
+{
+  "slug": "spain-dgt-cyberattack-vehicle-registration-recovery",
+  "news": {
+    "id": "spain-dgt-cyberattack-vehicle-registration-recovery",
+    "date": "2026-12-30",
+    "title": "Spain resumes some vehicle registrations after cyberattack; police suspect AI involvement",
+    "summary": "Spain's traffic authority said December 30 it was restarting vehicle registration in stages after a cyberattack disrupted its online services. The Next Web reported that the disruption delayed delivery of thousands of cars. Police say they found signs of AI use, but have not released the technical evidence.",
+    "section": "Public services",
+    "aiLink": "suspected",
+    "sources": [
+      {
+        "name": "Spain Interior Ministry, DGT service recovery statement, December 30",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA/"
+      },
+      {
+        "name": "Spain Interior Ministry, Guardia Civil investigation, December 30",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/"
+      },
+      {
+        "name": "Reuters, December 30",
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
+      },
+      {
+        "name": "The Next Web, December 30",
+        "url": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil"
+      }
+    ]
+  },
+  "incident": {
+    "id": "spain-dgt-cyberattack-vehicle-registration-recovery-2026",
+    "date": "2026-12-18",
+    "type": "disruption",
+    "aiRole": "Spain's Interior Ministry says police found indications that an AI tool capable of automating attacks was used. The tool and supporting technical evidence have not been publicly disclosed.",
+    "aiLink": "suspected",
+    "title": "Spain resumes some vehicle registrations after cyberattack; police suspect AI involvement",
+    "summary": "Spain's traffic authority said December 30 it was restarting vehicle registration in stages after a cyberattack disrupted its online services. The Next Web reported that the disruption delayed delivery of thousands of cars. Police say they found signs of AI use, but have not released the technical evidence.",
+    "notes": [
+      "Unconfirmed: police report indications of AI use, but the precise role of the tool and its identity have not been independently established."
+    ],
+    "status": "Incident detected December 18; phased recovery and partial registration restart announced December 30",
+    "severity": "medium",
+    "target": "Spain's Directorate-General of Traffic (DGT)",
+    "location": {
+      "label": "Spain",
+      "lon": -3.7038,
+      "lat": 40.4168
+    },
+    "sources": [
+      {
+        "label": "Spain Interior Ministry, DGT service recovery statement, December 30",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA/"
+      },
+      {
+        "label": "Spain Interior Ministry, Guardia Civil investigation, December 30",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/"
+      },
+      {
+        "label": "Reuters, December 30",
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
+      },
+      {
+        "label": "The Next Web, December 30",
+        "url": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil"
+      }
+    ]
+  },
+  "page": {
+    "sections": [
+      {
+        "h2": "Vehicle registrations restart in stages",
+        "paragraphs": [
+          "Spain's national Directorate-General of Traffic, or DGT, has been restoring services in stages after detecting malicious activity on December 18. The Interior Ministry said on December 30 that vehicle registrations had begun again, with priority given to applications that already contained the required documents.",
+          "The Next Web reported on December 30 that dealerships had been unable to deliver thousands of vehicles because their registrations could not be completed. The disruption hit buyers and businesses during the end-of-year sales period. The partial restart offers relief, although the DGT has not announced that the backlog is cleared."
+        ]
+      },
+      {
+        "h2": "What drivers can still do",
+        "paragraphs": [
+          "According to the DGT's December 30 statement, the agency's local offices remain open and some services have reverted to manual processing. Driving tests are continuing; driving schools are informing learners of results while the online results service remains unavailable.",
+          "The agency extended the deadlines for vehicle and driver paperwork and traffic penalties from December 22 until systems can be safely restored. The DGT says its road traffic management and traffic information services, including traffic cameras and electronic motorway signs, were not affected."
+        ]
+      },
+      {
+        "h2": "What authorities say about AI",
+        "paragraphs": [
+          "Spain's Interior Ministry said on December 30 that its Guardia Civil investigation found signs of an AI tool designed to automate cyberattacks. Reuters and The Next Web reported the police assessment separately. The authorities did not disclose the tool's identity or release technical findings that would independently establish the extent of AI assistance.",
+          "The confirmed cyberattack and its effects on drivers are distinct from the question of how AI may have been used. This report treats the latter as suspected rather than established."
+        ]
+      },
+      {
+        "h2": "What is not known",
+        "paragraphs": [
+          "The Interior Ministry describes a phased recovery, beginning with priority services and expanding to other online transactions as security checks are completed. It did not provide a date for the end of the restrictions. The precise extent of any data exposure and the technical evidence for AI involvement remain unclear from the public statements."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "url": "/news/wyoming-cyberattack-state-services-recovery.html",
+        "label": "Wyoming restores some state services"
+      },
+      {
+        "url": "/news/virginia-cyber-emergency-benefits-delay.html",
+        "label": "Virginia benefit payment disruption"
+      }
+    ]
+  }
+}

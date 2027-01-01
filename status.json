@@ -1,10 +1,10 @@
 {
- "checkedAt": "2027-01-01T14:10:01.746Z",
+ "checkedAt": "2027-01-01T14:13:58.281Z",
  "sources": {
-  "ok": 28,
+  "ok": 27,
   "total": 28
  },
  "newLeads": 0,
- "reviewedAt": "2027-01-01T09:10:06-05:00",
+ "reviewedAt": "2027-01-01T09:14:12-05:00",
  "level": "low"
 }

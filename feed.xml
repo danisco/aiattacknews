@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 17:08:37 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 20:00:10 GMT</lastBuildDate>
+  <item>
+    <title>New York's RAISE Act takes effect, requiring reports of serious AI safety incidents</title>
+    <link>https://aiattacknews.com/news/new-york-raise-act-ai-safety-reporting.html</link>
+    <guid isPermaLink="false">aiattacknews:new-york-raise-act-ai-safety-reporting:2027-01-01</guid>
+    <pubDate>Fri, 01 Jan 2027 20:00:10 GMT</pubDate>
+    <category>Government and policy</category>
+    <description>New York's frontier AI safety law took effect January 1. The state requires developers to report qualifying incidents within 72 hours, with a faster deadline for imminent danger to life or safety. Reuters reports the new requirements apply alongside disclosure rules for new models. Not every model breach meets the reporting threshold. [Context] Sources: New York State Senate, General Business Law section 1420 (definitions), New York State Senate, section 1421 (transparency requirements), New York State Senate, section 1422 (reporting), Reuters, January 1, 2027.</description>
+  </item>
   <item>
     <title>Italian banks pause online services until January 4 after CSE reports AI-assisted attack</title>
     <link>https://aiattacknews.com/news/italy-cse-banking-online-services-new-year-cyberattack.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 09 Dec 2026 13:20:26 GMT</pubDate>
     <category>Threat intelligence</category>
     <description>In lab tests on new hardened cyber ranges, the UK AI Security Institute found Moonshot AI's downloadable Kimi K3.1 Pro performed about as well as Anthropic's restricted Claude Mythos 5, and never refused a task. Neither model broke its hardest range. [Experimental, no victim shown] Sources: UK AI Security Institute, The Record.</description>
-  </item>
-  <item>
-    <title>Microsoft: ClickFix campaign plants the OpenCode AI agent on PCs and feeds it data-theft prompts</title>
-    <link>https://aiattacknews.com/news/clickfix-opencode-ai-agent-crypto-users.html</link>
-    <guid isPermaLink="false">aiattacknews:clickfix-opencode-ai-agent-crypto-users:2026-12-08</guid>
-    <pubDate>Wed, 09 Dec 2026 13:20:04 GMT</pubDate>
-    <category>Agent-run attacks</category>
-    <description>Microsoft Threat Intelligence says a campaign aimed at cryptocurrency users tricks victims into running PowerShell, installs a fake PDF Viewer browser extension, and launches the open-source OpenCode coding agent with auto-approval to run attacker prompts that collect browser cookies and system details. [Researcher reported] Sources: Microsoft Security Blog, CSO Online.</description>
   </item>
 </channel>
 </rss>

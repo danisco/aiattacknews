@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "id": "new-york-raise-act-ai-safety-reporting",
+   "at": "2027-01-01T15:00:10-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.nysenate.gov/legislation/laws/GBS/1420",
+    "https://www.nysenate.gov/legislation/laws/GBS/1421",
+    "https://www.nysenate.gov/legislation/laws/GBS/1422",
+    "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+   ]
+  },
+  {
    "id": "italy-cse-banking-online-services-new-year-cyberattack",
    "at": "2027-01-01T12:08:37-05:00",
    "aiLink": "claimed",

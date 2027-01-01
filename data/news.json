@@ -1,6 +1,38 @@
 {
- "updated": "2027-01-01T12:08:37-05:00",
+ "updated": "2027-01-01T15:00:10-05:00",
  "items": [
+  {
+   "id": "new-york-raise-act-ai-safety-reporting",
+   "date": "2027-01-01",
+   "title": "New York's RAISE Act takes effect, requiring reports of serious AI safety incidents",
+   "summary": "New York's frontier AI safety law took effect January 1. The state requires developers to report qualifying incidents within 72 hours, with a faster deadline for imminent danger to life or safety. Reuters reports the new requirements apply alongside disclosure rules for new models. Not every model breach meets the reporting threshold.",
+   "section": "Government and policy",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "New York State Senate, General Business Law section 1420 (definitions)",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1420"
+    },
+    {
+     "name": "New York State Senate, section 1421 (transparency requirements)",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1421"
+    },
+    {
+     "name": "New York State Senate, section 1422 (reporting)",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1422"
+    },
+    {
+     "name": "Reuters, January 1, 2027",
+     "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+    }
+   ],
+   "updated": "2027-01-01",
+   "internal": true,
+   "url": "/news/new-york-raise-act-ai-safety-reporting.html",
+   "auto": true,
+   "publishedAt": "2027-01-01T15:00:10-05:00",
+   "newsOnly": true
+  },
   {
    "id": "italy-cse-banking-online-services-new-year-cyberattack",
    "date": "2026-12-31",

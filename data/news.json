@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T06:01:58-05:00",
+ "updated": "2027-01-01T12:08:37-05:00",
  "items": [
+  {
+   "id": "italy-cse-banking-online-services-new-year-cyberattack",
+   "date": "2026-12-31",
+   "title": "Italian banks pause online services until January 4 after CSE reports AI-assisted attack",
+   "summary": "Italian banking technology provider CSE has suspended internet-based services for the New Year holiday to strengthen security after an attack over Christmas. Its chief executive says AI was used in the earlier attack and no customer data or money was taken. Some banks say cash machines and card payments remain available.",
+   "section": "Financial systems",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "Banca Popolare Pugliese, service suspension notice",
+     "url": "https://www.bpp.it/accesso-clienti/1000"
+    },
+    {
+     "name": "Imprebanca, maintenance notice",
+     "url": "https://www.imprebanca.it/web/guest/w/manutenzione-programmata"
+    },
+    {
+     "name": "Quotidiano Nazionale, interview with CSE chief executive, December 29",
+     "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+    },
+    {
+     "name": "Euronews, December 31",
+     "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/italy-cse-banking-online-services-new-year-cyberattack.html",
+   "auto": true,
+   "publishedAt": "2027-01-01T12:08:37-05:00",
+   "incident": "italy-cse-banking-online-services-new-year-cyberattack-2026"
+  },
   {
    "id": "anthropic-claude-fraud-safeguards-data-sharing",
    "date": "2026-12-31",

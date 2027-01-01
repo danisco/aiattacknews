@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T15:15:15-05:00",
- "count": 96,
+ "updated": "2027-01-01T12:08:37-05:00",
+ "count": 97,
  "incidents": [
   {
    "id": "google-gemini-model-code-testing-environment-breach-2026",
@@ -223,6 +223,52 @@
    "story": "/news/south-korea-customs-traveler-data-suspected-ai-hack.html",
    "disclosureDelay": null,
    "location": null,
+   "activity": "Dates not stated"
+  },
+  {
+   "id": "italy-cse-banking-online-services-new-year-cyberattack-2026",
+   "date": "2026-12-24",
+   "type": "disruption",
+   "aiLink": "claimed",
+   "aiRole": "CSE's chief executive told Quotidiano Nazionale that AI was used in the Christmas Eve attack. CSE has not published technical evidence establishing the specific AI methods or tools.",
+   "title": "Italian banking IT provider CSE suspends online services following Christmas cyberattack",
+   "summary": "CSE reported a second precautionary service suspension from December 31 until January 4, following the attack over Christmas. Bank notices confirm certain digital services are unavailable; the chief executive told Italian media no money or customer data was stolen.",
+   "notes": [
+    "The AI link is attributed to CSE's chief executive, not independently verified. The latest outage is planned maintenance, not evidence of a second successful attack."
+   ],
+   "status": "Digital service suspension announced December 31 through January 4; restoration expected, not yet verified.",
+   "severity": "medium",
+   "target": "CSE and participating Italian banks' digital services",
+   "location": {
+    "label": "Italy",
+    "lat": 41.9028,
+    "lon": 12.4964
+   },
+   "sources": [
+    {
+     "label": "Banca Popolare Pugliese, service suspension notice",
+     "url": "https://www.bpp.it/accesso-clienti/1000"
+    },
+    {
+     "label": "Imprebanca, maintenance notice",
+     "url": "https://www.imprebanca.it/web/guest/w/manutenzione-programmata"
+    },
+    {
+     "label": "Quotidiano Nazionale, interview with CSE chief executive, December 29",
+     "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
+    },
+    {
+     "label": "Reuters, December 31",
+     "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+    },
+    {
+     "label": "Euronews, December 31",
+     "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
+    }
+   ],
+   "dateLabel": "Dec 24, 2026",
+   "story": "/news/italy-cse-banking-online-services-new-year-cyberattack.html",
+   "disclosureDelay": null,
    "activity": "Dates not stated"
   },
   {

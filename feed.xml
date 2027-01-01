@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 11:01:58 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:08:37 GMT</lastBuildDate>
+  <item>
+    <title>Italian banks pause online services until January 4 after CSE reports AI-assisted attack</title>
+    <link>https://aiattacknews.com/news/italy-cse-banking-online-services-new-year-cyberattack.html</link>
+    <guid isPermaLink="false">aiattacknews:italy-cse-banking-online-services-new-year-cyberattack:2026-12-31</guid>
+    <pubDate>Fri, 01 Jan 2027 17:08:37 GMT</pubDate>
+    <category>Financial systems</category>
+    <description>Italian banking technology provider CSE has suspended internet-based services for the New Year holiday to strengthen security after an attack over Christmas. Its chief executive says AI was used in the earlier attack and no customer data or money was taken. Some banks say cash machines and card payments remain available. [Victim says AI was used] Sources: Banca Popolare Pugliese, service suspension notice, Imprebanca, maintenance notice, Quotidiano Nazionale, interview with CSE chief executive, December 29, Reuters, December 31, Euronews, December 31.</description>
+  </item>
   <item>
     <title>Anthropic reviews fraud defenses after Claude chat titles were sent to outside vendor</title>
     <link>https://aiattacknews.com/news/anthropic-claude-fraud-safeguards-data-sharing.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Wed, 09 Dec 2026 13:20:04 GMT</pubDate>
     <category>Agent-run attacks</category>
     <description>Microsoft Threat Intelligence says a campaign aimed at cryptocurrency users tricks victims into running PowerShell, installs a fake PDF Viewer browser extension, and launches the open-source OpenCode coding agent with auto-approval to run attacker prompts that collect browser cookies and system details. [Researcher reported] Sources: Microsoft Security Blog, CSO Online.</description>
-  </item>
-  <item>
-    <title>Fortra revokes every Cobalt Strike license after what it calls an "AI-driven" security event</title>
-    <link>https://aiattacknews.com/news/fortra-ai-driven-event-cobalt-strike-licenses-revoked.html</link>
-    <guid isPermaLink="false">aiattacknews:fortra-ai-driven-event-cobalt-strike-licenses-revoked:2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 13:22:13 GMT</pubDate>
-    <category>AI role under investigation</category>
-    <description>Fortra says it detected an "AI-driven cybersecurity event," shut down its Cobalt Strike download site on Nov. 30, 2026, and is reissuing license keys to all customers. The company has not explained what role AI played. [Victim says AI was used] Sources: BleepingComputer, Help Net Security.</description>
   </item>
 </channel>
 </rss>

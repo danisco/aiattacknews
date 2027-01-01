@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "id": "italy-cse-banking-online-services-new-year-cyberattack",
+   "at": "2027-01-01T12:08:37-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://www.bpp.it/accesso-clienti/1000",
+    "https://www.imprebanca.it/web/guest/w/manutenzione-programmata",
+    "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+    "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/",
+    "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
+   ]
+  },
+  {
    "id": "anthropic-claude-fraud-safeguards-data-sharing",
    "at": "2027-01-01T06:01:58-05:00",
    "aiLink": "none",

@@ -3324,49 +3324,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "390k affects breach crypto deloitte gemini google news other record theft titanium"
-  },
-  {
-   "id": "8a086d7abc34",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-18T11:25:19.000Z",
-   "firstSeen": "2026-12-18T13:08:52.559Z",
-   "aiTerms": [
-    "ai",
-    "prompt injection",
-    "jailbreak"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "attacks guardrails prove real stop your"
-  },
-  {
-   "id": "e22442ab843c",
-   "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-18T11:04:15.000Z",
-   "firstSeen": "2026-12-18T11:15:50.704Z",
-   "aiTerms": [
-    "anthropic"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "anthropic attack comes drupal flaw found second under"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 168,
- "updated": "2027-01-01T11:02:19.071Z"
+ "count": 166,
+ "updated": "2027-01-01T11:35:13.806Z"
 }

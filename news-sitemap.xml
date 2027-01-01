@@ -48,20 +48,4 @@
       <news:title>Wyoming restores some state services after cyberattacks; officials suspect AI involvement</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://aiattacknews.com/news/us-ai-cryptography-migration-priority-algorithms.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T18:05:47-05:00</news:publication_date>
-      <news:title>US agencies name cryptographic algorithms to prioritize after AI security discoveries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://aiattacknews.com/news/singapore-bank-ai-defense-testing-maybank-recovery.html</loc>
-    <news:news>
-      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T15:06:48-05:00</news:publication_date>
-      <news:title>Singapore regulators outline AI-assisted bank security testing after Maybank breach</news:title>
-    </news:news>
-  </url>
 </urlset>

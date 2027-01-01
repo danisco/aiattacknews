@@ -1,35 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://aiattacknews.com/news/google-gemini-cryptanalysis-safeguards.html</loc>
+    <loc>https://aiattacknews.com/news/italy-cse-banking-online-services-new-year-cyberattack.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:02:49-05:00</news:publication_date>
-      <news:title>Google starts restricting Gemini requests that could weaken widely used encryption</news:title>
+      <news:publication_date>2027-01-01T12:08:37-05:00</news:publication_date>
+      <news:title>Italian banks pause online services until January 4 after CSE reports AI-assisted attack</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://aiattacknews.com/news/facestealer-crypto-theft-ai-chatbot-evidence.html</loc>
+    <loc>https://aiattacknews.com/news/anthropic-claude-fraud-safeguards-data-sharing.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T18:03:49-05:00</news:publication_date>
-      <news:title>New investigation traces chatbot use in FaceStealer crypto theft campaign</news:title>
+      <news:publication_date>2027-01-01T06:01:58-05:00</news:publication_date>
+      <news:title>Anthropic reviews fraud defenses after Claude chat titles were sent to outside vendor</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://aiattacknews.com/news/microsoft-ai-attacker-transcripts-unreliable-results.html</loc>
+    <loc>https://aiattacknews.com/news/virginia-cyber-emergency-benefits-delay.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T21:05:53-05:00</news:publication_date>
-      <news:title>Microsoft finds AI hacking agents can fabricate results as attackers expand their operations</news:title>
+      <news:publication_date>2026-12-31T15:15:15-05:00</news:publication_date>
+      <news:title>Virginia declares cyber emergency as January cash assistance payments face delay</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://aiattacknews.com/news/jfrog-hugging-face-model-hosting-security-research.html</loc>
+    <loc>https://aiattacknews.com/news/iphone-safari-d0wnp0ur-suspected-ai-attacks.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T09:06:15-05:00</news:publication_date>
-      <news:title>JFrog finds more than 40 Hugging Face repositories probing AI model hosting systems</news:title>
+      <news:publication_date>2026-12-31T15:12:28-05:00</news:publication_date>
+      <news:title>iPhone attack campaign prompts update warning; researchers suspect AI assistance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://aiattacknews.com/news/wyoming-cyberattack-state-services-recovery.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:11:19-05:00</news:publication_date>
+      <news:title>Wyoming restores some state services after cyberattacks; officials suspect AI involvement</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://aiattacknews.com/news/us-ai-cryptography-migration-priority-algorithms.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T18:05:47-05:00</news:publication_date>
+      <news:title>US agencies name cryptographic algorithms to prioritize after AI security discoveries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://aiattacknews.com/news/singapore-bank-ai-defense-testing-maybank-recovery.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T15:06:48-05:00</news:publication_date>
+      <news:title>Singapore regulators outline AI-assisted bank security testing after Maybank breach</news:title>
     </news:news>
   </url>
 </urlset>

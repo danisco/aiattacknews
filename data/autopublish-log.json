@@ -1,6 +1,127 @@
 {
  "entries": [
   {
+   "id": "italy-cse-banking-online-services-new-year-cyberattack",
+   "at": "2027-01-01T12:08:37-05:00",
+   "aiLink": "claimed",
+   "sources": [
+    "https://www.bpp.it/accesso-clienti/1000",
+    "https://www.imprebanca.it/web/guest/w/manutenzione-programmata",
+    "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+    "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/",
+    "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
+   ]
+  },
+  {
+   "id": "anthropic-claude-fraud-safeguards-data-sharing",
+   "at": "2027-01-01T06:01:58-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://support.anthropic.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "https://support.anthropic.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+   ]
+  },
+  {
+   "id": "virginia-cyber-emergency-benefits-delay",
+   "at": "2026-12-31T15:15:15-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+    "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf",
+    "https://www.dss.virginia.gov/security/",
+    "https://dwr.virginia.gov/licensing-system-security-incident/",
+    "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+    "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+   ]
+  },
+  {
+   "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks",
+   "at": "2026-12-31T15:12:28-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/",
+    "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+    "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
+    "https://support.apple.com/en-us/150141"
+   ]
+  },
+  {
+   "id": "wyoming-cyberattack-state-services-recovery",
+   "at": "2026-12-31T06:11:19-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+    "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+    "https://therecord.media/wyoming-state-government-cyberattacks",
+    "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+   ]
+  },
+  {
+   "id": "us-ai-cryptography-migration-priority-algorithms",
+   "at": "2026-12-30T18:05:47-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+    "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+   ]
+  },
+  {
+   "id": "singapore-bank-ai-defense-testing-maybank-recovery",
+   "at": "2026-12-30T15:06:48-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences",
+    "https://www.reuters.com/legal/transactional/singapore-banks-pledge-compensation-losses-cyberattacks-2026-12-30/",
+    "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+    "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+   ]
+  },
+  {
+   "id": "congress-ai-ceo-hearing-security-february-2027",
+   "at": "2026-12-30T12:02:45-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0",
+    "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+   ]
+  },
+  {
+   "id": "google-gemini-model-code-testing-environment-breach",
+   "at": "2026-12-29T12:07:31-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+   ]
+  },
+  {
+   "id": "mistral-vibe-sandbox-breach-customer-data",
+   "at": "2026-12-28T12:07:03-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://fuitesinfos.fr/article/2026-12-24-mistral-ai",
+    "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+   ]
+  },
+  {
+   "id": "south-korea-customs-traveler-data-suspected-ai-hack",
+   "at": "2026-12-28T06:04:30-05:00",
+   "aiLink": "suspected",
+   "sources": [
+    "https://www.korea.kr/briefing/pressReleaseView.do?endDate=2026-12-28&newsId=156795472&pageIndex=1&period=&repCode=B00003&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&srchWord=&startDate=2025-12-28",
+    "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+   ]
+  },
+  {
    "id": "google-gemini-cryptanalysis-safeguards",
    "at": "2026-12-27T18:02:49-05:00",
    "aiLink": "none",

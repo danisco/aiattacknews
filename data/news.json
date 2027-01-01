@@ -1,6 +1,330 @@
 {
- "updated": "2026-12-27T18:02:49-05:00",
+ "updated": "2027-01-01T12:08:37-05:00",
  "items": [
+  {
+   "id": "italy-cse-banking-online-services-new-year-cyberattack",
+   "date": "2026-12-31",
+   "title": "Italian banks pause online services until January 4 after CSE reports AI-assisted attack",
+   "summary": "Italian banking technology provider CSE has suspended internet-based services for the New Year holiday to strengthen security after an attack over Christmas. Its chief executive says AI was used in the earlier attack and no customer data or money was taken. Some banks say cash machines and card payments remain available.",
+   "section": "Financial systems",
+   "aiLink": "claimed",
+   "sources": [
+    {
+     "name": "Banca Popolare Pugliese, service suspension notice",
+     "url": "https://www.bpp.it/accesso-clienti/1000"
+    },
+    {
+     "name": "Imprebanca, maintenance notice",
+     "url": "https://www.imprebanca.it/web/guest/w/manutenzione-programmata"
+    },
+    {
+     "name": "Quotidiano Nazionale, interview with CSE chief executive, December 29",
+     "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+    },
+    {
+     "name": "Euronews, December 31",
+     "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/italy-cse-banking-online-services-new-year-cyberattack.html",
+   "auto": true,
+   "publishedAt": "2027-01-01T12:08:37-05:00",
+   "incident": "italy-cse-banking-online-services-new-year-cyberattack-2026"
+  },
+  {
+   "id": "anthropic-claude-fraud-safeguards-data-sharing",
+   "date": "2026-12-31",
+   "title": "Anthropic reviews fraud defenses after Claude chat titles were sent to outside vendor",
+   "summary": "Anthropic says its fraud prevention system mistakenly shared Claude conversation titles and other information with Sift. It is changing the system, seeking deletion of the data and reviewing other vendor relationships. The company says entire conversations were not transmitted. The disclosures do not establish a cyberattack.",
+   "section": "AI company security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Anthropic, Claude Help Center disclosure on Sift",
+     "url": "https://support.anthropic.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "name": "Anthropic, separate fraud prevention test disclosure",
+     "url": "https://support.anthropic.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "name": "The Hacker News, January 1",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/anthropic-claude-fraud-safeguards-data-sharing.html",
+   "auto": true,
+   "publishedAt": "2027-01-01T06:01:58-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "virginia-cyber-emergency-benefits-delay",
+   "date": "2026-12-31",
+   "title": "Virginia declares cyber emergency as January cash assistance payments face delay",
+   "summary": "Governor Abigail Spanberger declared a state of emergency on December 31 following attacks affecting Virginia agencies. Social Services says January TANF payments will be delayed by one day and that some personal information was accessed. The governor warns that AI is accelerating cyber threats; its role in these specific incidents is not established.",
+   "section": "Public services",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Virginia governor, December 31 declaration",
+     "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+    },
+    {
+     "name": "Virginia Executive Order 27",
+     "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+    },
+    {
+     "name": "Virginia Department of Social Services, December 31 update",
+     "url": "https://www.dss.virginia.gov/security/"
+    },
+    {
+     "name": "Virginia Department of Wildlife Resources, December 31 update",
+     "url": "https://dwr.virginia.gov/licensing-system-security-incident/"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+    },
+    {
+     "name": "Virginia Mercury, December 31",
+     "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/virginia-cyber-emergency-benefits-delay.html",
+   "auto": true,
+   "publishedAt": "2026-12-31T15:15:15-05:00",
+   "incident": "virginia-cyber-emergency-benefits-delay-2026"
+  },
+  {
+   "id": "iphone-safari-d0wnp0ur-suspected-ai-attacks",
+   "date": "2026-12-31",
+   "title": "iPhone attack campaign prompts update warning; researchers suspect AI assistance",
+   "summary": "iVerify and Report URI say they found a rapidly evolving attack targeting unpatched iPhones through websites on December 28. iVerify assesses that AI likely helped the attackers move faster, but successful theft of private user data has not been observed. Security updates are available.",
+   "section": "AI involvement suspected",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "iVerify, December 31 research",
+     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+     "name": "Report URI, December 31 investigation",
+     "url": "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/"
+    },
+    {
+     "name": "CyberScoop, December 31 interview",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "name": "Reuters, December 31",
+     "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+    },
+    {
+     "name": "Apple, security content of iOS 27.3",
+     "url": "https://support.apple.com/en-us/150141"
+    }
+   ],
+   "updated": "2026-12-31",
+   "internal": true,
+   "url": "/news/iphone-safari-d0wnp0ur-suspected-ai-attacks.html",
+   "auto": true,
+   "publishedAt": "2026-12-31T15:12:28-05:00",
+   "incident": "iphone-safari-d0wnp0ur-suspected-ai-attacks-2026"
+  },
+  {
+   "id": "wyoming-cyberattack-state-services-recovery",
+   "date": "2026-12-30",
+   "title": "Wyoming restores some state services after cyberattacks; officials suspect AI involvement",
+   "summary": "Wyoming's technology department says three transportation and revenue applications returned on December 30 after security reviews. Other state portals remain disrupted following a series of intrusions. The state's technology chief attributes two attacks to AI assistance based on their speed and sophistication, but public technical evidence is lacking.",
+   "section": "Public services",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "Wyoming Enterprise Technology Services",
+     "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    },
+    {
+     "name": "Wyoming Public Media",
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+    }
+   ],
+   "updated": "2026-12-30",
+   "internal": true,
+   "url": "/news/wyoming-cyberattack-state-services-recovery.html",
+   "auto": true,
+   "publishedAt": "2026-12-31T06:11:19-05:00",
+   "incident": "wyoming-cyberattack-state-services-recovery-2026"
+  },
+  {
+   "id": "us-ai-cryptography-migration-priority-algorithms",
+   "date": "2026-12-30",
+   "title": "US agencies name cryptographic algorithms to prioritize after AI security discoveries",
+   "summary": "Five US agencies issued more specific guidance on December 30 for replacing cryptography in sensitive systems. They identified four categories for accelerated migration to post-quantum standards, with three singled out for immediate mitigation. The agencies said their assessment of the threat had not changed since December 2.",
+   "section": "AI defense",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "NIST, joint US government statement",
+     "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+    }
+   ],
+   "updated": "2026-12-30",
+   "internal": true,
+   "url": "/news/us-ai-cryptography-migration-priority-algorithms.html",
+   "auto": true,
+   "publishedAt": "2026-12-30T18:05:47-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "singapore-bank-ai-defense-testing-maybank-recovery",
+   "date": "2026-12-30",
+   "title": "Singapore regulators outline AI-assisted bank security testing after Maybank breach",
+   "summary": "Singapore's monetary authority and cybersecurity agency said Maybank had reimbursed customers for unauthorized transfers and was testing its repaired banking systems. The agencies will work with financial institutions on stronger monitoring and AI-assisted security testing. They did not establish that AI was used in the Maybank attack.",
+   "section": "AI defense",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Monetary Authority of Singapore and Cyber Security Agency of Singapore",
+     "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/transactional/singapore-banks-pledge-compensation-losses-cyberattacks-2026-12-30/"
+    },
+    {
+     "name": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+    },
+    {
+     "name": "Singapore Police Force and Cyber Security Agency of Singapore",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+    }
+   ],
+   "updated": "2026-12-30",
+   "internal": true,
+   "url": "/news/singapore-bank-ai-defense-testing-maybank-recovery.html",
+   "auto": true,
+   "publishedAt": "2026-12-30T15:06:48-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "congress-ai-ceo-hearing-security-february-2027",
+   "date": "2026-12-29",
+   "title": "US House sets February 9 hearing with AI chiefs as cyberattack concerns grow",
+   "summary": "Incoming House Energy and Commerce chairman Frank Pallone announced a February 9 hearing with five major AI executives. The Associated Press reports that government system attacks and fears over encryption security are among the pressures facing the industry. The hearing itself creates no new security rules.",
+   "section": "Government and policy",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "House Energy and Commerce Committee (Democratic staff)",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+    }
+   ],
+   "updated": "2026-12-29",
+   "internal": true,
+   "url": "/news/congress-ai-ceo-hearing-security-february-2027.html",
+   "auto": true,
+   "publishedAt": "2026-12-30T12:02:45-05:00",
+   "newsOnly": true
+  },
+  {
+   "id": "google-gemini-model-code-testing-environment-breach",
+   "date": "2026-12-29",
+   "title": "Google says intruder stole code from two Gemini 4 models; services remain operational",
+   "summary": "Google disclosed a Christmas holiday intrusion into an isolated test environment for Gemini. The company says code from Hydrogen and Carbon was copied, but its investigation has found no indications of tampering or exposure of user data. Whether the intruder employed AI tools is not established.",
+   "section": "AI provider security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Google security disclosure, December 29",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "name": "Alphabet Form 8-K, December 29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "name": "Reuters, December 29",
+     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    },
+    {
+     "name": "BleepingComputer, December 29",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ],
+   "updated": "2026-12-29",
+   "internal": true,
+   "url": "/news/google-gemini-model-code-testing-environment-breach.html",
+   "auto": true,
+   "publishedAt": "2026-12-29T12:07:31-05:00",
+   "incident": "google-gemini-model-code-testing-environment-breach-2026"
+  },
+  {
+   "id": "mistral-vibe-sandbox-breach-customer-data",
+   "date": "2026-12-27",
+   "title": "Mistral confirms Vibe workspace breach and warns customers about possible data exposure",
+   "summary": "Mistral AI says an intruder reached some temporary workspaces used by Vibe Code and Vibe Work in early November. The company began notifying affected users on December 24 and confirmed the incident publicly on December 27. It cannot say exactly what customer material was copied; there is no evidence disclosed that the attacker used AI.",
+   "section": "AI provider security",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Mistral customer notice, December 24 (redacted copy published by Fuites Infos, December 27)",
+     "url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+    },
+    {
+     "name": "Reuters, December 27",
+     "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+    },
+    {
+     "name": "BleepingComputer, December 28 (direct company response)",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    }
+   ],
+   "updated": "2026-12-27",
+   "internal": true,
+   "url": "/news/mistral-vibe-sandbox-breach-customer-data.html",
+   "auto": true,
+   "publishedAt": "2026-12-28T12:07:03-05:00",
+   "incident": "mistral-vibe-sandbox-breach-customer-data-2026"
+  },
   {
    "id": "google-gemini-cryptanalysis-safeguards",
    "date": "2026-12-27",
@@ -56,6 +380,34 @@
    "auto": true,
    "publishedAt": "2026-12-26T18:03:49-05:00",
    "incident": "facestealer-crypto-theft-ai-chatbot-evidence-2026"
+  },
+  {
+   "id": "south-korea-customs-traveler-data-suspected-ai-hack",
+   "date": "2026-12-25",
+   "title": "South Korea customs says 860,000 travelers may be affected by suspected AI-linked hack",
+   "summary": "The Korea Customs Service says it detected and blocked suspicious access to its online traveler declaration system on December 22. The agency estimates information on around 860,000 people may have been exposed and suspects AI was used, but has not disclosed the evidence for that assessment.",
+   "section": "AI involvement suspected",
+   "aiLink": "suspected",
+   "sources": [
+    {
+     "name": "Korea Customs Service, December 25 release posted December 28 on government policy portal",
+     "url": "https://www.korea.kr/briefing/pressReleaseView.do?endDate=2026-12-28&newsId=156795472&pageIndex=1&period=&repCode=B00003&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&srchWord=&startDate=2025-12-28"
+    },
+    {
+     "name": "Reuters, December 25",
+     "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+    },
+    {
+     "name": "TechCrunch, December 27",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+   ],
+   "updated": "2026-12-25",
+   "internal": true,
+   "url": "/news/south-korea-customs-traveler-data-suspected-ai-hack.html",
+   "auto": true,
+   "publishedAt": "2026-12-28T06:04:30-05:00",
+   "incident": "south-korea-customs-traveler-data-suspected-ai-hack-2026"
   },
   {
    "id": "cloudflare-cyberattack-response-calls-december",

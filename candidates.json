@@ -3426,28 +3426,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "2027 about attackers flaws know more software than will your"
-  },
-  {
-   "id": "e20f692d93d6",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-18T05:21:43.000Z",
-   "firstSeen": "2026-12-18T05:51:36.195Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "allows attacks code critical execution exploited platform servicenow unauthenticated"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 172,
- "updated": "2027-01-01T02:23:34.228Z"
+ "count": 171,
+ "updated": "2027-01-01T05:22:27.344Z"
 }

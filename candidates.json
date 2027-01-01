@@ -3406,29 +3406,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "cyber employee falls readiness short threats"
-  },
-  {
-   "id": "8277a9e30fbd",
-   "url": "https://csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
-   "title": "Attackers will know more about your software’s flaws than you do in 2027",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-18T09:01:58.000Z",
-   "firstSeen": "2026-12-18T09:23:10.310Z",
-   "aiTerms": [
-    "ai",
-    "artificial intelligence"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "2027 about attackers flaws know more software than will your"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 171,
- "updated": "2027-01-01T05:22:27.344Z"
+ "count": 170,
+ "updated": "2027-01-01T09:22:10.924Z"
 }

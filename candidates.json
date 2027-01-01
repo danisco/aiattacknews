@@ -3387,28 +3387,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "court deepfake findings forensic labs nist stand wants"
-  },
-  {
-   "id": "6bf9313be96e",
-   "url": "https://infosecurity-magazine.com/news/employee-readiness-ai-threats",
-   "title": "Employee Readiness for AI Cyber Threats Falls Short",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecurity-magazine",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-18T09:45:00.000Z",
-   "firstSeen": "2026-12-18T10:05:35.412Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "cyber employee falls readiness short threats"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 170,
- "updated": "2027-01-01T09:22:10.924Z"
+ "count": 169,
+ "updated": "2027-01-01T09:57:04.199Z"
 }

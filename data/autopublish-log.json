@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "id": "halo-ai-scanning-defensive-restrictions-patch-deadline",
+   "at": "2027-01-02T06:05:10-05:00",
+   "aiLink": "none",
+   "sources": [
+    "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+    "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before"
+   ]
+  },
+  {
    "id": "new-york-raise-act-ai-safety-reporting",
    "at": "2027-01-01T15:00:10-05:00",
    "aiLink": "none",

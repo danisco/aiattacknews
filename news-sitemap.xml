@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://aiattacknews.com/news/halo-ai-scanning-defensive-restrictions-patch-deadline.html</loc>
+    <news:news>
+      <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T06:05:10-05:00</news:publication_date>
+      <news:title>Halo restricts public-facing features amid AI-driven scanning as US patch deadline nears</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://aiattacknews.com/news/new-york-raise-act-ai-safety-reporting.html</loc>
     <news:news>
       <news:publication><news:name>AI Attack News</news:name><news:language>en</news:language></news:publication>

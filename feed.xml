@@ -6,7 +6,15 @@
   <atom:link href="https://aiattacknews.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Sourced reporting on cyberattacks that use AI agents and AI tools.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 20:00:10 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 11:05:10 GMT</lastBuildDate>
+  <item>
+    <title>Halo restricts public-facing features amid AI-driven scanning as US patch deadline nears</title>
+    <link>https://aiattacknews.com/news/halo-ai-scanning-defensive-restrictions-patch-deadline.html</link>
+    <guid isPermaLink="false">aiattacknews:halo-ai-scanning-defensive-restrictions-patch-deadline:2027-01-01</guid>
+    <pubDate>Sat, 02 Jan 2027 11:05:10 GMT</pubDate>
+    <category>AI defense</category>
+    <description>Halo Service Solutions says it is seeing automated activity against its support software, including scanning by AI-powered tools. The company is keeping some functionality disabled while it strengthens defenses. US federal agencies face a January 3 remediation deadline for a separate software flaw that CISA says is being exploited. [Context] Sources: Halo Service Solutions, security incident updates through December 31, CISA, December 31 addition to the Known Exploited Vulnerabilities catalog, CISA, public mirror of the catalog (entry CVE-2026-160777), The Hacker News, January 1 reporting, Lupovis, December 28 research.</description>
+  </item>
   <item>
     <title>New York's RAISE Act takes effect, requiring reports of serious AI safety incidents</title>
     <link>https://aiattacknews.com/news/new-york-raise-act-ai-safety-reporting.html</link>
@@ -318,14 +326,6 @@
     <pubDate>Thu, 10 Dec 2026 04:33:50 GMT</pubDate>
     <category>Advisories</category>
     <description>In a Dec 8 essay and Washington speech, Microsoft President Brad Smith said AI is "veering off course" and that agents now give lone attackers hacking power once limited to nation-states. Microsoft proposed five steps, from legal limits on dangerous AI uses to cloud know-your-customer checks. [Researcher reported] Sources: Microsoft (Official Microsoft Blog, Brad Smith), The Verge, PCMag, The National, Herald Business.</description>
-  </item>
-  <item>
-    <title>UK AI Security Institute: open-weight Kimi K3.1 Pro hacks test networks as well as Claude Mythos 5</title>
-    <link>https://aiattacknews.com/news/aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges.html</link>
-    <guid isPermaLink="false">aiattacknews:aisi-kimi-k3-1-pro-matches-mythos-5-cyber-ranges:2026-12-08</guid>
-    <pubDate>Wed, 09 Dec 2026 13:20:26 GMT</pubDate>
-    <category>Threat intelligence</category>
-    <description>In lab tests on new hardened cyber ranges, the UK AI Security Institute found Moonshot AI's downloadable Kimi K3.1 Pro performed about as well as Anthropic's restricted Claude Mythos 5, and never refused a task. Neither model broke its hardest range. [Experimental, no victim shown] Sources: UK AI Security Institute, The Record.</description>
   </item>
 </channel>
 </rss>

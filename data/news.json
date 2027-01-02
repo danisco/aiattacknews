@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T15:00:10-05:00",
+ "updated": "2027-01-02T06:05:10-05:00",
  "items": [
+  {
+   "id": "halo-ai-scanning-defensive-restrictions-patch-deadline",
+   "date": "2027-01-01",
+   "title": "Halo restricts public-facing features amid AI-driven scanning as US patch deadline nears",
+   "summary": "Halo Service Solutions says it is seeing automated activity against its support software, including scanning by AI-powered tools. The company is keeping some functionality disabled while it strengthens defenses. US federal agencies face a January 3 remediation deadline for a separate software flaw that CISA says is being exploited.",
+   "section": "AI defense",
+   "aiLink": "none",
+   "sources": [
+    {
+     "name": "Halo Service Solutions, security incident updates through December 31",
+     "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+    },
+    {
+     "name": "CISA, December 31 addition to the Known Exploited Vulnerabilities catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "name": "CISA, public mirror of the catalog (entry CVE-2026-160777)",
+     "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+    },
+    {
+     "name": "The Hacker News, January 1 reporting",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    },
+    {
+     "name": "Lupovis, December 28 research",
+     "url": "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before"
+    }
+   ],
+   "updated": "2027-01-01",
+   "internal": true,
+   "url": "/news/halo-ai-scanning-defensive-restrictions-patch-deadline.html",
+   "auto": true,
+   "publishedAt": "2027-01-02T06:05:10-05:00",
+   "newsOnly": true
+  },
   {
    "id": "new-york-raise-act-ai-safety-reporting",
    "date": "2027-01-01",

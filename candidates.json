@@ -3286,28 +3286,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "alright cybersecurity leaders"
-  },
-  {
-   "id": "5d21ce2fab08",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-18T23:43:27.000Z",
-   "firstSeen": "2026-12-19T00:03:30.651Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "a16z apocalypse casado fear martin security shouldn star"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 165,
- "updated": "2027-01-01T21:48:03.955Z"
+ "count": 164,
+ "updated": "2027-01-02T00:19:28.884Z"
 }

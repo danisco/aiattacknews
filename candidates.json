@@ -3267,28 +3267,9 @@
    "alsoIn": [],
    "status": "new",
    "titleKey": "claude code codex fake fixes github issues malware openai push"
-  },
-  {
-   "id": "5a93a4e957c8",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-   "title": "Cybersecurity leaders are not alright",
-   "source": "TechCrunch Security",
-   "sourceId": "techcrunch-security",
-   "official": false,
-   "vendor": false,
-   "published": "2026-12-19T02:45:00.000Z",
-   "firstSeen": "2026-12-31T16:51:26.078Z",
-   "aiTerms": [
-    "ai"
-   ],
-   "priority": "normal",
-   "alreadyCovered": false,
-   "alsoIn": [],
-   "status": "new",
-   "titleKey": "alright cybersecurity leaders"
   }
  ],
  "note": "Leads only: headlines and links from public feeds, not verified and not published. Editors must open and verify the original source before anything goes on aiattacknews.com.",
- "count": 164,
- "updated": "2027-01-02T00:19:28.884Z"
+ "count": 163,
+ "updated": "2027-01-02T02:45:48.670Z"
 }

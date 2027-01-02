@@ -20,7 +20,7 @@
    "lastStatus": 200
   },
   "bleepingcomputer": {
-   "lastStatus": 200,
+   "lastStatus": 304,
    "etag": "c6b65a16563483df9e382edd3410e908",
    "lastModified": "Sat, 02 Jan 2027 09:35:30 GMT"
   },
@@ -47,7 +47,7 @@
   },
   "darkreading": {
    "lastStatus": 200,
-   "lastModified": "Sat, 02 Jan 2027 09:37:41 GMT"
+   "lastModified": "Sat, 02 Jan 2027 09:40:49 GMT"
   },
   "techcrunch-security": {
    "lastStatus": 304,
@@ -86,7 +86,7 @@
   },
   "computerweekly-security": {
    "lastStatus": 200,
-   "lastModified": "Sat, 02 Jan 2027 09:33:38 GMT"
+   "lastModified": "Sat, 02 Jan 2027 09:40:52 GMT"
   },
   "helpnetsecurity": {
    "lastStatus": 304,
